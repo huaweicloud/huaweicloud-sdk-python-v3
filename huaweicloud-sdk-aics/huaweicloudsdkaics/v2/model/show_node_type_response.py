@@ -1,0 +1,312 @@
+# coding: utf-8
+
+from huaweicloudsdkcore.sdk_response import SdkResponse
+from huaweicloudsdkcore.utils.http_utils import sanitize_for_serialization
+
+
+class ShowNodeTypeResponse(SdkResponse):
+
+    """
+    Attributes:
+      openapi_types (dict): The key is attribute name
+                            and the value is attribute type.
+      attribute_map (dict): The key is attribute name
+                            and the value is json key in definition.
+    """
+    sensitive_list = []
+
+    openapi_types = {
+        'id': 'str',
+        'arch': 'ArchEnum',
+        'generation': 'GenerationEnum',
+        'product_info': 'ProductInfo',
+        'node_info': 'NodeTypeNodeInfo',
+        'npu_info': 'NodeTypeNpuInfo',
+        'network_info': 'NetworkInfo',
+        'volume_info': 'VolumeInfo',
+        'status': 'NodeTypeStatusEnum'
+    }
+
+    attribute_map = {
+        'id': 'id',
+        'arch': 'arch',
+        'generation': 'generation',
+        'product_info': 'product_info',
+        'node_info': 'node_info',
+        'npu_info': 'npu_info',
+        'network_info': 'network_info',
+        'volume_info': 'volume_info',
+        'status': 'status'
+    }
+
+    def __init__(self, id=None, arch=None, generation=None, product_info=None, node_info=None, npu_info=None, network_info=None, volume_info=None, status=None):
+        r"""ShowNodeTypeResponse
+
+        The model defined in huaweicloud sdk
+
+        :param id: **参数解释**: 节点规格标识，用于唯一标识一个节点规格。创建节点时需指定此标识来选择对应的规格。 **取值范围**: 长度1-64，只能由英文字母、数字及\&quot;_\&quot;、\&quot;-\&quot;、\&quot;.\&quot;组成。 
+        :type id: str
+        :param arch: 
+        :type arch: :class:`huaweicloudsdkaics.v2.ArchEnum`
+        :param generation: 
+        :type generation: :class:`huaweicloudsdkaics.v2.GenerationEnum`
+        :param product_info: 
+        :type product_info: :class:`huaweicloudsdkaics.v2.ProductInfo`
+        :param node_info: 
+        :type node_info: :class:`huaweicloudsdkaics.v2.NodeTypeNodeInfo`
+        :param npu_info: 
+        :type npu_info: :class:`huaweicloudsdkaics.v2.NodeTypeNpuInfo`
+        :param network_info: 
+        :type network_info: :class:`huaweicloudsdkaics.v2.NetworkInfo`
+        :param volume_info: 
+        :type volume_info: :class:`huaweicloudsdkaics.v2.VolumeInfo`
+        :param status: 
+        :type status: :class:`huaweicloudsdkaics.v2.NodeTypeStatusEnum`
+        """
+        
+        super().__init__()
+
+        self._id = None
+        self._arch = None
+        self._generation = None
+        self._product_info = None
+        self._node_info = None
+        self._npu_info = None
+        self._network_info = None
+        self._volume_info = None
+        self._status = None
+        self.discriminator = None
+
+        if id is not None:
+            self.id = id
+        if arch is not None:
+            self.arch = arch
+        if generation is not None:
+            self.generation = generation
+        if product_info is not None:
+            self.product_info = product_info
+        if node_info is not None:
+            self.node_info = node_info
+        if npu_info is not None:
+            self.npu_info = npu_info
+        if network_info is not None:
+            self.network_info = network_info
+        if volume_info is not None:
+            self.volume_info = volume_info
+        if status is not None:
+            self.status = status
+
+    @property
+    def id(self):
+        r"""Gets the id of this ShowNodeTypeResponse.
+
+        **参数解释**: 节点规格标识，用于唯一标识一个节点规格。创建节点时需指定此标识来选择对应的规格。 **取值范围**: 长度1-64，只能由英文字母、数字及\"_\"、\"-\"、\".\"组成。 
+
+        :return: The id of this ShowNodeTypeResponse.
+        :rtype: str
+        """
+        return self._id
+
+    @id.setter
+    def id(self, id):
+        r"""Sets the id of this ShowNodeTypeResponse.
+
+        **参数解释**: 节点规格标识，用于唯一标识一个节点规格。创建节点时需指定此标识来选择对应的规格。 **取值范围**: 长度1-64，只能由英文字母、数字及\"_\"、\"-\"、\".\"组成。 
+
+        :param id: The id of this ShowNodeTypeResponse.
+        :type id: str
+        """
+        self._id = id
+
+    @property
+    def arch(self):
+        r"""Gets the arch of this ShowNodeTypeResponse.
+
+        :return: The arch of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.ArchEnum`
+        """
+        return self._arch
+
+    @arch.setter
+    def arch(self, arch):
+        r"""Sets the arch of this ShowNodeTypeResponse.
+
+        :param arch: The arch of this ShowNodeTypeResponse.
+        :type arch: :class:`huaweicloudsdkaics.v2.ArchEnum`
+        """
+        self._arch = arch
+
+    @property
+    def generation(self):
+        r"""Gets the generation of this ShowNodeTypeResponse.
+
+        :return: The generation of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.GenerationEnum`
+        """
+        return self._generation
+
+    @generation.setter
+    def generation(self, generation):
+        r"""Sets the generation of this ShowNodeTypeResponse.
+
+        :param generation: The generation of this ShowNodeTypeResponse.
+        :type generation: :class:`huaweicloudsdkaics.v2.GenerationEnum`
+        """
+        self._generation = generation
+
+    @property
+    def product_info(self):
+        r"""Gets the product_info of this ShowNodeTypeResponse.
+
+        :return: The product_info of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.ProductInfo`
+        """
+        return self._product_info
+
+    @product_info.setter
+    def product_info(self, product_info):
+        r"""Sets the product_info of this ShowNodeTypeResponse.
+
+        :param product_info: The product_info of this ShowNodeTypeResponse.
+        :type product_info: :class:`huaweicloudsdkaics.v2.ProductInfo`
+        """
+        self._product_info = product_info
+
+    @property
+    def node_info(self):
+        r"""Gets the node_info of this ShowNodeTypeResponse.
+
+        :return: The node_info of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.NodeTypeNodeInfo`
+        """
+        return self._node_info
+
+    @node_info.setter
+    def node_info(self, node_info):
+        r"""Sets the node_info of this ShowNodeTypeResponse.
+
+        :param node_info: The node_info of this ShowNodeTypeResponse.
+        :type node_info: :class:`huaweicloudsdkaics.v2.NodeTypeNodeInfo`
+        """
+        self._node_info = node_info
+
+    @property
+    def npu_info(self):
+        r"""Gets the npu_info of this ShowNodeTypeResponse.
+
+        :return: The npu_info of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.NodeTypeNpuInfo`
+        """
+        return self._npu_info
+
+    @npu_info.setter
+    def npu_info(self, npu_info):
+        r"""Sets the npu_info of this ShowNodeTypeResponse.
+
+        :param npu_info: The npu_info of this ShowNodeTypeResponse.
+        :type npu_info: :class:`huaweicloudsdkaics.v2.NodeTypeNpuInfo`
+        """
+        self._npu_info = npu_info
+
+    @property
+    def network_info(self):
+        r"""Gets the network_info of this ShowNodeTypeResponse.
+
+        :return: The network_info of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.NetworkInfo`
+        """
+        return self._network_info
+
+    @network_info.setter
+    def network_info(self, network_info):
+        r"""Sets the network_info of this ShowNodeTypeResponse.
+
+        :param network_info: The network_info of this ShowNodeTypeResponse.
+        :type network_info: :class:`huaweicloudsdkaics.v2.NetworkInfo`
+        """
+        self._network_info = network_info
+
+    @property
+    def volume_info(self):
+        r"""Gets the volume_info of this ShowNodeTypeResponse.
+
+        :return: The volume_info of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.VolumeInfo`
+        """
+        return self._volume_info
+
+    @volume_info.setter
+    def volume_info(self, volume_info):
+        r"""Sets the volume_info of this ShowNodeTypeResponse.
+
+        :param volume_info: The volume_info of this ShowNodeTypeResponse.
+        :type volume_info: :class:`huaweicloudsdkaics.v2.VolumeInfo`
+        """
+        self._volume_info = volume_info
+
+    @property
+    def status(self):
+        r"""Gets the status of this ShowNodeTypeResponse.
+
+        :return: The status of this ShowNodeTypeResponse.
+        :rtype: :class:`huaweicloudsdkaics.v2.NodeTypeStatusEnum`
+        """
+        return self._status
+
+    @status.setter
+    def status(self, status):
+        r"""Sets the status of this ShowNodeTypeResponse.
+
+        :param status: The status of this ShowNodeTypeResponse.
+        :type status: :class:`huaweicloudsdkaics.v2.NodeTypeStatusEnum`
+        """
+        self._status = status
+
+    def to_dict(self):
+        import warnings
+        warnings.warn("ShowNodeTypeResponse.to_dict() is deprecated and no longer maintained, "
+                      "use to_json_object() to get the response content.", DeprecationWarning)
+        result = {}
+
+        for attr, _ in self.openapi_types.items():
+            value = getattr(self, attr)
+            if isinstance(value, list):
+                result[attr] = list(map(
+                    lambda x: x.to_dict() if hasattr(x, "to_dict") else x,
+                    value
+                ))
+            elif hasattr(value, "to_dict"):
+                result[attr] = value.to_dict()
+            elif isinstance(value, dict):
+                result[attr] = dict(map(
+                    lambda item: (item[0], item[1].to_dict())
+                    if hasattr(item[1], "to_dict") else item,
+                    value.items()
+                ))
+            else:
+                if attr in self.sensitive_list:
+                    result[attr] = "****"
+                else:
+                    result[attr] = value
+
+        return result
+
+    def to_str(self):
+        """Returns the string representation of the model"""
+        import simplejson as json
+        return json.dumps(sanitize_for_serialization(self), ensure_ascii=False)
+
+    def __repr__(self):
+        """For `print`"""
+        return self.to_str()
+
+    def __eq__(self, other):
+        """Returns true if both objects are equal"""
+        if not isinstance(other, ShowNodeTypeResponse):
+            return False
+
+        return self.__dict__ == other.__dict__
+
+    def __ne__(self, other):
+        """Returns true if both objects are not equal"""
+        return not self == other

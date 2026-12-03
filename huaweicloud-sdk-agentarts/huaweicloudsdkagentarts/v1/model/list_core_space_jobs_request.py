@@ -35,7 +35,7 @@ class ListCoreSpaceJobsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param space_id: **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        :param space_id: **参数解释：** Space ID是记忆空间的唯一标识，可通过\&quot;创建Space\&quot;获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
         :type space_id: str
         :param limit: **参数解释：** 每页返回的记录数量（条），用于分页查询。 **约束限制：** 不涉及。 **取值范围：** 1-100。 **默认取值：** 20。 
         :type limit: int
@@ -43,7 +43,7 @@ class ListCoreSpaceJobsRequest:
         :type offset: int
         :param status: **参数解释：** 按任务执行状态过滤异步任务。 **约束限制：** 不涉及。 **取值范围：** - running: 执行中 - success: 成功 - failed: 失败 **默认取值：** 不涉及。 
         :type status: str
-        :param job_name: **参数解释：** 按任务名称过滤（模糊匹配）。 **约束限制：** 长度不超过128个字符，支持[待补充]字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        :param job_name: **参数解释：** 异步任务名称，标识任务的类型，按任务名称过滤（模糊匹配）。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 **默认取值：** 不涉及。 
         :type job_name: str
         """
         
@@ -70,7 +70,7 @@ class ListCoreSpaceJobsRequest:
     def space_id(self):
         r"""Gets the space_id of this ListCoreSpaceJobsRequest.
 
-        **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** Space ID是记忆空间的唯一标识，可通过\"创建Space\"获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
 
         :return: The space_id of this ListCoreSpaceJobsRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class ListCoreSpaceJobsRequest:
     def space_id(self, space_id):
         r"""Sets the space_id of this ListCoreSpaceJobsRequest.
 
-        **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** Space ID是记忆空间的唯一标识，可通过\"创建Space\"获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
 
         :param space_id: The space_id of this ListCoreSpaceJobsRequest.
         :type space_id: str
@@ -158,7 +158,7 @@ class ListCoreSpaceJobsRequest:
     def job_name(self):
         r"""Gets the job_name of this ListCoreSpaceJobsRequest.
 
-        **参数解释：** 按任务名称过滤（模糊匹配）。 **约束限制：** 长度不超过128个字符，支持[待补充]字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 异步任务名称，标识任务的类型，按任务名称过滤（模糊匹配）。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 **默认取值：** 不涉及。 
 
         :return: The job_name of this ListCoreSpaceJobsRequest.
         :rtype: str
@@ -169,7 +169,7 @@ class ListCoreSpaceJobsRequest:
     def job_name(self, job_name):
         r"""Sets the job_name of this ListCoreSpaceJobsRequest.
 
-        **参数解释：** 按任务名称过滤（模糊匹配）。 **约束限制：** 长度不超过128个字符，支持[待补充]字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 异步任务名称，标识任务的类型，按任务名称过滤（模糊匹配）。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 **默认取值：** 不涉及。 
 
         :param job_name: The job_name of this ListCoreSpaceJobsRequest.
         :type job_name: str

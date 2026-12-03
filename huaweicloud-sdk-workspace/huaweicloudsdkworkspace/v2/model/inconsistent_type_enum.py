@@ -11,6 +11,7 @@ class InconsistentTypeEnum:
     IMAGE_ID = "image_id"
     DISK_NUM = "disk_num"
     DISK_SIZE = "disk_size"
+    DISK_TYPE = "disk_type"
     """
     Attributes:
       openapi_types (dict): The key is attribute name

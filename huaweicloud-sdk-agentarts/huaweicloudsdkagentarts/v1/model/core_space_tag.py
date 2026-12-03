@@ -29,9 +29,9 @@ class CoreSpaceTag:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释：** 标签key。 **取值范围：** 不涉及。 
+        :param key: **参数解释：** 标签键，用于标识标签的名称，最大长度128字符，不允许为空。 **约束限制：** 不允许为空；不能以空格开头或结尾；不能以“_sys_”开头。可用 UTF-8 格式表示的字母（包含中文、西班牙语、葡语等）、数字和空格，以及以下字符： _ . : / &#x3D; + - @。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
         :type key: str
-        :param value: **参数解释：** 标签value。 **取值范围：** 不涉及。 
+        :param value: **参数解释：** 标签值，用于配合标签键标识标签的具体内容，最大长度255字符，可以为空。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
         :type value: str
         """
         
@@ -48,7 +48,7 @@ class CoreSpaceTag:
     def key(self):
         r"""Gets the key of this CoreSpaceTag.
 
-        **参数解释：** 标签key。 **取值范围：** 不涉及。 
+        **参数解释：** 标签键，用于标识标签的名称，最大长度128字符，不允许为空。 **约束限制：** 不允许为空；不能以空格开头或结尾；不能以“_sys_”开头。可用 UTF-8 格式表示的字母（包含中文、西班牙语、葡语等）、数字和空格，以及以下字符： _ . : / = + - @。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :return: The key of this CoreSpaceTag.
         :rtype: str
@@ -59,7 +59,7 @@ class CoreSpaceTag:
     def key(self, key):
         r"""Sets the key of this CoreSpaceTag.
 
-        **参数解释：** 标签key。 **取值范围：** 不涉及。 
+        **参数解释：** 标签键，用于标识标签的名称，最大长度128字符，不允许为空。 **约束限制：** 不允许为空；不能以空格开头或结尾；不能以“_sys_”开头。可用 UTF-8 格式表示的字母（包含中文、西班牙语、葡语等）、数字和空格，以及以下字符： _ . : / = + - @。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :param key: The key of this CoreSpaceTag.
         :type key: str
@@ -70,7 +70,7 @@ class CoreSpaceTag:
     def value(self):
         r"""Gets the value of this CoreSpaceTag.
 
-        **参数解释：** 标签value。 **取值范围：** 不涉及。 
+        **参数解释：** 标签值，用于配合标签键标识标签的具体内容，最大长度255字符，可以为空。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :return: The value of this CoreSpaceTag.
         :rtype: str
@@ -81,7 +81,7 @@ class CoreSpaceTag:
     def value(self, value):
         r"""Sets the value of this CoreSpaceTag.
 
-        **参数解释：** 标签value。 **取值范围：** 不涉及。 
+        **参数解释：** 标签值，用于配合标签键标识标签的具体内容，最大长度255字符，可以为空。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :param value: The value of this CoreSpaceTag.
         :type value: str

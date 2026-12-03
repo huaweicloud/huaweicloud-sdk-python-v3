@@ -43,11 +43,11 @@ class CoreSpaceMemoryStrategy:
         :type id: str
         :param name: **参数解释：** 策略名称。 **取值范围：** 不涉及。 
         :type name: str
-        :param type: **参数解释：** 策略类型。 当前包含 4 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）        **取值范围：** 不涉及。 
+        :param type: **参数解释：** 策略类型。 当前包含 5 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）  - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
         :type type: str
         :param origin_type: **参数解释：** 策略来源类型。 **取值范围：** - builtin: 系统内置 - user: 用户自定义 
         :type origin_type: str
-        :param steps: **参数解释：** 策略步骤列表。 **取值范围：** 0-20个。 
+        :param steps: **参数解释：** 策略步骤列表，数组长度0-20个。 
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStep`]
         :param created_at: **参数解释：** 创建时间，格式为 ISO 8601（YYYY-MM-DDTHH:mm:ssZ）。 **取值范围：** 不涉及。 
         :type created_at: datetime
@@ -123,7 +123,7 @@ class CoreSpaceMemoryStrategy:
     def type(self):
         r"""Gets the type of this CoreSpaceMemoryStrategy.
 
-        **参数解释：** 策略类型。 当前包含 4 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）        **取值范围：** 不涉及。 
+        **参数解释：** 策略类型。 当前包含 5 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）  - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
 
         :return: The type of this CoreSpaceMemoryStrategy.
         :rtype: str
@@ -134,7 +134,7 @@ class CoreSpaceMemoryStrategy:
     def type(self, type):
         r"""Sets the type of this CoreSpaceMemoryStrategy.
 
-        **参数解释：** 策略类型。 当前包含 4 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）        **取值范围：** 不涉及。 
+        **参数解释：** 策略类型。 当前包含 5 种内置策略： - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection）  - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
 
         :param type: The type of this CoreSpaceMemoryStrategy.
         :type type: str
@@ -167,7 +167,7 @@ class CoreSpaceMemoryStrategy:
     def steps(self):
         r"""Gets the steps of this CoreSpaceMemoryStrategy.
 
-        **参数解释：** 策略步骤列表。 **取值范围：** 0-20个。 
+        **参数解释：** 策略步骤列表，数组长度0-20个。 
 
         :return: The steps of this CoreSpaceMemoryStrategy.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStep`]
@@ -178,7 +178,7 @@ class CoreSpaceMemoryStrategy:
     def steps(self, steps):
         r"""Sets the steps of this CoreSpaceMemoryStrategy.
 
-        **参数解释：** 策略步骤列表。 **取值范围：** 0-20个。 
+        **参数解释：** 策略步骤列表，数组长度0-20个。 
 
         :param steps: The steps of this CoreSpaceMemoryStrategy.
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStep`]

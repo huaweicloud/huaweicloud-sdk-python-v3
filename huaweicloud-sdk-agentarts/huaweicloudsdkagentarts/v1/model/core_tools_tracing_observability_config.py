@@ -29,7 +29,7 @@ class CoreToolsTracingObservabilityConfig:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: **参数解释：** 是否开启调用链采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        :param enabled: **参数解释：** 是否开启调用链采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启调用链采集； - false：关闭调用链采集。  **默认取值：** false。
         :type enabled: bool
         :param service_group: **参数解释：** 调用链服务组名。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
         :type service_group: str
@@ -50,7 +50,7 @@ class CoreToolsTracingObservabilityConfig:
     def enabled(self):
         r"""Gets the enabled of this CoreToolsTracingObservabilityConfig.
 
-        **参数解释：** 是否开启调用链采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        **参数解释：** 是否开启调用链采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启调用链采集； - false：关闭调用链采集。  **默认取值：** false。
 
         :return: The enabled of this CoreToolsTracingObservabilityConfig.
         :rtype: bool
@@ -61,7 +61,7 @@ class CoreToolsTracingObservabilityConfig:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreToolsTracingObservabilityConfig.
 
-        **参数解释：** 是否开启调用链采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        **参数解释：** 是否开启调用链采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启调用链采集； - false：关闭调用链采集。  **默认取值：** false。
 
         :param enabled: The enabled of this CoreToolsTracingObservabilityConfig.
         :type enabled: bool

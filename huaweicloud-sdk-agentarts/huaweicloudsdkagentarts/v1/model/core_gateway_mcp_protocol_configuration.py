@@ -33,7 +33,7 @@ class CoreGatewayMcpProtocolConfiguration:
 
         :param search_configuration: 
         :type search_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewaySearchConfiguration`
-        :param supported_versions: MCP网关支持的协议版本列表。
+        :param supported_versions: **参数解释：** MCP网关支持的协议版本列表，支持选择的MCP版本：2025-03-26、2025-06-18、2025-11-25。 **约束限制：** 不涉及。 **取值范围：** 每个元素为YYYY-MM-DD格式的MCP协议版本号。 **默认取值：** [2025-03-26]。 
         :type supported_versions: list[str]
         :param session_configuration: 
         :type session_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewaySessionConfiguration`
@@ -75,7 +75,7 @@ class CoreGatewayMcpProtocolConfiguration:
     def supported_versions(self):
         r"""Gets the supported_versions of this CoreGatewayMcpProtocolConfiguration.
 
-        MCP网关支持的协议版本列表。
+        **参数解释：** MCP网关支持的协议版本列表，支持选择的MCP版本：2025-03-26、2025-06-18、2025-11-25。 **约束限制：** 不涉及。 **取值范围：** 每个元素为YYYY-MM-DD格式的MCP协议版本号。 **默认取值：** [2025-03-26]。 
 
         :return: The supported_versions of this CoreGatewayMcpProtocolConfiguration.
         :rtype: list[str]
@@ -86,7 +86,7 @@ class CoreGatewayMcpProtocolConfiguration:
     def supported_versions(self, supported_versions):
         r"""Sets the supported_versions of this CoreGatewayMcpProtocolConfiguration.
 
-        MCP网关支持的协议版本列表。
+        **参数解释：** MCP网关支持的协议版本列表，支持选择的MCP版本：2025-03-26、2025-06-18、2025-11-25。 **约束限制：** 不涉及。 **取值范围：** 每个元素为YYYY-MM-DD格式的MCP协议版本号。 **默认取值：** [2025-03-26]。 
 
         :param supported_versions: The supported_versions of this CoreGatewayMcpProtocolConfiguration.
         :type supported_versions: list[str]

@@ -29,9 +29,9 @@ class DeleteCoreSpaceCustomizedStrategyRequest:
 
         The model defined in huaweicloud sdk
 
-        :param space_id: **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        :param space_id: **参数解释：** Space ID是记忆空间的唯一标识，可通过\&quot;创建Space\&quot;获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
         :type space_id: str
-        :param strategy_id: **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过\&quot;创建自定义策略\&quot;或\&quot;列出策略\&quot;接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
+        :param strategy_id: **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过“创建自定义策略”或“列出策略”接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
         :type strategy_id: str
         """
         
@@ -48,7 +48,7 @@ class DeleteCoreSpaceCustomizedStrategyRequest:
     def space_id(self):
         r"""Gets the space_id of this DeleteCoreSpaceCustomizedStrategyRequest.
 
-        **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** Space ID是记忆空间的唯一标识，可通过\"创建Space\"获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
 
         :return: The space_id of this DeleteCoreSpaceCustomizedStrategyRequest.
         :rtype: str
@@ -59,7 +59,7 @@ class DeleteCoreSpaceCustomizedStrategyRequest:
     def space_id(self, space_id):
         r"""Sets the space_id of this DeleteCoreSpaceCustomizedStrategyRequest.
 
-        **参数解释：**  记忆库 ID，唯一标识一个记忆库，可以通过AgentArts智能体记忆库控制台或者记忆库查询接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** Space ID是记忆空间的唯一标识，可通过\"创建Space\"获取。 **约束限制：** 不涉及。 **取值范围：** UUID格式。示例：123e4567-e89b-12d3-a456-426614174001。 **默认取值：** 不涉及。 
 
         :param space_id: The space_id of this DeleteCoreSpaceCustomizedStrategyRequest.
         :type space_id: str
@@ -70,7 +70,7 @@ class DeleteCoreSpaceCustomizedStrategyRequest:
     def strategy_id(self):
         r"""Gets the strategy_id of this DeleteCoreSpaceCustomizedStrategyRequest.
 
-        **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过\"创建自定义策略\"或\"列出策略\"接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
+        **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过“创建自定义策略”或“列出策略”接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
 
         :return: The strategy_id of this DeleteCoreSpaceCustomizedStrategyRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class DeleteCoreSpaceCustomizedStrategyRequest:
     def strategy_id(self, strategy_id):
         r"""Sets the strategy_id of this DeleteCoreSpaceCustomizedStrategyRequest.
 
-        **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过\"创建自定义策略\"或\"列出策略\"接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
+        **参数解释：** 策略 ID，唯一标识一个记忆策略，可通过“创建自定义策略”或“列出策略”接口获取。 **约束限制：** 仅支持字母、数字和中划线。 **取值范围：** 长度1-48字符。 **默认取值：** 不涉及。 
 
         :param strategy_id: The strategy_id of this DeleteCoreSpaceCustomizedStrategyRequest.
         :type strategy_id: str

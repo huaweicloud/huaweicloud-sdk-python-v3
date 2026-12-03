@@ -30,7 +30,7 @@ class CreateCoreSpaceApiKeyResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** API Key ID，唯一标识一个 API Key，可通过\&quot;创建 API Key\&quot;接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
+        :param id: **参数解释：** API Key ID，唯一标识一个 API Key，可通过“创建 API Key”接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
         :type id: str
         :param api_key: **参数解释：** API Key 明文（仅创建时返回一次，请妥善保存）。用于调用数据面API时的接口认证，请求头如下：Authorization: Bearer ${api_key}。 **取值范围：** 不涉及。 
         :type api_key: str
@@ -51,7 +51,7 @@ class CreateCoreSpaceApiKeyResponse(SdkResponse):
     def id(self):
         r"""Gets the id of this CreateCoreSpaceApiKeyResponse.
 
-        **参数解释：** API Key ID，唯一标识一个 API Key，可通过\"创建 API Key\"接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
+        **参数解释：** API Key ID，唯一标识一个 API Key，可通过“创建 API Key”接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
 
         :return: The id of this CreateCoreSpaceApiKeyResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class CreateCoreSpaceApiKeyResponse(SdkResponse):
     def id(self, id):
         r"""Sets the id of this CreateCoreSpaceApiKeyResponse.
 
-        **参数解释：** API Key ID，唯一标识一个 API Key，可通过\"创建 API Key\"接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
+        **参数解释：** API Key ID，唯一标识一个 API Key，可通过“创建 API Key”接口获取。用于创建space时，指定入参api_key_id。 **取值范围：** 不涉及。 
 
         :param id: The id of this CreateCoreSpaceApiKeyResponse.
         :type id: str

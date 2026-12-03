@@ -16,7 +16,7 @@ class ShowAssistAuthConfigApplyObjectsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'objects': 'list[ApplyObjects]',
+        'objects': 'list[ApplyObjectsForStrategy]',
         'total_count': 'int'
     }
 
@@ -31,7 +31,7 @@ class ShowAssistAuthConfigApplyObjectsResponse(SdkResponse):
         The model defined in huaweicloud sdk
 
         :param objects: 应用对象。
-        :type objects: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type objects: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         :param total_count: 满足条件的用户、用户组总数。
         :type total_count: int
         """
@@ -54,7 +54,7 @@ class ShowAssistAuthConfigApplyObjectsResponse(SdkResponse):
         应用对象。
 
         :return: The objects of this ShowAssistAuthConfigApplyObjectsResponse.
-        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         return self._objects
 
@@ -65,7 +65,7 @@ class ShowAssistAuthConfigApplyObjectsResponse(SdkResponse):
         应用对象。
 
         :param objects: The objects of this ShowAssistAuthConfigApplyObjectsResponse.
-        :type objects: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type objects: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         self._objects = objects
 

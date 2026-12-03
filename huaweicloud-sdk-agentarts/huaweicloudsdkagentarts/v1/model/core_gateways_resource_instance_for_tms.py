@@ -33,9 +33,9 @@ class CoreGatewaysResourceInstanceForTMS:
 
         The model defined in huaweicloud sdk
 
-        :param resource_id: **参数解释：** 网关ID，网关的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
+        :param resource_id: **参数解释：** 资源ID，资源的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type resource_id: str
-        :param resource_name: **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
+        :param resource_name: **参数解释：** 资源名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
         :type resource_name: str
         :param tags: **参数解释：** 资源标签列表，没有标签默认为空数组。 **取值范围：** 数组长度为0-20。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTag`]
@@ -64,7 +64,7 @@ class CoreGatewaysResourceInstanceForTMS:
     def resource_id(self):
         r"""Gets the resource_id of this CoreGatewaysResourceInstanceForTMS.
 
-        **参数解释：** 网关ID，网关的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
+        **参数解释：** 资源ID，资源的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :return: The resource_id of this CoreGatewaysResourceInstanceForTMS.
         :rtype: str
@@ -75,7 +75,7 @@ class CoreGatewaysResourceInstanceForTMS:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this CoreGatewaysResourceInstanceForTMS.
 
-        **参数解释：** 网关ID，网关的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
+        **参数解释：** 资源ID，资源的唯一标识符。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :param resource_id: The resource_id of this CoreGatewaysResourceInstanceForTMS.
         :type resource_id: str
@@ -86,7 +86,7 @@ class CoreGatewaysResourceInstanceForTMS:
     def resource_name(self):
         r"""Gets the resource_name of this CoreGatewaysResourceInstanceForTMS.
 
-        **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
+        **参数解释：** 资源名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
 
         :return: The resource_name of this CoreGatewaysResourceInstanceForTMS.
         :rtype: str
@@ -97,7 +97,7 @@ class CoreGatewaysResourceInstanceForTMS:
     def resource_name(self, resource_name):
         r"""Sets the resource_name of this CoreGatewaysResourceInstanceForTMS.
 
-        **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
+        **参数解释：** 资源名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
 
         :param resource_name: The resource_name of this CoreGatewaysResourceInstanceForTMS.
         :type resource_name: str

@@ -18,17 +18,27 @@ class ListCoreRuntimesRequest:
         'runtime_ids': 'str',
         'name': 'str',
         'offset': 'int',
-        'limit': 'int'
+        'limit': 'int',
+        'tag_key_exists': 'list[str]',
+        'tag_key_matches': 'list[str]',
+        'tag_value_matches': 'list[str]',
+        'tag_match_policy': 'str',
+        'match_type': 'str'
     }
 
     attribute_map = {
         'runtime_ids': 'runtime_ids',
         'name': 'name',
         'offset': 'offset',
-        'limit': 'limit'
+        'limit': 'limit',
+        'tag_key_exists': 'tag_key_exists',
+        'tag_key_matches': 'tag_key_matches',
+        'tag_value_matches': 'tag_value_matches',
+        'tag_match_policy': 'tag_match_policy',
+        'match_type': 'match_type'
     }
 
-    def __init__(self, runtime_ids=None, name=None, offset=None, limit=None):
+    def __init__(self, runtime_ids=None, name=None, offset=None, limit=None, tag_key_exists=None, tag_key_matches=None, tag_value_matches=None, tag_match_policy=None, match_type=None):
         r"""ListCoreRuntimesRequest
 
         The model defined in huaweicloud sdk
@@ -41,6 +51,16 @@ class ListCoreRuntimesRequest:
         :type offset: int
         :param limit: **参数解释**： 每页返回的记录数。 **默认取值**: 10
         :type limit: int
+        :param tag_key_exists: **参数解释**： 需要匹配的包含该标签名称的资源, 多个值通过重复参数名传递，如：tag_key_exists&#x3D;env&amp;tag_key_exists&#x3D;team。 **约束限制**: 支持批量查询多个标签名，最多支持10个标签。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+        :type tag_key_exists: list[str]
+        :param tag_key_matches: **参数解释**： 需要匹配的包含该标签的资源, 多个值通过重复参数名传递，如：tag_key_matches&#x3D;env&amp;tag_key_matches&#x3D;team。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_value_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+        :type tag_key_matches: list[str]
+        :param tag_value_matches: **参数解释**： 需要匹配的包含该标签值的资源, 多个值通过重复参数名传递，如：tag_value_matches&#x3D;prod&amp;tag_value_matches&#x3D;dev。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_key_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+        :type tag_value_matches: list[str]
+        :param tag_match_policy: **参数解释**： 标签匹配模式，仅针对tag_key_exists，tag_key_matches，tag_value_matches参数生效。 - ALL: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的所有元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含所有tag_key_matches以及tag_value_matches参数中指定的key-value对应的标签。 - ANY: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的任意一个元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含tag_key_matches以及tag_value_matches参数中任意一个key-value对应的标签。 **约束限制**: 不涉及。 **取值范围**： 长度为1-3个字符。允许的值为： - ALL - ANY **默认取值**: ALL
+        :type tag_match_policy: str
+        :param match_type: **参数解释**： 名称匹配模式，仅针对name参数生效。 - EXACT: 精确匹配。 - FUZZY: 模糊匹配。 **约束限制**: 不涉及。 **取值范围**： 长度为1-5个字符。允许的值为： - EXACT - FUZZY **默认取值**: FUZZY
+        :type match_type: str
         """
         
         
@@ -49,6 +69,11 @@ class ListCoreRuntimesRequest:
         self._name = None
         self._offset = None
         self._limit = None
+        self._tag_key_exists = None
+        self._tag_key_matches = None
+        self._tag_value_matches = None
+        self._tag_match_policy = None
+        self._match_type = None
         self.discriminator = None
 
         if runtime_ids is not None:
@@ -59,6 +84,16 @@ class ListCoreRuntimesRequest:
             self.offset = offset
         if limit is not None:
             self.limit = limit
+        if tag_key_exists is not None:
+            self.tag_key_exists = tag_key_exists
+        if tag_key_matches is not None:
+            self.tag_key_matches = tag_key_matches
+        if tag_value_matches is not None:
+            self.tag_value_matches = tag_value_matches
+        if tag_match_policy is not None:
+            self.tag_match_policy = tag_match_policy
+        if match_type is not None:
+            self.match_type = match_type
 
     @property
     def runtime_ids(self):
@@ -147,6 +182,116 @@ class ListCoreRuntimesRequest:
         :type limit: int
         """
         self._limit = limit
+
+    @property
+    def tag_key_exists(self):
+        r"""Gets the tag_key_exists of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签名称的资源, 多个值通过重复参数名传递，如：tag_key_exists=env&tag_key_exists=team。 **约束限制**: 支持批量查询多个标签名，最多支持10个标签。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :return: The tag_key_exists of this ListCoreRuntimesRequest.
+        :rtype: list[str]
+        """
+        return self._tag_key_exists
+
+    @tag_key_exists.setter
+    def tag_key_exists(self, tag_key_exists):
+        r"""Sets the tag_key_exists of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签名称的资源, 多个值通过重复参数名传递，如：tag_key_exists=env&tag_key_exists=team。 **约束限制**: 支持批量查询多个标签名，最多支持10个标签。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :param tag_key_exists: The tag_key_exists of this ListCoreRuntimesRequest.
+        :type tag_key_exists: list[str]
+        """
+        self._tag_key_exists = tag_key_exists
+
+    @property
+    def tag_key_matches(self):
+        r"""Gets the tag_key_matches of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签的资源, 多个值通过重复参数名传递，如：tag_key_matches=env&tag_key_matches=team。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_value_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :return: The tag_key_matches of this ListCoreRuntimesRequest.
+        :rtype: list[str]
+        """
+        return self._tag_key_matches
+
+    @tag_key_matches.setter
+    def tag_key_matches(self, tag_key_matches):
+        r"""Sets the tag_key_matches of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签的资源, 多个值通过重复参数名传递，如：tag_key_matches=env&tag_key_matches=team。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_value_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :param tag_key_matches: The tag_key_matches of this ListCoreRuntimesRequest.
+        :type tag_key_matches: list[str]
+        """
+        self._tag_key_matches = tag_key_matches
+
+    @property
+    def tag_value_matches(self):
+        r"""Gets the tag_value_matches of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签值的资源, 多个值通过重复参数名传递，如：tag_value_matches=prod&tag_value_matches=dev。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_key_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :return: The tag_value_matches of this ListCoreRuntimesRequest.
+        :rtype: list[str]
+        """
+        return self._tag_value_matches
+
+    @tag_value_matches.setter
+    def tag_value_matches(self, tag_value_matches):
+        r"""Sets the tag_value_matches of this ListCoreRuntimesRequest.
+
+        **参数解释**： 需要匹配的包含该标签值的资源, 多个值通过重复参数名传递，如：tag_value_matches=prod&tag_value_matches=dev。 **约束限制**: 支持批量查询多个标签，最多支持10个标签。需要和tag_key_matches条件配合使用，tag_key_matches和tag_value_matches的元素个数需要一致，且标签顺序需要完全匹配，不支持空字符串。 **取值范围**： 最小数量 1，最大数量 10 **默认取值**: 不涉及。
+
+        :param tag_value_matches: The tag_value_matches of this ListCoreRuntimesRequest.
+        :type tag_value_matches: list[str]
+        """
+        self._tag_value_matches = tag_value_matches
+
+    @property
+    def tag_match_policy(self):
+        r"""Gets the tag_match_policy of this ListCoreRuntimesRequest.
+
+        **参数解释**： 标签匹配模式，仅针对tag_key_exists，tag_key_matches，tag_value_matches参数生效。 - ALL: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的所有元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含所有tag_key_matches以及tag_value_matches参数中指定的key-value对应的标签。 - ANY: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的任意一个元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含tag_key_matches以及tag_value_matches参数中任意一个key-value对应的标签。 **约束限制**: 不涉及。 **取值范围**： 长度为1-3个字符。允许的值为： - ALL - ANY **默认取值**: ALL
+
+        :return: The tag_match_policy of this ListCoreRuntimesRequest.
+        :rtype: str
+        """
+        return self._tag_match_policy
+
+    @tag_match_policy.setter
+    def tag_match_policy(self, tag_match_policy):
+        r"""Sets the tag_match_policy of this ListCoreRuntimesRequest.
+
+        **参数解释**： 标签匹配模式，仅针对tag_key_exists，tag_key_matches，tag_value_matches参数生效。 - ALL: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的所有元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含所有tag_key_matches以及tag_value_matches参数中指定的key-value对应的标签。 - ANY: 若请求中包含tag_key_exists参数，查询规则为资源标签需要包含tag_key_exists中的任意一个元素，若请求中tag_key_matches以及tag_value_matches参数存在，查询规则为资源标签需要包含tag_key_matches以及tag_value_matches参数中任意一个key-value对应的标签。 **约束限制**: 不涉及。 **取值范围**： 长度为1-3个字符。允许的值为： - ALL - ANY **默认取值**: ALL
+
+        :param tag_match_policy: The tag_match_policy of this ListCoreRuntimesRequest.
+        :type tag_match_policy: str
+        """
+        self._tag_match_policy = tag_match_policy
+
+    @property
+    def match_type(self):
+        r"""Gets the match_type of this ListCoreRuntimesRequest.
+
+        **参数解释**： 名称匹配模式，仅针对name参数生效。 - EXACT: 精确匹配。 - FUZZY: 模糊匹配。 **约束限制**: 不涉及。 **取值范围**： 长度为1-5个字符。允许的值为： - EXACT - FUZZY **默认取值**: FUZZY
+
+        :return: The match_type of this ListCoreRuntimesRequest.
+        :rtype: str
+        """
+        return self._match_type
+
+    @match_type.setter
+    def match_type(self, match_type):
+        r"""Sets the match_type of this ListCoreRuntimesRequest.
+
+        **参数解释**： 名称匹配模式，仅针对name参数生效。 - EXACT: 精确匹配。 - FUZZY: 模糊匹配。 **约束限制**: 不涉及。 **取值范围**： 长度为1-5个字符。允许的值为： - EXACT - FUZZY **默认取值**: FUZZY
+
+        :param match_type: The match_type of this ListCoreRuntimesRequest.
+        :type match_type: str
+        """
+        self._match_type = match_type
 
     def to_dict(self):
         result = {}

@@ -29,7 +29,7 @@ class CoreGatewayCredentialProviderConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param credential_provider_type: **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - &#x60;iam&#x60;: 使用网关 IAM 角色（目前暂不支持） - &#x60;oauth&#x60;: 使用 OAuth 2.0 - &#x60;api_key&#x60;: 使用 API 密钥 - &#x60;none&#x60;: 无认证 **默认取值：** 不涉及。 
+        :param credential_provider_type: **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - &#x60;iam&#x60;: 使用网关 IAM 角色，当target_type取值为openapi时，不支持。 - &#x60;oauth&#x60;: 使用 OAuth 2.0，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - &#x60;api_key&#x60;: 使用 API 密钥，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - &#x60;none&#x60;: 无认证 **默认取值：** 不涉及。 
         :type credential_provider_type: str
         :param credential_provider: 
         :type credential_provider: :class:`huaweicloudsdkagentarts.v1.CoreGatewayCredentialProvider`
@@ -49,7 +49,7 @@ class CoreGatewayCredentialProviderConfiguration:
     def credential_provider_type(self):
         r"""Gets the credential_provider_type of this CoreGatewayCredentialProviderConfiguration.
 
-        **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - `iam`: 使用网关 IAM 角色（目前暂不支持） - `oauth`: 使用 OAuth 2.0 - `api_key`: 使用 API 密钥 - `none`: 无认证 **默认取值：** 不涉及。 
+        **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - `iam`: 使用网关 IAM 角色，当target_type取值为openapi时，不支持。 - `oauth`: 使用 OAuth 2.0，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - `api_key`: 使用 API 密钥，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - `none`: 无认证 **默认取值：** 不涉及。 
 
         :return: The credential_provider_type of this CoreGatewayCredentialProviderConfiguration.
         :rtype: str
@@ -60,7 +60,7 @@ class CoreGatewayCredentialProviderConfiguration:
     def credential_provider_type(self, credential_provider_type):
         r"""Sets the credential_provider_type of this CoreGatewayCredentialProviderConfiguration.
 
-        **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - `iam`: 使用网关 IAM 角色（目前暂不支持） - `oauth`: 使用 OAuth 2.0 - `api_key`: 使用 API 密钥 - `none`: 无认证 **默认取值：** 不涉及。 
+        **参数解释：** 凭证提供者类型。 **约束限制：** 不涉及。 **取值范围：** - `iam`: 使用网关 IAM 角色，当target_type取值为openapi时，不支持。 - `oauth`: 使用 OAuth 2.0，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - `api_key`: 使用 API 密钥，当target_type取值为dedicated_gateway_api以及cloud_service_open_api时，不支持。 - `none`: 无认证 **默认取值：** 不涉及。 
 
         :param credential_provider_type: The credential_provider_type of this CoreGatewayCredentialProviderConfiguration.
         :type credential_provider_type: str

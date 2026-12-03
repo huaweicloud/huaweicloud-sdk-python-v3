@@ -25,7 +25,10 @@ class CoreRunRuntimeVersion:
         'invoke_config': 'CoreRunInvokeConfigResp',
         'observability': 'CoreRunObservabilityResp',
         'storage_config': 'CoreRunStorageConfig',
-        'health_config': 'CoreHealthCheckConfig'
+        'health_config': 'CoreHealthCheckConfig',
+        'enable_restricted_credentials': 'bool',
+        'lifecycle_config': 'CoreRunLifecycleConfig',
+        'specs': 'CoreRuntimeSpecsResp'
     }
 
     attribute_map = {
@@ -39,10 +42,13 @@ class CoreRunRuntimeVersion:
         'invoke_config': 'invoke_config',
         'observability': 'observability',
         'storage_config': 'storage_config',
-        'health_config': 'health_config'
+        'health_config': 'health_config',
+        'enable_restricted_credentials': 'enable_restricted_credentials',
+        'lifecycle_config': 'lifecycle_config',
+        'specs': 'specs'
     }
 
-    def __init__(self, version=None, description=None, created_at=None, updated_at=None, artifact_source=None, network_config=None, environment_variables=None, invoke_config=None, observability=None, storage_config=None, health_config=None):
+    def __init__(self, version=None, description=None, created_at=None, updated_at=None, artifact_source=None, network_config=None, environment_variables=None, invoke_config=None, observability=None, storage_config=None, health_config=None, enable_restricted_credentials=None, lifecycle_config=None, specs=None):
         r"""CoreRunRuntimeVersion
 
         The model defined in huaweicloud sdk
@@ -69,6 +75,12 @@ class CoreRunRuntimeVersion:
         :type storage_config: :class:`huaweicloudsdkagentarts.v1.CoreRunStorageConfig`
         :param health_config: 
         :type health_config: :class:`huaweicloudsdkagentarts.v1.CoreHealthCheckConfig`
+        :param enable_restricted_credentials: **参数解释**: 凭证防盗取开关。true表示运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
+        :type enable_restricted_credentials: bool
+        :param lifecycle_config: 
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        :param specs: 
+        :type specs: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsResp`
         """
         
         
@@ -84,6 +96,9 @@ class CoreRunRuntimeVersion:
         self._observability = None
         self._storage_config = None
         self._health_config = None
+        self._enable_restricted_credentials = None
+        self._lifecycle_config = None
+        self._specs = None
         self.discriminator = None
 
         if version is not None:
@@ -108,6 +123,12 @@ class CoreRunRuntimeVersion:
             self.storage_config = storage_config
         if health_config is not None:
             self.health_config = health_config
+        if enable_restricted_credentials is not None:
+            self.enable_restricted_credentials = enable_restricted_credentials
+        if lifecycle_config is not None:
+            self.lifecycle_config = lifecycle_config
+        if specs is not None:
+            self.specs = specs
 
     @property
     def version(self):
@@ -326,6 +347,64 @@ class CoreRunRuntimeVersion:
         :type health_config: :class:`huaweicloudsdkagentarts.v1.CoreHealthCheckConfig`
         """
         self._health_config = health_config
+
+    @property
+    def enable_restricted_credentials(self):
+        r"""Gets the enable_restricted_credentials of this CoreRunRuntimeVersion.
+
+        **参数解释**: 凭证防盗取开关。true表示运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
+
+        :return: The enable_restricted_credentials of this CoreRunRuntimeVersion.
+        :rtype: bool
+        """
+        return self._enable_restricted_credentials
+
+    @enable_restricted_credentials.setter
+    def enable_restricted_credentials(self, enable_restricted_credentials):
+        r"""Sets the enable_restricted_credentials of this CoreRunRuntimeVersion.
+
+        **参数解释**: 凭证防盗取开关。true表示运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
+
+        :param enable_restricted_credentials: The enable_restricted_credentials of this CoreRunRuntimeVersion.
+        :type enable_restricted_credentials: bool
+        """
+        self._enable_restricted_credentials = enable_restricted_credentials
+
+    @property
+    def lifecycle_config(self):
+        r"""Gets the lifecycle_config of this CoreRunRuntimeVersion.
+
+        :return: The lifecycle_config of this CoreRunRuntimeVersion.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        """
+        return self._lifecycle_config
+
+    @lifecycle_config.setter
+    def lifecycle_config(self, lifecycle_config):
+        r"""Sets the lifecycle_config of this CoreRunRuntimeVersion.
+
+        :param lifecycle_config: The lifecycle_config of this CoreRunRuntimeVersion.
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        """
+        self._lifecycle_config = lifecycle_config
+
+    @property
+    def specs(self):
+        r"""Gets the specs of this CoreRunRuntimeVersion.
+
+        :return: The specs of this CoreRunRuntimeVersion.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsResp`
+        """
+        return self._specs
+
+    @specs.setter
+    def specs(self, specs):
+        r"""Sets the specs of this CoreRunRuntimeVersion.
+
+        :param specs: The specs of this CoreRunRuntimeVersion.
+        :type specs: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsResp`
+        """
+        self._specs = specs
 
     def to_dict(self):
         result = {}

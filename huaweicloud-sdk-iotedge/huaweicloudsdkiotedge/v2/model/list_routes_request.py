@@ -16,15 +16,19 @@ class ListRoutesRequest:
 
     openapi_types = {
         'edge_node_id': 'str',
-        'parsed': 'bool'
+        'parsed': 'bool',
+        'limit': 'int',
+        'offset': 'int'
     }
 
     attribute_map = {
         'edge_node_id': 'edge_node_id',
-        'parsed': 'parsed'
+        'parsed': 'parsed',
+        'limit': 'limit',
+        'offset': 'offset'
     }
 
-    def __init__(self, edge_node_id=None, parsed=None):
+    def __init__(self, edge_node_id=None, parsed=None, limit=None, offset=None):
         r"""ListRoutesRequest
 
         The model defined in huaweicloud sdk
@@ -33,17 +37,27 @@ class ListRoutesRequest:
         :type edge_node_id: str
         :param parsed: 是否解析路由
         :type parsed: bool
+        :param limit: 每页记录数，默认值为10，取值区间为1-1000
+        :type limit: int
+        :param offset: 查询的起始位置，取值范围为非负整数，默认为0
+        :type offset: int
         """
         
         
 
         self._edge_node_id = None
         self._parsed = None
+        self._limit = None
+        self._offset = None
         self.discriminator = None
 
         self.edge_node_id = edge_node_id
         if parsed is not None:
             self.parsed = parsed
+        if limit is not None:
+            self.limit = limit
+        if offset is not None:
+            self.offset = offset
 
     @property
     def edge_node_id(self):
@@ -88,6 +102,50 @@ class ListRoutesRequest:
         :type parsed: bool
         """
         self._parsed = parsed
+
+    @property
+    def limit(self):
+        r"""Gets the limit of this ListRoutesRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :return: The limit of this ListRoutesRequest.
+        :rtype: int
+        """
+        return self._limit
+
+    @limit.setter
+    def limit(self, limit):
+        r"""Sets the limit of this ListRoutesRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :param limit: The limit of this ListRoutesRequest.
+        :type limit: int
+        """
+        self._limit = limit
+
+    @property
+    def offset(self):
+        r"""Gets the offset of this ListRoutesRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :return: The offset of this ListRoutesRequest.
+        :rtype: int
+        """
+        return self._offset
+
+    @offset.setter
+    def offset(self, offset):
+        r"""Sets the offset of this ListRoutesRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :param offset: The offset of this ListRoutesRequest.
+        :type offset: int
+        """
+        self._offset = offset
 
     def to_dict(self):
         result = {}

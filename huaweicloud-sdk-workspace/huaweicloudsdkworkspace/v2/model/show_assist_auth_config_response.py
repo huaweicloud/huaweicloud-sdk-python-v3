@@ -17,15 +17,29 @@ class ShowAssistAuthConfigResponse(SdkResponse):
 
     openapi_types = {
         'otp_config_info': 'OtpConfigInfo',
-        'main_auth_config_id': 'str'
+        'main_auth_config_id': 'str',
+        'config_id': 'str',
+        'name': 'str',
+        'priority': 'int',
+        'auth_type': 'str',
+        'access_mode': 'str',
+        'description': 'str',
+        'enabled': 'bool'
     }
 
     attribute_map = {
         'otp_config_info': 'otp_config_info',
-        'main_auth_config_id': 'main_auth_config_id'
+        'main_auth_config_id': 'main_auth_config_id',
+        'config_id': 'config_id',
+        'name': 'name',
+        'priority': 'priority',
+        'auth_type': 'auth_type',
+        'access_mode': 'access_mode',
+        'description': 'description',
+        'enabled': 'enabled'
     }
 
-    def __init__(self, otp_config_info=None, main_auth_config_id=None):
+    def __init__(self, otp_config_info=None, main_auth_config_id=None, config_id=None, name=None, priority=None, auth_type=None, access_mode=None, description=None, enabled=None):
         r"""ShowAssistAuthConfigResponse
 
         The model defined in huaweicloud sdk
@@ -34,18 +48,53 @@ class ShowAssistAuthConfigResponse(SdkResponse):
         :type otp_config_info: :class:`huaweicloudsdkworkspace.v2.OtpConfigInfo`
         :param main_auth_config_id: 主认证配置id
         :type main_auth_config_id: str
+        :param config_id: 策略ID
+        :type config_id: str
+        :param name: 策略名称
+        :type name: str
+        :param priority: 优先级
+        :type priority: int
+        :param auth_type: 认证类型。 - NONE：无辅助认证 - OTP：OTP辅助认证 - RADIUS_GATEWAY：一步法RADIUS辅助认证 - RADIUS：RADIUS辅助认证 - SMS_MFA：短信MFA辅助认证
+        :type auth_type: str
+        :param access_mode: 接入模式 - INTERNET：互联网接入 - DEDICATED：专线接入 - BOTH: 全部
+        :type access_mode: str
+        :param description: 策略描述
+        :type description: str
+        :param enabled: 是否启用
+        :type enabled: bool
         """
         
         super().__init__()
 
         self._otp_config_info = None
         self._main_auth_config_id = None
+        self._config_id = None
+        self._name = None
+        self._priority = None
+        self._auth_type = None
+        self._access_mode = None
+        self._description = None
+        self._enabled = None
         self.discriminator = None
 
         if otp_config_info is not None:
             self.otp_config_info = otp_config_info
         if main_auth_config_id is not None:
             self.main_auth_config_id = main_auth_config_id
+        if config_id is not None:
+            self.config_id = config_id
+        if name is not None:
+            self.name = name
+        if priority is not None:
+            self.priority = priority
+        if auth_type is not None:
+            self.auth_type = auth_type
+        if access_mode is not None:
+            self.access_mode = access_mode
+        if description is not None:
+            self.description = description
+        if enabled is not None:
+            self.enabled = enabled
 
     @property
     def otp_config_info(self):
@@ -86,6 +135,160 @@ class ShowAssistAuthConfigResponse(SdkResponse):
         :type main_auth_config_id: str
         """
         self._main_auth_config_id = main_auth_config_id
+
+    @property
+    def config_id(self):
+        r"""Gets the config_id of this ShowAssistAuthConfigResponse.
+
+        策略ID
+
+        :return: The config_id of this ShowAssistAuthConfigResponse.
+        :rtype: str
+        """
+        return self._config_id
+
+    @config_id.setter
+    def config_id(self, config_id):
+        r"""Sets the config_id of this ShowAssistAuthConfigResponse.
+
+        策略ID
+
+        :param config_id: The config_id of this ShowAssistAuthConfigResponse.
+        :type config_id: str
+        """
+        self._config_id = config_id
+
+    @property
+    def name(self):
+        r"""Gets the name of this ShowAssistAuthConfigResponse.
+
+        策略名称
+
+        :return: The name of this ShowAssistAuthConfigResponse.
+        :rtype: str
+        """
+        return self._name
+
+    @name.setter
+    def name(self, name):
+        r"""Sets the name of this ShowAssistAuthConfigResponse.
+
+        策略名称
+
+        :param name: The name of this ShowAssistAuthConfigResponse.
+        :type name: str
+        """
+        self._name = name
+
+    @property
+    def priority(self):
+        r"""Gets the priority of this ShowAssistAuthConfigResponse.
+
+        优先级
+
+        :return: The priority of this ShowAssistAuthConfigResponse.
+        :rtype: int
+        """
+        return self._priority
+
+    @priority.setter
+    def priority(self, priority):
+        r"""Sets the priority of this ShowAssistAuthConfigResponse.
+
+        优先级
+
+        :param priority: The priority of this ShowAssistAuthConfigResponse.
+        :type priority: int
+        """
+        self._priority = priority
+
+    @property
+    def auth_type(self):
+        r"""Gets the auth_type of this ShowAssistAuthConfigResponse.
+
+        认证类型。 - NONE：无辅助认证 - OTP：OTP辅助认证 - RADIUS_GATEWAY：一步法RADIUS辅助认证 - RADIUS：RADIUS辅助认证 - SMS_MFA：短信MFA辅助认证
+
+        :return: The auth_type of this ShowAssistAuthConfigResponse.
+        :rtype: str
+        """
+        return self._auth_type
+
+    @auth_type.setter
+    def auth_type(self, auth_type):
+        r"""Sets the auth_type of this ShowAssistAuthConfigResponse.
+
+        认证类型。 - NONE：无辅助认证 - OTP：OTP辅助认证 - RADIUS_GATEWAY：一步法RADIUS辅助认证 - RADIUS：RADIUS辅助认证 - SMS_MFA：短信MFA辅助认证
+
+        :param auth_type: The auth_type of this ShowAssistAuthConfigResponse.
+        :type auth_type: str
+        """
+        self._auth_type = auth_type
+
+    @property
+    def access_mode(self):
+        r"""Gets the access_mode of this ShowAssistAuthConfigResponse.
+
+        接入模式 - INTERNET：互联网接入 - DEDICATED：专线接入 - BOTH: 全部
+
+        :return: The access_mode of this ShowAssistAuthConfigResponse.
+        :rtype: str
+        """
+        return self._access_mode
+
+    @access_mode.setter
+    def access_mode(self, access_mode):
+        r"""Sets the access_mode of this ShowAssistAuthConfigResponse.
+
+        接入模式 - INTERNET：互联网接入 - DEDICATED：专线接入 - BOTH: 全部
+
+        :param access_mode: The access_mode of this ShowAssistAuthConfigResponse.
+        :type access_mode: str
+        """
+        self._access_mode = access_mode
+
+    @property
+    def description(self):
+        r"""Gets the description of this ShowAssistAuthConfigResponse.
+
+        策略描述
+
+        :return: The description of this ShowAssistAuthConfigResponse.
+        :rtype: str
+        """
+        return self._description
+
+    @description.setter
+    def description(self, description):
+        r"""Sets the description of this ShowAssistAuthConfigResponse.
+
+        策略描述
+
+        :param description: The description of this ShowAssistAuthConfigResponse.
+        :type description: str
+        """
+        self._description = description
+
+    @property
+    def enabled(self):
+        r"""Gets the enabled of this ShowAssistAuthConfigResponse.
+
+        是否启用
+
+        :return: The enabled of this ShowAssistAuthConfigResponse.
+        :rtype: bool
+        """
+        return self._enabled
+
+    @enabled.setter
+    def enabled(self, enabled):
+        r"""Sets the enabled of this ShowAssistAuthConfigResponse.
+
+        是否启用
+
+        :param enabled: The enabled of this ShowAssistAuthConfigResponse.
+        :type enabled: bool
+        """
+        self._enabled = enabled
 
     def to_dict(self):
         import warnings

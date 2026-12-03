@@ -56,14 +56,10 @@ class ModelManagementQuota:
         self._type = None
         self.discriminator = None
 
-        if min is not None:
-            self.min = min
-        if max is not None:
-            self.max = max
-        if quota is not None:
-            self.quota = quota
-        if used is not None:
-            self.used = used
+        self.min = min
+        self.max = max
+        self.quota = quota
+        self.used = used
         self.type = type
 
     @property

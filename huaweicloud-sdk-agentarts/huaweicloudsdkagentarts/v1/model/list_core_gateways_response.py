@@ -32,11 +32,11 @@ class ListCoreGatewaysResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param gateways: 网关列表。
+        :param gateways: **参数解释：** 网关列表。 **取值范围：** 数组长度为 0-100。 
         :type gateways: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaySummary`]
-        :param size: 当前页返回的网关数量。
+        :param size: **参数解释：** 当前页返回的网关数量。 **取值范围：** 取值 0-100。 
         :type size: int
-        :param total: 网关总数。
+        :param total: **参数解释：** 网关总数。 **取值范围：** 取值 0-1000000。 
         :type total: int
         """
         
@@ -58,7 +58,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def gateways(self):
         r"""Gets the gateways of this ListCoreGatewaysResponse.
 
-        网关列表。
+        **参数解释：** 网关列表。 **取值范围：** 数组长度为 0-100。 
 
         :return: The gateways of this ListCoreGatewaysResponse.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaySummary`]
@@ -69,7 +69,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def gateways(self, gateways):
         r"""Sets the gateways of this ListCoreGatewaysResponse.
 
-        网关列表。
+        **参数解释：** 网关列表。 **取值范围：** 数组长度为 0-100。 
 
         :param gateways: The gateways of this ListCoreGatewaysResponse.
         :type gateways: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaySummary`]
@@ -80,7 +80,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def size(self):
         r"""Gets the size of this ListCoreGatewaysResponse.
 
-        当前页返回的网关数量。
+        **参数解释：** 当前页返回的网关数量。 **取值范围：** 取值 0-100。 
 
         :return: The size of this ListCoreGatewaysResponse.
         :rtype: int
@@ -91,7 +91,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def size(self, size):
         r"""Sets the size of this ListCoreGatewaysResponse.
 
-        当前页返回的网关数量。
+        **参数解释：** 当前页返回的网关数量。 **取值范围：** 取值 0-100。 
 
         :param size: The size of this ListCoreGatewaysResponse.
         :type size: int
@@ -102,7 +102,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def total(self):
         r"""Gets the total of this ListCoreGatewaysResponse.
 
-        网关总数。
+        **参数解释：** 网关总数。 **取值范围：** 取值 0-1000000。 
 
         :return: The total of this ListCoreGatewaysResponse.
         :rtype: int
@@ -113,7 +113,7 @@ class ListCoreGatewaysResponse(SdkResponse):
     def total(self, total):
         r"""Sets the total of this ListCoreGatewaysResponse.
 
-        网关总数。
+        **参数解释：** 网关总数。 **取值范围：** 取值 0-1000000。 
 
         :param total: The total of this ListCoreGatewaysResponse.
         :type total: int

@@ -29,9 +29,9 @@ class CoreGatewaysMatchForTMS:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照网关名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
+        :param key: **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
         :type key: str
-        :param value: **参数解释：** 搜索匹配值，用于与网关名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。  **默认取值：** 不涉及。 
+        :param value: **参数解释：** 搜索匹配值，用于与名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。 **默认取值：** 不涉及。 
         :type value: str
         """
         
@@ -48,7 +48,7 @@ class CoreGatewaysMatchForTMS:
     def key(self):
         r"""Gets the key of this CoreGatewaysMatchForTMS.
 
-        **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照网关名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
+        **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
 
         :return: The key of this CoreGatewaysMatchForTMS.
         :rtype: str
@@ -59,7 +59,7 @@ class CoreGatewaysMatchForTMS:
     def key(self, key):
         r"""Sets the key of this CoreGatewaysMatchForTMS.
 
-        **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照网关名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
+        **参数解释：** 搜索字段，key为要匹配的字段。 **约束限制：** 当前只支持按照名称resource_name过滤资源。 **取值范围：** 固定为resource_name。 **默认取值：** resource_name。 
 
         :param key: The key of this CoreGatewaysMatchForTMS.
         :type key: str
@@ -70,7 +70,7 @@ class CoreGatewaysMatchForTMS:
     def value(self):
         r"""Gets the value of this CoreGatewaysMatchForTMS.
 
-        **参数解释：** 搜索匹配值，用于与网关名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。  **默认取值：** 不涉及。 
+        **参数解释：** 搜索匹配值，用于与名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。 **默认取值：** 不涉及。 
 
         :return: The value of this CoreGatewaysMatchForTMS.
         :rtype: str
@@ -81,7 +81,7 @@ class CoreGatewaysMatchForTMS:
     def value(self, value):
         r"""Sets the value of this CoreGatewaysMatchForTMS.
 
-        **参数解释：** 搜索匹配值，用于与网关名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。  **默认取值：** 不涉及。 
+        **参数解释：** 搜索匹配值，用于与名称做搜索。 **约束限制：** 支持前缀搜索，如果value为空字符串精确匹配（不存在资源名称为空的情况，因此此类情况会返回空列表）。 **取值范围：** 最大长度255个unicode字符。 **默认取值：** 不涉及。 
 
         :param value: The value of this CoreGatewaysMatchForTMS.
         :type value: str

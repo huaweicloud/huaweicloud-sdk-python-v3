@@ -1,3 +1,856 @@
+# 3.1.225 2026-12-03
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持以下接口：
+    - `ListCoreRuntimeSpecs`
+    - `ListCoreAgents`
+    - `CreateCoreAgent`
+    - `ShowCoreAgent`
+    - `UpdateCoreAgent`
+    - `DeleteCoreAgent`
+    - `ListCoreAgentVersions`
+    - `ShowCoreAgentVersion`
+    - `ListCoreEnvironments`
+    - `CreateCoreEnvironment`
+    - `ShowCoreEnvironment`
+    - `UpdateCoreEnvironment`
+    - `DeleteCoreEnvironment`
+    - `DeleteCoreSpaceJob`
+    - `CreateCoreSpaceExportJob`
+    - `CreateCoreSpaceImportJob`
+    - `ListCoreCodeInterpretersByTags`
+    - `ShowCoreCodeInterpreterNumsByTags`
+    - `BatchCreateCoreCodeInterpreterTags`
+    - `BatchDeleteCoreCodeInterpreterTags`
+    - `ListCoreCodeInterpreterTags`
+    - `ListAllCoreCodeInterpreterTags`
+    - `ListCoreBrowsers`
+    - `CreateCoreBrowser`
+    - `ShowCoreBrowser`
+    - `UpdateCoreBrowser`
+    - `DeleteCoreBrowser`
+    - `ListCoreBrowserProfiles`
+    - `CreateCoreBrowserProfile`
+    - `ShowCoreBrowserProfile`
+    - `DeleteCoreBrowserProfile`
+    - `ShowCoreBrowserSession`
+    - `ListCoreBrowserSessions`
+    - `StopCoreBrowserSession`
+    - `ListCoreBrowsersByTags`
+    - `ShowCoreBrowserNumsByTags`
+    - `BatchCreateCoreBrowserTags`
+    - `BatchDeleteCoreBrowserTags`
+    - `ListCoreBrowserTags`
+    - `ListAllCoreBrowserTags`
+    - `ListCoreBrowserProfilesByTags`
+    - `ShowCoreBrowserProfileNumsByTags`
+    - `BatchCreateCoreBrowserProfileTags`
+    - `BatchDeleteCoreBrowserProfileTags`
+    - `ListCoreBrowserProfileTags`
+    - `ListAllCoreBrowserProfileTags`
+    - `ListCoreToolSupportedFeatures`
+    - `BatchCreateCoreEnvironmentTags`
+    - `BatchCreateCoreManagedAgentTags`
+    - `BatchDeleteCoreEnvironmentTags`
+    - `BatchDeleteCoreManagedAgentTags`
+    - `ListAllCoreEnvironmentTags`
+    - `ListAllCoreManagedAgentTags`
+    - `ListCoreEnvironmentByTags`
+    - `ListCoreEnvironmentTags`
+    - `ListCoreManagedAgentByTags`
+    - `ListCoreManagedAgentTags`
+    - `ShowCoreEnvironmentNumsByTags`
+    - `ShowCoreManagedAgentNumsByTags`
+    - `ListCoreRuntimeByTags`
+    - `ShowCoreRuntimeNumsByTags`
+    - `BatchCreateCoreRuntimeTags`
+    - `BatchDeleteCoreRuntimeTags`
+    - `ListCoreRuntimeTags`
+    - `ListAllCoreRuntimeTags`
+    - `ListCoreRuntimeEndpointByTags`
+    - `ShowCoreRuntimeEndpointNumsByTags`
+    - `BatchCreateCoreRuntimeEndpointTags`
+    - `BatchDeleteCoreRuntimeEndpointTags`
+    - `ListCoreRuntimeEndpointTags`
+    - `ListAllCoreRuntimeEndpointTags`
+    - `BatchCreateCoreSpaceTags`
+    - `BatchDeleteCoreSpaceTags`
+    - `ListAllCoreSpaceTags`
+    - `ListCoreSpaceTags`
+    - `ListCoreSpaceByTags`
+    - `ShowCoreSpaceNumsByTags`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 移除接口`UpdateOpsTraceFeedback`
+  - **ListCoreRuntimes**
+    - 请求参数变更
+      - `+ tag_key_exists`
+      - `+ tag_key_matches`
+      - `+ tag_value_matches`
+      - `+ tag_match_policy`
+      - `+ match_type`
+  - **InvokeOpsFineGrainedEvaluation**
+    - 响应参数变更
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsStatus**
+    - 响应参数变更
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsScoreStats**
+    - 响应参数变更
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsLabelsDistribution**
+    - 响应参数变更
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsScoreDistribution**
+    - 响应参数变更
+      - `+ data`
+  - **ShowOpsQuota**
+    - 响应参数变更
+      - `+ quotas`
+  - **ListCoreGateways**
+    - 请求参数变更
+      - `+ tag_key_exists`
+      - `+ policy_engine`
+      - `+ tag_key_matches`
+      - `+ tag_value_matches`
+      - `+ tag_match_policy`
+  - **ListCoreGatewayTargets**
+    - 响应参数变更
+      - `+ total`
+      - `+ size`
+      - `+ targets`
+  - **CreateCoreGatewayTarget**
+    - 响应参数变更
+      - `+ target`
+  - **ShowCoreGatewayTarget**
+    - 响应参数变更
+      - `+ target`
+  - **UpdateCoreGatewayTarget**
+    - 响应参数变更
+      - `+ target`
+  - **ListCoreGatewayQuotas**
+    - 响应参数变更
+      - `+ total`
+      - `+ quotas`
+      - `+ size`
+  - **ListCoreGatewaysByTags**
+    - 响应参数变更
+      - `+ total_count`
+      - `+ resources`
+  - **ShowCoreGatewayNumsByTags**
+    - 响应参数变更
+      - `+ total_count`
+  - **ListCoreGatewayTags**
+    - 响应参数变更
+      - `+ tags`
+  - **ListAllCoreGatewayTags**
+    - 响应参数变更
+      - `+ total_count`
+      - `+ tags`
+  - **ListCustomModelProvidersByTags**
+    - 响应参数变更
+      - `+ total_count`
+      - `+ resources`
+  - **ShowCustomModelProviderNumsByTags**
+    - 响应参数变更
+      - `+ total_count`
+  - **ListCustomModelProviderTags**
+    - 响应参数变更
+      - `+ tags`
+  - **ListAllCustomModelProviderTags**
+    - 响应参数变更
+      - `+ total_count`
+      - `+ tags`
+  - **ListCoreCodeInterpreters**
+    - 请求参数变更
+      - `* tag_key_exists: string -> list<string>`
+      - `* tag_key_matches: string -> list<string>`
+      - `* tag_value_matches: string -> list<string>`
+    - 响应参数变更
+      - `+ total_count`
+      - `+ items`
+  - **CreateCoreCodeInterpreter**
+    - 响应参数变更
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ auth_type`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ api_key_name`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ network_config`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **ShowCoreCodeInterpreter**
+    - 响应参数变更
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ auth_type`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ api_key_name`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ root_ca_certificates`
+      - `+ network_config`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **UpdateCoreCodeInterpreter**
+    - 响应参数变更
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ updated_by`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **ListCoreSpaces**
+    - 请求参数变更
+      - `+ id`
+      - `+ name`
+      - `+ status`
+      - `* tag_key_exists: string -> list<string>`
+      - `* tag_key_matches: string -> list<string>`
+      - `* tag_value_matches: string -> list<string>`
+  - **ListCoreSpaceMemories**
+    - 请求参数变更
+      - `+ strategy_type: enum value [procedural]`
+      - `+ strategy_type: enum value [event,custom]`
+      - `* session_id: uuid -> string`
+  - **ListModelManagementQuotas**
+    - 响应参数变更
+      - `+ total`
+      - `+ quotas`
+      - `+ size`
+  - **ListCoreGatewaySupportedServices**
+    - 响应参数变更
+      - `+ supported_services`
+  - **ListCoreGatewaySupportedFeatures**
+    - 响应参数变更
+      - `+ total`
+      - `+ size`
+      - `+ supported_features`
+  - **ListCustomModelProviders**
+    - 响应参数变更
+      - `+ total`
+      - `+ size`
+      - `+ model_providers`
+  - **CreateCustomModelProvider**
+    - 响应参数变更
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **ShowCustomModelProvider**
+    - 响应参数变更
+      - `+ gateways`
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **UpdateCustomModelProvider**
+    - 响应参数变更
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **ListCustomModelProviderModels**
+    - 响应参数变更
+      - `+ models`
+      - `+ total`
+      - `+ size`
+  - **CreateCustomModelProviderModel**
+    - 响应参数变更
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **ShowCustomModelProviderModel**
+    - 响应参数变更
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **UpdateCustomModelProviderModel**
+    - 响应参数变更
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **CreateModelProxy**
+    - 响应参数变更
+      - `+ inbound_authorizer_type`
+      - `+ endpoint_url`
+      - `+ updated_at`
+      - `+ name`
+      - `+ description`
+      - `+ created_at`
+      - `+ custom_model_provider_id`
+      - `+ gateway_id`
+      - `+ tags`
+  - **UpdateModelProxy**
+    - 响应参数变更
+      - `+ updated_at`
+      - `+ created_at`
+      - `+ gateway_id`
+      - `+ tags`
+  - **BatchDisassociateModelProxies**
+    - 响应参数变更
+      - `+ failed_details`
+      - `+ success_details`
+  - **UpdateOpsEvaluationTaskResult**
+    - 请求参数变更
+      - `+ correction.score`
+  - **ListOpsEvaluationTaskCustomLabelValues**
+    - 响应参数变更
+      - `+ msg`
+      - `+ total`
+      - `+ code`
+      - `+ data`
+  - **ListOpsSynthesisTasks**
+    - 响应参数变更
+      - `* syntheses.stats: object -> list<SynthesisTaskStats>`
+
+### HuaweiCloud SDK AIDataLake
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **CreateAuraDataframeJob**
+    - 请求参数变更
+      - `+ worker_group_names`
+
+### HuaweiCloud SDK GaussDBforNoSQL
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 支持接口`BatchDeleteEnlargeFailedNodes`、`ShowColdVolume`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK HSS
+
+- _接口版本_
+  - V5
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListServerlessAssetDetail**
+    - 响应参数变更
+      - `+ protect_status`
+  - **ListServerlessAsset**
+    - 请求参数变更
+      - `+ protect_status`
+    - 响应参数变更
+      - `+ data_list.protect_status`
+
+### HuaweiCloud SDK IoTEdge
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowPoints**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeSoftwareVersion**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowProductConfig**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListRoutes**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListPropertyActiveControls**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeHostsInfo**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK IoTEdge
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListAppInstances**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNamespaces**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNodes**
+    - 请求参数变更
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK SWR
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **StopGcTask**
+    - 请求参数变更
+      - `* gc_id: int32 -> string`
+  - **ShowGcTask**
+    - 请求参数变更
+      - `* gc_id: int32 -> string`
+
+### HuaweiCloud SDK Workspace
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 支持以下接口：
+    - `ListSkillInstallations`
+    - `ListSkillInstallationEvents`
+    - `DeleteUpgradeRecordDetails`
+    - `RetryUpgradeRecordDetail`
+    - `UpdateCustomVersionConfig`
+    - `ListDesktopProcesses`
+    - `BatchStopDesktopProcesses`
+    - `BatchMoveDesktops`
+    - `ExportImages`
+    - `CountImagesByAgentVersionAndOsType`
+    - `ListAssistAuthConfigs`
+    - `BatchDeleteAssistAuthConfigs`
+    - `CheckStatus`
+    - `ShowSpeedLimitQuotas`
+    - `UpdateSpeedLimitQuotas`
+    - `ListClientVersionStatistics`
+    - `ListClientVersionUsers`
+    - `ExportClientVersionUsers`
+    - `CreateAssistAuthMethodConfig`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 移除接口`ExportDesktopListNew`
+  - **ListInstanceStatistics**
+    - 请求参数变更
+      - `+ offset`
+      - `+ limit`
+  - **ExecuteTriggerUpgrade**
+    - 请求参数变更
+      - `+ image_ids`
+  - **ListInconsistentStatics**
+    - 响应参数变更
+      - `+ disk_type`
+  - **SendEmail**
+    - 请求参数变更
+      - `+ site_ids`
+  - **ListImChannels**
+    - 请求参数变更
+      - `+ offset`
+      - `+ limit`
+  - **CreateUpgradeScheduleTask**
+    - 请求参数变更
+      - `+ apply_objects.object_type: enum value [IMAGE]`
+  - **UpdateUpgradeTask**
+    - 请求参数变更
+      - `+ apply_objects.object_type: enum value [IMAGE]`
+  - **ListTenantVersionConfig**
+    - 响应参数变更
+      - `+ records.origin_version_download_url`
+  - **ShowDesktopPoolDetail**
+    - 响应参数变更
+      - `+ site_type`
+      - `+ backup_vault_id`
+  - **UpdateDesktopPool**
+    - 请求参数变更
+      - `+ backup_vault_id`
+  - **ListDesktopVersion**
+    - 响应参数变更
+      - `+ desktops.desktop_pool_id`
+  - **ListImages**
+    - 响应参数变更
+      - `+ images.tags`
+  - **ShowAssistAuthConfigApplyObjects**
+    - 请求参数变更
+      - `+ config_id`
+      - `+ keyword`
+    - 响应参数变更
+      - `+ objects.effect_type`
+      - `+ objects.config_id`
+      - `* objects: list<ApplyObjects> -> list<ApplyObjectsForStrategy>`
+  - **UpdateAssistAuthConfigApplyObjects**
+    - 请求参数变更
+      - `+ config_id`
+      - `+ add.effect_type`
+      - `+ add.config_id`
+      - `* add: list<ApplyObjects> -> list<ApplyObjectsForStrategy>`
+  - **ListMetrics**
+    - 请求参数变更
+      - `* start_time: required -> optional`
+      - `* end_time: required -> optional`
+    - 响应参数变更
+      - `+ string_value`
+  - **ListAgentInstances**
+    - 响应参数变更
+      - `+ agent_instances.project_id`
+  - **ListProviderTemplates**
+    - 请求参数变更
+      - `+ offset`
+      - `+ limit`
+    - 响应参数变更
+      - `+ total`
+  - **CreateDesktopPool**
+    - 请求参数变更
+      - `+ backup_vault_id`
+  - **ListDesktopPools**
+    - 响应参数变更
+      - `+ site_type`
+      - `+ backup_vault_id`
+      - `+ desktop_pools.site_type`
+      - `+ desktop_pools.backup_vault_id`
+  - **CreateDesktop**
+    - 请求参数变更
+      - `+ disable_scheduled_stop_vm`
+      - `+ backup_vault_id`
+      - `+ backup_id`
+  - **ListAccessPolicies**
+    - 响应参数变更
+      - `+ policies.blacklist_type: enum value [DEDICATED]`
+  - **CreateAccessPolicy**
+    - 请求参数变更
+      - `+ policy.blacklist_type: enum value [DEDICATED]`
+  - **ListVolumeProductInfo**
+    - 响应参数变更
+      - `+ volumes.support_mode`
+  - **ShowAssistAuthConfig**
+    - 请求参数变更
+      - `+ config_id`
+    - 响应参数变更
+      - `+ auth_type`
+      - `+ config_id`
+      - `+ name`
+      - `+ description`
+      - `+ priority`
+      - `+ access_mode`
+      - `+ enabled`
+  - **UpdateAssistAuthMethodConfig**
+    - 请求参数变更
+      - `+ config_id`
+      - `+ name`
+      - `+ priority`
+      - `+ access_mode`
+      - `+ description`
+      - `+ enabled`
+      - `+ auth_type: enum value [SMS_MFA]`
+  - **ListNatMappingConfigs**
+    - 响应参数变更
+      - `+ internet_port_enabled`
+  - **ListWorkspaces**
+    - 请求参数变更
+      - `+ language`
+  - **ListMetricsTrend**
+    - 响应参数变更
+      - `+ metrics.string_value`
+  - **ListDesktopUsageMetric**
+    - 响应参数变更
+      - `+ items.metric.string_value`
+  - **ListUserUsageMetric**
+    - 响应参数变更
+      - `+ items.metric.string_value`
+  - **ListPoolDesktopsDetail**
+    - 请求参数变更
+      - `+ agent_version`
+      - `+ inconsistent_type: enum value [DISK_TYPE]`
+    - 响应参数变更
+      - `+ inconsistent_type: enum value [disk_type]`
+      - `+ pool_desktops.desktop_pool_type`
+  - **ShowDesktopDetail**
+    - 响应参数变更
+      - `+ desktop.desktop_pool_type`
+  - **ListDesktopsDetail**
+    - 响应参数变更
+      - `+ desktops.desktop_pool_type`
+  - **CreateDesktopOrder**
+    - 请求参数变更
+      - `+ hour_package_resources.create_desktops.disable_scheduled_stop_vm`
+      - `+ hour_package_resources.create_desktops.backup_vault_id`
+      - `+ hour_package_resources.create_desktops.backup_id`
+  - **ShowAuthConfig**
+    - 响应参数变更
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **UpdateAuthMethodConfig**
+    - 请求参数变更
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ auth_type: enum value [KERBEROS_THIRD_SSO]`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **ValidateConfig**
+    - 请求参数变更
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ auth_type: enum value [KERBEROS_THIRD_SSO]`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **ListSiteConfigs**
+    - 响应参数变更
+      - `+ site_infos.net_flag`
+  - **CreateOrder**
+    - 请求参数变更
+      - `+ resources.create_desktops.disable_scheduled_stop_vm`
+      - `+ resources.create_desktops.backup_vault_id`
+      - `+ resources.create_desktops.backup_id`
+      - `+ resources.create_desktop_pool.backup_vault_id`
+  - **ListPoliciesOfPolicyGroup**
+    - 响应参数变更
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **UpdatePoliciesOfPolicyGroup**
+    - 请求参数变更
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+    - 响应参数变更
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **ListOriginalPolicyInfo**
+    - 响应参数变更
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **CreatePolicyGroup**
+    - 请求参数变更
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **ListPolicyDetailInfoById**
+    - 响应参数变更
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **UpdatePolicyGroup**
+    - 请求参数变更
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **ListPolicyGroupInfo**
+    - 响应参数变更
+      - `+ policy_groups.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_groups.policies.record_audit.obs_location`
+
+### HuaweiCloud SDK WorkspaceApp
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持接口`BatchUpdateSid`、`ExportServerHdaDetails`、`CountServerByHdaVersion`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListSubJobs**
+    - 响应参数变更
+      - `+ items.job_type: enum value [UPDATE_SERVER_SID]`
+      - `+ items.job_resource_info.cloud_service_type`
+      - `+ items.job_resource_info.resource_type`
+      - `+ items.job_resource_info.resource_spec_code`
+      - `+ items.job_resource_info.spec_type`
+      - `+ items.job_resource_info.spec_size`
+      - `+ items.job_resource_info.measure`
+      - `+ items.job_resource_info.processed_time`
+      - `+ items.job_resource_info.is_main_resource`
+      - `+ items.job_resource_info.main_resources`
+      - `+ items.job_resource_info.extend_params`
+      - `+ items.job_resource_info.old_resource_id`
+      - `+ items.job_resource_info.old_cloud_service_type`
+      - `+ items.job_resource_info.old_resource_type`
+      - `* items.job_resource_info: object<ApsJobResourceInfo> -> object<JobResourceInfo>`
+  - **ShowServer**
+    - 响应参数变更
+      - `+ job_type: enum value [UPDATE_SERVER_SID]`
+  - **ListServerHdaDetails**
+    - 请求参数变更
+      - `+ server_id`
+      - `+ agent_version`
+      - `+ os_type`
+    - 响应参数变更
+      - `+ items.os_type`
+  - **ListVolumeType**
+    - 响应参数变更
+      - `+ volume_types.support_mode`
+  - **ListServers**
+    - 响应参数变更
+      - `+ items.job_type: enum value [UPDATE_SERVER_SID]`
+  - **ShowJobDetail**
+    - 响应参数变更
+      - `+ job_type: enum value [UPDATE_SERVER_SID]`
+
+# 3.1.226 2026-12-03
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **33 个标记 `x-support-sdk: N` 的操作重新纳入 API 契约（31 个标签类 + 2 个 OpsInsights 类）**
+    - 这些操作不生成 SDK 方法，对 SDK 无影响；纳入契约仅为 API Explorer 文档展示与接口调试。
+    - 标签类操作：CoreRuntime、CoreRuntimeEndpoint、CoreSpace、CoreEnvironment、CoreManagedAgent 的 BatchCreate/BatchDelete/List/ListAll/ByTags/NumsByTags 系列。
+    - OpsInsights 类操作：`ShowOpsEvaluationTaskInsights`、`UpdateOpsEvaluationTaskInsights`。
+  - **API 契约文档性优化**
+    - 顶层 `tags` 目录重建（79 项），API Explorer 上全部接口可归类检索。
+    - 补充 5 个 tag 的描述（取自线上已发布版本）。
+    - OpenAPI 版本统一为 `3.0.3`。
+
+# 3.1.225 2026-11-26
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持以下接口：
+    - `CreateCoreAgent`
+    - `ListCoreAgents`
+    - `ShowCoreAgent`
+    - `UpdateCoreAgent`
+    - `DeleteCoreAgent`
+    - `ListCoreAgentVersions`
+    - `ShowCoreAgentVersion`
+    - `CreateCoreEnvironment`
+    - `ListCoreEnvironments`
+    - `ShowCoreEnvironment`
+    - `UpdateCoreEnvironment`
+    - `DeleteCoreEnvironment`
+    - `ListCoreRuntimeSpecs`
+- _修复问题_
+  - 无
+- _变更_
+  - **CreateCoreRuntime**
+    - 请求参数变更
+      - `+ platform_version`
+      - `+ enable_snapshot`
+      - `+ enable_restricted_credentials`
+      - `+ lifecycle_config`
+      - `+ specs`
+    - 响应参数变更
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **UpdateCoreRuntime**
+    - 请求参数变更
+      - `+ lifecycle_config`
+      - `+ specs`
+    - 响应参数变更
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **ShowCoreRuntime**
+    - 响应参数变更
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **ListCoreRuntimes**
+    - 请求参数变更
+      - `+ match_type`
+      - `+ tag_key_exists`
+      - `+ tag_key_matches`
+      - `+ tag_match_policy`
+      - `+ tag_value_matches`
+  - **CreateCoreIngress**
+    - 响应参数变更
+      - `+ vpc`
+  - **UpdateCoreIngress**
+    - 请求参数变更
+      - `+ vpc`
+    - 响应参数变更
+      - `+ vpc`
+  - **ShowCoreIngress**
+    - 响应参数变更
+      - `+ vpc`
+  - **BatchCreateCoreRuntimeTags / BatchDeleteCoreRuntimeTags / BatchCreateCoreRuntimeEndpointTags / BatchDeleteCoreRuntimeEndpointTags**
+    - 成功状态码由 200 变更为 204（无响应体）。对 SDK 调用无影响；REST 直连方式若依赖读取 200 响应体则受影响。
+    - 注意：这些操作标记 `x-support-sdk: N`，不纳入 SDK。
+
 # 3.1.224 2026-11-26
 
 ### HuaweiCloud SDK CDN

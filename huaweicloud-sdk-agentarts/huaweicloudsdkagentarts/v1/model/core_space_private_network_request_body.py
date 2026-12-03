@@ -31,11 +31,11 @@ class CoreSpacePrivateNetworkRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param enable: **参数解释：** 是否开启内网访问。 **取值范围：** - true: 开启内网访问 - false: 关闭内网访问 
+        :param enable: **参数解释：** 是否开启私网访问。 **约束限制：** 开启私网访问：true，关闭私网访问：false。 **取值范围：** - true: 开启私网访问 - false: 关闭私网访问 **默认取值：** false 
         :type enable: bool
-        :param vpc_id: **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **取值范围：** 不涉及。 
+        :param vpc_id: **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
         :type vpc_id: str
-        :param subnet_id: **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **取值范围：** 不涉及。 
+        :param subnet_id: **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
         :type subnet_id: str
         """
         
@@ -54,7 +54,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def enable(self):
         r"""Gets the enable of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 是否开启内网访问。 **取值范围：** - true: 开启内网访问 - false: 关闭内网访问 
+        **参数解释：** 是否开启私网访问。 **约束限制：** 开启私网访问：true，关闭私网访问：false。 **取值范围：** - true: 开启私网访问 - false: 关闭私网访问 **默认取值：** false 
 
         :return: The enable of this CoreSpacePrivateNetworkRequestBody.
         :rtype: bool
@@ -65,7 +65,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def enable(self, enable):
         r"""Sets the enable of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 是否开启内网访问。 **取值范围：** - true: 开启内网访问 - false: 关闭内网访问 
+        **参数解释：** 是否开启私网访问。 **约束限制：** 开启私网访问：true，关闭私网访问：false。 **取值范围：** - true: 开启私网访问 - false: 关闭私网访问 **默认取值：** false 
 
         :param enable: The enable of this CoreSpacePrivateNetworkRequestBody.
         :type enable: bool
@@ -76,7 +76,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def vpc_id(self):
         r"""Gets the vpc_id of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **取值范围：** 不涉及。 
+        **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :return: The vpc_id of this CoreSpacePrivateNetworkRequestBody.
         :rtype: str
@@ -87,7 +87,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **取值范围：** 不涉及。 
+        **参数解释：** 租户 VPC ID，获取方式：[查询VPC列表](https://support.huaweicloud.com/api-vpc/vpc_apiv3_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :param vpc_id: The vpc_id of this CoreSpacePrivateNetworkRequestBody.
         :type vpc_id: str
@@ -98,7 +98,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def subnet_id(self):
         r"""Gets the subnet_id of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **取值范围：** 不涉及。 
+        **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :return: The subnet_id of this CoreSpacePrivateNetworkRequestBody.
         :rtype: str
@@ -109,7 +109,7 @@ class CoreSpacePrivateNetworkRequestBody:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this CoreSpacePrivateNetworkRequestBody.
 
-        **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **取值范围：** 不涉及。 
+        **参数解释：** 租户子网 ID，获取方式：[查询子网列表](https://support.huaweicloud.com/api-vpc/vpc_subnet01_0003.html)。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :param subnet_id: The subnet_id of this CoreSpacePrivateNetworkRequestBody.
         :type subnet_id: str

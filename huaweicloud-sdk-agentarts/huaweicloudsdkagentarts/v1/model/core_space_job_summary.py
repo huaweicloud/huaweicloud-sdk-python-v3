@@ -19,7 +19,10 @@ class CoreSpaceJobSummary:
         'job_name': 'str',
         'status': 'str',
         'created_at': 'datetime',
-        'updated_at': 'datetime'
+        'updated_at': 'datetime',
+        'space_id': 'str',
+        'error_code': 'str',
+        'error_msg': 'str'
     }
 
     attribute_map = {
@@ -27,17 +30,20 @@ class CoreSpaceJobSummary:
         'job_name': 'job_name',
         'status': 'status',
         'created_at': 'created_at',
-        'updated_at': 'updated_at'
+        'updated_at': 'updated_at',
+        'space_id': 'space_id',
+        'error_code': 'error_code',
+        'error_msg': 'error_msg'
     }
 
-    def __init__(self, id=None, job_name=None, status=None, created_at=None, updated_at=None):
+    def __init__(self, id=None, job_name=None, status=None, created_at=None, updated_at=None, space_id=None, error_code=None, error_msg=None):
         r"""CoreSpaceJobSummary
 
         The model defined in huaweicloud sdk
 
         :param id: **参数解释：** 异步任务 ID，唯一标识一个异步任务，可通过创建异步任务的接口返回获取。 **取值范围：** 不涉及。 
         :type id: str
-        :param job_name: **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - [待补充]: 其他任务类型 
+        :param job_name: **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 
         :type job_name: str
         :param status: **参数解释：** 异步任务的当前执行状态。 **取值范围：** - running: 执行中 - success: 成功 - failed: 失败 
         :type status: str
@@ -45,6 +51,12 @@ class CoreSpaceJobSummary:
         :type created_at: datetime
         :param updated_at: **参数解释：** 记录的最近更新时间，由系统自动更新，格式为 ISO 8601（YYYY-MM-DDTHH:mm:ssZ）。 **取值范围：** 不涉及。 
         :type updated_at: datetime
+        :param space_id: **参数解释：**  所属 Space ID，标识该记录所属的记忆库。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :type space_id: str
+        :param error_code: **参数解释：**  错误码。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :type error_code: str
+        :param error_msg: **参数解释：**  错误信息。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :type error_msg: str
         """
         
         
@@ -54,6 +66,9 @@ class CoreSpaceJobSummary:
         self._status = None
         self._created_at = None
         self._updated_at = None
+        self._space_id = None
+        self._error_code = None
+        self._error_msg = None
         self.discriminator = None
 
         self.id = id
@@ -61,6 +76,12 @@ class CoreSpaceJobSummary:
         self.status = status
         self.created_at = created_at
         self.updated_at = updated_at
+        if space_id is not None:
+            self.space_id = space_id
+        if error_code is not None:
+            self.error_code = error_code
+        if error_msg is not None:
+            self.error_msg = error_msg
 
     @property
     def id(self):
@@ -88,7 +109,7 @@ class CoreSpaceJobSummary:
     def job_name(self):
         r"""Gets the job_name of this CoreSpaceJobSummary.
 
-        **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - [待补充]: 其他任务类型 
+        **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 
 
         :return: The job_name of this CoreSpaceJobSummary.
         :rtype: str
@@ -99,7 +120,7 @@ class CoreSpaceJobSummary:
     def job_name(self, job_name):
         r"""Sets the job_name of this CoreSpaceJobSummary.
 
-        **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - [待补充]: 其他任务类型 
+        **参数解释：** 异步任务名称，标识任务的类型。 **取值范围：** - create_space: 创建记忆库 - update_network: 更新网络配置 - import_memories: 记忆导入任务 - export_memories: 记忆导出任务 
 
         :param job_name: The job_name of this CoreSpaceJobSummary.
         :type job_name: str
@@ -171,6 +192,72 @@ class CoreSpaceJobSummary:
         :type updated_at: datetime
         """
         self._updated_at = updated_at
+
+    @property
+    def space_id(self):
+        r"""Gets the space_id of this CoreSpaceJobSummary.
+
+        **参数解释：**  所属 Space ID，标识该记录所属的记忆库。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :return: The space_id of this CoreSpaceJobSummary.
+        :rtype: str
+        """
+        return self._space_id
+
+    @space_id.setter
+    def space_id(self, space_id):
+        r"""Sets the space_id of this CoreSpaceJobSummary.
+
+        **参数解释：**  所属 Space ID，标识该记录所属的记忆库。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :param space_id: The space_id of this CoreSpaceJobSummary.
+        :type space_id: str
+        """
+        self._space_id = space_id
+
+    @property
+    def error_code(self):
+        r"""Gets the error_code of this CoreSpaceJobSummary.
+
+        **参数解释：**  错误码。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :return: The error_code of this CoreSpaceJobSummary.
+        :rtype: str
+        """
+        return self._error_code
+
+    @error_code.setter
+    def error_code(self, error_code):
+        r"""Sets the error_code of this CoreSpaceJobSummary.
+
+        **参数解释：**  错误码。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :param error_code: The error_code of this CoreSpaceJobSummary.
+        :type error_code: str
+        """
+        self._error_code = error_code
+
+    @property
+    def error_msg(self):
+        r"""Gets the error_msg of this CoreSpaceJobSummary.
+
+        **参数解释：**  错误信息。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :return: The error_msg of this CoreSpaceJobSummary.
+        :rtype: str
+        """
+        return self._error_msg
+
+    @error_msg.setter
+    def error_msg(self, error_msg):
+        r"""Sets the error_msg of this CoreSpaceJobSummary.
+
+        **参数解释：**  错误信息。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+
+        :param error_msg: The error_msg of this CoreSpaceJobSummary.
+        :type error_msg: str
+        """
+        self._error_msg = error_msg
 
     def to_dict(self):
         result = {}

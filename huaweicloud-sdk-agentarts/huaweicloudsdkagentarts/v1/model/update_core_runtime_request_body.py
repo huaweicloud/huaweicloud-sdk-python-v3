@@ -23,7 +23,9 @@ class UpdateCoreRuntimeRequestBody:
         'observability': 'CoreRunObservability',
         'storage_config': 'CoreRunStorageConfig',
         'tags': 'list[CoreRunTagItem]',
-        'execution_agency_name': 'str'
+        'execution_agency_name': 'str',
+        'lifecycle_config': 'CoreRunLifecycleConfig',
+        'specs': 'CoreRuntimeSpecsReq'
     }
 
     attribute_map = {
@@ -35,10 +37,12 @@ class UpdateCoreRuntimeRequestBody:
         'observability': 'observability',
         'storage_config': 'storage_config',
         'tags': 'tags',
-        'execution_agency_name': 'execution_agency_name'
+        'execution_agency_name': 'execution_agency_name',
+        'lifecycle_config': 'lifecycle_config',
+        'specs': 'specs'
     }
 
-    def __init__(self, version=None, description=None, artifact_source=None, environment_variables=None, invoke_config=None, observability=None, storage_config=None, tags=None, execution_agency_name=None):
+    def __init__(self, version=None, description=None, artifact_source=None, environment_variables=None, invoke_config=None, observability=None, storage_config=None, tags=None, execution_agency_name=None, lifecycle_config=None, specs=None):
         r"""UpdateCoreRuntimeRequestBody
 
         The model defined in huaweicloud sdk
@@ -61,6 +65,10 @@ class UpdateCoreRuntimeRequestBody:
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreRunTagItem`]
         :param execution_agency_name: **参数解释**： 运行时委托名称。 **取值范围**： 长度为 1 - 64 个字符。
         :type execution_agency_name: str
+        :param lifecycle_config: 
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        :param specs: 
+        :type specs: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsReq`
         """
         
         
@@ -74,6 +82,8 @@ class UpdateCoreRuntimeRequestBody:
         self._storage_config = None
         self._tags = None
         self._execution_agency_name = None
+        self._lifecycle_config = None
+        self._specs = None
         self.discriminator = None
 
         if version is not None:
@@ -94,6 +104,10 @@ class UpdateCoreRuntimeRequestBody:
             self.tags = tags
         if execution_agency_name is not None:
             self.execution_agency_name = execution_agency_name
+        if lifecycle_config is not None:
+            self.lifecycle_config = lifecycle_config
+        if specs is not None:
+            self.specs = specs
 
     @property
     def version(self):
@@ -276,6 +290,42 @@ class UpdateCoreRuntimeRequestBody:
         :type execution_agency_name: str
         """
         self._execution_agency_name = execution_agency_name
+
+    @property
+    def lifecycle_config(self):
+        r"""Gets the lifecycle_config of this UpdateCoreRuntimeRequestBody.
+
+        :return: The lifecycle_config of this UpdateCoreRuntimeRequestBody.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        """
+        return self._lifecycle_config
+
+    @lifecycle_config.setter
+    def lifecycle_config(self, lifecycle_config):
+        r"""Sets the lifecycle_config of this UpdateCoreRuntimeRequestBody.
+
+        :param lifecycle_config: The lifecycle_config of this UpdateCoreRuntimeRequestBody.
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreRunLifecycleConfig`
+        """
+        self._lifecycle_config = lifecycle_config
+
+    @property
+    def specs(self):
+        r"""Gets the specs of this UpdateCoreRuntimeRequestBody.
+
+        :return: The specs of this UpdateCoreRuntimeRequestBody.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsReq`
+        """
+        return self._specs
+
+    @specs.setter
+    def specs(self, specs):
+        r"""Sets the specs of this UpdateCoreRuntimeRequestBody.
+
+        :param specs: The specs of this UpdateCoreRuntimeRequestBody.
+        :type specs: :class:`huaweicloudsdkagentarts.v1.CoreRuntimeSpecsReq`
+        """
+        self._specs = specs
 
     def to_dict(self):
         result = {}

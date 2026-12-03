@@ -37,9 +37,9 @@ class CoreSpaceBuiltinMemoryStrategy:
         :type id: str
         :param name: **参数解释：** 策略名称，用于标识和区分不同的记忆策略。 **取值范围：** 不涉及。 
         :type name: str
-        :param type: **参数解释：** 策略名称，用于标识和区分不同的记忆策略。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） **取值范围：** 不涉及。 
+        :param type: **参数解释：** 策略类型，决定记忆策略的处理方式和执行流程。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
         :type type: str
-        :param steps: **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **取值范围：** 不涉及。 
+        :param steps: **参数解释：** 策略步骤列表，数组长度0-10个，按 step_order 顺序执行。 
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceBuiltinMemoryStrategyStep`]
         """
         
@@ -105,7 +105,7 @@ class CoreSpaceBuiltinMemoryStrategy:
     def type(self):
         r"""Gets the type of this CoreSpaceBuiltinMemoryStrategy.
 
-        **参数解释：** 策略名称，用于标识和区分不同的记忆策略。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） **取值范围：** 不涉及。 
+        **参数解释：** 策略类型，决定记忆策略的处理方式和执行流程。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
 
         :return: The type of this CoreSpaceBuiltinMemoryStrategy.
         :rtype: str
@@ -116,7 +116,7 @@ class CoreSpaceBuiltinMemoryStrategy:
     def type(self, type):
         r"""Sets the type of this CoreSpaceBuiltinMemoryStrategy.
 
-        **参数解释：** 策略名称，用于标识和区分不同的记忆策略。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） **取值范围：** 不涉及。 
+        **参数解释：** 策略类型，决定记忆策略的处理方式和执行流程。 - **semantic**：语义记忆提取（extraction → consolidation） - **user_preference**：用户偏好提取（extraction → consolidation） - **summary**：会话摘要生成（consolidation） - **episodic**：情景记忆提取（extraction → consolidation → reflection） - **procedural**：程序性记忆提取（extraction → consolidation） **取值范围：** 不涉及。 
 
         :param type: The type of this CoreSpaceBuiltinMemoryStrategy.
         :type type: str
@@ -127,7 +127,7 @@ class CoreSpaceBuiltinMemoryStrategy:
     def steps(self):
         r"""Gets the steps of this CoreSpaceBuiltinMemoryStrategy.
 
-        **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **取值范围：** 不涉及。 
+        **参数解释：** 策略步骤列表，数组长度0-10个，按 step_order 顺序执行。 
 
         :return: The steps of this CoreSpaceBuiltinMemoryStrategy.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceBuiltinMemoryStrategyStep`]
@@ -138,7 +138,7 @@ class CoreSpaceBuiltinMemoryStrategy:
     def steps(self, steps):
         r"""Sets the steps of this CoreSpaceBuiltinMemoryStrategy.
 
-        **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **取值范围：** 不涉及。 
+        **参数解释：** 策略步骤列表，数组长度0-10个，按 step_order 顺序执行。 
 
         :param steps: The steps of this CoreSpaceBuiltinMemoryStrategy.
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceBuiltinMemoryStrategyStep`]

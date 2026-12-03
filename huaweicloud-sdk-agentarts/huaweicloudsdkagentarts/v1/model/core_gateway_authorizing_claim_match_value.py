@@ -29,7 +29,7 @@ class CoreGatewayAuthorizingClaimMatchValue:
 
         The model defined in huaweicloud sdk
 
-        :param match_operator: 匹配操作符。
+        :param match_operator: **参数解释：** 匹配操作符。 **约束限制：** 不涉及。 **取值范围：** - &#x60;equals&#x60;: 精确匹配 - &#x60;contains&#x60;: 包含指定值 - &#x60;contains_any&#x60;: 包含任意一个指定值 **默认取值：** 不涉及。 
         :type match_operator: str
         :param match_value: 
         :type match_value: :class:`huaweicloudsdkagentarts.v1.CoreGatewayMatchValue`
@@ -48,7 +48,7 @@ class CoreGatewayAuthorizingClaimMatchValue:
     def match_operator(self):
         r"""Gets the match_operator of this CoreGatewayAuthorizingClaimMatchValue.
 
-        匹配操作符。
+        **参数解释：** 匹配操作符。 **约束限制：** 不涉及。 **取值范围：** - `equals`: 精确匹配 - `contains`: 包含指定值 - `contains_any`: 包含任意一个指定值 **默认取值：** 不涉及。 
 
         :return: The match_operator of this CoreGatewayAuthorizingClaimMatchValue.
         :rtype: str
@@ -59,7 +59,7 @@ class CoreGatewayAuthorizingClaimMatchValue:
     def match_operator(self, match_operator):
         r"""Sets the match_operator of this CoreGatewayAuthorizingClaimMatchValue.
 
-        匹配操作符。
+        **参数解释：** 匹配操作符。 **约束限制：** 不涉及。 **取值范围：** - `equals`: 精确匹配 - `contains`: 包含指定值 - `contains_any`: 包含任意一个指定值 **默认取值：** 不涉及。 
 
         :param match_operator: The match_operator of this CoreGatewayAuthorizingClaimMatchValue.
         :type match_operator: str

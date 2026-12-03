@@ -29,7 +29,7 @@ class CoreToolsMetricsObservabilityConfig:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: **参数解释：** 是否开启自定义指标采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        :param enabled: **参数解释：** 是否开启自定义指标采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启自定义指标采集； - false：关闭自定义指标采集。  **默认取值：** false。
         :type enabled: bool
         :param instance_id: **参数解释：** 自定义指标实例ID。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
         :type instance_id: str
@@ -50,7 +50,7 @@ class CoreToolsMetricsObservabilityConfig:
     def enabled(self):
         r"""Gets the enabled of this CoreToolsMetricsObservabilityConfig.
 
-        **参数解释：** 是否开启自定义指标采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        **参数解释：** 是否开启自定义指标采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启自定义指标采集； - false：关闭自定义指标采集。  **默认取值：** false。
 
         :return: The enabled of this CoreToolsMetricsObservabilityConfig.
         :rtype: bool
@@ -61,7 +61,7 @@ class CoreToolsMetricsObservabilityConfig:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreToolsMetricsObservabilityConfig.
 
-        **参数解释：** 是否开启自定义指标采集。 **约束限制：** 不涉及。 **取值范围：** - true 开启。 - false 关闭。 **默认取值：** false。
+        **参数解释：** 是否开启自定义指标采集，默认为false即关闭。 **约束限制：** 不涉及。 **取值范围：** - true：开启自定义指标采集； - false：关闭自定义指标采集。  **默认取值：** false。
 
         :param enabled: The enabled of this CoreToolsMetricsObservabilityConfig.
         :type enabled: bool

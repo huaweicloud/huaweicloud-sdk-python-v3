@@ -10,6 +10,7 @@ class AuthAssistEnum:
     OTP = "OTP"
     RADIUS_GATEWAY = "RADIUS_GATEWAY"
     RADIUS = "RADIUS"
+    SMS_MFA = "SMS_MFA"
     """
     Attributes:
       openapi_types (dict): The key is attribute name

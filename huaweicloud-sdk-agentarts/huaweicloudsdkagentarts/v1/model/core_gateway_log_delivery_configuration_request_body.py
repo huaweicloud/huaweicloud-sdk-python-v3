@@ -27,7 +27,7 @@ class CoreGatewayLogDeliveryConfigurationRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: 是否启用日志上报。
+        :param enabled: **参数解释：** 是否启用日志上报。 **约束限制：** 不涉及。 **取值范围：** 当取值为true时，表示启用日志上报。当取值为false时，表示不启用日志上报。 **默认取值：** 不涉及。 
         :type enabled: bool
         """
         
@@ -42,7 +42,7 @@ class CoreGatewayLogDeliveryConfigurationRequestBody:
     def enabled(self):
         r"""Gets the enabled of this CoreGatewayLogDeliveryConfigurationRequestBody.
 
-        是否启用日志上报。
+        **参数解释：** 是否启用日志上报。 **约束限制：** 不涉及。 **取值范围：** 当取值为true时，表示启用日志上报。当取值为false时，表示不启用日志上报。 **默认取值：** 不涉及。 
 
         :return: The enabled of this CoreGatewayLogDeliveryConfigurationRequestBody.
         :rtype: bool
@@ -53,7 +53,7 @@ class CoreGatewayLogDeliveryConfigurationRequestBody:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreGatewayLogDeliveryConfigurationRequestBody.
 
-        是否启用日志上报。
+        **参数解释：** 是否启用日志上报。 **约束限制：** 不涉及。 **取值范围：** 当取值为true时，表示启用日志上报。当取值为false时，表示不启用日志上报。 **默认取值：** 不涉及。 
 
         :param enabled: The enabled of this CoreGatewayLogDeliveryConfigurationRequestBody.
         :type enabled: bool

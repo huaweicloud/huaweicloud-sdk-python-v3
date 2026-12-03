@@ -50,7 +50,7 @@ class UpdateCustomModelProviderModelResponse(SdkResponse):
         :type type: list[str]
         :param protocol: **参数解释：** API接口协议。 **约束限制：** 不涉及。 **取值范围：** - openai: 标准OpenAI协议 - anthropic: Anthropic协议 - maas_v1: MaaS标准API V1 **默认取值：** 不涉及。 
         :type protocol: str
-        :param description: **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        :param description: **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
         :type description: str
         :param id: **参数解释：** 模型配置ID。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type id: str
@@ -181,7 +181,7 @@ class UpdateCustomModelProviderModelResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this UpdateCustomModelProviderModelResponse.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :return: The description of this UpdateCustomModelProviderModelResponse.
         :rtype: str
@@ -192,7 +192,7 @@ class UpdateCustomModelProviderModelResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this UpdateCustomModelProviderModelResponse.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :param description: The description of this UpdateCustomModelProviderModelResponse.
         :type description: str

@@ -43,7 +43,7 @@ class CreateCustomModelProviderModelRequestBody:
         :type type: list[str]
         :param protocol: **参数解释：** API接口协议。 **约束限制：** 不涉及。 **取值范围：** - openai: 标准OpenAI协议 - anthropic: Anthropic协议 - maas_v1: MaaS标准API V1 **默认取值：** 不涉及。 
         :type protocol: str
-        :param description: **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        :param description: **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
         :type description: str
         """
         
@@ -56,14 +56,10 @@ class CreateCustomModelProviderModelRequestBody:
         self._description = None
         self.discriminator = None
 
-        if model is not None:
-            self.model = model
-        if model_service_name is not None:
-            self.model_service_name = model_service_name
-        if type is not None:
-            self.type = type
-        if protocol is not None:
-            self.protocol = protocol
+        self.model = model
+        self.model_service_name = model_service_name
+        self.type = type
+        self.protocol = protocol
         if description is not None:
             self.description = description
 
@@ -159,7 +155,7 @@ class CreateCustomModelProviderModelRequestBody:
     def description(self):
         r"""Gets the description of this CreateCustomModelProviderModelRequestBody.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :return: The description of this CreateCustomModelProviderModelRequestBody.
         :rtype: str
@@ -170,7 +166,7 @@ class CreateCustomModelProviderModelRequestBody:
     def description(self, description):
         r"""Sets the description of this CreateCustomModelProviderModelRequestBody.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :param description: The description of this CreateCustomModelProviderModelRequestBody.
         :type description: str

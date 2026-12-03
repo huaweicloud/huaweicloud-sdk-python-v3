@@ -22,6 +22,7 @@ class TenantVersionInfo:
         'release_note': 'str',
         'custom_release_note': 'str',
         'version_download_url': 'str',
+        'origin_version_download_url': 'str',
         'description': 'str',
         'version_status': 'str',
         'publish_time': 'str',
@@ -36,13 +37,14 @@ class TenantVersionInfo:
         'release_note': 'release_note',
         'custom_release_note': 'custom_release_note',
         'version_download_url': 'version_download_url',
+        'origin_version_download_url': 'origin_version_download_url',
         'description': 'description',
         'version_status': 'version_status',
         'publish_time': 'publish_time',
         'stop_time': 'stop_time'
     }
 
-    def __init__(self, id=None, version=None, version_type=None, os_type=None, release_note=None, custom_release_note=None, version_download_url=None, description=None, version_status=None, publish_time=None, stop_time=None):
+    def __init__(self, id=None, version=None, version_type=None, os_type=None, release_note=None, custom_release_note=None, version_download_url=None, origin_version_download_url=None, description=None, version_status=None, publish_time=None, stop_time=None):
         r"""TenantVersionInfo
 
         The model defined in huaweicloud sdk
@@ -61,6 +63,8 @@ class TenantVersionInfo:
         :type custom_release_note: str
         :param version_download_url: 版本下载地址
         :type version_download_url: str
+        :param origin_version_download_url: 版本下载地址
+        :type origin_version_download_url: str
         :param description: 描述
         :type description: str
         :param version_status: 版本状态：PREVIEW-预览 RELEASED-已发布 OFFLINE-已下线 OBSOLETE-已废弃
@@ -80,6 +84,7 @@ class TenantVersionInfo:
         self._release_note = None
         self._custom_release_note = None
         self._version_download_url = None
+        self._origin_version_download_url = None
         self._description = None
         self._version_status = None
         self._publish_time = None
@@ -100,6 +105,8 @@ class TenantVersionInfo:
             self.custom_release_note = custom_release_note
         if version_download_url is not None:
             self.version_download_url = version_download_url
+        if origin_version_download_url is not None:
+            self.origin_version_download_url = origin_version_download_url
         if description is not None:
             self.description = description
         if version_status is not None:
@@ -262,6 +269,28 @@ class TenantVersionInfo:
         :type version_download_url: str
         """
         self._version_download_url = version_download_url
+
+    @property
+    def origin_version_download_url(self):
+        r"""Gets the origin_version_download_url of this TenantVersionInfo.
+
+        版本下载地址
+
+        :return: The origin_version_download_url of this TenantVersionInfo.
+        :rtype: str
+        """
+        return self._origin_version_download_url
+
+    @origin_version_download_url.setter
+    def origin_version_download_url(self, origin_version_download_url):
+        r"""Sets the origin_version_download_url of this TenantVersionInfo.
+
+        版本下载地址
+
+        :param origin_version_download_url: The origin_version_download_url of this TenantVersionInfo.
+        :type origin_version_download_url: str
+        """
+        self._origin_version_download_url = origin_version_download_url
 
     @property
     def description(self):

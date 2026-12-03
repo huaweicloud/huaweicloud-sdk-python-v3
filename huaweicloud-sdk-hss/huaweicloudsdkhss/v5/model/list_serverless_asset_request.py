@@ -18,29 +18,33 @@ class ListServerlessAssetRequest:
         'enterprise_project_id': 'str',
         'limit': 'int',
         'offset': 'int',
-        'category': 'str'
+        'category': 'str',
+        'protect_status': 'str'
     }
 
     attribute_map = {
         'enterprise_project_id': 'enterprise_project_id',
         'limit': 'limit',
         'offset': 'offset',
-        'category': 'category'
+        'category': 'category',
+        'protect_status': 'protect_status'
     }
 
-    def __init__(self, enterprise_project_id=None, limit=None, offset=None, category=None):
+    def __init__(self, enterprise_project_id=None, limit=None, offset=None, category=None, protect_status=None):
         r"""ListServerlessAssetRequest
 
         The model defined in huaweicloud sdk
 
         :param enterprise_project_id: **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。 
         :type enterprise_project_id: str
-        :param limit: **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10 
+        :param limit: **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10 
         :type limit: int
-        :param offset: **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0 
+        :param offset: **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0 
         :type offset: int
         :param category: **参数解释**： 资产维度 **约束限制**： 不涉及 **取值范围**： - container: 容器维度 - pod: pod实例维度  **默认取值**： container
         :type category: str
+        :param protect_status: **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及 
+        :type protect_status: str
         """
         
         
@@ -49,6 +53,7 @@ class ListServerlessAssetRequest:
         self._limit = None
         self._offset = None
         self._category = None
+        self._protect_status = None
         self.discriminator = None
 
         if enterprise_project_id is not None:
@@ -58,6 +63,8 @@ class ListServerlessAssetRequest:
         if offset is not None:
             self.offset = offset
         self.category = category
+        if protect_status is not None:
+            self.protect_status = protect_status
 
     @property
     def enterprise_project_id(self):
@@ -85,7 +92,7 @@ class ListServerlessAssetRequest:
     def limit(self):
         r"""Gets the limit of this ListServerlessAssetRequest.
 
-        **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10 
+        **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10 
 
         :return: The limit of this ListServerlessAssetRequest.
         :rtype: int
@@ -96,7 +103,7 @@ class ListServerlessAssetRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListServerlessAssetRequest.
 
-        **参数解释**： 每页显示数量，默认10 **约束限制**： 不涉及 **取值范围**： 整数取值[10,200] **默认取值**： 10 
+        **参数解释**: 每页显示个数 **约束限制**: 不涉及 **取值范围**: 取值10-200 **默认取值**: 10 
 
         :param limit: The limit of this ListServerlessAssetRequest.
         :type limit: int
@@ -107,7 +114,7 @@ class ListServerlessAssetRequest:
     def offset(self):
         r"""Gets the offset of this ListServerlessAssetRequest.
 
-        **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0 
+        **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0 
 
         :return: The offset of this ListServerlessAssetRequest.
         :rtype: int
@@ -118,7 +125,7 @@ class ListServerlessAssetRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListServerlessAssetRequest.
 
-        **参数解释**： 偏移量：指定返回记录的开始位置，必须为数字，取值范围为大于或等于0，默认0 **约束限制**： 不涉及 **取值范围**： 取值[0,2000000] **默认取值**： 0 
+        **参数解释**: 偏移量：指定返回记录的开始位置 **约束限制**: 不涉及 **取值范围**: 最小值0，最大值2000000 **默认取值**: 默认为0 
 
         :param offset: The offset of this ListServerlessAssetRequest.
         :type offset: int
@@ -146,6 +153,28 @@ class ListServerlessAssetRequest:
         :type category: str
         """
         self._category = category
+
+    @property
+    def protect_status(self):
+        r"""Gets the protect_status of this ListServerlessAssetRequest.
+
+        **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及 
+
+        :return: The protect_status of this ListServerlessAssetRequest.
+        :rtype: str
+        """
+        return self._protect_status
+
+    @protect_status.setter
+    def protect_status(self, protect_status):
+        r"""Sets the protect_status of this ListServerlessAssetRequest.
+
+        **参数解释**: 防护状态 **取值范围**: 字符长度0-32位，包含如下取值   - unprotect：未防护   - protecting：防护中   - abnormal_protection：防护异常   - degradation_protection：防护降级   - interruption_protection：防护中断  **默认取值**: 不涉及 
+
+        :param protect_status: The protect_status of this ListServerlessAssetRequest.
+        :type protect_status: str
+        """
+        self._protect_status = protect_status
 
     def to_dict(self):
         result = {}

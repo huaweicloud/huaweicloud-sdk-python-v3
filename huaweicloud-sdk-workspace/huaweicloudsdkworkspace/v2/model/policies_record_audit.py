@@ -19,6 +19,7 @@ class PoliciesRecordAudit:
         'rules': 'PoliciesRecordAuditRules',
         'storage_type': 'str',
         'obs_bucket_source': 'str',
+        'obs_location': 'str',
         'obs_bucket_name': 'str',
         'retention_duration': 'int',
         'reminder_frequency': 'int'
@@ -29,12 +30,13 @@ class PoliciesRecordAudit:
         'rules': 'rules',
         'storage_type': 'storage_type',
         'obs_bucket_source': 'obs_bucket_source',
+        'obs_location': 'obs_location',
         'obs_bucket_name': 'obs_bucket_name',
         'retention_duration': 'retention_duration',
         'reminder_frequency': 'reminder_frequency'
     }
 
-    def __init__(self, enable=None, rules=None, storage_type=None, obs_bucket_source=None, obs_bucket_name=None, retention_duration=None, reminder_frequency=None):
+    def __init__(self, enable=None, rules=None, storage_type=None, obs_bucket_source=None, obs_location=None, obs_bucket_name=None, retention_duration=None, reminder_frequency=None):
         r"""PoliciesRecordAudit
 
         The model defined in huaweicloud sdk
@@ -47,6 +49,8 @@ class PoliciesRecordAudit:
         :type storage_type: str
         :param obs_bucket_source: OBS桶来源。取值为： AUTO_CREATE：自动创建。 CREATED：已创建的。
         :type obs_bucket_source: str
+        :param obs_location: obs 桶位置。
+        :type obs_location: str
         :param obs_bucket_name: obs 桶名。
         :type obs_bucket_name: str
         :param retention_duration: 录屏文件保留时长（天）。取值为1~180天，0 表示永久保留。
@@ -61,6 +65,7 @@ class PoliciesRecordAudit:
         self._rules = None
         self._storage_type = None
         self._obs_bucket_source = None
+        self._obs_location = None
         self._obs_bucket_name = None
         self._retention_duration = None
         self._reminder_frequency = None
@@ -74,6 +79,8 @@ class PoliciesRecordAudit:
             self.storage_type = storage_type
         if obs_bucket_source is not None:
             self.obs_bucket_source = obs_bucket_source
+        if obs_location is not None:
+            self.obs_location = obs_location
         if obs_bucket_name is not None:
             self.obs_bucket_name = obs_bucket_name
         if retention_duration is not None:
@@ -164,6 +171,28 @@ class PoliciesRecordAudit:
         :type obs_bucket_source: str
         """
         self._obs_bucket_source = obs_bucket_source
+
+    @property
+    def obs_location(self):
+        r"""Gets the obs_location of this PoliciesRecordAudit.
+
+        obs 桶位置。
+
+        :return: The obs_location of this PoliciesRecordAudit.
+        :rtype: str
+        """
+        return self._obs_location
+
+    @obs_location.setter
+    def obs_location(self, obs_location):
+        r"""Sets the obs_location of this PoliciesRecordAudit.
+
+        obs 桶位置。
+
+        :param obs_location: The obs_location of this PoliciesRecordAudit.
+        :type obs_location: str
+        """
+        self._obs_location = obs_location
 
     @property
     def obs_bucket_name(self):

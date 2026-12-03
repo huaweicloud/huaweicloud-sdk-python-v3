@@ -15,28 +15,42 @@ class ShowEdgeNodeHostsInfoRequest:
     sensitive_list = []
 
     openapi_types = {
-        'edge_node_id': 'str'
+        'edge_node_id': 'str',
+        'limit': 'int',
+        'offset': 'int'
     }
 
     attribute_map = {
-        'edge_node_id': 'edge_node_id'
+        'edge_node_id': 'edge_node_id',
+        'limit': 'limit',
+        'offset': 'offset'
     }
 
-    def __init__(self, edge_node_id=None):
+    def __init__(self, edge_node_id=None, limit=None, offset=None):
         r"""ShowEdgeNodeHostsInfoRequest
 
         The model defined in huaweicloud sdk
 
         :param edge_node_id: 边缘节点ID
         :type edge_node_id: str
+        :param limit: 每页记录数，默认值为10，取值区间为1-1000
+        :type limit: int
+        :param offset: 查询的起始位置，取值范围为非负整数，默认为0
+        :type offset: int
         """
         
         
 
         self._edge_node_id = None
+        self._limit = None
+        self._offset = None
         self.discriminator = None
 
         self.edge_node_id = edge_node_id
+        if limit is not None:
+            self.limit = limit
+        if offset is not None:
+            self.offset = offset
 
     @property
     def edge_node_id(self):
@@ -59,6 +73,50 @@ class ShowEdgeNodeHostsInfoRequest:
         :type edge_node_id: str
         """
         self._edge_node_id = edge_node_id
+
+    @property
+    def limit(self):
+        r"""Gets the limit of this ShowEdgeNodeHostsInfoRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :return: The limit of this ShowEdgeNodeHostsInfoRequest.
+        :rtype: int
+        """
+        return self._limit
+
+    @limit.setter
+    def limit(self, limit):
+        r"""Sets the limit of this ShowEdgeNodeHostsInfoRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :param limit: The limit of this ShowEdgeNodeHostsInfoRequest.
+        :type limit: int
+        """
+        self._limit = limit
+
+    @property
+    def offset(self):
+        r"""Gets the offset of this ShowEdgeNodeHostsInfoRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :return: The offset of this ShowEdgeNodeHostsInfoRequest.
+        :rtype: int
+        """
+        return self._offset
+
+    @offset.setter
+    def offset(self, offset):
+        r"""Sets the offset of this ShowEdgeNodeHostsInfoRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :param offset: The offset of this ShowEdgeNodeHostsInfoRequest.
+        :type offset: int
+        """
+        self._offset = offset
 
     def to_dict(self):
         result = {}

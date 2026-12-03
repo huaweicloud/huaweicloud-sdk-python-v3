@@ -25,6 +25,7 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         'desktop_count': 'int',
         'desktop_used': 'int',
         'availability_zone': 'str',
+        'site_type': 'str',
         'subnet_id': 'str',
         'subnet_ids': 'list[str]',
         'product': 'ProductInfo',
@@ -51,7 +52,8 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         'ou_name': 'str',
         'vpc_id': 'str',
         'isolation_num': 'int',
-        'domain': 'str'
+        'domain': 'str',
+        'backup_vault_id': 'str'
     }
 
     attribute_map = {
@@ -64,6 +66,7 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         'desktop_count': 'desktop_count',
         'desktop_used': 'desktop_used',
         'availability_zone': 'availability_zone',
+        'site_type': 'site_type',
         'subnet_id': 'subnet_id',
         'subnet_ids': 'subnet_ids',
         'product': 'product',
@@ -90,10 +93,11 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         'ou_name': 'ou_name',
         'vpc_id': 'vpc_id',
         'isolation_num': 'isolation_num',
-        'domain': 'domain'
+        'domain': 'domain',
+        'backup_vault_id': 'backup_vault_id'
     }
 
-    def __init__(self, id=None, name=None, type=None, description=None, created_time=None, charging_mode=None, desktop_count=None, desktop_used=None, availability_zone=None, subnet_id=None, subnet_ids=None, product=None, image_id=None, image_name=None, image_os_type=None, image_os_version=None, image_os_platform=None, image_product_code=None, image_cloud_service_type=None, image_resource_type=None, root_volume=None, data_volumes=None, security_groups=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, status=None, enterprise_project_id=None, in_maintenance_mode=None, desktop_name_policy_id=None, tags=None, ou_name=None, vpc_id=None, isolation_num=None, domain=None):
+    def __init__(self, id=None, name=None, type=None, description=None, created_time=None, charging_mode=None, desktop_count=None, desktop_used=None, availability_zone=None, site_type=None, subnet_id=None, subnet_ids=None, product=None, image_id=None, image_name=None, image_os_type=None, image_os_version=None, image_os_platform=None, image_product_code=None, image_cloud_service_type=None, image_resource_type=None, root_volume=None, data_volumes=None, security_groups=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, status=None, enterprise_project_id=None, in_maintenance_mode=None, desktop_name_policy_id=None, tags=None, ou_name=None, vpc_id=None, isolation_num=None, domain=None, backup_vault_id=None):
         r"""ShowDesktopPoolDetailResponse
 
         The model defined in huaweicloud sdk
@@ -116,6 +120,8 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         :type desktop_used: int
         :param availability_zone: 可用区。
         :type availability_zone: str
+        :param site_type: 站点类型。例如CENTER表示中心站点，IES表示边缘站点。
+        :type site_type: str
         :param subnet_id: 子网ID（已废弃，多个仅取第一个）。
         :type subnet_id: str
         :param subnet_ids: 桌面池子网ID列表。
@@ -170,6 +176,8 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         :type isolation_num: int
         :param domain: 桌面池分配的域。
         :type domain: str
+        :param backup_vault_id: CBR资源备份存储库ID，用于绑定备份云桌面。(仅静态池支持绑定存储库)
+        :type backup_vault_id: str
         """
         
         super().__init__()
@@ -183,6 +191,7 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         self._desktop_count = None
         self._desktop_used = None
         self._availability_zone = None
+        self._site_type = None
         self._subnet_id = None
         self._subnet_ids = None
         self._product = None
@@ -210,6 +219,7 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         self._vpc_id = None
         self._isolation_num = None
         self._domain = None
+        self._backup_vault_id = None
         self.discriminator = None
 
         if id is not None:
@@ -230,6 +240,8 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
             self.desktop_used = desktop_used
         if availability_zone is not None:
             self.availability_zone = availability_zone
+        if site_type is not None:
+            self.site_type = site_type
         if subnet_id is not None:
             self.subnet_id = subnet_id
         if subnet_ids is not None:
@@ -284,6 +296,8 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
             self.isolation_num = isolation_num
         if domain is not None:
             self.domain = domain
+        if backup_vault_id is not None:
+            self.backup_vault_id = backup_vault_id
 
     @property
     def id(self):
@@ -482,6 +496,28 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         :type availability_zone: str
         """
         self._availability_zone = availability_zone
+
+    @property
+    def site_type(self):
+        r"""Gets the site_type of this ShowDesktopPoolDetailResponse.
+
+        站点类型。例如CENTER表示中心站点，IES表示边缘站点。
+
+        :return: The site_type of this ShowDesktopPoolDetailResponse.
+        :rtype: str
+        """
+        return self._site_type
+
+    @site_type.setter
+    def site_type(self, site_type):
+        r"""Sets the site_type of this ShowDesktopPoolDetailResponse.
+
+        站点类型。例如CENTER表示中心站点，IES表示边缘站点。
+
+        :param site_type: The site_type of this ShowDesktopPoolDetailResponse.
+        :type site_type: str
+        """
+        self._site_type = site_type
 
     @property
     def subnet_id(self):
@@ -1060,6 +1096,28 @@ class ShowDesktopPoolDetailResponse(SdkResponse):
         :type domain: str
         """
         self._domain = domain
+
+    @property
+    def backup_vault_id(self):
+        r"""Gets the backup_vault_id of this ShowDesktopPoolDetailResponse.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。(仅静态池支持绑定存储库)
+
+        :return: The backup_vault_id of this ShowDesktopPoolDetailResponse.
+        :rtype: str
+        """
+        return self._backup_vault_id
+
+    @backup_vault_id.setter
+    def backup_vault_id(self, backup_vault_id):
+        r"""Sets the backup_vault_id of this ShowDesktopPoolDetailResponse.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。(仅静态池支持绑定存储库)
+
+        :param backup_vault_id: The backup_vault_id of this ShowDesktopPoolDetailResponse.
+        :type backup_vault_id: str
+        """
+        self._backup_vault_id = backup_vault_id
 
     def to_dict(self):
         import warnings

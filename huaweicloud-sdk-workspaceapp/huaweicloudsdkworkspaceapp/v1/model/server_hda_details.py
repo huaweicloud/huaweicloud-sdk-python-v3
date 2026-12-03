@@ -24,7 +24,8 @@ class ServerHdaDetails:
         'sid': 'str',
         'session_count': 'int',
         'status': 'ServerStatus',
-        'current_version': 'str'
+        'current_version': 'str',
+        'os_type': 'str'
     }
 
     attribute_map = {
@@ -37,10 +38,11 @@ class ServerHdaDetails:
         'sid': 'sid',
         'session_count': 'session_count',
         'status': 'status',
-        'current_version': 'current_version'
+        'current_version': 'current_version',
+        'os_type': 'os_type'
     }
 
-    def __init__(self, server_id=None, machine_name=None, maintain_status=None, server_name=None, server_group_id=None, server_group_name=None, sid=None, session_count=None, status=None, current_version=None):
+    def __init__(self, server_id=None, machine_name=None, maintain_status=None, server_name=None, server_group_id=None, server_group_name=None, sid=None, session_count=None, status=None, current_version=None, os_type=None):
         r"""ServerHdaDetails
 
         The model defined in huaweicloud sdk
@@ -65,6 +67,8 @@ class ServerHdaDetails:
         :type status: :class:`huaweicloudsdkworkspaceapp.v1.ServerStatus`
         :param current_version: 当前的accessAgent版本。
         :type current_version: str
+        :param os_type: 操作系统类型： * &#x60;Windows&#x60; - Windows操作系统 * &#x60;Linux&#x60; - Linux操作系统
+        :type os_type: str
         """
         
         
@@ -79,6 +83,7 @@ class ServerHdaDetails:
         self._session_count = None
         self._status = None
         self._current_version = None
+        self._os_type = None
         self.discriminator = None
 
         if server_id is not None:
@@ -101,6 +106,8 @@ class ServerHdaDetails:
             self.status = status
         if current_version is not None:
             self.current_version = current_version
+        if os_type is not None:
+            self.os_type = os_type
 
     @property
     def server_id(self):
@@ -317,6 +324,28 @@ class ServerHdaDetails:
         :type current_version: str
         """
         self._current_version = current_version
+
+    @property
+    def os_type(self):
+        r"""Gets the os_type of this ServerHdaDetails.
+
+        操作系统类型： * `Windows` - Windows操作系统 * `Linux` - Linux操作系统
+
+        :return: The os_type of this ServerHdaDetails.
+        :rtype: str
+        """
+        return self._os_type
+
+    @os_type.setter
+    def os_type(self, os_type):
+        r"""Sets the os_type of this ServerHdaDetails.
+
+        操作系统类型： * `Windows` - Windows操作系统 * `Linux` - Linux操作系统
+
+        :param os_type: The os_type of this ServerHdaDetails.
+        :type os_type: str
+        """
+        self._os_type = os_type
 
     def to_dict(self):
         result = {}

@@ -15,6 +15,7 @@ class VolumeTypeInfo:
     sensitive_list = []
 
     openapi_types = {
+        'support_mode': 'str',
         'resource_spec_code': 'str',
         'volume_type': 'str',
         'volume_product_type': 'str',
@@ -25,6 +26,7 @@ class VolumeTypeInfo:
     }
 
     attribute_map = {
+        'support_mode': 'support_mode',
         'resource_spec_code': 'resource_spec_code',
         'volume_type': 'volume_type',
         'volume_product_type': 'volume_product_type',
@@ -34,11 +36,13 @@ class VolumeTypeInfo:
         'volume_type_extra_specs': 'volume_type_extra_specs'
     }
 
-    def __init__(self, resource_spec_code=None, volume_type=None, volume_product_type=None, resource_type=None, cloud_service_type=None, name=None, volume_type_extra_specs=None):
+    def __init__(self, support_mode=None, resource_spec_code=None, volume_type=None, volume_product_type=None, resource_type=None, cloud_service_type=None, name=None, volume_type_extra_specs=None):
         r"""VolumeTypeInfo
 
         The model defined in huaweicloud sdk
 
+        :param support_mode: 磁盘套餐可用性状态: * &#x60;CREATE_AND_EXPAND&#x60; - 创建和扩容 * &#x60;EXPAND_ONLY&#x60; - 仅扩容 * &#x60;NONE&#x60; - 不支持任何操作
+        :type support_mode: str
         :param resource_spec_code: 资源规格编码。
         :type resource_spec_code: str
         :param volume_type: 磁盘类型： - SSD：超高IO磁盘 - SAS：高IO磁盘
@@ -57,6 +61,7 @@ class VolumeTypeInfo:
         
         
 
+        self._support_mode = None
         self._resource_spec_code = None
         self._volume_type = None
         self._volume_product_type = None
@@ -66,6 +71,8 @@ class VolumeTypeInfo:
         self._volume_type_extra_specs = None
         self.discriminator = None
 
+        if support_mode is not None:
+            self.support_mode = support_mode
         if resource_spec_code is not None:
             self.resource_spec_code = resource_spec_code
         if volume_type is not None:
@@ -80,6 +87,28 @@ class VolumeTypeInfo:
             self.name = name
         if volume_type_extra_specs is not None:
             self.volume_type_extra_specs = volume_type_extra_specs
+
+    @property
+    def support_mode(self):
+        r"""Gets the support_mode of this VolumeTypeInfo.
+
+        磁盘套餐可用性状态: * `CREATE_AND_EXPAND` - 创建和扩容 * `EXPAND_ONLY` - 仅扩容 * `NONE` - 不支持任何操作
+
+        :return: The support_mode of this VolumeTypeInfo.
+        :rtype: str
+        """
+        return self._support_mode
+
+    @support_mode.setter
+    def support_mode(self, support_mode):
+        r"""Sets the support_mode of this VolumeTypeInfo.
+
+        磁盘套餐可用性状态: * `CREATE_AND_EXPAND` - 创建和扩容 * `EXPAND_ONLY` - 仅扩容 * `NONE` - 不支持任何操作
+
+        :param support_mode: The support_mode of this VolumeTypeInfo.
+        :type support_mode: str
+        """
+        self._support_mode = support_mode
 
     @property
     def resource_spec_code(self):

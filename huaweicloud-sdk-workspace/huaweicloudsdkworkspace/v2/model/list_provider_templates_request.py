@@ -15,20 +15,80 @@ class ListProviderTemplatesRequest:
     sensitive_list = []
 
     openapi_types = {
+        'offset': 'int',
+        'limit': 'int'
     }
 
     attribute_map = {
+        'offset': 'offset',
+        'limit': 'limit'
     }
 
-    def __init__(self):
+    def __init__(self, offset=None, limit=None):
         r"""ListProviderTemplatesRequest
 
         The model defined in huaweicloud sdk
 
+        :param offset: 偏移量，从0开始。
+        :type offset: int
+        :param limit: 每页数量，默认20，最大100。
+        :type limit: int
         """
         
         
+
+        self._offset = None
+        self._limit = None
         self.discriminator = None
+
+        if offset is not None:
+            self.offset = offset
+        if limit is not None:
+            self.limit = limit
+
+    @property
+    def offset(self):
+        r"""Gets the offset of this ListProviderTemplatesRequest.
+
+        偏移量，从0开始。
+
+        :return: The offset of this ListProviderTemplatesRequest.
+        :rtype: int
+        """
+        return self._offset
+
+    @offset.setter
+    def offset(self, offset):
+        r"""Sets the offset of this ListProviderTemplatesRequest.
+
+        偏移量，从0开始。
+
+        :param offset: The offset of this ListProviderTemplatesRequest.
+        :type offset: int
+        """
+        self._offset = offset
+
+    @property
+    def limit(self):
+        r"""Gets the limit of this ListProviderTemplatesRequest.
+
+        每页数量，默认20，最大100。
+
+        :return: The limit of this ListProviderTemplatesRequest.
+        :rtype: int
+        """
+        return self._limit
+
+    @limit.setter
+    def limit(self, limit):
+        r"""Sets the limit of this ListProviderTemplatesRequest.
+
+        每页数量，默认20，最大100。
+
+        :param limit: The limit of this ListProviderTemplatesRequest.
+        :type limit: int
+        """
+        self._limit = limit
 
     def to_dict(self):
         result = {}

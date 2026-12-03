@@ -15,28 +15,42 @@ class ListImChannelsRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str'
+        'id': 'str',
+        'offset': 'int',
+        'limit': 'int'
     }
 
     attribute_map = {
-        'id': 'id'
+        'id': 'id',
+        'offset': 'offset',
+        'limit': 'limit'
     }
 
-    def __init__(self, id=None):
+    def __init__(self, id=None, offset=None, limit=None):
         r"""ListImChannelsRequest
 
         The model defined in huaweicloud sdk
 
         :param id: Agent 实例主键 ID
         :type id: str
+        :param offset: 偏移量，从0开始
+        :type offset: int
+        :param limit: 每页条数
+        :type limit: int
         """
         
         
 
         self._id = None
+        self._offset = None
+        self._limit = None
         self.discriminator = None
 
         self.id = id
+        if offset is not None:
+            self.offset = offset
+        if limit is not None:
+            self.limit = limit
 
     @property
     def id(self):
@@ -59,6 +73,50 @@ class ListImChannelsRequest:
         :type id: str
         """
         self._id = id
+
+    @property
+    def offset(self):
+        r"""Gets the offset of this ListImChannelsRequest.
+
+        偏移量，从0开始
+
+        :return: The offset of this ListImChannelsRequest.
+        :rtype: int
+        """
+        return self._offset
+
+    @offset.setter
+    def offset(self, offset):
+        r"""Sets the offset of this ListImChannelsRequest.
+
+        偏移量，从0开始
+
+        :param offset: The offset of this ListImChannelsRequest.
+        :type offset: int
+        """
+        self._offset = offset
+
+    @property
+    def limit(self):
+        r"""Gets the limit of this ListImChannelsRequest.
+
+        每页条数
+
+        :return: The limit of this ListImChannelsRequest.
+        :rtype: int
+        """
+        return self._limit
+
+    @limit.setter
+    def limit(self, limit):
+        r"""Sets the limit of this ListImChannelsRequest.
+
+        每页条数
+
+        :param limit: The limit of this ListImChannelsRequest.
+        :type limit: int
+        """
+        self._limit = limit
 
     def to_dict(self):
         result = {}

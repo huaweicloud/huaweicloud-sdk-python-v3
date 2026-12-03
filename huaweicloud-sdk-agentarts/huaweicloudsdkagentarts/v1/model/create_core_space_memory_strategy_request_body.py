@@ -31,11 +31,11 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: **参数解释：**  策略名。 **约束限制：**  仅支持字母、数字和中划线。 **取值范围：**  长度1-48字符。 **默认取值：** 不涉及。 
+        :param name: **参数解释：** 策略名。 **约束限制：** 不涉及。 **取值范围：** 只能由字母、数字和中划线组成，长度1-48字符。 **默认取值：** 不涉及。 
         :type name: str
-        :param type: **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 **默认取值：** 不涉及。 
+        :param type: **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 *procedural*: 程序性记忆 **默认取值：** 不涉及。 
         :type type: str
-        :param steps: **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        :param steps: **参数解释：** 策略步骤列表，每个元素包含步骤执行顺序和步骤指令，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStepRequestBody`]
         """
         
@@ -54,7 +54,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def name(self):
         r"""Gets the name of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：**  策略名。 **约束限制：**  仅支持字母、数字和中划线。 **取值范围：**  长度1-48字符。 **默认取值：** 不涉及。 
+        **参数解释：** 策略名。 **约束限制：** 不涉及。 **取值范围：** 只能由字母、数字和中划线组成，长度1-48字符。 **默认取值：** 不涉及。 
 
         :return: The name of this CreateCoreSpaceMemoryStrategyRequestBody.
         :rtype: str
@@ -65,7 +65,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def name(self, name):
         r"""Sets the name of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：**  策略名。 **约束限制：**  仅支持字母、数字和中划线。 **取值范围：**  长度1-48字符。 **默认取值：** 不涉及。 
+        **参数解释：** 策略名。 **约束限制：** 不涉及。 **取值范围：** 只能由字母、数字和中划线组成，长度1-48字符。 **默认取值：** 不涉及。 
 
         :param name: The name of this CreateCoreSpaceMemoryStrategyRequestBody.
         :type name: str
@@ -76,7 +76,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def type(self):
         r"""Gets the type of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 **默认取值：** 不涉及。 
+        **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 *procedural*: 程序性记忆 **默认取值：** 不涉及。 
 
         :return: The type of this CreateCoreSpaceMemoryStrategyRequestBody.
         :rtype: str
@@ -87,7 +87,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def type(self, type):
         r"""Sets the type of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 **默认取值：** 不涉及。 
+        **参数解释：** 策略类型，决定记忆的存储和使用方式。 **约束限制：** 不涉及。 **取值范围：** *semantic*: 语义记忆 *summary*: 摘要记忆 *user_preference*: 用户偏好 *episodic*: 情景记忆 *procedural*: 程序性记忆 **默认取值：** 不涉及。 
 
         :param type: The type of this CreateCoreSpaceMemoryStrategyRequestBody.
         :type type: str
@@ -98,7 +98,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def steps(self):
         r"""Gets the steps of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 策略步骤列表，每个元素包含步骤执行顺序和步骤指令，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 
 
         :return: The steps of this CreateCoreSpaceMemoryStrategyRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStepRequestBody`]
@@ -109,7 +109,7 @@ class CreateCoreSpaceMemoryStrategyRequestBody:
     def steps(self, steps):
         r"""Sets the steps of this CreateCoreSpaceMemoryStrategyRequestBody.
 
-        **参数解释：** 策略步骤列表，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 策略步骤列表，每个元素包含步骤执行顺序和步骤指令，按 step_order 顺序执行。 **约束限制：** 数组长度0-20个。 
 
         :param steps: The steps of this CreateCoreSpaceMemoryStrategyRequestBody.
         :type steps: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceMemoryStrategyStepRequestBody`]

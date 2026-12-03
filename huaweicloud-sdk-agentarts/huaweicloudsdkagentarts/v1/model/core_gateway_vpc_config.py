@@ -31,11 +31,11 @@ class CoreGatewayVpcConfig:
 
         The model defined in huaweicloud sdk
 
-        :param vpc_id: VPC ID。
+        :param vpc_id: **参数解释：** VPC ID，VPC网络的唯一标识。 VPC ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“我的VPC”。 2. 在虚拟私有云VPC列表中“名称/ID”处复制VPC ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
         :type vpc_id: str
-        :param subnet_id: 子网ID。
+        :param subnet_id: **参数解释：** 子网ID，VPC子网的唯一标识。 子网ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“子网”。 2. 在子网列表中“名称/ID”处复制子网ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
         :type subnet_id: str
-        :param security_group_ids: 安全组ID列表。
+        :param security_group_ids: **参数解释：** 安全组ID列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为0-10。 **默认取值：** 不涉及。 
         :type security_group_ids: list[str]
         """
         
@@ -54,7 +54,7 @@ class CoreGatewayVpcConfig:
     def vpc_id(self):
         r"""Gets the vpc_id of this CoreGatewayVpcConfig.
 
-        VPC ID。
+        **参数解释：** VPC ID，VPC网络的唯一标识。 VPC ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“我的VPC”。 2. 在虚拟私有云VPC列表中“名称/ID”处复制VPC ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :return: The vpc_id of this CoreGatewayVpcConfig.
         :rtype: str
@@ -65,7 +65,7 @@ class CoreGatewayVpcConfig:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this CoreGatewayVpcConfig.
 
-        VPC ID。
+        **参数解释：** VPC ID，VPC网络的唯一标识。 VPC ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“我的VPC”。 2. 在虚拟私有云VPC列表中“名称/ID”处复制VPC ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :param vpc_id: The vpc_id of this CoreGatewayVpcConfig.
         :type vpc_id: str
@@ -76,7 +76,7 @@ class CoreGatewayVpcConfig:
     def subnet_id(self):
         r"""Gets the subnet_id of this CoreGatewayVpcConfig.
 
-        子网ID。
+        **参数解释：** 子网ID，VPC子网的唯一标识。 子网ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“子网”。 2. 在子网列表中“名称/ID”处复制子网ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :return: The subnet_id of this CoreGatewayVpcConfig.
         :rtype: str
@@ -87,7 +87,7 @@ class CoreGatewayVpcConfig:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this CoreGatewayVpcConfig.
 
-        子网ID。
+        **参数解释：** 子网ID，VPC子网的唯一标识。 子网ID获取方式： 1. 进入虚拟私有云，在左侧导航栏选择“子网”。 2. 在子网列表中“名称/ID”处复制子网ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :param subnet_id: The subnet_id of this CoreGatewayVpcConfig.
         :type subnet_id: str
@@ -98,7 +98,7 @@ class CoreGatewayVpcConfig:
     def security_group_ids(self):
         r"""Gets the security_group_ids of this CoreGatewayVpcConfig.
 
-        安全组ID列表。
+        **参数解释：** 安全组ID列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为0-10。 **默认取值：** 不涉及。 
 
         :return: The security_group_ids of this CoreGatewayVpcConfig.
         :rtype: list[str]
@@ -109,7 +109,7 @@ class CoreGatewayVpcConfig:
     def security_group_ids(self, security_group_ids):
         r"""Sets the security_group_ids of this CoreGatewayVpcConfig.
 
-        安全组ID列表。
+        **参数解释：** 安全组ID列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为0-10。 **默认取值：** 不涉及。 
 
         :param security_group_ids: The security_group_ids of this CoreGatewayVpcConfig.
         :type security_group_ids: list[str]

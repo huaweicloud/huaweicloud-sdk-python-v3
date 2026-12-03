@@ -30,7 +30,10 @@ class CoreSpace:
         'private_access': 'CoreSpaceNetwork',
         'public_access': 'CoreSpaceNetwork',
         'api_key': 'ShowCoreSpaceApiKeyResponseBody',
+        'auth_type': 'str',
+        'api_key_expire_at': 'datetime',
         'encryption_config': 'EncryptionConfig',
+        'model_configuration': 'SpaceModelConfigurationResponse',
         'tags': 'list[CoreSpaceTag]',
         'status': 'str',
         'created_at': 'datetime',
@@ -53,19 +56,22 @@ class CoreSpace:
         'private_access': 'private_access',
         'public_access': 'public_access',
         'api_key': 'api_key',
+        'auth_type': 'auth_type',
+        'api_key_expire_at': 'api_key_expire_at',
         'encryption_config': 'encryption_config',
+        'model_configuration': 'model_configuration',
         'tags': 'tags',
         'status': 'status',
         'created_at': 'created_at',
         'updated_at': 'updated_at'
     }
 
-    def __init__(self, id=None, name=None, description=None, message_ttl_hours=None, memory_extract_enabled=None, memory_extract_idle_seconds=None, memory_extract_max_tokens=None, memory_extract_max_messages=None, memory_strategies_builtin=None, memory_strategies_customized=None, vpc_id=None, subnet_id=None, private_access=None, public_access=None, api_key=None, encryption_config=None, tags=None, status=None, created_at=None, updated_at=None):
+    def __init__(self, id=None, name=None, description=None, message_ttl_hours=None, memory_extract_enabled=None, memory_extract_idle_seconds=None, memory_extract_max_tokens=None, memory_extract_max_messages=None, memory_strategies_builtin=None, memory_strategies_customized=None, vpc_id=None, subnet_id=None, private_access=None, public_access=None, api_key=None, auth_type=None, api_key_expire_at=None, encryption_config=None, model_configuration=None, tags=None, status=None, created_at=None, updated_at=None):
         r"""CoreSpace
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\&quot;创建Space\&quot;接口获取。 **取值范围：** 不涉及。 
+        :param id: **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
         :type id: str
         :param name: **参数解释：** 记忆库名称。 **取值范围：** 不涉及。 
         :type name: str
@@ -95,9 +101,15 @@ class CoreSpace:
         :type public_access: :class:`huaweicloudsdkagentarts.v1.CoreSpaceNetwork`
         :param api_key: 
         :type api_key: :class:`huaweicloudsdkagentarts.v1.ShowCoreSpaceApiKeyResponseBody`
+        :param auth_type: **参数解释：** 认证类型。 **取值范围：** - iam: IAM认证。 - api_key: API Key 认证。 
+        :type auth_type: str
+        :param api_key_expire_at: **参数解释：** API Key 宽限期过期时间。auth_type&#x3D;IAM但 api_key_expire_at 未过期时，API Key 仍可用。 **取值范围：** 不涉及。 
+        :type api_key_expire_at: datetime
         :param encryption_config: 
         :type encryption_config: :class:`huaweicloudsdkagentarts.v1.EncryptionConfig`
-        :param tags: **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        :param model_configuration: 
+        :type model_configuration: :class:`huaweicloudsdkagentarts.v1.SpaceModelConfigurationResponse`
+        :param tags: **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]
         :param status: **参数解释：** Space 状态。 **取值范围：** - creating: 创建中 - running: 运行中 - deleted: 已删除 - create_failed: 创建失败 
         :type status: str
@@ -124,7 +136,10 @@ class CoreSpace:
         self._private_access = None
         self._public_access = None
         self._api_key = None
+        self._auth_type = None
+        self._api_key_expire_at = None
         self._encryption_config = None
+        self._model_configuration = None
         self._tags = None
         self._status = None
         self._created_at = None
@@ -158,8 +173,14 @@ class CoreSpace:
             self.public_access = public_access
         if api_key is not None:
             self.api_key = api_key
+        if auth_type is not None:
+            self.auth_type = auth_type
+        if api_key_expire_at is not None:
+            self.api_key_expire_at = api_key_expire_at
         if encryption_config is not None:
             self.encryption_config = encryption_config
+        if model_configuration is not None:
+            self.model_configuration = model_configuration
         self.tags = tags
         self.status = status
         self.created_at = created_at
@@ -169,7 +190,7 @@ class CoreSpace:
     def id(self):
         r"""Gets the id of this CoreSpace.
 
-        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\"创建Space\"接口获取。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
 
         :return: The id of this CoreSpace.
         :rtype: str
@@ -180,7 +201,7 @@ class CoreSpace:
     def id(self, id):
         r"""Sets the id of this CoreSpace.
 
-        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\"创建Space\"接口获取。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
 
         :param id: The id of this CoreSpace.
         :type id: str
@@ -484,6 +505,50 @@ class CoreSpace:
         self._api_key = api_key
 
     @property
+    def auth_type(self):
+        r"""Gets the auth_type of this CoreSpace.
+
+        **参数解释：** 认证类型。 **取值范围：** - iam: IAM认证。 - api_key: API Key 认证。 
+
+        :return: The auth_type of this CoreSpace.
+        :rtype: str
+        """
+        return self._auth_type
+
+    @auth_type.setter
+    def auth_type(self, auth_type):
+        r"""Sets the auth_type of this CoreSpace.
+
+        **参数解释：** 认证类型。 **取值范围：** - iam: IAM认证。 - api_key: API Key 认证。 
+
+        :param auth_type: The auth_type of this CoreSpace.
+        :type auth_type: str
+        """
+        self._auth_type = auth_type
+
+    @property
+    def api_key_expire_at(self):
+        r"""Gets the api_key_expire_at of this CoreSpace.
+
+        **参数解释：** API Key 宽限期过期时间。auth_type=IAM但 api_key_expire_at 未过期时，API Key 仍可用。 **取值范围：** 不涉及。 
+
+        :return: The api_key_expire_at of this CoreSpace.
+        :rtype: datetime
+        """
+        return self._api_key_expire_at
+
+    @api_key_expire_at.setter
+    def api_key_expire_at(self, api_key_expire_at):
+        r"""Sets the api_key_expire_at of this CoreSpace.
+
+        **参数解释：** API Key 宽限期过期时间。auth_type=IAM但 api_key_expire_at 未过期时，API Key 仍可用。 **取值范围：** 不涉及。 
+
+        :param api_key_expire_at: The api_key_expire_at of this CoreSpace.
+        :type api_key_expire_at: datetime
+        """
+        self._api_key_expire_at = api_key_expire_at
+
+    @property
     def encryption_config(self):
         r"""Gets the encryption_config of this CoreSpace.
 
@@ -502,10 +567,28 @@ class CoreSpace:
         self._encryption_config = encryption_config
 
     @property
+    def model_configuration(self):
+        r"""Gets the model_configuration of this CoreSpace.
+
+        :return: The model_configuration of this CoreSpace.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.SpaceModelConfigurationResponse`
+        """
+        return self._model_configuration
+
+    @model_configuration.setter
+    def model_configuration(self, model_configuration):
+        r"""Sets the model_configuration of this CoreSpace.
+
+        :param model_configuration: The model_configuration of this CoreSpace.
+        :type model_configuration: :class:`huaweicloudsdkagentarts.v1.SpaceModelConfigurationResponse`
+        """
+        self._model_configuration = model_configuration
+
+    @property
     def tags(self):
         r"""Gets the tags of this CoreSpace.
 
-        **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
 
         :return: The tags of this CoreSpace.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]
@@ -516,7 +599,7 @@ class CoreSpace:
     def tags(self, tags):
         r"""Sets the tags of this CoreSpace.
 
-        **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
 
         :param tags: The tags of this CoreSpace.
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]

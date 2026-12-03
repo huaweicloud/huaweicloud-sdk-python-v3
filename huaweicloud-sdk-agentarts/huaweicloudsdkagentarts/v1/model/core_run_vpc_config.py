@@ -35,7 +35,7 @@ class CoreRunVpcConfig:
         :type vpc_id: str
         :param subnet_id: **参数解释**: 子网ID，可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值**: 不涉及。 
         :type subnet_id: str
-        :param security_group_ids: **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。。 **默认取值**: 不涉及。 
+        :param security_group_ids: **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。 **默认取值**: 不涉及。 
         :type security_group_ids: list[str]
         """
         
@@ -99,7 +99,7 @@ class CoreRunVpcConfig:
     def security_group_ids(self):
         r"""Gets the security_group_ids of this CoreRunVpcConfig.
 
-        **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。。 **默认取值**: 不涉及。 
+        **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。 **默认取值**: 不涉及。 
 
         :return: The security_group_ids of this CoreRunVpcConfig.
         :rtype: list[str]
@@ -110,7 +110,7 @@ class CoreRunVpcConfig:
     def security_group_ids(self, security_group_ids):
         r"""Sets the security_group_ids of this CoreRunVpcConfig.
 
-        **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。。 **默认取值**: 不涉及。 
+        **参数解释**: VPC关联的安全组ID列表。可以通过VPC的控制台页面或者VPC查询接口获取。 **约束限制**: 不涉及。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。 **默认取值**: 不涉及。 
 
         :param security_group_ids: The security_group_ids of this CoreRunVpcConfig.
         :type security_group_ids: list[str]

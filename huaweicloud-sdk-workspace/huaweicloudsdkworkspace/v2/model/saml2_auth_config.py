@@ -18,17 +18,19 @@ class Saml2AuthConfig:
         'identity_provider': 'str',
         'access_server_address': 'str',
         'unique_user_identifier': 'str',
-        'idp_metadata_info': 'IdpMetadataInfo'
+        'idp_metadata_info': 'IdpMetadataInfo',
+        'platform_auth_enabled': 'bool'
     }
 
     attribute_map = {
         'identity_provider': 'identity_provider',
         'access_server_address': 'access_server_address',
         'unique_user_identifier': 'unique_user_identifier',
-        'idp_metadata_info': 'idp_metadata_info'
+        'idp_metadata_info': 'idp_metadata_info',
+        'platform_auth_enabled': 'platform_auth_enabled'
     }
 
-    def __init__(self, identity_provider=None, access_server_address=None, unique_user_identifier=None, idp_metadata_info=None):
+    def __init__(self, identity_provider=None, access_server_address=None, unique_user_identifier=None, idp_metadata_info=None, platform_auth_enabled=None):
         r"""Saml2AuthConfig
 
         The model defined in huaweicloud sdk
@@ -41,6 +43,8 @@ class Saml2AuthConfig:
         :type unique_user_identifier: str
         :param idp_metadata_info: 
         :type idp_metadata_info: :class:`huaweicloudsdkworkspace.v2.IdpMetadataInfo`
+        :param platform_auth_enabled: 是否启用平台认证。
+        :type platform_auth_enabled: bool
         """
         
         
@@ -49,6 +53,7 @@ class Saml2AuthConfig:
         self._access_server_address = None
         self._unique_user_identifier = None
         self._idp_metadata_info = None
+        self._platform_auth_enabled = None
         self.discriminator = None
 
         if identity_provider is not None:
@@ -59,6 +64,8 @@ class Saml2AuthConfig:
             self.unique_user_identifier = unique_user_identifier
         if idp_metadata_info is not None:
             self.idp_metadata_info = idp_metadata_info
+        if platform_auth_enabled is not None:
+            self.platform_auth_enabled = platform_auth_enabled
 
     @property
     def identity_provider(self):
@@ -143,6 +150,28 @@ class Saml2AuthConfig:
         :type idp_metadata_info: :class:`huaweicloudsdkworkspace.v2.IdpMetadataInfo`
         """
         self._idp_metadata_info = idp_metadata_info
+
+    @property
+    def platform_auth_enabled(self):
+        r"""Gets the platform_auth_enabled of this Saml2AuthConfig.
+
+        是否启用平台认证。
+
+        :return: The platform_auth_enabled of this Saml2AuthConfig.
+        :rtype: bool
+        """
+        return self._platform_auth_enabled
+
+    @platform_auth_enabled.setter
+    def platform_auth_enabled(self, platform_auth_enabled):
+        r"""Sets the platform_auth_enabled of this Saml2AuthConfig.
+
+        是否启用平台认证。
+
+        :param platform_auth_enabled: The platform_auth_enabled of this Saml2AuthConfig.
+        :type platform_auth_enabled: bool
+        """
+        self._platform_auth_enabled = platform_auth_enabled
 
     def to_dict(self):
         result = {}

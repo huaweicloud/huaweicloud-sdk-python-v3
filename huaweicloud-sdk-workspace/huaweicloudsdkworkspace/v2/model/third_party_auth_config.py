@@ -25,7 +25,8 @@ class ThirdPartyAuthConfig:
         'custom_definition': 'str',
         'oauth_configs': 'str',
         'ldap_configs': 'list[LdapConfig]',
-        'third_password_name': 'str'
+        'third_password_name': 'str',
+        'platform_auth_enabled': 'bool'
     }
 
     attribute_map = {
@@ -39,10 +40,11 @@ class ThirdPartyAuthConfig:
         'custom_definition': 'custom_definition',
         'oauth_configs': 'oauth_configs',
         'ldap_configs': 'ldap_configs',
-        'third_password_name': 'third_password_name'
+        'third_password_name': 'third_password_name',
+        'platform_auth_enabled': 'platform_auth_enabled'
     }
 
-    def __init__(self, update_type=None, enable=None, update_object=None, auth_type=None, client_interface_config=None, server_interface_config=None, third_password_update_type=None, custom_definition=None, oauth_configs=None, ldap_configs=None, third_password_name=None):
+    def __init__(self, update_type=None, enable=None, update_object=None, auth_type=None, client_interface_config=None, server_interface_config=None, third_password_update_type=None, custom_definition=None, oauth_configs=None, ldap_configs=None, third_password_name=None, platform_auth_enabled=None):
         r"""ThirdPartyAuthConfig
 
         The model defined in huaweicloud sdk
@@ -63,12 +65,14 @@ class ThirdPartyAuthConfig:
         :type third_password_update_type: str
         :param custom_definition: 自定义接口配置。
         :type custom_definition: str
-        :param oauth_configs: oauth2配置。
+        :param oauth_configs: oauth2配置，JSON格式字符串，包含platform_auth_enabled字段（是否启用平台认证，默认false）。
         :type oauth_configs: str
         :param ldap_configs: 单点登录配置信息列表。
         :type ldap_configs: list[:class:`huaweicloudsdkworkspace.v2.LdapConfig`]
         :param third_password_name: 更新认证配置对象，认证类型为第三方密码时使用。
         :type third_password_name: str
+        :param platform_auth_enabled: 是否启用平台认证。
+        :type platform_auth_enabled: bool
         """
         
         
@@ -84,6 +88,7 @@ class ThirdPartyAuthConfig:
         self._oauth_configs = None
         self._ldap_configs = None
         self._third_password_name = None
+        self._platform_auth_enabled = None
         self.discriminator = None
 
         if update_type is not None:
@@ -108,6 +113,8 @@ class ThirdPartyAuthConfig:
             self.ldap_configs = ldap_configs
         if third_password_name is not None:
             self.third_password_name = third_password_name
+        if platform_auth_enabled is not None:
+            self.platform_auth_enabled = platform_auth_enabled
 
     @property
     def update_type(self):
@@ -281,7 +288,7 @@ class ThirdPartyAuthConfig:
     def oauth_configs(self):
         r"""Gets the oauth_configs of this ThirdPartyAuthConfig.
 
-        oauth2配置。
+        oauth2配置，JSON格式字符串，包含platform_auth_enabled字段（是否启用平台认证，默认false）。
 
         :return: The oauth_configs of this ThirdPartyAuthConfig.
         :rtype: str
@@ -292,7 +299,7 @@ class ThirdPartyAuthConfig:
     def oauth_configs(self, oauth_configs):
         r"""Sets the oauth_configs of this ThirdPartyAuthConfig.
 
-        oauth2配置。
+        oauth2配置，JSON格式字符串，包含platform_auth_enabled字段（是否启用平台认证，默认false）。
 
         :param oauth_configs: The oauth_configs of this ThirdPartyAuthConfig.
         :type oauth_configs: str
@@ -342,6 +349,28 @@ class ThirdPartyAuthConfig:
         :type third_password_name: str
         """
         self._third_password_name = third_password_name
+
+    @property
+    def platform_auth_enabled(self):
+        r"""Gets the platform_auth_enabled of this ThirdPartyAuthConfig.
+
+        是否启用平台认证。
+
+        :return: The platform_auth_enabled of this ThirdPartyAuthConfig.
+        :rtype: bool
+        """
+        return self._platform_auth_enabled
+
+    @platform_auth_enabled.setter
+    def platform_auth_enabled(self, platform_auth_enabled):
+        r"""Sets the platform_auth_enabled of this ThirdPartyAuthConfig.
+
+        是否启用平台认证。
+
+        :param platform_auth_enabled: The platform_auth_enabled of this ThirdPartyAuthConfig.
+        :type platform_auth_enabled: bool
+        """
+        self._platform_auth_enabled = platform_auth_enabled
 
     def to_dict(self):
         result = {}

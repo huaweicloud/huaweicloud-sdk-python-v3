@@ -27,7 +27,7 @@ class CoreGatewayIamCredentialProvider:
 
         The model defined in huaweicloud sdk
 
-        :param provider_name: **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-56 个字符，由字母、数字、下划线或短横线组成的、长度为1到56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
+        :param provider_name: **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 由字母、数字、下划线或短横线组成的、长度为1-56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
         :type provider_name: str
         """
         
@@ -42,7 +42,7 @@ class CoreGatewayIamCredentialProvider:
     def provider_name(self):
         r"""Gets the provider_name of this CoreGatewayIamCredentialProvider.
 
-        **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-56 个字符，由字母、数字、下划线或短横线组成的、长度为1到56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
+        **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 由字母、数字、下划线或短横线组成的、长度为1-56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
 
         :return: The provider_name of this CoreGatewayIamCredentialProvider.
         :rtype: str
@@ -53,7 +53,7 @@ class CoreGatewayIamCredentialProvider:
     def provider_name(self, provider_name):
         r"""Sets the provider_name of this CoreGatewayIamCredentialProvider.
 
-        **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-56 个字符，由字母、数字、下划线或短横线组成的、长度为1到56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
+        **参数解释：** 凭证提供者名称。 **约束限制：** 不涉及。 **取值范围：** 由字母、数字、下划线或短横线组成的、长度为1-56个字符的字符串，符合正则条件^[a-zA-Z0-9_-]{1,56}$。 **默认取值：** 不涉及。 
 
         :param provider_name: The provider_name of this CoreGatewayIamCredentialProvider.
         :type provider_name: str

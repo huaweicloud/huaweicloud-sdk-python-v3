@@ -25,7 +25,9 @@ class ShowAuthConfigResponse(SdkResponse):
         'emergency_login_mode': 'str',
         'sms_login_enabled': 'bool',
         'login_captcha': 'LoginCaptchaConfig',
-        'saml2_auth_config': 'Saml2AuthConfig'
+        'saml2_auth_config': 'Saml2AuthConfig',
+        'third_gateway_config': 'ThirdGatewayConfigInfo',
+        'ad_emergency_mode': 'str'
     }
 
     attribute_map = {
@@ -38,10 +40,12 @@ class ShowAuthConfigResponse(SdkResponse):
         'emergency_login_mode': 'emergency_login_mode',
         'sms_login_enabled': 'sms_login_enabled',
         'login_captcha': 'login_captcha',
-        'saml2_auth_config': 'saml2_auth_config'
+        'saml2_auth_config': 'saml2_auth_config',
+        'third_gateway_config': 'third_gateway_config',
+        'ad_emergency_mode': 'ad_emergency_mode'
     }
 
-    def __init__(self, id=None, auth_type=None, enable=None, is_multi_domain_authenticate_enabled=None, radius_gateway_config=None, third_party_auth_config=None, emergency_login_mode=None, sms_login_enabled=None, login_captcha=None, saml2_auth_config=None):
+    def __init__(self, id=None, auth_type=None, enable=None, is_multi_domain_authenticate_enabled=None, radius_gateway_config=None, third_party_auth_config=None, emergency_login_mode=None, sms_login_enabled=None, login_captcha=None, saml2_auth_config=None, third_gateway_config=None, ad_emergency_mode=None):
         r"""ShowAuthConfigResponse
 
         The model defined in huaweicloud sdk
@@ -66,6 +70,10 @@ class ShowAuthConfigResponse(SdkResponse):
         :type login_captcha: :class:`huaweicloudsdkworkspace.v2.LoginCaptchaConfig`
         :param saml2_auth_config: 
         :type saml2_auth_config: :class:`huaweicloudsdkworkspace.v2.Saml2AuthConfig`
+        :param third_gateway_config: 
+        :type third_gateway_config: :class:`huaweicloudsdkworkspace.v2.ThirdGatewayConfigInfo`
+        :param ad_emergency_mode: AD应急模式（0-非应急，1-强制应急，2-自适应）。
+        :type ad_emergency_mode: str
         """
         
         super().__init__()
@@ -80,6 +88,8 @@ class ShowAuthConfigResponse(SdkResponse):
         self._sms_login_enabled = None
         self._login_captcha = None
         self._saml2_auth_config = None
+        self._third_gateway_config = None
+        self._ad_emergency_mode = None
         self.discriminator = None
 
         if id is not None:
@@ -102,6 +112,10 @@ class ShowAuthConfigResponse(SdkResponse):
             self.login_captcha = login_captcha
         if saml2_auth_config is not None:
             self.saml2_auth_config = saml2_auth_config
+        if third_gateway_config is not None:
+            self.third_gateway_config = third_gateway_config
+        if ad_emergency_mode is not None:
+            self.ad_emergency_mode = ad_emergency_mode
 
     @property
     def id(self):
@@ -310,6 +324,46 @@ class ShowAuthConfigResponse(SdkResponse):
         :type saml2_auth_config: :class:`huaweicloudsdkworkspace.v2.Saml2AuthConfig`
         """
         self._saml2_auth_config = saml2_auth_config
+
+    @property
+    def third_gateway_config(self):
+        r"""Gets the third_gateway_config of this ShowAuthConfigResponse.
+
+        :return: The third_gateway_config of this ShowAuthConfigResponse.
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ThirdGatewayConfigInfo`
+        """
+        return self._third_gateway_config
+
+    @third_gateway_config.setter
+    def third_gateway_config(self, third_gateway_config):
+        r"""Sets the third_gateway_config of this ShowAuthConfigResponse.
+
+        :param third_gateway_config: The third_gateway_config of this ShowAuthConfigResponse.
+        :type third_gateway_config: :class:`huaweicloudsdkworkspace.v2.ThirdGatewayConfigInfo`
+        """
+        self._third_gateway_config = third_gateway_config
+
+    @property
+    def ad_emergency_mode(self):
+        r"""Gets the ad_emergency_mode of this ShowAuthConfigResponse.
+
+        AD应急模式（0-非应急，1-强制应急，2-自适应）。
+
+        :return: The ad_emergency_mode of this ShowAuthConfigResponse.
+        :rtype: str
+        """
+        return self._ad_emergency_mode
+
+    @ad_emergency_mode.setter
+    def ad_emergency_mode(self, ad_emergency_mode):
+        r"""Sets the ad_emergency_mode of this ShowAuthConfigResponse.
+
+        AD应急模式（0-非应急，1-强制应急，2-自适应）。
+
+        :param ad_emergency_mode: The ad_emergency_mode of this ShowAuthConfigResponse.
+        :type ad_emergency_mode: str
+        """
+        self._ad_emergency_mode = ad_emergency_mode
 
     def to_dict(self):
         import warnings

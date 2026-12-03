@@ -41,7 +41,7 @@ class CreateModelProxyRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param custom_model_provider_id: **参数解释：** 模型提供商ID。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        :param custom_model_provider_id: **参数解释：** 模型提供商ID。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 &gt; 模型”，单击“模型”，进入详情界面。 2. 在模型提供商详情页面的“基本信息”页签中的“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
         :type custom_model_provider_id: str
         :param name: **参数解释：** 模型代理名称。 **约束限制：** 账户下模型代理名称唯一（不区分大小写）。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 **默认取值：** 不涉及。 
         :type name: str
@@ -51,7 +51,7 @@ class CreateModelProxyRequestBody:
         :type inbound_authorizer_type: str
         :param inbound_authorizer_configuration: 
         :type inbound_authorizer_configuration: :class:`huaweicloudsdkagentarts.v1.CoreModelProxyAuthorizerConfiguration`
-        :param agent_gateway_id: **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        :param agent_gateway_id: **参数解释：** 入网配置ID，关联底层 AgentGateway 实例。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“治理与安全 &gt; 网络配置”，进入入网配置列表界面。 2. 点击对应的入网配置，于“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
         :type agent_gateway_id: str
         :param agency_name: **参数解释：** 委托名称，用于指定模型代理使用的委托身份。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-64 个字符。 **默认取值：** 不涉及。 
         :type agency_name: str
@@ -88,7 +88,7 @@ class CreateModelProxyRequestBody:
     def custom_model_provider_id(self):
         r"""Gets the custom_model_provider_id of this CreateModelProxyRequestBody.
 
-        **参数解释：** 模型提供商ID。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 模型提供商ID。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 > 模型”，单击“模型”，进入详情界面。 2. 在模型提供商详情页面的“基本信息”页签中的“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :return: The custom_model_provider_id of this CreateModelProxyRequestBody.
         :rtype: str
@@ -99,7 +99,7 @@ class CreateModelProxyRequestBody:
     def custom_model_provider_id(self, custom_model_provider_id):
         r"""Sets the custom_model_provider_id of this CreateModelProxyRequestBody.
 
-        **参数解释：** 模型提供商ID。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 模型提供商ID。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 > 模型”，单击“模型”，进入详情界面。 2. 在模型提供商详情页面的“基本信息”页签中的“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :param custom_model_provider_id: The custom_model_provider_id of this CreateModelProxyRequestBody.
         :type custom_model_provider_id: str
@@ -194,7 +194,7 @@ class CreateModelProxyRequestBody:
     def agent_gateway_id(self):
         r"""Gets the agent_gateway_id of this CreateModelProxyRequestBody.
 
-        **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 入网配置ID，关联底层 AgentGateway 实例。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“治理与安全 > 网络配置”，进入入网配置列表界面。 2. 点击对应的入网配置，于“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :return: The agent_gateway_id of this CreateModelProxyRequestBody.
         :rtype: str
@@ -205,7 +205,7 @@ class CreateModelProxyRequestBody:
     def agent_gateway_id(self, agent_gateway_id):
         r"""Sets the agent_gateway_id of this CreateModelProxyRequestBody.
 
-        **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 入网配置ID，关联底层 AgentGateway 实例。 获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“治理与安全 > 网络配置”，进入入网配置列表界面。 2. 点击对应的入网配置，于“ID”处复制ID即可。 **约束限制：** 不涉及。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :param agent_gateway_id: The agent_gateway_id of this CreateModelProxyRequestBody.
         :type agent_gateway_id: str

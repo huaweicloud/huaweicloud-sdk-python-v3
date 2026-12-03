@@ -27,7 +27,7 @@ class CorePaginatedResponse:
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释：** 总记录数。 **取值范围：** 正整数。
+        :param total_count: **参数解释：** 总记录数。 **取值范围：** 0到20。
         :type total_count: int
         """
         
@@ -42,7 +42,7 @@ class CorePaginatedResponse:
     def total_count(self):
         r"""Gets the total_count of this CorePaginatedResponse.
 
-        **参数解释：** 总记录数。 **取值范围：** 正整数。
+        **参数解释：** 总记录数。 **取值范围：** 0到20。
 
         :return: The total_count of this CorePaginatedResponse.
         :rtype: int
@@ -53,7 +53,7 @@ class CorePaginatedResponse:
     def total_count(self, total_count):
         r"""Sets the total_count of this CorePaginatedResponse.
 
-        **参数解释：** 总记录数。 **取值范围：** 正整数。
+        **参数解释：** 总记录数。 **取值范围：** 0到20。
 
         :param total_count: The total_count of this CorePaginatedResponse.
         :type total_count: int

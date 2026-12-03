@@ -31,7 +31,7 @@ class ListOpsModelTuningTasksByTagsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param offset: **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        :param offset: **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
         :type offset: int
         :param limit: **参数解释：** 查询记录数，表示单页返回的最大任务数，单位：条。 **约束限制：** 不涉及  **取值范围：** 1到1000的正整数。  **默认取值：** 无
         :type limit: int
@@ -57,7 +57,7 @@ class ListOpsModelTuningTasksByTagsRequest:
     def offset(self):
         r"""Gets the offset of this ListOpsModelTuningTasksByTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :return: The offset of this ListOpsModelTuningTasksByTagsRequest.
         :rtype: int
@@ -68,7 +68,7 @@ class ListOpsModelTuningTasksByTagsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListOpsModelTuningTasksByTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :param offset: The offset of this ListOpsModelTuningTasksByTagsRequest.
         :type offset: int

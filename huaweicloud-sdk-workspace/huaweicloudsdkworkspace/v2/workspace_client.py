@@ -1045,6 +1045,10 @@ class WorkspaceClient(Client):
         query_params = []
         if 'ai_agent_type' in local_var_params:
             query_params.append(('ai_agent_type', local_var_params['ai_agent_type']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -3387,6 +3391,201 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def batch_delete_assist_auth_configs(self, request):
+        r"""批量删除辅助认证策略
+
+        根据策略ID列表批量删除辅助认证策略。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteAssistAuthConfigs
+        :type request: :class:`huaweicloudsdkworkspace.v2.BatchDeleteAssistAuthConfigsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.BatchDeleteAssistAuthConfigsResponse`
+        """
+        http_info = self._batch_delete_assist_auth_configs_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_assist_auth_configs_invoker(self, request):
+        http_info = self._batch_delete_assist_auth_configs_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_assist_auth_configs_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/assist-auth-config/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteAssistAuthConfigsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def check_status(self, request):
+        r"""检测相关状态
+
+        检测相关状态。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CheckStatus
+        :type request: :class:`huaweicloudsdkworkspace.v2.CheckStatusRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.CheckStatusResponse`
+        """
+        http_info = self._check_status_http_info(request)
+        return self._call_api(**http_info)
+
+    def check_status_invoker(self, request):
+        http_info = self._check_status_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _check_status_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/auth-config/status",
+            "request_type": request.__class__.__name__,
+            "response_type": "CheckStatusResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'check_type' in local_var_params:
+            query_params.append(('check_type', local_var_params['check_type']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_assist_auth_method_config(self, request):
+        r"""创建辅助认证策略配置
+
+        创建辅助认证策略配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateAssistAuthMethodConfig
+        :type request: :class:`huaweicloudsdkworkspace.v2.CreateAssistAuthMethodConfigRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.CreateAssistAuthMethodConfigResponse`
+        """
+        http_info = self._create_assist_auth_method_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_assist_auth_method_config_invoker(self, request):
+        http_info = self._create_assist_auth_method_config_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_assist_auth_method_config_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/assist-auth-config/method-config",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateAssistAuthMethodConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def download_metadata(self, request):
         r"""下载SAML 2.0元数据信息
 
@@ -3521,6 +3720,87 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def list_assist_auth_configs(self, request):
+        r"""查询辅助认证策略列表
+
+        查询辅助认证策略列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAssistAuthConfigs
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListAssistAuthConfigsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListAssistAuthConfigsResponse`
+        """
+        http_info = self._list_assist_auth_configs_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_assist_auth_configs_invoker(self, request):
+        http_info = self._list_assist_auth_configs_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_assist_auth_configs_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/assist-auth-config",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAssistAuthConfigsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'config_id' in local_var_params:
+            query_params.append(('config_id', local_var_params['config_id']))
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'auth_type' in local_var_params:
+            query_params.append(('auth_type', local_var_params['auth_type']))
+        if 'enabled' in local_var_params:
+            query_params.append(('enabled', local_var_params['enabled']))
+        if 'access_mode' in local_var_params:
+            query_params.append(('access_mode', local_var_params['access_mode']))
+        if 'priority' in local_var_params:
+            query_params.append(('priority', local_var_params['priority']))
+        if 'keyword' in local_var_params:
+            query_params.append(('keyword', local_var_params['keyword']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_assist_auth_config(self, request):
         r"""查询辅助认证配置
 
@@ -3559,6 +3839,8 @@ class WorkspaceClient(Client):
         query_params = []
         if 'main_auth_config_id' in local_var_params:
             query_params.append(('main_auth_config_id', local_var_params['main_auth_config_id']))
+        if 'config_id' in local_var_params:
+            query_params.append(('config_id', local_var_params['config_id']))
 
         header_params = {}
 
@@ -3626,6 +3908,11 @@ class WorkspaceClient(Client):
             query_params.append(('object_type', local_var_params['object_type']))
         if 'object_name' in local_var_params:
             query_params.append(('object_name', local_var_params['object_name']))
+        if 'config_id' in local_var_params:
+            query_params.append(('config_id', local_var_params['config_id']))
+            collection_formats['config_id'] = 'csv'
+        if 'keyword' in local_var_params:
+            query_params.append(('keyword', local_var_params['keyword']))
         if 'offset' in local_var_params:
             query_params.append(('offset', local_var_params['offset']))
         if 'limit' in local_var_params:
@@ -6068,6 +6355,71 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def batch_move_desktops(self, request):
+        r"""调整桌面归属
+
+        调整桌面归属。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchMoveDesktops
+        :type request: :class:`huaweicloudsdkworkspace.v2.BatchMoveDesktopsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.BatchMoveDesktopsResponse`
+        """
+        http_info = self._batch_move_desktops_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_move_desktops_invoker(self, request):
+        http_info = self._batch_move_desktops_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_move_desktops_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/desktops/batch-move",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchMoveDesktopsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_rebuild_desktops_system_disk(self, request):
         r"""重建桌面
 
@@ -6167,6 +6519,73 @@ class WorkspaceClient(Client):
         collection_formats = {}
 
         path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_stop_desktop_processes(self, request):
+        r"""批量终止桌面进程
+
+        批量终止指定桌面上的进程。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchStopDesktopProcesses
+        :type request: :class:`huaweicloudsdkworkspace.v2.BatchStopDesktopProcessesRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.BatchStopDesktopProcessesResponse`
+        """
+        http_info = self._batch_stop_desktop_processes_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_stop_desktop_processes_invoker(self, request):
+        http_info = self._batch_stop_desktop_processes_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_stop_desktop_processes_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/desktops/{desktop_id}/processes/batch-stop",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchStopDesktopProcessesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'desktop_id' in local_var_params:
+            path_params['desktop_id'] = local_var_params['desktop_id']
 
         query_params = []
 
@@ -7054,6 +7473,75 @@ class WorkspaceClient(Client):
             path_params['desktop_id'] = local_var_params['desktop_id']
 
         query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_desktop_processes(self, request):
+        r"""获取桌面实时进程列表
+
+        获取指定桌面的实时进程详细信息列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListDesktopProcesses
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListDesktopProcessesRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListDesktopProcessesResponse`
+        """
+        http_info = self._list_desktop_processes_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_desktop_processes_invoker(self, request):
+        http_info = self._list_desktop_processes_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_desktop_processes_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/desktops/{desktop_id}/processes",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListDesktopProcessesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'desktop_id' in local_var_params:
+            path_params['desktop_id'] = local_var_params['desktop_id']
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -9735,6 +10223,8 @@ class WorkspaceClient(Client):
             query_params.append(('availability_zone', local_var_params['availability_zone']))
         if 'isolated' in local_var_params:
             query_params.append(('isolated', local_var_params['isolated']))
+        if 'agent_version' in local_var_params:
+            query_params.append(('agent_version', local_var_params['agent_version']))
 
         header_params = {}
 
@@ -10751,121 +11241,6 @@ class WorkspaceClient(Client):
             path_params['desktop_id'] = local_var_params['desktop_id']
 
         query_params = []
-
-        header_params = {}
-
-        form_params = {}
-
-        body = None
-        if isinstance(request, SdkStreamRequest):
-            body = request.get_file_stream()
-
-        response_headers = []
-
-        header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json'])
-
-        auth_settings = []
-
-        http_info["cname"] = cname
-        http_info["collection_formats"] = collection_formats
-        http_info["path_params"] = path_params
-        http_info["query_params"] = query_params
-        http_info["header_params"] = header_params
-        http_info["post_params"] = form_params
-        http_info["body"] = body
-        http_info["response_headers"] = response_headers
-
-        return http_info
-
-    def export_desktop_list_new(self, request):
-        r"""导出桌面列表
-
-        导出桌面列表的excel文件。
-        
-        Please refer to HUAWEI cloud API Explorer for details.
-
-        :param request: Request instance for ExportDesktopListNew
-        :type request: :class:`huaweicloudsdkworkspace.v2.ExportDesktopListNewRequest`
-        :rtype: :class:`huaweicloudsdkworkspace.v2.ExportDesktopListNewResponse`
-        """
-        http_info = self._export_desktop_list_new_http_info(request)
-        return self._call_api(**http_info)
-
-    def export_desktop_list_new_invoker(self, request):
-        http_info = self._export_desktop_list_new_http_info(request)
-        return SyncInvoker(self, http_info)
-
-    @classmethod
-    def _export_desktop_list_new_http_info(cls, request):
-        http_info = {
-            "method": "GET",
-            "resource_path": "/v3/{project_id}/desktops/export",
-            "request_type": request.__class__.__name__,
-            "response_type": "ExportDesktopListNewResponse"
-            }
-
-        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
-
-        cname = None
-
-        collection_formats = {}
-
-        path_params = {}
-
-        query_params = []
-        if 'computer_name' in local_var_params:
-            query_params.append(('computer_name', local_var_params['computer_name']))
-        if 'computer_names' in local_var_params:
-            query_params.append(('computer_names', local_var_params['computer_names']))
-            collection_formats['computer_names'] = 'csv'
-        if 'desktop_ip' in local_var_params:
-            query_params.append(('desktop_ip', local_var_params['desktop_ip']))
-        if 'desktop_id' in local_var_params:
-            query_params.append(('desktop_id', local_var_params['desktop_id']))
-        if 'tag' in local_var_params:
-            query_params.append(('tag', local_var_params['tag']))
-        if 'without_any_tag' in local_var_params:
-            query_params.append(('without_any_tag', local_var_params['without_any_tag']))
-        if 'language' in local_var_params:
-            query_params.append(('language', local_var_params['language']))
-        if 'enterprise_project_id' in local_var_params:
-            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
-        if 'desktop_type' in local_var_params:
-            query_params.append(('desktop_type', local_var_params['desktop_type']))
-        if 'status' in local_var_params:
-            query_params.append(('status', local_var_params['status']))
-        if 'user_names' in local_var_params:
-            query_params.append(('user_names', local_var_params['user_names']))
-            collection_formats['user_names'] = 'csv'
-        if 'sort_field' in local_var_params:
-            query_params.append(('sort_field', local_var_params['sort_field']))
-        if 'sort_type' in local_var_params:
-            query_params.append(('sort_type', local_var_params['sort_type']))
-        if 'user_attached' in local_var_params:
-            query_params.append(('user_attached', local_var_params['user_attached']))
-        if 'image_id' in local_var_params:
-            query_params.append(('image_id', local_var_params['image_id']))
-        if 'charge_mode' in local_var_params:
-            query_params.append(('charge_mode', local_var_params['charge_mode']))
-        if 'in_maintenance_mode' in local_var_params:
-            query_params.append(('in_maintenance_mode', local_var_params['in_maintenance_mode']))
-        if 'subnet_id' in local_var_params:
-            query_params.append(('subnet_id', local_var_params['subnet_id']))
-        if 'connection_status_version' in local_var_params:
-            query_params.append(('connection_status_version', local_var_params['connection_status_version']))
-        if 'pool_id' in local_var_params:
-            query_params.append(('pool_id', local_var_params['pool_id']))
-        if 'include_pool' in local_var_params:
-            query_params.append(('include_pool', local_var_params['include_pool']))
-        if 'pool_name' in local_var_params:
-            query_params.append(('pool_name', local_var_params['pool_name']))
-        if 'pool_type' in local_var_params:
-            query_params.append(('pool_type', local_var_params['pool_type']))
-        if 'pool_in_maintenance_mode' in local_var_params:
-            query_params.append(('pool_in_maintenance_mode', local_var_params['pool_in_maintenance_mode']))
-        if 'pool_enterprise_project_id' in local_var_params:
-            query_params.append(('pool_enterprise_project_id', local_var_params['pool_enterprise_project_id']))
 
         header_params = {}
 
@@ -12013,6 +12388,10 @@ class WorkspaceClient(Client):
             path_params['id'] = local_var_params['id']
 
         query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -12176,6 +12555,186 @@ class WorkspaceClient(Client):
             ['application/json'])
 
         auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def count_images_by_agent_version_and_os_type(self, request):
+        r"""根据Agent版本和操作系统类型统计镜像数量
+
+        根据(agent_version, os_type)列表批量统计镜像数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CountImagesByAgentVersionAndOsType
+        :type request: :class:`huaweicloudsdkworkspace.v2.CountImagesByAgentVersionAndOsTypeRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.CountImagesByAgentVersionAndOsTypeResponse`
+        """
+        http_info = self._count_images_by_agent_version_and_os_type_http_info(request)
+        return self._call_api(**http_info)
+
+    def count_images_by_agent_version_and_os_type_invoker(self, request):
+        http_info = self._count_images_by_agent_version_and_os_type_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _count_images_by_agent_version_and_os_type_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/{project_id}/images/statistics/by-version",
+            "request_type": request.__class__.__name__,
+            "response_type": "CountImagesByAgentVersionAndOsTypeResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['apig-auth-iam-used-authn5']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def export_images(self, request):
+        r"""导出镜像列表
+
+        根据筛选条件导出镜像列表Excel，返回导出任务ID。支持按agent_version筛选。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ExportImages
+        :type request: :class:`huaweicloudsdkworkspace.v2.ExportImagesRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ExportImagesResponse`
+        """
+        http_info = self._export_images_http_info(request)
+        return self._call_api(**http_info)
+
+    def export_images_invoker(self, request):
+        http_info = self._export_images_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _export_images_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v3/{project_id}/images/export",
+            "request_type": request.__class__.__name__,
+            "response_type": "ExportImagesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
+        if 'os_version' in local_var_params:
+            query_params.append(('os_version', local_var_params['os_version']))
+        if 'image_type' in local_var_params:
+            query_params.append(('image_type', local_var_params['image_type']))
+        if 'business_type' in local_var_params:
+            query_params.append(('business_type', local_var_params['business_type']))
+        if 'platform' in local_var_params:
+            query_params.append(('platform', local_var_params['platform']))
+        if 'architecture' in local_var_params:
+            query_params.append(('architecture', local_var_params['architecture']))
+        if 'package_type' in local_var_params:
+            query_params.append(('package_type', local_var_params['package_type']))
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'id' in local_var_params:
+            query_params.append(('id', local_var_params['id']))
+        if 'image_group_id' in local_var_params:
+            query_params.append(('image_group_id', local_var_params['image_group_id']))
+        if 'image_ids' in local_var_params:
+            query_params.append(('image_ids', local_var_params['image_ids']))
+        if 'status' in local_var_params:
+            query_params.append(('status', local_var_params['status']))
+        if 'enterprise_project_id' in local_var_params:
+            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
+        if 'period_type' in local_var_params:
+            query_params.append(('period_type', local_var_params['period_type']))
+        if 'is_gpu' in local_var_params:
+            query_params.append(('is_gpu', local_var_params['is_gpu']))
+        if 'support_gpu_type' in local_var_params:
+            query_params.append(('support_gpu_type', local_var_params['support_gpu_type']))
+        if 'is_vdi' in local_var_params:
+            query_params.append(('is_vdi', local_var_params['is_vdi']))
+        if 'product_id' in local_var_params:
+            query_params.append(('product_id', local_var_params['product_id']))
+        if 'product_code' in local_var_params:
+            query_params.append(('product_code', local_var_params['product_code']))
+        if 'flavor_id' in local_var_params:
+            query_params.append(('flavor_id', local_var_params['flavor_id']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'agent_version' in local_var_params:
+            query_params.append(('agent_version', local_var_params['agent_version']))
+        if 'sort_field' in local_var_params:
+            query_params.append(('sort_field', local_var_params['sort_field']))
+        if 'sort_type' in local_var_params:
+            query_params.append(('sort_type', local_var_params['sort_type']))
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['apig-auth-iam-used-authn5']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -17845,6 +18404,10 @@ class WorkspaceClient(Client):
         path_params = {}
 
         query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -19482,6 +20045,73 @@ class WorkspaceClient(Client):
         form_params = {}
 
         body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def retry_upgrade_record_detail(self, request):
+        r"""根据升级记录详情重试
+
+        根据升级记录详情重试
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for RetryUpgradeRecordDetail
+        :type request: :class:`huaweicloudsdkworkspace.v2.RetryUpgradeRecordDetailRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.RetryUpgradeRecordDetailResponse`
+        """
+        http_info = self._retry_upgrade_record_detail_http_info(request)
+        return self._call_api(**http_info)
+
+    def retry_upgrade_record_detail_invoker(self, request):
+        http_info = self._retry_upgrade_record_detail_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _retry_upgrade_record_detail_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/upgrade-record-details/{record_id}/retry",
+            "request_type": request.__class__.__name__,
+            "response_type": "RetryUpgradeRecordDetailResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'record_id' in local_var_params:
+            path_params['record_id'] = local_var_params['record_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
         if isinstance(request, SdkStreamRequest):
             body = request.get_file_stream()
 
@@ -22387,6 +23017,145 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def list_skill_installation_events(self, request):
+        r"""查询技能安装事件流水
+
+        查询技能安装事件流水列表（数据源：tbl_skill_installation_event 事件流水表）。
+        一次安装/升级可能经历多次尝试（失败→重试→成功），流水表完整呈现每次操作的过程与终态。
+        支持按实例、技能、技能包（匹配 from_package_id 或 to_package_id）、操作类型、操作结果、时间范围组合过滤；
+        租户隔离通过 IAM Token 隐式实现，无需显式传 domainId。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListSkillInstallationEvents
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListSkillInstallationEventsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListSkillInstallationEventsResponse`
+        """
+        http_info = self._list_skill_installation_events_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_skill_installation_events_invoker(self, request):
+        http_info = self._list_skill_installation_events_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_skill_installation_events_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/ai-agents/skill-installation-events/query",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListSkillInstallationEventsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_skill_installations(self, request):
+        r"""查询技能安装状态
+
+        查询技能安装状态列表（数据源：tbl_skill_installation 当前状态表）。
+        支持按实例、技能、技能包、安装状态、时间范围组合过滤，所有过滤条件均可选；
+        租户隔离通过 IAM Token 隐式实现，无需显式传 domainId。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListSkillInstallations
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListSkillInstallationsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListSkillInstallationsResponse`
+        """
+        http_info = self._list_skill_installations_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_skill_installations_invoker(self, request):
+        http_info = self._list_skill_installations_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_skill_installations_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/ai-agents/skill-installations/query",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListSkillInstallationsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_list_skill_packages(self, request):
         r"""批量查询技能包
 
@@ -23842,6 +24611,144 @@ class WorkspaceClient(Client):
         form_params = {}
 
         body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_speed_limit_quotas(self, request):
+        r"""查询限速配额
+
+        查询租户的限速配额信息，支持按站点过滤。未配置的站点返回默认值100MB/s。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowSpeedLimitQuotas
+        :type request: :class:`huaweicloudsdkworkspace.v2.ShowSpeedLimitQuotasRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ShowSpeedLimitQuotasResponse`
+        """
+        http_info = self._show_speed_limit_quotas_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_speed_limit_quotas_invoker(self, request):
+        http_info = self._show_speed_limit_quotas_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_speed_limit_quotas_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/sites/bandwidth-quota/configurations",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowSpeedLimitQuotasResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'site_id' in local_var_params:
+            query_params.append(('site_id', local_var_params['site_id']))
+        if 'sort_key' in local_var_params:
+            query_params.append(('sort_key', local_var_params['sort_key']))
+        if 'sort_dir' in local_var_params:
+            query_params.append(('sort_dir', local_var_params['sort_dir']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_speed_limit_quotas(self, request):
+        r"""更新限速配额
+
+        更新租户的限速配额信息，支持批量upsert操作。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateSpeedLimitQuotas
+        :type request: :class:`huaweicloudsdkworkspace.v2.UpdateSpeedLimitQuotasRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.UpdateSpeedLimitQuotasResponse`
+        """
+        http_info = self._update_speed_limit_quotas_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_speed_limit_quotas_invoker(self, request):
+        http_info = self._update_speed_limit_quotas_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_speed_limit_quotas_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/{project_id}/sites/bandwidth-quota/configurations",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateSpeedLimitQuotasResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
         if isinstance(request, SdkStreamRequest):
             body = request.get_file_stream()
 
@@ -25510,6 +26417,235 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def export_client_version_users(self, request):
+        r"""导出客户端版本用户列表
+
+        创建客户端版本用户列表导出任务。创建后根据taskId调用ListExportTasks查询任务状态，调用DownloadExportFile下载导出文件。数据来源于离线统计表，每小时刷新一次。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ExportClientVersionUsers
+        :type request: :class:`huaweicloudsdkworkspace.v2.ExportClientVersionUsersRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ExportClientVersionUsersResponse`
+        """
+        http_info = self._export_client_version_users_http_info(request)
+        return self._call_api(**http_info)
+
+    def export_client_version_users_invoker(self, request):
+        http_info = self._export_client_version_users_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _export_client_version_users_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/users/list-by-version/export",
+            "request_type": request.__class__.__name__,
+            "response_type": "ExportClientVersionUsersResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'client_version' in local_var_params:
+            query_params.append(('client_version', local_var_params['client_version']))
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
+        if 'user_name' in local_var_params:
+            query_params.append(('user_name', local_var_params['user_name']))
+        if 'client_ip' in local_var_params:
+            query_params.append(('client_ip', local_var_params['client_ip']))
+        if 'client_mac' in local_var_params:
+            query_params.append(('client_mac', local_var_params['client_mac']))
+        if 'last_connect_time_start' in local_var_params:
+            query_params.append(('last_connect_time_start', local_var_params['last_connect_time_start']))
+        if 'last_connect_time_end' in local_var_params:
+            query_params.append(('last_connect_time_end', local_var_params['last_connect_time_end']))
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
+        if 'timezone' in local_var_params:
+            query_params.append(('timezone', local_var_params['timezone']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_client_version_statistics(self, request):
+        r"""查询客户端版本用户统计
+
+        根据租户ID和客户端版本号列表，统计每个版本号下的用户数量。数据来源于离线统计表，每小时刷新一次。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListClientVersionStatistics
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListClientVersionStatisticsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListClientVersionStatisticsResponse`
+        """
+        http_info = self._list_client_version_statistics_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_client_version_statistics_invoker(self, request):
+        http_info = self._list_client_version_statistics_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_client_version_statistics_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/users/statistics/by-version",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListClientVersionStatisticsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_client_version_users(self, request):
+        r"""查询客户端版本用户列表
+
+        根据租户ID、客户端版本号和操作系统类型，分页查询使用该版本的用户列表，支持用户名模糊筛选。数据来源于离线统计表，每小时刷新一次。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListClientVersionUsers
+        :type request: :class:`huaweicloudsdkworkspace.v2.ListClientVersionUsersRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.ListClientVersionUsersResponse`
+        """
+        http_info = self._list_client_version_users_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_client_version_users_invoker(self, request):
+        http_info = self._list_client_version_users_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_client_version_users_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/users/list-by-version",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListClientVersionUsersResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'client_version' in local_var_params:
+            query_params.append(('client_version', local_var_params['client_version']))
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
+        if 'user_name' in local_var_params:
+            query_params.append(('user_name', local_var_params['user_name']))
+        if 'client_ip' in local_var_params:
+            query_params.append(('client_ip', local_var_params['client_ip']))
+        if 'client_mac' in local_var_params:
+            query_params.append(('client_mac', local_var_params['client_mac']))
+        if 'last_connect_time_start' in local_var_params:
+            query_params.append(('last_connect_time_start', local_var_params['last_connect_time_start']))
+        if 'last_connect_time_end' in local_var_params:
+            query_params.append(('last_connect_time_end', local_var_params['last_connect_time_end']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'timezone' in local_var_params:
+            query_params.append(('timezone', local_var_params['timezone']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_tenant_upgrade_strategy(self, request):
         r"""创建升级策略
 
@@ -26160,6 +27296,73 @@ class WorkspaceClient(Client):
 
         return http_info
 
+    def update_custom_version_config(self, request):
+        r"""自定义版本配置
+
+        自定义版本配置（租户自定义客户端版本的描述和下载地址）
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCustomVersionConfig
+        :type request: :class:`huaweicloudsdkworkspace.v2.UpdateCustomVersionConfigRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.UpdateCustomVersionConfigResponse`
+        """
+        http_info = self._update_custom_version_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_custom_version_config_invoker(self, request):
+        http_info = self._update_custom_version_config_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_custom_version_config_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/{project_id}/version-config/{version_config_id}/customization",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCustomVersionConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'version_config_id' in local_var_params:
+            path_params['version_config_id'] = local_var_params['version_config_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_terminals_binding_desktops(self, request):
         r"""增加终端与桌面绑定配置
 
@@ -26675,6 +27878,71 @@ class WorkspaceClient(Client):
         form_params = {}
 
         body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_upgrade_record_details(self, request):
+        r"""批量删除历史升级记录详情
+
+        批量删除历史升级记录详情
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteUpgradeRecordDetails
+        :type request: :class:`huaweicloudsdkworkspace.v2.DeleteUpgradeRecordDetailsRequest`
+        :rtype: :class:`huaweicloudsdkworkspace.v2.DeleteUpgradeRecordDetailsResponse`
+        """
+        http_info = self._delete_upgrade_record_details_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_upgrade_record_details_invoker(self, request):
+        http_info = self._delete_upgrade_record_details_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_upgrade_record_details_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/upgrade-record-details/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteUpgradeRecordDetailsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
         if isinstance(request, SdkStreamRequest):
             body = request.get_file_stream()
 
@@ -28834,6 +30102,8 @@ class WorkspaceClient(Client):
         path_params = {}
 
         query_params = []
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
 
         header_params = {}
 

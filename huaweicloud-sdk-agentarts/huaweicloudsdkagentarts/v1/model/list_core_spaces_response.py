@@ -32,9 +32,9 @@ class ListCoreSpacesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param spaces: **参数解释：** 记忆库列表。 **取值范围：** 0-100个。 
+        :param spaces: **参数解释：** 记忆库列表，最多返回100个记忆库对象。 
         :type spaces: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceSummary`]
-        :param size: **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 **取值范围：** 不涉及。 
+        :param size: **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 
         :type size: int
         :param total: **参数解释：** 记忆库总数（个）。 **取值范围：** 不涉及。 
         :type total: int
@@ -58,7 +58,7 @@ class ListCoreSpacesResponse(SdkResponse):
     def spaces(self):
         r"""Gets the spaces of this ListCoreSpacesResponse.
 
-        **参数解释：** 记忆库列表。 **取值范围：** 0-100个。 
+        **参数解释：** 记忆库列表，最多返回100个记忆库对象。 
 
         :return: The spaces of this ListCoreSpacesResponse.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceSummary`]
@@ -69,7 +69,7 @@ class ListCoreSpacesResponse(SdkResponse):
     def spaces(self, spaces):
         r"""Sets the spaces of this ListCoreSpacesResponse.
 
-        **参数解释：** 记忆库列表。 **取值范围：** 0-100个。 
+        **参数解释：** 记忆库列表，最多返回100个记忆库对象。 
 
         :param spaces: The spaces of this ListCoreSpacesResponse.
         :type spaces: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceSummary`]
@@ -80,7 +80,7 @@ class ListCoreSpacesResponse(SdkResponse):
     def size(self):
         r"""Gets the size of this ListCoreSpacesResponse.
 
-        **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 **取值范围：** 不涉及。 
+        **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 
 
         :return: The size of this ListCoreSpacesResponse.
         :rtype: int
@@ -91,7 +91,7 @@ class ListCoreSpacesResponse(SdkResponse):
     def size(self, size):
         r"""Sets the size of this ListCoreSpacesResponse.
 
-        **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 **取值范围：** 不涉及。 
+        **参数解释：** 返回的记忆库数量（个）。 **取值范围：** 0-100。 
 
         :param size: The size of this ListCoreSpacesResponse.
         :type size: int

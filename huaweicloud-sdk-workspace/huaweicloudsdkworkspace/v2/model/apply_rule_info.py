@@ -29,7 +29,7 @@ class ApplyRuleInfo:
 
         The model defined in huaweicloud sdk
 
-        :param rule_type: 认证应用对象类型。 - ACCESS_MODE：接入类型
+        :param rule_type: 认证应用对象类型。 - ACCESS_MODE：接入类型 - EXEMPTION：MFA 黑名单
         :type rule_type: str
         :param rule: 认证应用对象。 - INTERNET：互联网接入，rule_type为ACCESS_MODE时可选该值 - PRIVATE：专线接入，rule_type为ACCESS_MODE时可选该值
         :type rule: str
@@ -50,7 +50,7 @@ class ApplyRuleInfo:
     def rule_type(self):
         r"""Gets the rule_type of this ApplyRuleInfo.
 
-        认证应用对象类型。 - ACCESS_MODE：接入类型
+        认证应用对象类型。 - ACCESS_MODE：接入类型 - EXEMPTION：MFA 黑名单
 
         :return: The rule_type of this ApplyRuleInfo.
         :rtype: str
@@ -61,7 +61,7 @@ class ApplyRuleInfo:
     def rule_type(self, rule_type):
         r"""Sets the rule_type of this ApplyRuleInfo.
 
-        认证应用对象类型。 - ACCESS_MODE：接入类型
+        认证应用对象类型。 - ACCESS_MODE：接入类型 - EXEMPTION：MFA 黑名单
 
         :param rule_type: The rule_type of this ApplyRuleInfo.
         :type rule_type: str

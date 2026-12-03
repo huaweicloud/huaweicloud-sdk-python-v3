@@ -30,7 +30,10 @@ class CreateDesktopReq:
         'desktop_ips': 'list[str]',
         'size': 'int',
         'email_notification': 'bool',
+        'disable_scheduled_stop_vm': 'bool',
         'enterprise_project_id': 'str',
+        'backup_vault_id': 'str',
+        'backup_id': 'str',
         'ou_name': 'str',
         'tags': 'list[Tag]',
         'apply_shared_vpc_dedicated_param': 'ApplySharedVpcDedicatedParam',
@@ -58,7 +61,10 @@ class CreateDesktopReq:
         'desktop_ips': 'desktop_ips',
         'size': 'size',
         'email_notification': 'email_notification',
+        'disable_scheduled_stop_vm': 'disable_scheduled_stop_vm',
         'enterprise_project_id': 'enterprise_project_id',
+        'backup_vault_id': 'backup_vault_id',
+        'backup_id': 'backup_id',
         'ou_name': 'ou_name',
         'tags': 'tags',
         'apply_shared_vpc_dedicated_param': 'apply_shared_vpc_dedicated_param',
@@ -70,7 +76,7 @@ class CreateDesktopReq:
         'domain': 'domain'
     }
 
-    def __init__(self, desktop_type=None, availability_zone=None, product_id=None, buy_type=None, image_type=None, image_id=None, root_volume=None, data_volumes=None, nics=None, security_groups=None, desktops=None, desktop_name=None, desktop_ips=None, size=None, email_notification=None, enterprise_project_id=None, ou_name=None, tags=None, apply_shared_vpc_dedicated_param=None, eip=None, desktop_name_policy_id=None, hour_package_product_id=None, hour_package_offering_id=None, if_mount_old_desktop_disk=None, domain=None):
+    def __init__(self, desktop_type=None, availability_zone=None, product_id=None, buy_type=None, image_type=None, image_id=None, root_volume=None, data_volumes=None, nics=None, security_groups=None, desktops=None, desktop_name=None, desktop_ips=None, size=None, email_notification=None, disable_scheduled_stop_vm=None, enterprise_project_id=None, backup_vault_id=None, backup_id=None, ou_name=None, tags=None, apply_shared_vpc_dedicated_param=None, eip=None, desktop_name_policy_id=None, hour_package_product_id=None, hour_package_offering_id=None, if_mount_old_desktop_disk=None, domain=None):
         r"""CreateDesktopReq
 
         The model defined in huaweicloud sdk
@@ -85,7 +91,7 @@ class CreateDesktopReq:
         :type buy_type: str
         :param image_type: 镜像类型。默认值为private。  - private：私有镜像。 - gold：公共镜像。
         :type image_type: str
-        :param image_id: 镜像ID，用于私有镜像创建桌面场景，配合product_id使用。
+        :param image_id: 镜像ID，用于私有镜像创建桌面场景，配合product_id使用。创建桌面时必传。
         :type image_id: str
         :param root_volume: 
         :type root_volume: :class:`huaweicloudsdkworkspace.v2.Volume`
@@ -105,8 +111,14 @@ class CreateDesktopReq:
         :type size: int
         :param email_notification: 创建成功后是否发送邮件通知桌面用户，默认为true。
         :type email_notification: bool
+        :param disable_scheduled_stop_vm: 是否禁用20分钟自动关机定时任务。当创建不分配用户的桌面时，默认会创建20分钟后自动关机的定时任务。 设置为true时跳过该定时任务创建。默认为false。
+        :type disable_scheduled_stop_vm: bool
         :param enterprise_project_id: 企业项目ID，默认\&quot;0。\&quot;
         :type enterprise_project_id: str
+        :param backup_vault_id: CBR资源备份存储库ID，用于绑定备份云桌面。
+        :type backup_vault_id: str
+        :param backup_id: CBR资源备份ID，基于备份恢复云桌面。
+        :type backup_id: str
         :param ou_name: OU名称，在对接AD时使用，需提前在AD中创建OU。
         :type ou_name: str
         :param tags: 标签列表。
@@ -144,7 +156,10 @@ class CreateDesktopReq:
         self._desktop_ips = None
         self._size = None
         self._email_notification = None
+        self._disable_scheduled_stop_vm = None
         self._enterprise_project_id = None
+        self._backup_vault_id = None
+        self._backup_id = None
         self._ou_name = None
         self._tags = None
         self._apply_shared_vpc_dedicated_param = None
@@ -162,8 +177,10 @@ class CreateDesktopReq:
         self.product_id = product_id
         if buy_type is not None:
             self.buy_type = buy_type
-        self.image_type = image_type
-        self.image_id = image_id
+        if image_type is not None:
+            self.image_type = image_type
+        if image_id is not None:
+            self.image_id = image_id
         self.root_volume = root_volume
         if data_volumes is not None:
             self.data_volumes = data_volumes
@@ -181,8 +198,14 @@ class CreateDesktopReq:
             self.size = size
         if email_notification is not None:
             self.email_notification = email_notification
+        if disable_scheduled_stop_vm is not None:
+            self.disable_scheduled_stop_vm = disable_scheduled_stop_vm
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if backup_vault_id is not None:
+            self.backup_vault_id = backup_vault_id
+        if backup_id is not None:
+            self.backup_id = backup_id
         if ou_name is not None:
             self.ou_name = ou_name
         if tags is not None:
@@ -316,7 +339,7 @@ class CreateDesktopReq:
     def image_id(self):
         r"""Gets the image_id of this CreateDesktopReq.
 
-        镜像ID，用于私有镜像创建桌面场景，配合product_id使用。
+        镜像ID，用于私有镜像创建桌面场景，配合product_id使用。创建桌面时必传。
 
         :return: The image_id of this CreateDesktopReq.
         :rtype: str
@@ -327,7 +350,7 @@ class CreateDesktopReq:
     def image_id(self, image_id):
         r"""Sets the image_id of this CreateDesktopReq.
 
-        镜像ID，用于私有镜像创建桌面场景，配合product_id使用。
+        镜像ID，用于私有镜像创建桌面场景，配合product_id使用。创建桌面时必传。
 
         :param image_id: The image_id of this CreateDesktopReq.
         :type image_id: str
@@ -529,6 +552,28 @@ class CreateDesktopReq:
         self._email_notification = email_notification
 
     @property
+    def disable_scheduled_stop_vm(self):
+        r"""Gets the disable_scheduled_stop_vm of this CreateDesktopReq.
+
+        是否禁用20分钟自动关机定时任务。当创建不分配用户的桌面时，默认会创建20分钟后自动关机的定时任务。 设置为true时跳过该定时任务创建。默认为false。
+
+        :return: The disable_scheduled_stop_vm of this CreateDesktopReq.
+        :rtype: bool
+        """
+        return self._disable_scheduled_stop_vm
+
+    @disable_scheduled_stop_vm.setter
+    def disable_scheduled_stop_vm(self, disable_scheduled_stop_vm):
+        r"""Sets the disable_scheduled_stop_vm of this CreateDesktopReq.
+
+        是否禁用20分钟自动关机定时任务。当创建不分配用户的桌面时，默认会创建20分钟后自动关机的定时任务。 设置为true时跳过该定时任务创建。默认为false。
+
+        :param disable_scheduled_stop_vm: The disable_scheduled_stop_vm of this CreateDesktopReq.
+        :type disable_scheduled_stop_vm: bool
+        """
+        self._disable_scheduled_stop_vm = disable_scheduled_stop_vm
+
+    @property
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreateDesktopReq.
 
@@ -549,6 +594,50 @@ class CreateDesktopReq:
         :type enterprise_project_id: str
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def backup_vault_id(self):
+        r"""Gets the backup_vault_id of this CreateDesktopReq.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。
+
+        :return: The backup_vault_id of this CreateDesktopReq.
+        :rtype: str
+        """
+        return self._backup_vault_id
+
+    @backup_vault_id.setter
+    def backup_vault_id(self, backup_vault_id):
+        r"""Sets the backup_vault_id of this CreateDesktopReq.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。
+
+        :param backup_vault_id: The backup_vault_id of this CreateDesktopReq.
+        :type backup_vault_id: str
+        """
+        self._backup_vault_id = backup_vault_id
+
+    @property
+    def backup_id(self):
+        r"""Gets the backup_id of this CreateDesktopReq.
+
+        CBR资源备份ID，基于备份恢复云桌面。
+
+        :return: The backup_id of this CreateDesktopReq.
+        :rtype: str
+        """
+        return self._backup_id
+
+    @backup_id.setter
+    def backup_id(self, backup_id):
+        r"""Sets the backup_id of this CreateDesktopReq.
+
+        CBR资源备份ID，基于备份恢复云桌面。
+
+        :param backup_id: The backup_id of this CreateDesktopReq.
+        :type backup_id: str
+        """
+        self._backup_id = backup_id
 
     @property
     def ou_name(self):

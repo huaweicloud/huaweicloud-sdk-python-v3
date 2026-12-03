@@ -31,7 +31,8 @@ class UpdateDesktopPoolAttributesReq:
         'vpc_id': 'str',
         'subnet_ids': 'list[str]',
         'security_groups': 'list[SecurityGroupIdInfo]',
-        'enterprise_project_id': 'str'
+        'enterprise_project_id': 'str',
+        'backup_vault_id': 'str'
     }
 
     attribute_map = {
@@ -51,10 +52,11 @@ class UpdateDesktopPoolAttributesReq:
         'vpc_id': 'vpc_id',
         'subnet_ids': 'subnet_ids',
         'security_groups': 'security_groups',
-        'enterprise_project_id': 'enterprise_project_id'
+        'enterprise_project_id': 'enterprise_project_id',
+        'backup_vault_id': 'backup_vault_id'
     }
 
-    def __init__(self, name=None, description=None, ou_name=None, tags=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, in_maintenance_mode=None, desktop_name_policy_id=None, availability_zone=None, root_volume=None, data_volumes=None, vpc_id=None, subnet_ids=None, security_groups=None, enterprise_project_id=None):
+    def __init__(self, name=None, description=None, ou_name=None, tags=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, in_maintenance_mode=None, desktop_name_policy_id=None, availability_zone=None, root_volume=None, data_volumes=None, vpc_id=None, subnet_ids=None, security_groups=None, enterprise_project_id=None, backup_vault_id=None):
         r"""UpdateDesktopPoolAttributesReq
 
         The model defined in huaweicloud sdk
@@ -93,6 +95,8 @@ class UpdateDesktopPoolAttributesReq:
         :type security_groups: list[:class:`huaweicloudsdkworkspace.v2.SecurityGroupIdInfo`]
         :param enterprise_project_id: 企业项目ID
         :type enterprise_project_id: str
+        :param backup_vault_id: CBR资源备份存储库ID，用于绑定备份云桌面。
+        :type backup_vault_id: str
         """
         
         
@@ -114,6 +118,7 @@ class UpdateDesktopPoolAttributesReq:
         self._subnet_ids = None
         self._security_groups = None
         self._enterprise_project_id = None
+        self._backup_vault_id = None
         self.discriminator = None
 
         if name is not None:
@@ -150,6 +155,8 @@ class UpdateDesktopPoolAttributesReq:
             self.security_groups = security_groups
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if backup_vault_id is not None:
+            self.backup_vault_id = backup_vault_id
 
     @property
     def name(self):
@@ -512,6 +519,28 @@ class UpdateDesktopPoolAttributesReq:
         :type enterprise_project_id: str
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def backup_vault_id(self):
+        r"""Gets the backup_vault_id of this UpdateDesktopPoolAttributesReq.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。
+
+        :return: The backup_vault_id of this UpdateDesktopPoolAttributesReq.
+        :rtype: str
+        """
+        return self._backup_vault_id
+
+    @backup_vault_id.setter
+    def backup_vault_id(self, backup_vault_id):
+        r"""Sets the backup_vault_id of this UpdateDesktopPoolAttributesReq.
+
+        CBR资源备份存储库ID，用于绑定备份云桌面。
+
+        :param backup_vault_id: The backup_vault_id of this UpdateDesktopPoolAttributesReq.
+        :type backup_vault_id: str
+        """
+        self._backup_vault_id = backup_vault_id
 
     def to_dict(self):
         result = {}

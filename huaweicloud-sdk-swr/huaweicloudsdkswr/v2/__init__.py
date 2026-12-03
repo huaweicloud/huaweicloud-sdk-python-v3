@@ -170,6 +170,9 @@ from huaweicloudsdkswr.v2.model.execution import Execution
 from huaweicloudsdkswr.v2.model.filter import Filter
 from huaweicloudsdkswr.v2.model.gc_parameters import GcParameters
 from huaweicloudsdkswr.v2.model.gc_task import GcTask
+from huaweicloudsdkswr.v2.model.image_config_history import ImageConfigHistory
+from huaweicloudsdkswr.v2.model.image_config_rootfs import ImageConfigRootfs
+from huaweicloudsdkswr.v2.model.image_container_config import ImageContainerConfig
 from huaweicloudsdkswr.v2.model.image_retention import ImageRetention
 from huaweicloudsdkswr.v2.model.image_tag import ImageTag
 from huaweicloudsdkswr.v2.model.immutable_rule import ImmutableRule
@@ -304,6 +307,7 @@ from huaweicloudsdkswr.v2.model.list_sync_regions_request import ListSyncRegions
 from huaweicloudsdkswr.v2.model.list_sync_regions_response import ListSyncRegionsResponse
 from huaweicloudsdkswr.v2.model.list_triggers_details_request import ListTriggersDetailsRequest
 from huaweicloudsdkswr.v2.model.list_triggers_details_response import ListTriggersDetailsResponse
+from huaweicloudsdkswr.v2.model.manifest_descriptor import ManifestDescriptor
 from huaweicloudsdkswr.v2.model.namespace import Namespace
 from huaweicloudsdkswr.v2.model.namespace_metadata import NamespaceMetadata
 from huaweicloudsdkswr.v2.model.native_report_summary import NativeReportSummary

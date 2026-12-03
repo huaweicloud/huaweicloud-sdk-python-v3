@@ -27,7 +27,7 @@ class CoreGatewayCloudServiceApiTargetConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param payload: OpenAPI规范文档内容（JSON或YAML格式的内联内容）。
+        :param payload: **参数解释：** OpenAPI 规范文档内容（JSON 或 YAML 格式的内联内容）。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-1048576 个字符。 **默认取值：** 不涉及。 
         :type payload: str
         """
         
@@ -43,7 +43,7 @@ class CoreGatewayCloudServiceApiTargetConfiguration:
     def payload(self):
         r"""Gets the payload of this CoreGatewayCloudServiceApiTargetConfiguration.
 
-        OpenAPI规范文档内容（JSON或YAML格式的内联内容）。
+        **参数解释：** OpenAPI 规范文档内容（JSON 或 YAML 格式的内联内容）。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-1048576 个字符。 **默认取值：** 不涉及。 
 
         :return: The payload of this CoreGatewayCloudServiceApiTargetConfiguration.
         :rtype: str
@@ -54,7 +54,7 @@ class CoreGatewayCloudServiceApiTargetConfiguration:
     def payload(self, payload):
         r"""Sets the payload of this CoreGatewayCloudServiceApiTargetConfiguration.
 
-        OpenAPI规范文档内容（JSON或YAML格式的内联内容）。
+        **参数解释：** OpenAPI 规范文档内容（JSON 或 YAML 格式的内联内容）。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-1048576 个字符。 **默认取值：** 不涉及。 
 
         :param payload: The payload of this CoreGatewayCloudServiceApiTargetConfiguration.
         :type payload: str

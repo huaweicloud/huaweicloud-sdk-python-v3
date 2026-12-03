@@ -16,15 +16,17 @@ class ResendEmailReq:
 
     openapi_types = {
         'template_id': 'str',
-        'phone_template_id': 'str'
+        'phone_template_id': 'str',
+        'site_ids': 'list[str]'
     }
 
     attribute_map = {
         'template_id': 'template_id',
-        'phone_template_id': 'phone_template_id'
+        'phone_template_id': 'phone_template_id',
+        'site_ids': 'site_ids'
     }
 
-    def __init__(self, template_id=None, phone_template_id=None):
+    def __init__(self, template_id=None, phone_template_id=None, site_ids=None):
         r"""ResendEmailReq
 
         The model defined in huaweicloud sdk
@@ -33,18 +35,23 @@ class ResendEmailReq:
         :type template_id: str
         :param phone_template_id: 短信模板ID。
         :type phone_template_id: str
+        :param site_ids: 站点ID列表，用于多站点场景指定接入地址。不传时默认取第一个站点。
+        :type site_ids: list[str]
         """
         
         
 
         self._template_id = None
         self._phone_template_id = None
+        self._site_ids = None
         self.discriminator = None
 
         if template_id is not None:
             self.template_id = template_id
         if phone_template_id is not None:
             self.phone_template_id = phone_template_id
+        if site_ids is not None:
+            self.site_ids = site_ids
 
     @property
     def template_id(self):
@@ -89,6 +96,28 @@ class ResendEmailReq:
         :type phone_template_id: str
         """
         self._phone_template_id = phone_template_id
+
+    @property
+    def site_ids(self):
+        r"""Gets the site_ids of this ResendEmailReq.
+
+        站点ID列表，用于多站点场景指定接入地址。不传时默认取第一个站点。
+
+        :return: The site_ids of this ResendEmailReq.
+        :rtype: list[str]
+        """
+        return self._site_ids
+
+    @site_ids.setter
+    def site_ids(self, site_ids):
+        r"""Sets the site_ids of this ResendEmailReq.
+
+        站点ID列表，用于多站点场景指定接入地址。不传时默认取第一个站点。
+
+        :param site_ids: The site_ids of this ResendEmailReq.
+        :type site_ids: list[str]
+        """
+        self._site_ids = site_ids
 
     def to_dict(self):
         result = {}

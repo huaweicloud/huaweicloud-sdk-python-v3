@@ -31,7 +31,7 @@ class ListAccessPoliciesRequest:
 
         The model defined in huaweicloud sdk
 
-        :param access_control_type: 接入策略控制类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        :param access_control_type: 接入策略控制类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
         :type access_control_type: str
         :param limit: 每页数量,范围0-100,默认100。
         :type limit: int
@@ -57,7 +57,7 @@ class ListAccessPoliciesRequest:
     def access_control_type(self):
         r"""Gets the access_control_type of this ListAccessPoliciesRequest.
 
-        接入策略控制类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        接入策略控制类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
 
         :return: The access_control_type of this ListAccessPoliciesRequest.
         :rtype: str
@@ -68,7 +68,7 @@ class ListAccessPoliciesRequest:
     def access_control_type(self, access_control_type):
         r"""Sets the access_control_type of this ListAccessPoliciesRequest.
 
-        接入策略控制类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        接入策略控制类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
 
         :param access_control_type: The access_control_type of this ListAccessPoliciesRequest.
         :type access_control_type: str

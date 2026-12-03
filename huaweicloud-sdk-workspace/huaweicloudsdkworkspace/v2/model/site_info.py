@@ -21,7 +21,8 @@ class SiteInfo:
         'project_id': 'str',
         'status': 'str',
         'create_time': 'str',
-        'network_config': 'NetworkConfig'
+        'network_config': 'NetworkConfig',
+        'net_flag': 'int'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class SiteInfo:
         'project_id': 'project_id',
         'status': 'status',
         'create_time': 'create_time',
-        'network_config': 'network_config'
+        'network_config': 'network_config',
+        'net_flag': 'net_flag'
     }
 
-    def __init__(self, site_id=None, site_name=None, site_type=None, project_id=None, status=None, create_time=None, network_config=None):
+    def __init__(self, site_id=None, site_name=None, site_type=None, project_id=None, status=None, create_time=None, network_config=None, net_flag=None):
         r"""SiteInfo
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class SiteInfo:
         :type create_time: str
         :param network_config: 
         :type network_config: :class:`huaweicloudsdkworkspace.v2.NetworkConfig`
+        :param net_flag: 站点接入方式。 - 0： 互联网接入 - 1： 互联网&amp;专线接入 - 2： 专线接入
+        :type net_flag: int
         """
         
         
@@ -64,6 +68,7 @@ class SiteInfo:
         self._status = None
         self._create_time = None
         self._network_config = None
+        self._net_flag = None
         self.discriminator = None
 
         if site_id is not None:
@@ -80,6 +85,8 @@ class SiteInfo:
             self.create_time = create_time
         if network_config is not None:
             self.network_config = network_config
+        if net_flag is not None:
+            self.net_flag = net_flag
 
     @property
     def site_id(self):
@@ -230,6 +237,28 @@ class SiteInfo:
         :type network_config: :class:`huaweicloudsdkworkspace.v2.NetworkConfig`
         """
         self._network_config = network_config
+
+    @property
+    def net_flag(self):
+        r"""Gets the net_flag of this SiteInfo.
+
+        站点接入方式。 - 0： 互联网接入 - 1： 互联网&专线接入 - 2： 专线接入
+
+        :return: The net_flag of this SiteInfo.
+        :rtype: int
+        """
+        return self._net_flag
+
+    @net_flag.setter
+    def net_flag(self, net_flag):
+        r"""Sets the net_flag of this SiteInfo.
+
+        站点接入方式。 - 0： 互联网接入 - 1： 互联网&专线接入 - 2： 专线接入
+
+        :param net_flag: The net_flag of this SiteInfo.
+        :type net_flag: int
+        """
+        self._net_flag = net_flag
 
     def to_dict(self):
         result = {}

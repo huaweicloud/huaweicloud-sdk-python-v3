@@ -33,6 +33,276 @@ class AgentArtsClient(Client):
 
         return client_builder
 
+    def batch_create_core_browser_profile_tags(self, request):
+        r"""批量添加浏览器配置标签
+
+        该API用于批量添加浏览器配置标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreBrowserProfileTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreBrowserProfileTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreBrowserProfileTagsResponse`
+        """
+        http_info = self._batch_create_core_browser_profile_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_browser_profile_tags_invoker(self, request):
+        http_info = self._batch_create_core_browser_profile_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_browser_profile_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browser-profiles/{profile_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreBrowserProfileTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
+            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_browser_tags(self, request):
+        r"""批量添加浏览器标签
+
+        该API用于批量添加浏览器标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreBrowserTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreBrowserTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreBrowserTagsResponse`
+        """
+        http_info = self._batch_create_core_browser_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_browser_tags_invoker(self, request):
+        http_info = self._batch_create_core_browser_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_browser_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browsers/{browser_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreBrowserTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_code_interpreter_tags(self, request):
+        r"""批量添加代码解释器标签
+
+        该API用于批量添加代码解释器标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreCodeInterpreterTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreCodeInterpreterTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreCodeInterpreterTagsResponse`
+        """
+        http_info = self._batch_create_core_code_interpreter_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_code_interpreter_tags_invoker(self, request):
+        http_info = self._batch_create_core_code_interpreter_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_code_interpreter_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/code-interpreters/{code_interpreter_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreCodeInterpreterTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'code_interpreter_id' in local_var_params:
+            path_params['code_interpreter_id'] = local_var_params['code_interpreter_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_environment_tags(self, request):
+        r"""批量为Environment打资源标签
+
+        该接口用于批量为运行环境打资源标签。
+        **适用场景：**
+        为运行环境资源批量添加标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreEnvironmentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreEnvironmentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreEnvironmentTagsResponse`
+        """
+        http_info = self._batch_create_core_environment_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_environment_tags_invoker(self, request):
+        http_info = self._batch_create_core_environment_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_environment_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/environments/{environment_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreEnvironmentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_create_core_gateway_tags(self, request):
         r"""批量添加网关标签
 
@@ -87,7 +357,283 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_managed_agent_tags(self, request):
+        r"""批量为ManagedAgent打资源标签
+
+        该接口用于批量为托管智能体打资源标签。
+        **适用场景：**
+        为托管智能体资源批量添加标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreManagedAgentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreManagedAgentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreManagedAgentTagsResponse`
+        """
+        http_info = self._batch_create_core_managed_agent_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_managed_agent_tags_invoker(self, request):
+        http_info = self._batch_create_core_managed_agent_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_managed_agent_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/managed-agents/{agent_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreManagedAgentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_runtime_endpoint_tags(self, request):
+        r"""批量为RuntimeEndpoint打资源标签
+
+        该接口用于批量为运行时访问方式打资源标签。
+        **适用场景：**
+        为运行时访问方式资源批量添加标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreRuntimeEndpointTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreRuntimeEndpointTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreRuntimeEndpointTagsResponse`
+        """
+        http_info = self._batch_create_core_runtime_endpoint_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_runtime_endpoint_tags_invoker(self, request):
+        http_info = self._batch_create_core_runtime_endpoint_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_runtime_endpoint_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtime-endpoints/{endpoint_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreRuntimeEndpointTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'endpoint_id' in local_var_params:
+            path_params['endpoint_id'] = local_var_params['endpoint_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_runtime_tags(self, request):
+        r"""批量为Runtime打资源标签
+
+        该接口用于批量为运行时打资源标签。
+        **适用场景：**
+        为运行时资源批量添加标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreRuntimeTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreRuntimeTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreRuntimeTagsResponse`
+        """
+        http_info = self._batch_create_core_runtime_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_runtime_tags_invoker(self, request):
+        http_info = self._batch_create_core_runtime_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_runtime_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtimes/{runtime_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreRuntimeTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'runtime_id' in local_var_params:
+            path_params['runtime_id'] = local_var_params['runtime_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_create_core_space_tags(self, request):
+        r"""批量添加记忆库标签
+
+        该接口用于批量为记忆库打资源标签。
+        **适用场景：**
+        为记忆库资源批量添加标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchCreateCoreSpaceTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreSpaceTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchCreateCoreSpaceTagsResponse`
+        """
+        http_info = self._batch_create_core_space_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_create_core_space_tags_invoker(self, request):
+        http_info = self._batch_create_core_space_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_create_core_space_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/memory-space/{space_id}/tags/create",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchCreateCoreSpaceTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -103,7 +649,7 @@ class AgentArtsClient(Client):
     def batch_create_custom_model_provider_tags(self, request):
         r"""批量添加模型提供商标签
 
-        批量添加模型提供商标签。
+        批量添加模型提供商标签。**适用场景：** 为模型提供商资源批量添加标签。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -154,7 +700,277 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_browser_profile_tags(self, request):
+        r"""批量删除浏览器配置标签
+
+        该API用于批量删除浏览器配置标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreBrowserProfileTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreBrowserProfileTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreBrowserProfileTagsResponse`
+        """
+        http_info = self._batch_delete_core_browser_profile_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_browser_profile_tags_invoker(self, request):
+        http_info = self._batch_delete_core_browser_profile_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_browser_profile_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browser-profiles/{profile_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreBrowserProfileTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
+            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_browser_tags(self, request):
+        r"""批量删除浏览器标签
+
+        该API用于批量删除浏览器标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreBrowserTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreBrowserTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreBrowserTagsResponse`
+        """
+        http_info = self._batch_delete_core_browser_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_browser_tags_invoker(self, request):
+        http_info = self._batch_delete_core_browser_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_browser_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browsers/{browser_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreBrowserTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_code_interpreter_tags(self, request):
+        r"""批量删除代码解释器标签
+
+        该API用于批量删除代码解释器标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreCodeInterpreterTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreCodeInterpreterTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreCodeInterpreterTagsResponse`
+        """
+        http_info = self._batch_delete_core_code_interpreter_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_code_interpreter_tags_invoker(self, request):
+        http_info = self._batch_delete_core_code_interpreter_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_code_interpreter_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/code-interpreters/{code_interpreter_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreCodeInterpreterTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'code_interpreter_id' in local_var_params:
+            path_params['code_interpreter_id'] = local_var_params['code_interpreter_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_environment_tags(self, request):
+        r"""批量删除Environment资源标签
+
+        该接口用于批量删除运行环境的资源标签。
+        **适用场景：**
+        为运行环境资源批量删除标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreEnvironmentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreEnvironmentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreEnvironmentTagsResponse`
+        """
+        http_info = self._batch_delete_core_environment_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_environment_tags_invoker(self, request):
+        http_info = self._batch_delete_core_environment_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_environment_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/environments/{environment_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreEnvironmentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -221,7 +1037,283 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_managed_agent_tags(self, request):
+        r"""批量删除ManagedAgent资源标签
+
+        该接口用于批量删除托管智能体的资源标签。
+        **适用场景：**
+        为托管智能体资源批量删除标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreManagedAgentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreManagedAgentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreManagedAgentTagsResponse`
+        """
+        http_info = self._batch_delete_core_managed_agent_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_managed_agent_tags_invoker(self, request):
+        http_info = self._batch_delete_core_managed_agent_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_managed_agent_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/managed-agents/{agent_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreManagedAgentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_runtime_endpoint_tags(self, request):
+        r"""批量删除RuntimeEndpoint资源标签
+
+        该接口用于批量删除运行时访问方式的资源标签。
+        **适用场景：**
+        为运行时访问方式资源批量删除标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreRuntimeEndpointTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreRuntimeEndpointTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreRuntimeEndpointTagsResponse`
+        """
+        http_info = self._batch_delete_core_runtime_endpoint_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_runtime_endpoint_tags_invoker(self, request):
+        http_info = self._batch_delete_core_runtime_endpoint_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_runtime_endpoint_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtime-endpoints/{endpoint_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreRuntimeEndpointTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'endpoint_id' in local_var_params:
+            path_params['endpoint_id'] = local_var_params['endpoint_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_runtime_tags(self, request):
+        r"""批量删除Runtime资源标签
+
+        该接口用于批量删除运行时的资源标签。
+        **适用场景：**
+        为运行时资源批量删除标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreRuntimeTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreRuntimeTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreRuntimeTagsResponse`
+        """
+        http_info = self._batch_delete_core_runtime_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_runtime_tags_invoker(self, request):
+        http_info = self._batch_delete_core_runtime_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_runtime_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtimes/{runtime_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreRuntimeTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'runtime_id' in local_var_params:
+            path_params['runtime_id'] = local_var_params['runtime_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_core_space_tags(self, request):
+        r"""批量删除记忆库标签
+
+        该接口用于批量删除记忆库的资源标签。
+        **适用场景：**
+        为记忆库资源批量删除标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteCoreSpaceTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreSpaceTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.BatchDeleteCoreSpaceTagsResponse`
+        """
+        http_info = self._batch_delete_core_space_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_core_space_tags_invoker(self, request):
+        http_info = self._batch_delete_core_space_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_core_space_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/memory-space/{space_id}/tags/delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCoreSpaceTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -237,7 +1329,7 @@ class AgentArtsClient(Client):
     def batch_delete_custom_model_provider_tags(self, request):
         r"""批量删除模型提供商标签
 
-        批量删除模型提供商标签。
+        批量删除模型提供商标签。**适用场景：** 为模型提供商资源批量删除标签。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -288,7 +1380,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -353,7 +1445,211 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_agent(self, request):
+        r"""创建智能体
+
+        创建一个新的智能体实例。智能体为最外层实体，整合模型、工具、技能、环境、身份、记忆等配置。
+        **适用场景：**
+        创建一个托管智能体，包含模型、工具集、技能、环境绑定、身份认证等完整配置。
+        **架构说明：**
+        智能体（做什么）与环境（在哪跑）正交解耦。创建智能体时需引用一个环境。
+        **约束限制：**
+        - identity_configuration（入站身份认证）创建后不可修改。
+        - environment_id创建后可通过更新智能体接口切换，切换时要求新旧环境网络配置一致。
+        - skills上限50个，来源于我的资产。
+        - 模型依赖模型网关，选用等内容遵循模型管理模块定义。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreAgent
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentResponse`
+        """
+        http_info = self._create_core_agent_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_agent_invoker(self, request):
+        http_info = self._create_core_agent_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_agent_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/agents",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreAgentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_browser(self, request):
+        r"""创建浏览器
+
+        该API用于创建一个浏览器。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreBrowser
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreBrowserRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreBrowserResponse`
+        """
+        http_info = self._create_core_browser_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_browser_invoker(self, request):
+        http_info = self._create_core_browser_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_browser_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/browsers",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreBrowserResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_browser_profile(self, request):
+        r"""创建浏览器配置
+
+        该API用于创建一个浏览器配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreBrowserProfile
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreBrowserProfileRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreBrowserProfileResponse`
+        """
+        http_info = self._create_core_browser_profile_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_browser_profile_invoker(self, request):
+        http_info = self._create_core_browser_profile_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_browser_profile_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/browser-profiles",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreBrowserProfileResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -418,7 +1714,82 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_environment(self, request):
+        r"""创建环境
+
+        创建一个新的环境实例。支持配置入网网关、出网配置和SessionStorage开关。
+        **适用场景：**
+        创建一个运行环境配置，定义入网网关ID、出网网络、SessionStorage开关。
+        创建后的环境可被多个智能体引用，实现环境配置复用。
+        **架构说明：**
+        环境与智能体正交解耦，环境定义\&quot;智能体在哪里跑\&quot;，智能体定义\&quot;智能体做什么\&quot;。
+        **约束限制：**
+        - 环境可复用，可被多个智能体引用。
+        - 未关联到智能体的环境支持修改。
+        - 已关联到智能体的环境禁止修改。
+        - 不支持版本。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreEnvironment
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreEnvironmentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreEnvironmentResponse`
+        """
+        http_info = self._create_core_environment_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_environment_invoker(self, request):
+        http_info = self._create_core_environment_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_environment_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/environments",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreEnvironmentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -483,7 +1854,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -550,7 +1921,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -619,7 +1990,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -688,7 +2059,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -757,7 +2128,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -827,7 +2198,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -892,7 +2263,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -956,7 +2327,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1024,7 +2395,141 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_space_export_job(self, request):
+        r"""创建记忆导出任务
+
+        将指定 Space 中的长期记忆按条件搜索并导出为指定格式文件。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreSpaceExportJob
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreSpaceExportJobRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreSpaceExportJobResponse`
+        """
+        http_info = self._create_core_space_export_job_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_space_export_job_invoker(self, request):
+        http_info = self._create_core_space_export_job_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_space_export_job_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/spaces/{space_id}/export",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreSpaceExportJobResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_space_import_job(self, request):
+        r"""创建记忆导入任务
+
+        将指定格式文件内容导入到指定Space。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreSpaceImportJob
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreSpaceImportJobRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreSpaceImportJobResponse`
+        """
+        http_info = self._create_core_space_import_job_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_space_import_job_invoker(self, request):
+        http_info = self._create_core_space_import_job_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_space_import_job_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/spaces/{space_id}/import",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreSpaceImportJobResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1089,7 +2594,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1156,7 +2661,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1221,7 +2726,206 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_agent(self, request):
+        r"""删除智能体
+
+        根据agent_id删除智能体。
+        **适用场景：**
+        删除不再需要的智能体实例。
+        **约束限制**：
+        当存在活跃Session引用该智能体时，删除操作将被拒绝，需先终止或等待Session结束。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteCoreAgent
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreAgentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreAgentResponse`
+        """
+        http_info = self._delete_core_agent_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_agent_invoker(self, request):
+        http_info = self._delete_core_agent_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_core_agent_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/agents/{agent_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreAgentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_browser(self, request):
+        r"""删除浏览器
+
+        删除指定的浏览器。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteCoreBrowser
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreBrowserRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreBrowserResponse`
+        """
+        http_info = self._delete_core_browser_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_browser_invoker(self, request):
+        http_info = self._delete_core_browser_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_core_browser_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/browsers/{browser_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreBrowserResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_browser_profile(self, request):
+        r"""删除浏览器配置
+
+        删除指定的浏览器配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteCoreBrowserProfile
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreBrowserProfileRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreBrowserProfileResponse`
+        """
+        http_info = self._delete_core_browser_profile_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_browser_profile_invoker(self, request):
+        http_info = self._delete_core_browser_profile_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_core_browser_profile_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/browser-profiles/{profile_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreBrowserProfileResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
+            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1286,7 +2990,76 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_environment(self, request):
+        r"""删除环境
+
+        根据environment_id删除环境。
+        **适用场景：**
+        删除不再需要的环境实例。
+        **约束限制**：
+        当存在智能体引用该环境时，删除操作将被拒绝，需先解除关联（删除或修改智能体）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteCoreEnvironment
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreEnvironmentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreEnvironmentResponse`
+        """
+        http_info = self._delete_core_environment_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_environment_invoker(self, request):
+        http_info = self._delete_core_environment_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_core_environment_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/environments/{environment_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreEnvironmentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1351,7 +3124,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1418,7 +3191,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1483,7 +3256,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1550,7 +3323,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1615,7 +3388,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1684,7 +3457,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1749,7 +3522,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1816,7 +3589,74 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_space_job(self, request):
+        r"""删除异步任务
+
+        删除指定的异步任务。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeleteCoreSpaceJob
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreSpaceJobRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreSpaceJobResponse`
+        """
+        http_info = self._delete_core_space_job_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_space_job_invoker(self, request):
+        http_info = self._delete_core_space_job_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_core_space_job_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/spaces/{space_id}/jobs/{job_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreSpaceJobResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+        if 'job_id' in local_var_params:
+            path_params['job_id'] = local_var_params['job_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1881,7 +3721,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -1948,7 +3788,277 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_browser_profile_tags(self, request):
+        r"""查询账号下所有浏览器配置标签列表
+
+        该API用于查询账号下所有浏览器配置标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreBrowserProfileTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreBrowserProfileTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreBrowserProfileTagsResponse`
+        """
+        http_info = self._list_all_core_browser_profile_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_browser_profile_tags_invoker(self, request):
+        http_info = self._list_all_core_browser_profile_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_browser_profile_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/browser-profiles/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreBrowserProfileTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_browser_tags(self, request):
+        r"""查询账号下所有浏览器标签列表
+
+        该API用于查询账号下所有浏览器标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreBrowserTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreBrowserTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreBrowserTagsResponse`
+        """
+        http_info = self._list_all_core_browser_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_browser_tags_invoker(self, request):
+        http_info = self._list_all_core_browser_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_browser_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/browsers/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreBrowserTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_code_interpreter_tags(self, request):
+        r"""查询账号下所有代码解释器标签列表
+
+        该API用于查询账号下所有代码解释器标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreCodeInterpreterTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreCodeInterpreterTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreCodeInterpreterTagsResponse`
+        """
+        http_info = self._list_all_core_code_interpreter_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_code_interpreter_tags_invoker(self, request):
+        http_info = self._list_all_core_code_interpreter_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_code_interpreter_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/code-interpreters/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreCodeInterpreterTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_environment_tags(self, request):
+        r"""查询账号下所有Environment标签列表
+
+        该接口用于查询本账号下所有运行环境资源的标签列表。
+        **适用场景：**
+        查询账号下所有运行环境资源的标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreEnvironmentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreEnvironmentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreEnvironmentTagsResponse`
+        """
+        http_info = self._list_all_core_environment_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_environment_tags_invoker(self, request):
+        http_info = self._list_all_core_environment_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_environment_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/environments/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreEnvironmentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2015,7 +4125,283 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_managed_agent_tags(self, request):
+        r"""查询账号下所有ManagedAgent标签列表
+
+        该接口用于查询本账号下所有托管智能体资源的标签列表。
+        **适用场景：**
+        查询账号下所有托管智能体资源资源的标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreManagedAgentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreManagedAgentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreManagedAgentTagsResponse`
+        """
+        http_info = self._list_all_core_managed_agent_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_managed_agent_tags_invoker(self, request):
+        http_info = self._list_all_core_managed_agent_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_managed_agent_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/managed-agents/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreManagedAgentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_runtime_endpoint_tags(self, request):
+        r"""查询账号下所有RuntimeEndpoint标签列表
+
+        该接口用于查询本账号下所有运行时访问方式资源的标签列表。
+        **适用场景：**
+        查询账号下所有运行时访问方式资源的标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreRuntimeEndpointTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreRuntimeEndpointTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreRuntimeEndpointTagsResponse`
+        """
+        http_info = self._list_all_core_runtime_endpoint_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_runtime_endpoint_tags_invoker(self, request):
+        http_info = self._list_all_core_runtime_endpoint_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_runtime_endpoint_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/runtime-endpoints/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreRuntimeEndpointTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_runtime_tags(self, request):
+        r"""查询账号下所有Runtime标签列表
+
+        该接口用于查询本账号下所有运行时资源的标签列表。
+        **适用场景：**
+        查询账号下所有运行时资源的标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreRuntimeTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreRuntimeTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreRuntimeTagsResponse`
+        """
+        http_info = self._list_all_core_runtime_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_runtime_tags_invoker(self, request):
+        http_info = self._list_all_core_runtime_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_runtime_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/runtimes/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreRuntimeTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_all_core_space_tags(self, request):
+        r"""查询账号下所有记忆库标签列表
+
+        该接口用于查询本账号下所有记忆库资源的标签列表。
+        **适用场景：**
+        查询账号下所有记忆库资源的标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAllCoreSpaceTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListAllCoreSpaceTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListAllCoreSpaceTagsResponse`
+        """
+        http_info = self._list_all_core_space_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_all_core_space_tags_invoker(self, request):
+        http_info = self._list_all_core_space_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_all_core_space_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/memory-space/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAllCoreSpaceTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2031,7 +4417,7 @@ class AgentArtsClient(Client):
     def list_all_custom_model_provider_tags(self, request):
         r"""查询账号下所有模型提供商标签列表
 
-        查询账号下所有模型提供商标签列表。
+        查询账号下所有模型提供商标签列表。**适用场景：** 查询账号下所有模型提供商资源的标签列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2082,7 +4468,748 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_agent_versions(self, request):
+        r"""查询智能体版本列表
+
+        查询指定智能体的所有历史版本记录，按版本号倒序排列。每次更新智能体时自动保存版本快照。
+        **适用场景：**
+        查看某个智能体的完整变更历史。
+        追溯某个时间点的智能体配置状态。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreAgentVersions
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreAgentVersionsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreAgentVersionsResponse`
+        """
+        http_info = self._list_core_agent_versions_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_agent_versions_invoker(self, request):
+        http_info = self._list_core_agent_versions_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_agent_versions_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/agents/{agent_id}/versions",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreAgentVersionsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'sort' in local_var_params:
+            query_params.append(('sort', local_var_params['sort']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_agents(self, request):
+        r"""查询智能体列表
+
+        查询当前租户下的智能体列表，支持分页和过滤。
+        **适用场景：**
+        查看租户下所有智能体实例。
+        按名称筛选智能体。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreAgents
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreAgentsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreAgentsResponse`
+        """
+        http_info = self._list_core_agents_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_agents_invoker(self, request):
+        http_info = self._list_core_agents_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_agents_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/agents",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreAgentsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'description' in local_var_params:
+            query_params.append(('description', local_var_params['description']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+        if 'match_type' in local_var_params:
+            query_params.append(('match_type', local_var_params['match_type']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browser_profile_tags(self, request):
+        r"""查询浏览器配置标签列表
+
+        该API用于查询浏览器配置标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowserProfileTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfileTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfileTagsResponse`
+        """
+        http_info = self._list_core_browser_profile_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browser_profile_tags_invoker(self, request):
+        http_info = self._list_core_browser_profile_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browser_profile_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/browser-profiles/{profile_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowserProfileTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
+            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browser_profiles(self, request):
+        r"""查询浏览器配置列表
+
+        该API用于查询浏览器配置列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowserProfiles
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfilesRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfilesResponse`
+        """
+        http_info = self._list_core_browser_profiles_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browser_profiles_invoker(self, request):
+        http_info = self._list_core_browser_profiles_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browser_profiles_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browser-profiles",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowserProfilesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'sort_key' in local_var_params:
+            query_params.append(('sort_key', local_var_params['sort_key']))
+        if 'sort_dir' in local_var_params:
+            query_params.append(('sort_dir', local_var_params['sort_dir']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browser_profiles_by_tags(self, request):
+        r"""根据标签查询浏览器配置列表
+
+        该API用于根据标签查询浏览器配置列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowserProfilesByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfilesByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserProfilesByTagsResponse`
+        """
+        http_info = self._list_core_browser_profiles_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browser_profiles_by_tags_invoker(self, request):
+        http_info = self._list_core_browser_profiles_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browser_profiles_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browser-profiles/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowserProfilesByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browser_sessions(self, request):
+        r"""查询浏览器会话列表
+
+        该API用于查询浏览器会话列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowserSessions
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserSessionsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserSessionsResponse`
+        """
+        http_info = self._list_core_browser_sessions_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browser_sessions_invoker(self, request):
+        http_info = self._list_core_browser_sessions_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browser_sessions_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browser/{browser_id}/sessions",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowserSessionsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'sort_key' in local_var_params:
+            query_params.append(('sort_key', local_var_params['sort_key']))
+        if 'sort_dir' in local_var_params:
+            query_params.append(('sort_dir', local_var_params['sort_dir']))
+        if 'session_id' in local_var_params:
+            query_params.append(('session_id', local_var_params['session_id']))
+        if 'status' in local_var_params:
+            query_params.append(('status', local_var_params['status']))
+        if 'session_name' in local_var_params:
+            query_params.append(('session_name', local_var_params['session_name']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browser_tags(self, request):
+        r"""查询浏览器标签列表
+
+        该API用于查询浏览器标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowserTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowserTagsResponse`
+        """
+        http_info = self._list_core_browser_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browser_tags_invoker(self, request):
+        http_info = self._list_core_browser_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browser_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/browsers/{browser_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowserTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browsers(self, request):
+        r"""查询浏览器列表
+
+        该API用于查询浏览器列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowsers
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowsersRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowsersResponse`
+        """
+        http_info = self._list_core_browsers_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browsers_invoker(self, request):
+        http_info = self._list_core_browsers_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browsers_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browsers",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowsersResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'sort_key' in local_var_params:
+            query_params.append(('sort_key', local_var_params['sort_key']))
+        if 'sort_dir' in local_var_params:
+            query_params.append(('sort_dir', local_var_params['sort_dir']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_browsers_by_tags(self, request):
+        r"""根据标签查询浏览器列表
+
+        该API用于根据标签查询浏览器列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreBrowsersByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowsersByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreBrowsersByTagsResponse`
+        """
+        http_info = self._list_core_browsers_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_browsers_by_tags_invoker(self, request):
+        http_info = self._list_core_browsers_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_browsers_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browsers/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreBrowsersByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_code_interpreter_tags(self, request):
+        r"""查询代码解释器标签列表
+
+        该API用于查询代码解释器标签列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreCodeInterpreterTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreCodeInterpreterTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreCodeInterpreterTagsResponse`
+        """
+        http_info = self._list_core_code_interpreter_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_code_interpreter_tags_invoker(self, request):
+        http_info = self._list_core_code_interpreter_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_code_interpreter_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/code-interpreters/{code_interpreter_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreCodeInterpreterTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'code_interpreter_id' in local_var_params:
+            path_params['code_interpreter_id'] = local_var_params['code_interpreter_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2143,10 +5270,13 @@ class AgentArtsClient(Client):
             query_params.append(('sort_dir', local_var_params['sort_dir']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
 
@@ -2163,7 +5293,301 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_code_interpreters_by_tags(self, request):
+        r"""根据标签查询代码解释器列表
+
+        该API用于根据标签查询代码解释器列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreCodeInterpretersByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreCodeInterpretersByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreCodeInterpretersByTagsResponse`
+        """
+        http_info = self._list_core_code_interpreters_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_code_interpreters_by_tags_invoker(self, request):
+        http_info = self._list_core_code_interpreters_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_code_interpreters_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/code-interpreters/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreCodeInterpretersByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_environment_by_tags(self, request):
+        r"""查询Environment资源实例列表
+
+        该接口用于根据标签过滤条件查询运行环境的资源列表。
+        **适用场景：**
+        根据标签条件查找对应的运行环境资源。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreEnvironmentByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentByTagsResponse`
+        """
+        http_info = self._list_core_environment_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_environment_by_tags_invoker(self, request):
+        http_info = self._list_core_environment_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_environment_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/environments/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreEnvironmentByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_environment_tags(self, request):
+        r"""查询Environment标签列表
+
+        该接口用于查询运行环境的资源标签。
+        **适用场景：**
+        查询运行环境的资源标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreEnvironmentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentTagsResponse`
+        """
+        http_info = self._list_core_environment_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_environment_tags_invoker(self, request):
+        http_info = self._list_core_environment_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_environment_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/environments/{environment_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreEnvironmentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_environments(self, request):
+        r"""查询环境列表
+
+        查询当前租户下的环境列表，支持分页和过滤。
+        **适用场景：**
+        查看租户下所有环境实例。
+        按名称筛选环境。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreEnvironments
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreEnvironmentsResponse`
+        """
+        http_info = self._list_core_environments_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_environments_invoker(self, request):
+        http_info = self._list_core_environments_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_environments_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/environments",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreEnvironmentsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'description' in local_var_params:
+            query_params.append(('description', local_var_params['description']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+        if 'match_type' in local_var_params:
+            query_params.append(('match_type', local_var_params['match_type']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2179,7 +5603,7 @@ class AgentArtsClient(Client):
     def list_core_gateway_quotas(self, request):
         r"""查询账号配额
 
-        获取当前认证账号的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
+        获取当前认证账号的网关相关的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2232,7 +5656,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2301,7 +5725,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2364,7 +5788,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2429,7 +5853,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2498,7 +5922,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2553,6 +5977,19 @@ class AgentArtsClient(Client):
             query_params.append(('status', local_var_params['status']))
         if 'gateway_id' in local_var_params:
             query_params.append(('gateway_id', local_var_params['gateway_id']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'policy_engine' in local_var_params:
+            query_params.append(('policy_engine', local_var_params['policy_engine']))
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'offset' in local_var_params:
@@ -2571,7 +6008,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2640,7 +6077,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2705,7 +6142,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2777,7 +6214,354 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_managed_agent_by_tags(self, request):
+        r"""查询ManagedAgent资源实例列表
+
+        该接口用于根据标签过滤条件查询托管智能体的资源列表。
+        **适用场景：**
+        根据标签条件查找对应的托管智能体资源。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreManagedAgentByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreManagedAgentByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreManagedAgentByTagsResponse`
+        """
+        http_info = self._list_core_managed_agent_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_managed_agent_by_tags_invoker(self, request):
+        http_info = self._list_core_managed_agent_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_managed_agent_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/managed-agents/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreManagedAgentByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_managed_agent_tags(self, request):
+        r"""查询ManagedAgent标签列表
+
+        该接口用于查询托管智能体的资源标签。
+        **适用场景：**
+        查询托管智能体的资源标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreManagedAgentTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreManagedAgentTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreManagedAgentTagsResponse`
+        """
+        http_info = self._list_core_managed_agent_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_managed_agent_tags_invoker(self, request):
+        http_info = self._list_core_managed_agent_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_managed_agent_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/managed-agents/{agent_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreManagedAgentTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_runtime_by_tags(self, request):
+        r"""根据标签查询Runtime资源实例列表
+
+        该接口用于根据标签过滤条件查询智能体运行时的资源列表。
+        **适用场景：**
+        根据标签条件查找对应的智能体运行时资源。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreRuntimeByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeByTagsResponse`
+        """
+        http_info = self._list_core_runtime_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_runtime_by_tags_invoker(self, request):
+        http_info = self._list_core_runtime_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_runtime_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtimes/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreRuntimeByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_runtime_endpoint_by_tags(self, request):
+        r"""查询RuntimeEndpoint资源实例列表
+
+        该接口用于根据标签过滤条件查询智能体运行时访问方式的资源列表。
+        **适用场景：**
+        根据标签条件查找对应的智能体运行时访问方式资源。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreRuntimeEndpointByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeEndpointByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeEndpointByTagsResponse`
+        """
+        http_info = self._list_core_runtime_endpoint_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_runtime_endpoint_by_tags_invoker(self, request):
+        http_info = self._list_core_runtime_endpoint_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_runtime_endpoint_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtime-endpoints/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreRuntimeEndpointByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_runtime_endpoint_tags(self, request):
+        r"""查询RuntimeEndpoint标签列表
+
+        该接口用于查询运行时访问方式的资源标签。
+        **适用场景：**
+        查询运行时访问方式的资源标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreRuntimeEndpointTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeEndpointTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeEndpointTagsResponse`
+        """
+        http_info = self._list_core_runtime_endpoint_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_runtime_endpoint_tags_invoker(self, request):
+        http_info = self._list_core_runtime_endpoint_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_runtime_endpoint_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/runtime-endpoints/{endpoint_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreRuntimeEndpointTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'endpoint_id' in local_var_params:
+            path_params['endpoint_id'] = local_var_params['endpoint_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2856,7 +6640,145 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_runtime_specs(self, request):
+        r"""查询当前可用的运行时规格
+
+        该接口用于查询当前租户可用的智能体运行时CPU和内存规格组合列表。租户默认只能配置2U8G规格，如果需要配置其他规格，请提交工单申请。
+        **适用场景：**
+        创建或更新运行时前，查询可用的资源规格组合。
+        **接口约束：**
+        默认只返回2U8G规格，其他规格需要通过工单申请加入白名单后才会返回。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreRuntimeSpecs
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeSpecsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeSpecsResponse`
+        """
+        http_info = self._list_core_runtime_specs_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_runtime_specs_invoker(self, request):
+        http_info = self._list_core_runtime_specs_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_runtime_specs_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/runtime-specs",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreRuntimeSpecsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_runtime_tags(self, request):
+        r"""查询Runtime标签列表
+
+        该接口用于查询运行时的资源标签。
+        **适用场景：**
+        查询运行时的资源标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreRuntimeTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreRuntimeTagsResponse`
+        """
+        http_info = self._list_core_runtime_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_runtime_tags_invoker(self, request):
+        http_info = self._list_core_runtime_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_runtime_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/runtimes/{runtime_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreRuntimeTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'runtime_id' in local_var_params:
+            path_params['runtime_id'] = local_var_params['runtime_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2927,7 +6849,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -2987,6 +6909,19 @@ class AgentArtsClient(Client):
             query_params.append(('offset', local_var_params['offset']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
+        if 'tag_key_exists' in local_var_params:
+            query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
+        if 'tag_key_matches' in local_var_params:
+            query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
+        if 'tag_value_matches' in local_var_params:
+            query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
+        if 'tag_match_policy' in local_var_params:
+            query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+        if 'match_type' in local_var_params:
+            query_params.append(('match_type', local_var_params['match_type']))
 
         header_params = {}
 
@@ -3001,7 +6936,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3019,11 +6954,12 @@ class AgentArtsClient(Client):
 
         返回系统预置的内置记忆策略及其步骤详情，内置策略全局共享。
         内置策略不可修改，用户可根据内置策略创建自定义策略。
-        当前包含 4 种内置策略：
+        当前包含 5 种内置策略：
         - **Semantic Memory**：语义记忆提取（extraction → consolidation）
         - **User Preference**：用户偏好提取（extraction → consolidation）
         - **Summary**：会话摘要生成（consolidation）
         - **Episodic Memory**：情景记忆提取（extraction → consolidation → reflection）
+        - **Procedural Memory**：程序性记忆提取（extraction → consolidation）
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3074,7 +7010,78 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_space_by_tags(self, request):
+        r"""根据标签查询记忆库列表
+
+        该接口用于根据标签过滤条件查询智能体记忆库的资源列表。
+        **适用场景：**
+        根据标签条件查找对应的智能体记忆库资源。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreSpaceByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreSpaceByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreSpaceByTagsResponse`
+        """
+        http_info = self._list_core_space_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_space_by_tags_invoker(self, request):
+        http_info = self._list_core_space_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_space_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/memory-space/resource-instances/filter",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreSpaceByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3090,7 +7097,7 @@ class AgentArtsClient(Client):
     def list_core_space_jobs(self, request):
         r"""列出异步任务
 
-        分页列出指定Space下的异步任务
+        分页列出指定Space下的异步任务。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3147,7 +7154,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3163,22 +7170,7 @@ class AgentArtsClient(Client):
     def list_core_space_memories(self, request):
         r"""列出记忆
 
-        **参数解释：**
-        异步任务 ID，唯一标识一个异步任务，可通过创建异步任务的接口返回获取。
-        **约束限制：**
-        仅支持字母、数字和中划线。
-        **取值范围：**
-        长度1-48字符。
-        **默认取值：**
-        不涉及。
-        
-        **调用链路**：
-        1. 校验 IAM Token，获取 project_id
-        2. 根据 space_id 查询 CtrlDB 获取 Space 记录（含 cell_id）
-        3. 校验 Space 归属当前 project_id
-        4. 根据 cell_id 查询 Cell 配置获取 Access 服务地址
-        5. 携带 X-Internal-Token 调用 Access 内部接口
-        6. 透传响应
+        该接口用于分页列出指定 Space 中的长期记忆记录，在需要浏览或管理记忆空间下的所有记忆、按 Actor 或 Session 维度筛选记忆时使用。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3249,7 +7241,74 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_space_tags(self, request):
+        r"""查询记忆库标签列表
+
+        该接口用于查询记忆库的资源标签。
+        **适用场景：**
+        查询记忆库的资源标签。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreSpaceTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreSpaceTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreSpaceTagsResponse`
+        """
+        http_info = self._list_core_space_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_space_tags_invoker(self, request):
+        http_info = self._list_core_space_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_space_tags_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/memory-space/{space_id}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreSpaceTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'space_id' in local_var_params:
+            path_params['space_id'] = local_var_params['space_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3304,12 +7363,23 @@ class AgentArtsClient(Client):
             query_params.append(('offset', local_var_params['offset']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
+        if 'id' in local_var_params:
+            query_params.append(('id', local_var_params['id']))
+            collection_formats['id'] = 'multi'
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+        if 'status' in local_var_params:
+            query_params.append(('status', local_var_params['status']))
+            collection_formats['status'] = 'multi'
 
         header_params = {}
 
@@ -3324,7 +7394,76 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_tool_supported_features(self, request):
+        r"""查询工具支持特性列表
+
+        查询工具支持特性列表
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListCoreToolSupportedFeatures
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreToolSupportedFeaturesRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreToolSupportedFeaturesResponse`
+        """
+        http_info = self._list_core_tool_supported_features_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_tool_supported_features_invoker(self, request):
+        http_info = self._list_core_tool_supported_features_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_core_tool_supported_features_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/tool-supported-features",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreToolSupportedFeaturesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'tool_id' in local_var_params:
+            query_params.append(('tool_id', local_var_params['tool_id']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3397,7 +7536,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3413,7 +7552,7 @@ class AgentArtsClient(Client):
     def list_custom_model_provider_tags(self, request):
         r"""查询模型提供商标签列表
 
-        查询模型提供商标签列表。
+        查询模型提供商标签列表。**适用场景：** 查询指定模型提供商资源的标签。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3462,7 +7601,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3517,13 +7656,13 @@ class AgentArtsClient(Client):
             query_params.append(('id', local_var_params['id']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
-            collection_formats['tag_key_exists'] = 'csv'
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
-            collection_formats['tag_key_matches'] = 'csv'
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
-            collection_formats['tag_value_matches'] = 'csv'
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
         if 'limit' in local_var_params:
@@ -3544,7 +7683,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3560,7 +7699,7 @@ class AgentArtsClient(Client):
     def list_custom_model_providers_by_tags(self, request):
         r"""根据标签查询模型提供商列表
 
-        根据标签过滤条件查询模型提供商列表。
+        根据标签过滤条件查询模型提供商列表。**适用场景：** 根据标签条件查找对应模型提供商资源。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3613,7 +7752,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3629,7 +7768,7 @@ class AgentArtsClient(Client):
     def list_model_management_quotas(self, request):
         r"""查询模型管理配额
 
-        获取当前认证账号的模型提供商、模型代理、模型服务的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
+        获取当前认证账号的模型提供商、模型代理、模型的有效配额信息，包括配额类型、最小值、最大值、配额值和已使用数量。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3682,7 +7821,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3698,7 +7837,7 @@ class AgentArtsClient(Client):
     def reset_core_space_api_key(self, request):
         r"""重置 API Key
 
-        异步重置指定 Space 的 API Key，旧 Key 立即失效
+        异步重置指定 Space 的 API Key，旧 Key 立即失效。若当前处于由 API Key 认证切换至 IAM 认证的“宽限期”，调用本接口会导致原 API Key 立即失效。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3747,7 +7886,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3763,15 +7902,7 @@ class AgentArtsClient(Client):
     def search_core_space_memories(self, request):
         r"""搜索记忆
 
-        基于向量相似度搜索 Space 中的长期记忆。
-        
-        **调用链路**：
-        1. 校验 IAM Token，获取 project_id
-        2. 根据 space_id 查询 CtrlDB 获取 Space 记录（含 cell_id）
-        3. 校验 Space 归属当前 project_id
-        4. 根据 cell_id 查询 Cell 配置获取 Access 服务地址
-        5. 携带 X-Internal-Token 调用 Access 内部搜索接口
-        6. 透传响应
+        该接口用于基于向量相似度搜索指定 Space 中的长期记忆，在需要通过语义检索找到与查询内容最相关的记忆、为 Agent 提供上下文记忆参考时使用。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3822,7 +7953,472 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_agent(self, request):
+        r"""获取智能体详情
+
+        根据agent_id获取智能体的详细信息。
+        **适用场景：**
+        查看某个智能体的完整配置，包括模型、工具、技能、环境绑定、身份认证、记忆等。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreAgent
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentResponse`
+        """
+        http_info = self._show_core_agent_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_agent_invoker(self, request):
+        http_info = self._show_core_agent_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_agent_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/agents/{agent_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreAgentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_agent_version(self, request):
+        r"""获取智能体版本详情
+
+        根据agent_id和version获取智能体某个历史版本的完整配置快照。
+        **适用场景：**
+        查看某个历史版本的完整配置详情。
+        对比不同版本之间的配置差异。
+        基于历史版本重建智能体配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreAgentVersion
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentVersionRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentVersionResponse`
+        """
+        http_info = self._show_core_agent_version_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_agent_version_invoker(self, request):
+        http_info = self._show_core_agent_version_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_agent_version_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/agents/{agent_id}/versions/{version}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreAgentVersionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+        if 'version' in local_var_params:
+            path_params['version'] = local_var_params['version']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_browser(self, request):
+        r"""查询浏览器详情
+
+        该API用于查询浏览器详情。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreBrowser
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserResponse`
+        """
+        http_info = self._show_core_browser_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_browser_invoker(self, request):
+        http_info = self._show_core_browser_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_browser_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browsers/{browser_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreBrowserResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_browser_nums_by_tags(self, request):
+        r"""根据标签查询浏览器数量
+
+        该API用于根据标签查询浏览器数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreBrowserNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserNumsByTagsResponse`
+        """
+        http_info = self._show_core_browser_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_browser_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_browser_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_browser_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browsers/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreBrowserNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_browser_profile(self, request):
+        r"""查询浏览器配置详情
+
+        该API用于查询浏览器配置详情。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreBrowserProfile
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserProfileRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserProfileResponse`
+        """
+        http_info = self._show_core_browser_profile_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_browser_profile_invoker(self, request):
+        http_info = self._show_core_browser_profile_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_browser_profile_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browser-profiles/{profile_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreBrowserProfileResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
+            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_browser_profile_nums_by_tags(self, request):
+        r"""根据标签查询浏览器配置数量
+
+        该API用于根据标签查询浏览器配置数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreBrowserProfileNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserProfileNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserProfileNumsByTagsResponse`
+        """
+        http_info = self._show_core_browser_profile_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_browser_profile_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_browser_profile_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_browser_profile_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/browser-profiles/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreBrowserProfileNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_browser_session(self, request):
+        r"""查询浏览器会话详情
+
+        该API用于查询浏览器会话详情。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreBrowserSession
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserSessionRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreBrowserSessionResponse`
+        """
+        http_info = self._show_core_browser_session_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_browser_session_invoker(self, request):
+        http_info = self._show_core_browser_session_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_browser_session_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/browser/{browser_id}/sessions/{session_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreBrowserSessionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agent_arts_code_interpreter_session_id' in local_var_params:
+            header_params['X-HW-AgentArts-Code-Interpreter-Session-Id'] = local_var_params['x_hw_agent_arts_code_interpreter_session_id']
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3887,7 +8483,206 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_code_interpreter_nums_by_tags(self, request):
+        r"""根据标签查询代码解释器数量
+
+        该API用于根据标签查询代码解释器数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreCodeInterpreterNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreCodeInterpreterNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreCodeInterpreterNumsByTagsResponse`
+        """
+        http_info = self._show_core_code_interpreter_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_code_interpreter_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_code_interpreter_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_code_interpreter_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/code-interpreters/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreCodeInterpreterNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_environment(self, request):
+        r"""获取环境详情
+
+        根据environment_id获取环境的详细信息。
+        **适用场景：**
+        查看某个环境的完整配置，包括入网网关、出网配置和SessionStorage开关。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreEnvironment
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreEnvironmentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreEnvironmentResponse`
+        """
+        http_info = self._show_core_environment_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_environment_invoker(self, request):
+        http_info = self._show_core_environment_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_environment_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/environments/{environment_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreEnvironmentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_environment_nums_by_tags(self, request):
+        r"""查询Environment资源实例数量
+
+        该接口用于根据标签过滤条件查询运行环境资源的数量。
+        **适用场景：**
+        根据标签条件统计运行环境资源数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreEnvironmentNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreEnvironmentNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreEnvironmentNumsByTagsResponse`
+        """
+        http_info = self._show_core_environment_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_environment_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_environment_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_environment_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/environments/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreEnvironmentNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -3952,7 +8747,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4017,7 +8812,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4084,7 +8879,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4149,7 +8944,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4216,7 +9011,74 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_managed_agent_nums_by_tags(self, request):
+        r"""查询ManagedAgent资源实例数量
+
+        该接口用于根据标签过滤条件查询托管智能体资源的数量。
+        **适用场景：**
+        根据标签条件统计托管智能体资源数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreManagedAgentNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreManagedAgentNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreManagedAgentNumsByTagsResponse`
+        """
+        http_info = self._show_core_managed_agent_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_managed_agent_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_managed_agent_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_managed_agent_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/managed-agents/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreManagedAgentNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4283,7 +9145,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4352,7 +9214,141 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_runtime_endpoint_nums_by_tags(self, request):
+        r"""查询RuntimeEndpoint资源实例数量
+
+        该接口用于根据标签过滤条件查询智能体运行时访问方式的资源数量。
+        **适用场景：**
+        根据标签条件查找对应的智能体运行时访问方式资源数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreRuntimeEndpointNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreRuntimeEndpointNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreRuntimeEndpointNumsByTagsResponse`
+        """
+        http_info = self._show_core_runtime_endpoint_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_runtime_endpoint_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_runtime_endpoint_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_runtime_endpoint_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtime-endpoints/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreRuntimeEndpointNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_runtime_nums_by_tags(self, request):
+        r"""查询Runtime资源实例数量
+
+        该接口用于根据标签过滤条件查询智能体运行时的资源数量。
+        **适用场景：**
+        根据标签条件查找对应的智能体运行时资源数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreRuntimeNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreRuntimeNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreRuntimeNumsByTagsResponse`
+        """
+        http_info = self._show_core_runtime_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_runtime_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_runtime_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_runtime_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/runtimes/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreRuntimeNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4417,7 +9413,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4431,9 +9427,9 @@ class AgentArtsClient(Client):
         return http_info
 
     def show_core_space_job(self, request):
-        r"""查询异步任务状态
+        r"""查询异步任务详情
 
-        查询服务异步任务的执行状态
+        查询服务异步任务详情。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -4484,7 +9480,74 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_space_nums_by_tags(self, request):
+        r"""根据标签查询记忆库数量
+
+        该接口用于根据标签过滤条件查询记忆库的资源数量。
+        **适用场景：**
+        根据标签条件查找对应的记忆库的资源数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreSpaceNumsByTags
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreSpaceNumsByTagsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreSpaceNumsByTagsResponse`
+        """
+        http_info = self._show_core_space_nums_by_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_space_nums_by_tags_invoker(self, request):
+        http_info = self._show_core_space_nums_by_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_space_nums_by_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/memory-space/resource-instances/count",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreSpaceNumsByTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4549,7 +9612,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4616,7 +9679,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4632,7 +9695,7 @@ class AgentArtsClient(Client):
     def show_custom_model_provider_nums_by_tags(self, request):
         r"""根据标签查询模型提供商数量
 
-        根据标签查询模型提供商数量。
+        根据标签查询模型提供商数量。**适用场景：** 根据标签条件查找对应模型提供商资源数量。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -4681,7 +9744,74 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def stop_core_browser_session(self, request):
+        r"""终止浏览器会话
+
+        该API用于终止浏览器会话。在调用15s后会话终止。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for StopCoreBrowserSession
+        :type request: :class:`huaweicloudsdkagentarts.v1.StopCoreBrowserSessionRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.StopCoreBrowserSessionResponse`
+        """
+        http_info = self._stop_core_browser_session_http_info(request)
+        return self._call_api(**http_info)
+
+    def stop_core_browser_session_invoker(self, request):
+        http_info = self._stop_core_browser_session_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _stop_core_browser_session_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/browser/{browser_id}/sessions/{session_id}/stop",
+            "request_type": request.__class__.__name__,
+            "response_type": "StopCoreBrowserSessionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+        if 'x_hw_agent_arts_code_interpreter_session_id' in local_var_params:
+            header_params['X-HW-AgentArts-Code-Interpreter-Session-Id'] = local_var_params['x_hw_agent_arts_code_interpreter_session_id']
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4748,7 +9878,149 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_agent(self, request):
+        r"""更新智能体
+
+        根据agent_id更新智能体的配置信息，仅传递需要更新的字段。更新后version自动+1。
+        **适用场景：**
+        修改智能体的模型配置。
+        更新工具列表或技能列表。
+        修改系统提示词。
+        更新记忆配置或可观测性配置。
+        **约束限制**：
+        - identity_configuration（入站身份认证）创建后不可修改，传递时忽略。
+        - environment_id可切换，切换时要求新旧环境网络配置一致。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCoreAgent
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentResponse`
+        """
+        http_info = self._update_core_agent_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_agent_invoker(self, request):
+        http_info = self._update_core_agent_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_core_agent_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/agents/{agent_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreAgentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_id' in local_var_params:
+            path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_browser(self, request):
+        r"""更新浏览器
+
+        该API用于更新浏览器配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCoreBrowser
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreBrowserRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreBrowserResponse`
+        """
+        http_info = self._update_core_browser_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_browser_invoker(self, request):
+        http_info = self._update_core_browser_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_core_browser_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/browsers/{browser_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreBrowserResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'browser_id' in local_var_params:
+            path_params['browser_id'] = local_var_params['browser_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4815,7 +10087,79 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_environment(self, request):
+        r"""更新环境
+
+        根据environment_id更新环境的配置信息，仅传递需要更新的字段。
+        **适用场景：**
+        修改入网网关ID、出网配置或SessionStorage开关。
+        **约束限制**：
+        未关联到智能体的环境支持修改。已关联到智能体的环境禁止修改，返回409错误。
+        环境不支持版本管理。修改后直接生效，新创建的智能体将使用最新配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCoreEnvironment
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreEnvironmentRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreEnvironmentResponse`
+        """
+        http_info = self._update_core_environment_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_environment_invoker(self, request):
+        http_info = self._update_core_environment_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_core_environment_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/environments/{environment_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreEnvironmentResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'environment_id' in local_var_params:
+            path_params['environment_id'] = local_var_params['environment_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4882,7 +10226,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -4951,7 +10295,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5018,7 +10362,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5085,7 +10429,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5157,7 +10501,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5224,7 +10568,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5293,7 +10637,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5360,7 +10704,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5427,7 +10771,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5496,7 +10840,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5563,7 +10907,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5628,7 +10972,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5693,7 +11037,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5758,7 +11102,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5821,13 +11165,13 @@ class AgentArtsClient(Client):
             query_params.append(('analysis_task_id', local_var_params['analysis_task_id']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
-            collection_formats['tag_key_exists'] = 'csv'
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
-            collection_formats['tag_key_matches'] = 'csv'
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
-            collection_formats['tag_value_matches'] = 'csv'
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
 
@@ -5844,7 +11188,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5909,7 +11253,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -5974,7 +11318,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6041,7 +11385,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6106,7 +11450,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6171,7 +11515,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6242,7 +11586,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6313,7 +11657,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6372,13 +11716,13 @@ class AgentArtsClient(Client):
             query_params.append(('status', local_var_params['status']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
-            collection_formats['tag_key_exists'] = 'csv'
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
-            collection_formats['tag_key_matches'] = 'csv'
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
-            collection_formats['tag_value_matches'] = 'csv'
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
 
@@ -6395,7 +11739,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6460,7 +11804,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6525,7 +11869,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6590,7 +11934,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6655,7 +11999,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6720,7 +12064,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6785,7 +12129,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6852,7 +12196,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6926,7 +12270,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6996,7 +12340,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7064,7 +12408,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7132,7 +12476,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7197,7 +12541,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7265,7 +12609,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7330,7 +12674,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7400,7 +12744,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7465,7 +12809,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7543,7 +12887,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7608,7 +12952,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7682,7 +13026,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7752,7 +13096,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7819,7 +13163,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7891,7 +13235,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -7962,7 +13306,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8031,7 +13375,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8105,7 +13449,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8175,7 +13519,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8243,7 +13587,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8313,7 +13657,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8383,7 +13727,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8448,7 +13792,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8518,7 +13862,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8590,7 +13934,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8657,7 +14001,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8720,7 +14064,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8785,7 +14129,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8852,7 +14196,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8919,7 +14263,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -8986,7 +14330,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9053,7 +14397,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9120,7 +14464,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9187,7 +14531,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9254,7 +14598,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9321,7 +14665,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9388,7 +14732,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9453,7 +14797,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9518,7 +14862,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9583,7 +14927,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9648,7 +14992,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9713,7 +15057,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9778,7 +15122,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9843,7 +15187,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9908,7 +15252,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -9973,7 +15317,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10041,7 +15385,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10109,7 +15453,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10174,7 +15518,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10239,7 +15583,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10306,7 +15650,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10380,7 +15724,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10458,7 +15802,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10531,7 +15875,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10600,7 +15944,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10665,7 +16009,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10732,7 +16076,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10797,7 +16141,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10864,7 +16208,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10929,7 +16273,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10994,7 +16338,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11057,7 +16401,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11124,7 +16468,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11191,7 +16535,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11258,7 +16602,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11325,7 +16669,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11392,7 +16736,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11459,7 +16803,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11526,7 +16870,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11593,7 +16937,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11660,7 +17004,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11725,7 +17069,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11794,7 +17138,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11859,7 +17203,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11928,7 +17272,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -11993,7 +17337,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12062,7 +17406,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12127,7 +17471,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12192,7 +17536,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12257,7 +17601,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12326,7 +17670,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12397,7 +17741,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12466,7 +17810,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12537,7 +17881,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12602,7 +17946,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12667,7 +18011,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12742,7 +18086,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12807,7 +18151,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12872,7 +18216,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -12937,7 +18281,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13003,7 +18347,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13068,7 +18412,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13133,7 +18477,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13202,7 +18546,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13273,7 +18617,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13332,13 +18676,13 @@ class AgentArtsClient(Client):
             query_params.append(('status', local_var_params['status']))
         if 'tag_key_exists' in local_var_params:
             query_params.append(('tag_key_exists', local_var_params['tag_key_exists']))
-            collection_formats['tag_key_exists'] = 'csv'
+            collection_formats['tag_key_exists'] = 'multi'
         if 'tag_key_matches' in local_var_params:
             query_params.append(('tag_key_matches', local_var_params['tag_key_matches']))
-            collection_formats['tag_key_matches'] = 'csv'
+            collection_formats['tag_key_matches'] = 'multi'
         if 'tag_value_matches' in local_var_params:
             query_params.append(('tag_value_matches', local_var_params['tag_value_matches']))
-            collection_formats['tag_value_matches'] = 'csv'
+            collection_formats['tag_value_matches'] = 'multi'
         if 'tag_match_policy' in local_var_params:
             query_params.append(('tag_match_policy', local_var_params['tag_match_policy']))
 
@@ -13355,7 +18699,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13420,7 +18764,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13485,7 +18829,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13552,7 +18896,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13621,7 +18965,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13690,7 +19034,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13757,7 +19101,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13826,7 +19170,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13895,7 +19239,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -13962,7 +19306,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14027,7 +19371,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14094,7 +19438,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14161,7 +19505,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14232,7 +19576,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14305,7 +19649,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14378,7 +19722,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14450,7 +19794,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14517,7 +19861,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14582,7 +19926,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14652,7 +19996,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14720,7 +20064,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14789,7 +20133,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14858,7 +20202,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14923,7 +20267,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -14990,7 +20334,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15061,7 +20405,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15130,7 +20474,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15197,7 +20541,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15268,7 +20612,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15341,7 +20685,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15411,7 +20755,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15474,9 +20818,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15541,7 +20885,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15606,7 +20950,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15679,7 +21023,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15744,9 +21088,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15825,7 +21169,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15910,7 +21254,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -15979,7 +21323,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16046,7 +21390,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16109,9 +21453,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16174,9 +21518,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16239,9 +21583,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16304,9 +21648,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16371,7 +21715,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16434,7 +21778,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16497,7 +21841,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16560,7 +21904,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16625,7 +21969,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16688,9 +22032,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16755,7 +22099,7 @@ class AgentArtsClient(Client):
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
 
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -16820,76 +22164,9 @@ class AgentArtsClient(Client):
         response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
+            ['application/json'])
 
-        auth_settings = []
-
-        http_info["cname"] = cname
-        http_info["collection_formats"] = collection_formats
-        http_info["path_params"] = path_params
-        http_info["query_params"] = query_params
-        http_info["header_params"] = header_params
-        http_info["post_params"] = form_params
-        http_info["body"] = body
-        http_info["response_headers"] = response_headers
-
-        return http_info
-
-    def update_ops_trace_feedback(self, request):
-        r"""trace数据点赞、点踩
-
-        trace数据点赞、点踩
-        
-        Please refer to HUAWEI cloud API Explorer for details.
-
-        :param request: Request instance for UpdateOpsTraceFeedback
-        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateOpsTraceFeedbackRequest`
-        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateOpsTraceFeedbackResponse`
-        """
-        http_info = self._update_ops_trace_feedback_http_info(request)
-        return self._call_api(**http_info)
-
-    def update_ops_trace_feedback_invoker(self, request):
-        http_info = self._update_ops_trace_feedback_http_info(request)
-        return SyncInvoker(self, http_info)
-
-    @classmethod
-    def _update_ops_trace_feedback_http_info(cls, request):
-        http_info = {
-            "method": "PUT",
-            "resource_path": "/v1/ops/observation/traces/{trace_id}/feedback",
-            "request_type": request.__class__.__name__,
-            "response_type": "UpdateOpsTraceFeedbackResponse"
-            }
-
-        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
-
-        cname = None
-
-        collection_formats = {}
-
-        path_params = {}
-        if 'trace_id' in local_var_params:
-            path_params['trace_id'] = local_var_params['trace_id']
-
-        query_params = []
-
-        header_params = {}
-
-        form_params = {}
-
-        body = None
-        if 'body' in local_var_params:
-            body = local_var_params['body']
-        if isinstance(request, SdkStreamRequest):
-            body = request.get_file_stream()
-
-        response_headers = []
-
-        header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json;charset=utf-8'])
-
-        auth_settings = []
+        auth_settings = ['BearerAuth', 'IAMToken']
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats

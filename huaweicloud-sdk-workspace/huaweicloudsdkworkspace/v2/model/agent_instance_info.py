@@ -20,6 +20,7 @@ class AgentInstanceInfo:
         'instance_name': 'str',
         'desktop_id': 'str',
         'region_id': 'str',
+        'project_id': 'str',
         'ai_agent_type': 'str',
         'agent_status': 'str',
         'desktop_status': 'str',
@@ -47,6 +48,7 @@ class AgentInstanceInfo:
         'instance_name': 'instance_name',
         'desktop_id': 'desktop_id',
         'region_id': 'region_id',
+        'project_id': 'project_id',
         'ai_agent_type': 'ai_agent_type',
         'agent_status': 'agent_status',
         'desktop_status': 'desktop_status',
@@ -68,7 +70,7 @@ class AgentInstanceInfo:
         'security_policy_control': 'security_policy_control'
     }
 
-    def __init__(self, id=None, instance_id=None, instance_name=None, desktop_id=None, region_id=None, ai_agent_type=None, agent_status=None, desktop_status=None, desktop_connection=None, model_config_status=None, channel_config_status=None, im_channel_configs=None, create_time=None, update_time=None, product_id=None, product_name=None, image_id=None, image_name=None, desktop_pool_id=None, user_name=None, risks=None, agent_version=None, enterprise_project_id=None, security_policy_control=None):
+    def __init__(self, id=None, instance_id=None, instance_name=None, desktop_id=None, region_id=None, project_id=None, ai_agent_type=None, agent_status=None, desktop_status=None, desktop_connection=None, model_config_status=None, channel_config_status=None, im_channel_configs=None, create_time=None, update_time=None, product_id=None, product_name=None, image_id=None, image_name=None, desktop_pool_id=None, user_name=None, risks=None, agent_version=None, enterprise_project_id=None, security_policy_control=None):
         r"""AgentInstanceInfo
 
         The model defined in huaweicloud sdk
@@ -83,6 +85,8 @@ class AgentInstanceInfo:
         :type desktop_id: str
         :param region_id: 区域 ID
         :type region_id: str
+        :param project_id: 项目 ID
+        :type project_id: str
         :param ai_agent_type: Agent 类型
         :type ai_agent_type: str
         :param agent_status: Agent 运行状态： - UNREACHABLE：连续3次心跳丢失（90秒无上报），触发告警 - ERROR：Agent进程健康检查连续失败3次或进程异常退出，尝试自动重启 - OFFLINE：桌面关机或重建中，停止心跳检测 - RUNNING：心跳正常且Agent进程健康检查通过
@@ -130,6 +134,7 @@ class AgentInstanceInfo:
         self._instance_name = None
         self._desktop_id = None
         self._region_id = None
+        self._project_id = None
         self._ai_agent_type = None
         self._agent_status = None
         self._desktop_status = None
@@ -161,6 +166,8 @@ class AgentInstanceInfo:
             self.desktop_id = desktop_id
         if region_id is not None:
             self.region_id = region_id
+        if project_id is not None:
+            self.project_id = project_id
         if ai_agent_type is not None:
             self.ai_agent_type = ai_agent_type
         if agent_status is not None:
@@ -309,6 +316,28 @@ class AgentInstanceInfo:
         :type region_id: str
         """
         self._region_id = region_id
+
+    @property
+    def project_id(self):
+        r"""Gets the project_id of this AgentInstanceInfo.
+
+        项目 ID
+
+        :return: The project_id of this AgentInstanceInfo.
+        :rtype: str
+        """
+        return self._project_id
+
+    @project_id.setter
+    def project_id(self, project_id):
+        r"""Sets the project_id of this AgentInstanceInfo.
+
+        项目 ID
+
+        :param project_id: The project_id of this AgentInstanceInfo.
+        :type project_id: str
+        """
+        self._project_id = project_id
 
     @property
     def ai_agent_type(self):

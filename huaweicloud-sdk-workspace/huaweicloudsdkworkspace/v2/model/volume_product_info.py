@@ -18,6 +18,7 @@ class VolumeProductInfo:
         'resource_spec_code': 'str',
         'volume_type': 'str',
         'volume_product_type': 'str',
+        'support_mode': 'str',
         'resource_type': 'str',
         'cloud_service_type': 'str',
         'domain_ids': 'list[str]',
@@ -31,6 +32,7 @@ class VolumeProductInfo:
         'resource_spec_code': 'resource_spec_code',
         'volume_type': 'volume_type',
         'volume_product_type': 'volume_product_type',
+        'support_mode': 'support_mode',
         'resource_type': 'resource_type',
         'cloud_service_type': 'cloud_service_type',
         'domain_ids': 'domain_ids',
@@ -40,7 +42,7 @@ class VolumeProductInfo:
         'throughput': 'throughput'
     }
 
-    def __init__(self, resource_spec_code=None, volume_type=None, volume_product_type=None, resource_type=None, cloud_service_type=None, domain_ids=None, name=None, status=None, iops=None, throughput=None):
+    def __init__(self, resource_spec_code=None, volume_type=None, volume_product_type=None, support_mode=None, resource_type=None, cloud_service_type=None, domain_ids=None, name=None, status=None, iops=None, throughput=None):
         r"""VolumeProductInfo
 
         The model defined in huaweicloud sdk
@@ -51,6 +53,8 @@ class VolumeProductInfo:
         :type volume_type: str
         :param volume_product_type: 产品类型：workspace。
         :type volume_product_type: str
+        :param support_mode: 磁盘套餐可用性状态： - CREATE_AND_EXPAND: 支持创建和扩容 - EXPAND_ONLY: 仅支持扩容（不允许新创建） - NONE: 不可用（已下架）
+        :type support_mode: str
         :param resource_type: 资源类型。
         :type resource_type: str
         :param cloud_service_type: 云服务类型。
@@ -72,6 +76,7 @@ class VolumeProductInfo:
         self._resource_spec_code = None
         self._volume_type = None
         self._volume_product_type = None
+        self._support_mode = None
         self._resource_type = None
         self._cloud_service_type = None
         self._domain_ids = None
@@ -87,6 +92,8 @@ class VolumeProductInfo:
             self.volume_type = volume_type
         if volume_product_type is not None:
             self.volume_product_type = volume_product_type
+        if support_mode is not None:
+            self.support_mode = support_mode
         if resource_type is not None:
             self.resource_type = resource_type
         if cloud_service_type is not None:
@@ -167,6 +174,28 @@ class VolumeProductInfo:
         :type volume_product_type: str
         """
         self._volume_product_type = volume_product_type
+
+    @property
+    def support_mode(self):
+        r"""Gets the support_mode of this VolumeProductInfo.
+
+        磁盘套餐可用性状态： - CREATE_AND_EXPAND: 支持创建和扩容 - EXPAND_ONLY: 仅支持扩容（不允许新创建） - NONE: 不可用（已下架）
+
+        :return: The support_mode of this VolumeProductInfo.
+        :rtype: str
+        """
+        return self._support_mode
+
+    @support_mode.setter
+    def support_mode(self, support_mode):
+        r"""Sets the support_mode of this VolumeProductInfo.
+
+        磁盘套餐可用性状态： - CREATE_AND_EXPAND: 支持创建和扩容 - EXPAND_ONLY: 仅支持扩容（不允许新创建） - NONE: 不可用（已下架）
+
+        :param support_mode: The support_mode of this VolumeProductInfo.
+        :type support_mode: str
+        """
+        self._support_mode = support_mode
 
     @property
     def resource_type(self):

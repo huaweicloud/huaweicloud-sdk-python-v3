@@ -16,7 +16,7 @@ class ShowGcTaskRequest:
 
     openapi_types = {
         'instance_id': 'str',
-        'gc_id': 'int'
+        'gc_id': 'str'
     }
 
     attribute_map = {
@@ -32,7 +32,7 @@ class ShowGcTaskRequest:
         :param instance_id: 企业仓库实例ID
         :type instance_id: str
         :param gc_id: 任务ID
-        :type gc_id: int
+        :type gc_id: str
         """
         
         
@@ -73,7 +73,7 @@ class ShowGcTaskRequest:
         任务ID
 
         :return: The gc_id of this ShowGcTaskRequest.
-        :rtype: int
+        :rtype: str
         """
         return self._gc_id
 
@@ -84,7 +84,7 @@ class ShowGcTaskRequest:
         任务ID
 
         :param gc_id: The gc_id of this ShowGcTaskRequest.
-        :type gc_id: int
+        :type gc_id: str
         """
         self._gc_id = gc_id
 

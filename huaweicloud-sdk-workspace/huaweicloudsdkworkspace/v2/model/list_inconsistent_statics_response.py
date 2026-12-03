@@ -19,17 +19,19 @@ class ListInconsistentStaticsResponse(SdkResponse):
         'product_id': 'int',
         'image_id': 'int',
         'disk_num': 'int',
-        'disk_size': 'int'
+        'disk_size': 'int',
+        'disk_type': 'int'
     }
 
     attribute_map = {
         'product_id': 'product_id',
         'image_id': 'image_id',
         'disk_num': 'disk_num',
-        'disk_size': 'disk_size'
+        'disk_size': 'disk_size',
+        'disk_type': 'disk_type'
     }
 
-    def __init__(self, product_id=None, image_id=None, disk_num=None, disk_size=None):
+    def __init__(self, product_id=None, image_id=None, disk_num=None, disk_size=None, disk_type=None):
         r"""ListInconsistentStaticsResponse
 
         The model defined in huaweicloud sdk
@@ -42,6 +44,8 @@ class ListInconsistentStaticsResponse(SdkResponse):
         :type disk_num: int
         :param disk_size: 统计磁盘累加容量与桌面池配置不一致的桌面数量
         :type disk_size: int
+        :param disk_type: 统计磁盘类型与桌面池配置不一致的桌面数量
+        :type disk_type: int
         """
         
         super().__init__()
@@ -50,6 +54,7 @@ class ListInconsistentStaticsResponse(SdkResponse):
         self._image_id = None
         self._disk_num = None
         self._disk_size = None
+        self._disk_type = None
         self.discriminator = None
 
         if product_id is not None:
@@ -60,6 +65,8 @@ class ListInconsistentStaticsResponse(SdkResponse):
             self.disk_num = disk_num
         if disk_size is not None:
             self.disk_size = disk_size
+        if disk_type is not None:
+            self.disk_type = disk_type
 
     @property
     def product_id(self):
@@ -148,6 +155,28 @@ class ListInconsistentStaticsResponse(SdkResponse):
         :type disk_size: int
         """
         self._disk_size = disk_size
+
+    @property
+    def disk_type(self):
+        r"""Gets the disk_type of this ListInconsistentStaticsResponse.
+
+        统计磁盘类型与桌面池配置不一致的桌面数量
+
+        :return: The disk_type of this ListInconsistentStaticsResponse.
+        :rtype: int
+        """
+        return self._disk_type
+
+    @disk_type.setter
+    def disk_type(self, disk_type):
+        r"""Sets the disk_type of this ListInconsistentStaticsResponse.
+
+        统计磁盘类型与桌面池配置不一致的桌面数量
+
+        :param disk_type: The disk_type of this ListInconsistentStaticsResponse.
+        :type disk_type: int
+        """
+        self._disk_type = disk_type
 
     def to_dict(self):
         import warnings

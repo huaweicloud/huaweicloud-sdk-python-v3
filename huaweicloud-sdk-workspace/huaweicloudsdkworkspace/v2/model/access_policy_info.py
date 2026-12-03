@@ -41,9 +41,9 @@ class AccessPolicyInfo:
 
         :param policy_name: 策略名。
         :type policy_name: str
-        :param blacklist_type: 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网
+        :param blacklist_type: 黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线
         :type blacklist_type: str
-        :param access_control_type: 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        :param access_control_type: 访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
         :type access_control_type: str
         :param ip_list: 策略的ip列表。
         :type ip_list: list[:class:`huaweicloudsdkworkspace.v2.IpInfo`]
@@ -107,7 +107,7 @@ class AccessPolicyInfo:
     def blacklist_type(self):
         r"""Gets the blacklist_type of this AccessPolicyInfo.
 
-        黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网
+        黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线
 
         :return: The blacklist_type of this AccessPolicyInfo.
         :rtype: str
@@ -118,7 +118,7 @@ class AccessPolicyInfo:
     def blacklist_type(self, blacklist_type):
         r"""Sets the blacklist_type of this AccessPolicyInfo.
 
-        黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网
+        黑名单类型，当前黑名单只支持互联网。 * INTERNET： 互联网 * DEDICATED： 专线
 
         :param blacklist_type: The blacklist_type of this AccessPolicyInfo.
         :type blacklist_type: str
@@ -129,7 +129,7 @@ class AccessPolicyInfo:
     def access_control_type(self):
         r"""Gets the access_control_type of this AccessPolicyInfo.
 
-        访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
 
         :return: The access_control_type of this AccessPolicyInfo.
         :rtype: str
@@ -140,7 +140,7 @@ class AccessPolicyInfo:
     def access_control_type(self, access_control_type):
         r"""Sets the access_control_type of this AccessPolicyInfo.
 
-        访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型 * IP_WHITE_LIST： IP白名单
+        访问控制类型。默认为接入类型 * ACCESS_TYPE： 接入类型（含专线和互联网接入） * IP_WHITE_LIST： IP白名单
 
         :param access_control_type: The access_control_type of this AccessPolicyInfo.
         :type access_control_type: str

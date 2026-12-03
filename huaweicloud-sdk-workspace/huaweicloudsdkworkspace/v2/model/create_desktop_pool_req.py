@@ -38,7 +38,8 @@ class CreateDesktopPoolReq:
         'autoscale_policy': 'AutoscalePolicy',
         'user_reset_policy': 'UserResetPolicy',
         'desktop_name_policy_id': 'str',
-        'domain': 'str'
+        'domain': 'str',
+        'backup_vault_id': 'str'
     }
 
     attribute_map = {
@@ -65,10 +66,11 @@ class CreateDesktopPoolReq:
         'autoscale_policy': 'autoscale_policy',
         'user_reset_policy': 'user_reset_policy',
         'desktop_name_policy_id': 'desktop_name_policy_id',
-        'domain': 'domain'
+        'domain': 'domain',
+        'backup_vault_id': 'backup_vault_id'
     }
 
-    def __init__(self, name=None, type=None, size=None, description=None, availability_zone=None, product_id=None, flavor_id=None, image_type=None, image_id=None, root_volume=None, data_volumes=None, vpc_id=None, subnet_ids=None, security_groups=None, authorized_objects=None, ou_name=None, tags=None, enterprise_project_id=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, desktop_name_policy_id=None, domain=None):
+    def __init__(self, name=None, type=None, size=None, description=None, availability_zone=None, product_id=None, flavor_id=None, image_type=None, image_id=None, root_volume=None, data_volumes=None, vpc_id=None, subnet_ids=None, security_groups=None, authorized_objects=None, ou_name=None, tags=None, enterprise_project_id=None, disconnected_retention_period=None, enable_autoscale=None, autoscale_policy=None, user_reset_policy=None, desktop_name_policy_id=None, domain=None, backup_vault_id=None):
         r"""CreateDesktopPoolReq
 
         The model defined in huaweicloud sdk
@@ -121,6 +123,8 @@ class CreateDesktopPoolReq:
         :type desktop_name_policy_id: str
         :param domain: 桌面分配的域。
         :type domain: str
+        :param backup_vault_id: CBR资源备份存储库ID，用于绑定云桌面。
+        :type backup_vault_id: str
         """
         
         
@@ -149,6 +153,7 @@ class CreateDesktopPoolReq:
         self._user_reset_policy = None
         self._desktop_name_policy_id = None
         self._domain = None
+        self._backup_vault_id = None
         self.discriminator = None
 
         self.name = name
@@ -191,6 +196,8 @@ class CreateDesktopPoolReq:
             self.desktop_name_policy_id = desktop_name_policy_id
         if domain is not None:
             self.domain = domain
+        if backup_vault_id is not None:
+            self.backup_vault_id = backup_vault_id
 
     @property
     def name(self):
@@ -707,6 +714,28 @@ class CreateDesktopPoolReq:
         :type domain: str
         """
         self._domain = domain
+
+    @property
+    def backup_vault_id(self):
+        r"""Gets the backup_vault_id of this CreateDesktopPoolReq.
+
+        CBR资源备份存储库ID，用于绑定云桌面。
+
+        :return: The backup_vault_id of this CreateDesktopPoolReq.
+        :rtype: str
+        """
+        return self._backup_vault_id
+
+    @backup_vault_id.setter
+    def backup_vault_id(self, backup_vault_id):
+        r"""Sets the backup_vault_id of this CreateDesktopPoolReq.
+
+        CBR资源备份存储库ID，用于绑定云桌面。
+
+        :param backup_vault_id: The backup_vault_id of this CreateDesktopPoolReq.
+        :type backup_vault_id: str
+        """
+        self._backup_vault_id = backup_vault_id
 
     def to_dict(self):
         result = {}

@@ -14,6 +14,7 @@ class AuthTypeEnum:
     USER_PASSWORD = "USER_PASSWORD"
     FINGER = "FINGER"
     SAML2 = "SAML2"
+    KERBEROS_THIRD_SSO = "KERBEROS_THIRD_SSO"
     """
     Attributes:
       openapi_types (dict): The key is attribute name

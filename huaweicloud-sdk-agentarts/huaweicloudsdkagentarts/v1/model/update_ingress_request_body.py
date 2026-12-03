@@ -16,15 +16,17 @@ class UpdateIngressRequestBody:
 
     openapi_types = {
         'description': 'str',
-        'enable_public_network': 'bool'
+        'enable_public_network': 'bool',
+        'vpc': 'CoreIngressVpcConfig'
     }
 
     attribute_map = {
         'description': 'description',
-        'enable_public_network': 'enable_public_network'
+        'enable_public_network': 'enable_public_network',
+        'vpc': 'vpc'
     }
 
-    def __init__(self, description=None, enable_public_network=None):
+    def __init__(self, description=None, enable_public_network=None, vpc=None):
         r"""UpdateIngressRequestBody
 
         The model defined in huaweicloud sdk
@@ -33,18 +35,23 @@ class UpdateIngressRequestBody:
         :type description: str
         :param enable_public_network: **参数解释**： 是否启用公网访问。
         :type enable_public_network: bool
+        :param vpc: 
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
         """
         
         
 
         self._description = None
         self._enable_public_network = None
+        self._vpc = None
         self.discriminator = None
 
         if description is not None:
             self.description = description
         if enable_public_network is not None:
             self.enable_public_network = enable_public_network
+        if vpc is not None:
+            self.vpc = vpc
 
     @property
     def description(self):
@@ -89,6 +96,24 @@ class UpdateIngressRequestBody:
         :type enable_public_network: bool
         """
         self._enable_public_network = enable_public_network
+
+    @property
+    def vpc(self):
+        r"""Gets the vpc of this UpdateIngressRequestBody.
+
+        :return: The vpc of this UpdateIngressRequestBody.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        """
+        return self._vpc
+
+    @vpc.setter
+    def vpc(self, vpc):
+        r"""Sets the vpc of this UpdateIngressRequestBody.
+
+        :param vpc: The vpc of this UpdateIngressRequestBody.
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        """
+        self._vpc = vpc
 
     def to_dict(self):
         result = {}

@@ -12028,79 +12028,6 @@ class HssClient(Client):
 
         return http_info
 
-    def list_serverless_asset(self, request):
-        r"""查询Serverless资产列表--接口已废弃
-
-        查询Serverless资产列表--接口已废弃
-        
-        Please refer to HUAWEI cloud API Explorer for details.
-
-        :param request: Request instance for ListServerlessAsset
-        :type request: :class:`huaweicloudsdkhss.v5.ListServerlessAssetRequest`
-        :rtype: :class:`huaweicloudsdkhss.v5.ListServerlessAssetResponse`
-        """
-        warnings.warn("Method 'list_serverless_asset' of HssClient is deprecated and will be removed in the future versions", DeprecationWarning)
-        http_info = self._list_serverless_asset_http_info(request)
-        return self._call_api(**http_info)
-
-    def list_serverless_asset_invoker(self, request):
-        warnings.warn("Method 'list_serverless_asset_invoker' of HssClient is deprecated and will be removed in the future versions", DeprecationWarning)
-        http_info = self._list_serverless_asset_http_info(request)
-        return SyncInvoker(self, http_info)
-
-    @classmethod
-    def _list_serverless_asset_http_info(cls, request):
-        http_info = {
-            "method": "GET",
-            "resource_path": "/v5/{project_id}/serverless/asset",
-            "request_type": request.__class__.__name__,
-            "response_type": "ListServerlessAssetResponse"
-            }
-
-        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
-
-        cname = None
-
-        collection_formats = {}
-
-        path_params = {}
-
-        query_params = []
-        if 'enterprise_project_id' in local_var_params:
-            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
-        if 'limit' in local_var_params:
-            query_params.append(('limit', local_var_params['limit']))
-        if 'offset' in local_var_params:
-            query_params.append(('offset', local_var_params['offset']))
-        if 'category' in local_var_params:
-            query_params.append(('category', local_var_params['category']))
-
-        header_params = {}
-
-        form_params = {}
-
-        body = None
-        if isinstance(request, SdkStreamRequest):
-            body = request.get_file_stream()
-
-        response_headers = []
-
-        header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json'])
-
-        auth_settings = []
-
-        http_info["cname"] = cname
-        http_info["collection_formats"] = collection_formats
-        http_info["path_params"] = path_params
-        http_info["query_params"] = query_params
-        http_info["header_params"] = header_params
-        http_info["post_params"] = form_params
-        http_info["body"] = body
-        http_info["response_headers"] = response_headers
-
-        return http_info
-
     def list_serverless_asset_detail(self, request):
         r"""查询Serverless资产详细信息--接口已废弃
 
@@ -38592,6 +38519,79 @@ class HssClient(Client):
             query_params.append(('limit', local_var_params['limit']))
         if 'offset' in local_var_params:
             query_params.append(('offset', local_var_params['offset']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_serverless_asset(self, request):
+        r"""查询Serverless资产列表
+
+        查询Serverless资产列表
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListServerlessAsset
+        :type request: :class:`huaweicloudsdkhss.v5.ListServerlessAssetRequest`
+        :rtype: :class:`huaweicloudsdkhss.v5.ListServerlessAssetResponse`
+        """
+        http_info = self._list_serverless_asset_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_serverless_asset_invoker(self, request):
+        http_info = self._list_serverless_asset_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_serverless_asset_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v5/{project_id}/serverless/asset",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListServerlessAssetResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'enterprise_project_id' in local_var_params:
+            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'category' in local_var_params:
+            query_params.append(('category', local_var_params['category']))
+        if 'protect_status' in local_var_params:
+            query_params.append(('protect_status', local_var_params['protect_status']))
 
         header_params = {}
 

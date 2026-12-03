@@ -20,7 +20,8 @@ class ExecuteTriggerUpgradeRequestBody:
         'description': 'str',
         'is_notify': 'int',
         'extra_params': 'str',
-        'desktop_sids': 'list[str]'
+        'desktop_sids': 'list[str]',
+        'image_ids': 'list[str]'
     }
 
     attribute_map = {
@@ -29,10 +30,11 @@ class ExecuteTriggerUpgradeRequestBody:
         'description': 'description',
         'is_notify': 'is_notify',
         'extra_params': 'extra_params',
-        'desktop_sids': 'desktop_sids'
+        'desktop_sids': 'desktop_sids',
+        'image_ids': 'image_ids'
     }
 
-    def __init__(self, is_force_execute=None, target_version=None, description=None, is_notify=None, extra_params=None, desktop_sids=None):
+    def __init__(self, is_force_execute=None, target_version=None, description=None, is_notify=None, extra_params=None, desktop_sids=None, image_ids=None):
         r"""ExecuteTriggerUpgradeRequestBody
 
         The model defined in huaweicloud sdk
@@ -49,6 +51,8 @@ class ExecuteTriggerUpgradeRequestBody:
         :type extra_params: str
         :param desktop_sids: 桌面sids列表
         :type desktop_sids: list[str]
+        :param image_ids: 镜像ids列表
+        :type image_ids: list[str]
         """
         
         
@@ -59,6 +63,7 @@ class ExecuteTriggerUpgradeRequestBody:
         self._is_notify = None
         self._extra_params = None
         self._desktop_sids = None
+        self._image_ids = None
         self.discriminator = None
 
         self.is_force_execute = is_force_execute
@@ -70,6 +75,8 @@ class ExecuteTriggerUpgradeRequestBody:
             self.extra_params = extra_params
         if desktop_sids is not None:
             self.desktop_sids = desktop_sids
+        if image_ids is not None:
+            self.image_ids = image_ids
 
     @property
     def is_force_execute(self):
@@ -202,6 +209,28 @@ class ExecuteTriggerUpgradeRequestBody:
         :type desktop_sids: list[str]
         """
         self._desktop_sids = desktop_sids
+
+    @property
+    def image_ids(self):
+        r"""Gets the image_ids of this ExecuteTriggerUpgradeRequestBody.
+
+        镜像ids列表
+
+        :return: The image_ids of this ExecuteTriggerUpgradeRequestBody.
+        :rtype: list[str]
+        """
+        return self._image_ids
+
+    @image_ids.setter
+    def image_ids(self, image_ids):
+        r"""Sets the image_ids of this ExecuteTriggerUpgradeRequestBody.
+
+        镜像ids列表
+
+        :param image_ids: The image_ids of this ExecuteTriggerUpgradeRequestBody.
+        :type image_ids: list[str]
+        """
+        self._image_ids = image_ids
 
     def to_dict(self):
         result = {}

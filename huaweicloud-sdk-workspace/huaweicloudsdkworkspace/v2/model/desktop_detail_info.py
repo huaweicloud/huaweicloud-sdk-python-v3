@@ -25,6 +25,7 @@ class DesktopDetailInfo:
         'user_list': 'list[str]',
         'user_group_list': 'list[str]',
         'desktop_type': 'str',
+        'desktop_pool_type': 'str',
         'metadata': 'dict(str, str)',
         'flavor': 'FlavorInfo',
         'status': 'str',
@@ -78,6 +79,7 @@ class DesktopDetailInfo:
         'user_list': 'user_list',
         'user_group_list': 'user_group_list',
         'desktop_type': 'desktop_type',
+        'desktop_pool_type': 'desktop_pool_type',
         'metadata': 'metadata',
         'flavor': 'flavor',
         'status': 'status',
@@ -120,7 +122,7 @@ class DesktopDetailInfo:
         'agent_version': 'agent_version'
     }
 
-    def __init__(self, desktop_id=None, computer_name=None, os_host_name=None, addresses=None, ip_addresses=None, ipv4=None, ipv6=None, user_list=None, user_group_list=None, desktop_type=None, metadata=None, flavor=None, status=None, task_status=None, domain_status=None, in_maintenance_mode=None, created=None, security_groups=None, login_status=None, user_name=None, attach_user_infos=None, product_id=None, share_resource_sku=None, root_volume=None, data_volumes=None, user_group=None, availability_zone=None, site_type=None, site_name=None, product=None, ou_name=None, os_version=None, sid=None, order_id=None, tags=None, is_support_internet=None, internet_mode=None, internet_mode_list=None, is_attaching_eip=None, attach_state=None, enterprise_project_id=None, subnet_id=None, bill_resource_id=None, process=None, root_resource_id=None, hour_package_info=None, is_freeze=None, isolated=None, domain=None, agent_version=None):
+    def __init__(self, desktop_id=None, computer_name=None, os_host_name=None, addresses=None, ip_addresses=None, ipv4=None, ipv6=None, user_list=None, user_group_list=None, desktop_type=None, desktop_pool_type=None, metadata=None, flavor=None, status=None, task_status=None, domain_status=None, in_maintenance_mode=None, created=None, security_groups=None, login_status=None, user_name=None, attach_user_infos=None, product_id=None, share_resource_sku=None, root_volume=None, data_volumes=None, user_group=None, availability_zone=None, site_type=None, site_name=None, product=None, ou_name=None, os_version=None, sid=None, order_id=None, tags=None, is_support_internet=None, internet_mode=None, internet_mode_list=None, is_attaching_eip=None, attach_state=None, enterprise_project_id=None, subnet_id=None, bill_resource_id=None, process=None, root_resource_id=None, hour_package_info=None, is_freeze=None, isolated=None, domain=None, agent_version=None):
         r"""DesktopDetailInfo
 
         The model defined in huaweicloud sdk
@@ -145,6 +147,8 @@ class DesktopDetailInfo:
         :type user_group_list: list[str]
         :param desktop_type: 桌面类型。  - DEDICATED：专属桌面。 - SHARED: 多用户桌面 - POOLED: 池桌面
         :type desktop_type: str
+        :param desktop_pool_type: 桌面池类型。  - DYNAMIC：动态池。 - STATIC：静态池。
+        :type desktop_pool_type: str
         :param metadata: 桌面元数据。   - image_name 创建桌面的镜像名称。 - image_cloud_service_type 镜像云服务类型。 - image_resource_type 镜像资源类型。 - image_spec_code 镜像规格编码。 - image_bill_resource_id 镜像计费资源ID。 - metering.image_id 镜像ID。 - metering.resourcespeccode 桌面资源编码。 - metering.resourcetype 桌面资源类型。 - os_bit 操作系统位数：32或64。 - os_type 操作系统类型：Linux、Windows或Others。 - desktop_os_version 操作系统版本。
         :type metadata: dict(str, str)
         :param flavor: 
@@ -239,6 +243,7 @@ class DesktopDetailInfo:
         self._user_list = None
         self._user_group_list = None
         self._desktop_type = None
+        self._desktop_pool_type = None
         self._metadata = None
         self._flavor = None
         self._status = None
@@ -301,6 +306,8 @@ class DesktopDetailInfo:
             self.user_group_list = user_group_list
         if desktop_type is not None:
             self.desktop_type = desktop_type
+        if desktop_pool_type is not None:
+            self.desktop_pool_type = desktop_pool_type
         if metadata is not None:
             self.metadata = metadata
         if flavor is not None:
@@ -601,6 +608,28 @@ class DesktopDetailInfo:
         :type desktop_type: str
         """
         self._desktop_type = desktop_type
+
+    @property
+    def desktop_pool_type(self):
+        r"""Gets the desktop_pool_type of this DesktopDetailInfo.
+
+        桌面池类型。  - DYNAMIC：动态池。 - STATIC：静态池。
+
+        :return: The desktop_pool_type of this DesktopDetailInfo.
+        :rtype: str
+        """
+        return self._desktop_pool_type
+
+    @desktop_pool_type.setter
+    def desktop_pool_type(self, desktop_pool_type):
+        r"""Sets the desktop_pool_type of this DesktopDetailInfo.
+
+        桌面池类型。  - DYNAMIC：动态池。 - STATIC：静态池。
+
+        :param desktop_pool_type: The desktop_pool_type of this DesktopDetailInfo.
+        :type desktop_pool_type: str
+        """
+        self._desktop_pool_type = desktop_pool_type
 
     @property
     def metadata(self):

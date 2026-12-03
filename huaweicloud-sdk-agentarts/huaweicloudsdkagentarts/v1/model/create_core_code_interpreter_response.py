@@ -19,6 +19,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         'id': 'str',
         'name': 'str',
         'description': 'str',
+        'is_check_permission': 'bool',
         'created_at': 'datetime',
         'updated_at': 'datetime',
         'execution_agency_name': 'str',
@@ -37,6 +38,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         'id': 'id',
         'name': 'name',
         'description': 'description',
+        'is_check_permission': 'is_check_permission',
         'created_at': 'created_at',
         'updated_at': 'updated_at',
         'execution_agency_name': 'execution_agency_name',
@@ -51,7 +53,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         'api_key_name': 'api_key_name'
     }
 
-    def __init__(self, id=None, name=None, description=None, created_at=None, updated_at=None, execution_agency_name=None, agent_gateway_id=None, workload_identity=None, access_endpoint=None, observability=None, tags=None, status=None, network_config=None, auth_type=None, api_key_name=None):
+    def __init__(self, id=None, name=None, description=None, is_check_permission=None, created_at=None, updated_at=None, execution_agency_name=None, agent_gateway_id=None, workload_identity=None, access_endpoint=None, observability=None, tags=None, status=None, network_config=None, auth_type=None, api_key_name=None):
         r"""CreateCoreCodeInterpreterResponse
 
         The model defined in huaweicloud sdk
@@ -62,9 +64,11 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         :type name: str
         :param description: **参数解释：** 工具的描述。 **取值范围：** 任意字符，长度不能超过4096个字符
         :type description: str
-        :param created_at: **参数解释：** 创建时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        :param is_check_permission: **参数解释：** 是否开启IAM入站细粒度鉴权。 **取值范围：** true或false。  
+        :type is_check_permission: bool
+        :param created_at: **参数解释：** 创建时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
         :type created_at: datetime
-        :param updated_at: **参数解释：** 更新时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        :param updated_at: **参数解释：** 更新时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
         :type updated_at: datetime
         :param execution_agency_name: **参数解释：** 为工具提供访问云服务的权限的IAM委托名。 **取值范围：** IAM委托名长度必须在1-64个字符之间，字符规则以IAM服务校验规则为准。
         :type execution_agency_name: str
@@ -93,6 +97,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         self._id = None
         self._name = None
         self._description = None
+        self._is_check_permission = None
         self._created_at = None
         self._updated_at = None
         self._execution_agency_name = None
@@ -113,6 +118,8 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
             self.name = name
         if description is not None:
             self.description = description
+        if is_check_permission is not None:
+            self.is_check_permission = is_check_permission
         if created_at is not None:
             self.created_at = created_at
         if updated_at is not None:
@@ -205,10 +212,32 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
         self._description = description
 
     @property
+    def is_check_permission(self):
+        r"""Gets the is_check_permission of this CreateCoreCodeInterpreterResponse.
+
+        **参数解释：** 是否开启IAM入站细粒度鉴权。 **取值范围：** true或false。  
+
+        :return: The is_check_permission of this CreateCoreCodeInterpreterResponse.
+        :rtype: bool
+        """
+        return self._is_check_permission
+
+    @is_check_permission.setter
+    def is_check_permission(self, is_check_permission):
+        r"""Sets the is_check_permission of this CreateCoreCodeInterpreterResponse.
+
+        **参数解释：** 是否开启IAM入站细粒度鉴权。 **取值范围：** true或false。  
+
+        :param is_check_permission: The is_check_permission of this CreateCoreCodeInterpreterResponse.
+        :type is_check_permission: bool
+        """
+        self._is_check_permission = is_check_permission
+
+    @property
     def created_at(self):
         r"""Gets the created_at of this CreateCoreCodeInterpreterResponse.
 
-        **参数解释：** 创建时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        **参数解释：** 创建时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
 
         :return: The created_at of this CreateCoreCodeInterpreterResponse.
         :rtype: datetime
@@ -219,7 +248,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this CreateCoreCodeInterpreterResponse.
 
-        **参数解释：** 创建时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        **参数解释：** 创建时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this CreateCoreCodeInterpreterResponse.
         :type created_at: datetime
@@ -230,7 +259,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this CreateCoreCodeInterpreterResponse.
 
-        **参数解释：** 更新时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        **参数解释：** 更新时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
 
         :return: The updated_at of this CreateCoreCodeInterpreterResponse.
         :rtype: datetime
@@ -241,7 +270,7 @@ class CreateCoreCodeInterpreterResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this CreateCoreCodeInterpreterResponse.
 
-        **参数解释：** 更新时间。 **取值范围：** ISO 8601格式的时间字符串，例如：2026-04-09T08:29:59.922+00:00。
+        **参数解释：** 更新时间。使用ISO 8601格式，例如：2026-04-09T08:29:59.922+00:00。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this CreateCoreCodeInterpreterResponse.
         :type updated_at: datetime

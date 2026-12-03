@@ -17,16 +17,18 @@ class CoreRunVpcConfigResp:
     openapi_types = {
         'vpc_id': 'str',
         'subnet_id': 'str',
-        'security_group_ids': 'list[str]'
+        'security_group_ids': 'list[str]',
+        'project_id': 'str'
     }
 
     attribute_map = {
         'vpc_id': 'vpc_id',
         'subnet_id': 'subnet_id',
-        'security_group_ids': 'security_group_ids'
+        'security_group_ids': 'security_group_ids',
+        'project_id': 'project_id'
     }
 
-    def __init__(self, vpc_id=None, subnet_id=None, security_group_ids=None):
+    def __init__(self, vpc_id=None, subnet_id=None, security_group_ids=None, project_id=None):
         r"""CoreRunVpcConfigResp
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class CoreRunVpcConfigResp:
         :type subnet_id: str
         :param security_group_ids: **参数解释**: VPC关联的安全组ID列表。 **取值范围**: 元素个数0-10个，每个安全组值的长度为 1 - 36 个字符。 
         :type security_group_ids: list[str]
+        :param project_id: **参数解释**: VPC网络关联的项目ID。 **取值范围**: 长度为 1 - 64 个字符。 
+        :type project_id: str
         """
         
         
@@ -44,12 +48,15 @@ class CoreRunVpcConfigResp:
         self._vpc_id = None
         self._subnet_id = None
         self._security_group_ids = None
+        self._project_id = None
         self.discriminator = None
 
         self.vpc_id = vpc_id
         self.subnet_id = subnet_id
         if security_group_ids is not None:
             self.security_group_ids = security_group_ids
+        if project_id is not None:
+            self.project_id = project_id
 
     @property
     def vpc_id(self):
@@ -116,6 +123,28 @@ class CoreRunVpcConfigResp:
         :type security_group_ids: list[str]
         """
         self._security_group_ids = security_group_ids
+
+    @property
+    def project_id(self):
+        r"""Gets the project_id of this CoreRunVpcConfigResp.
+
+        **参数解释**: VPC网络关联的项目ID。 **取值范围**: 长度为 1 - 64 个字符。 
+
+        :return: The project_id of this CoreRunVpcConfigResp.
+        :rtype: str
+        """
+        return self._project_id
+
+    @project_id.setter
+    def project_id(self, project_id):
+        r"""Sets the project_id of this CoreRunVpcConfigResp.
+
+        **参数解释**: VPC网络关联的项目ID。 **取值范围**: 长度为 1 - 64 个字符。 
+
+        :param project_id: The project_id of this CoreRunVpcConfigResp.
+        :type project_id: str
+        """
+        self._project_id = project_id
 
     def to_dict(self):
         result = {}

@@ -16,47 +16,134 @@ class ShowInstanceArtifactManifestResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'body': 'str'
+        'schema_version': 'int',
+        'media_type': 'str',
+        'config': 'ManifestDescriptor',
+        'layers': 'list[ManifestDescriptor]'
     }
 
     attribute_map = {
-        'body': 'body'
+        'schema_version': 'schemaVersion',
+        'media_type': 'mediaType',
+        'config': 'config',
+        'layers': 'layers'
     }
 
-    def __init__(self, body=None):
+    def __init__(self, schema_version=None, media_type=None, config=None, layers=None):
         r"""ShowInstanceArtifactManifestResponse
 
         The model defined in huaweicloud sdk
 
-        :param body: 
-        :type body: str
+        :param schema_version: Manifest的schema版本号
+        :type schema_version: int
+        :param media_type: Manifest的MIME类型
+        :type media_type: str
+        :param config: 
+        :type config: :class:`huaweicloudsdkswr.v2.ManifestDescriptor`
+        :param layers: Manifest引用的镜像层描述信息列表
+        :type layers: list[:class:`huaweicloudsdkswr.v2.ManifestDescriptor`]
         """
         
         super().__init__()
 
-        self._body = None
+        self._schema_version = None
+        self._media_type = None
+        self._config = None
+        self._layers = None
         self.discriminator = None
 
-        if body is not None:
-            self.body = body
+        if schema_version is not None:
+            self.schema_version = schema_version
+        if media_type is not None:
+            self.media_type = media_type
+        if config is not None:
+            self.config = config
+        if layers is not None:
+            self.layers = layers
 
     @property
-    def body(self):
-        r"""Gets the body of this ShowInstanceArtifactManifestResponse.
+    def schema_version(self):
+        r"""Gets the schema_version of this ShowInstanceArtifactManifestResponse.
 
-        :return: The body of this ShowInstanceArtifactManifestResponse.
+        Manifest的schema版本号
+
+        :return: The schema_version of this ShowInstanceArtifactManifestResponse.
+        :rtype: int
+        """
+        return self._schema_version
+
+    @schema_version.setter
+    def schema_version(self, schema_version):
+        r"""Sets the schema_version of this ShowInstanceArtifactManifestResponse.
+
+        Manifest的schema版本号
+
+        :param schema_version: The schema_version of this ShowInstanceArtifactManifestResponse.
+        :type schema_version: int
+        """
+        self._schema_version = schema_version
+
+    @property
+    def media_type(self):
+        r"""Gets the media_type of this ShowInstanceArtifactManifestResponse.
+
+        Manifest的MIME类型
+
+        :return: The media_type of this ShowInstanceArtifactManifestResponse.
         :rtype: str
         """
-        return self._body
+        return self._media_type
 
-    @body.setter
-    def body(self, body):
-        r"""Sets the body of this ShowInstanceArtifactManifestResponse.
+    @media_type.setter
+    def media_type(self, media_type):
+        r"""Sets the media_type of this ShowInstanceArtifactManifestResponse.
 
-        :param body: The body of this ShowInstanceArtifactManifestResponse.
-        :type body: str
+        Manifest的MIME类型
+
+        :param media_type: The media_type of this ShowInstanceArtifactManifestResponse.
+        :type media_type: str
         """
-        self._body = body
+        self._media_type = media_type
+
+    @property
+    def config(self):
+        r"""Gets the config of this ShowInstanceArtifactManifestResponse.
+
+        :return: The config of this ShowInstanceArtifactManifestResponse.
+        :rtype: :class:`huaweicloudsdkswr.v2.ManifestDescriptor`
+        """
+        return self._config
+
+    @config.setter
+    def config(self, config):
+        r"""Sets the config of this ShowInstanceArtifactManifestResponse.
+
+        :param config: The config of this ShowInstanceArtifactManifestResponse.
+        :type config: :class:`huaweicloudsdkswr.v2.ManifestDescriptor`
+        """
+        self._config = config
+
+    @property
+    def layers(self):
+        r"""Gets the layers of this ShowInstanceArtifactManifestResponse.
+
+        Manifest引用的镜像层描述信息列表
+
+        :return: The layers of this ShowInstanceArtifactManifestResponse.
+        :rtype: list[:class:`huaweicloudsdkswr.v2.ManifestDescriptor`]
+        """
+        return self._layers
+
+    @layers.setter
+    def layers(self, layers):
+        r"""Sets the layers of this ShowInstanceArtifactManifestResponse.
+
+        Manifest引用的镜像层描述信息列表
+
+        :param layers: The layers of this ShowInstanceArtifactManifestResponse.
+        :type layers: list[:class:`huaweicloudsdkswr.v2.ManifestDescriptor`]
+        """
+        self._layers = layers
 
     def to_dict(self):
         import warnings

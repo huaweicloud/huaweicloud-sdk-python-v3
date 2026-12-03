@@ -71,7 +71,7 @@ class FlinkJobArtifact:
         :type main_class: str
         :param main_args: **参数解释**：Python作业入口参数，多个参数之间空格分隔。 **约束限制**：参数数量不能超过100个。
         :type main_args: list[str]
-        :param sql_gateway_token: **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：不涉及。 **取值范围**：长度为1~256个字符。 **默认取值**：不涉及。
+        :param sql_gateway_token: **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：至少包含大写字母、小写字母、数字、特殊字符中的3类，不得包含3个连续相同字符，不得为常见弱口令。 **取值范围**：长度为8~128个字符。 **默认取值**：不涉及。
         :type sql_gateway_token: str
         :param idle_enabled: **参数解释**：是否开启空闲自动释放。 **约束限制**：不涉及。 **取值范围**：   - true：开启空闲自动释放。   - false：关闭空闲自动释放。 **默认取值**：false。
         :type idle_enabled: bool
@@ -305,7 +305,7 @@ class FlinkJobArtifact:
     def sql_gateway_token(self):
         r"""Gets the sql_gateway_token of this FlinkJobArtifact.
 
-        **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：不涉及。 **取值范围**：长度为1~256个字符。 **默认取值**：不涉及。
+        **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：至少包含大写字母、小写字母、数字、特殊字符中的3类，不得包含3个连续相同字符，不得为常见弱口令。 **取值范围**：长度为8~128个字符。 **默认取值**：不涉及。
 
         :return: The sql_gateway_token of this FlinkJobArtifact.
         :rtype: str
@@ -316,7 +316,7 @@ class FlinkJobArtifact:
     def sql_gateway_token(self, sql_gateway_token):
         r"""Sets the sql_gateway_token of this FlinkJobArtifact.
 
-        **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：不涉及。 **取值范围**：长度为1~256个字符。 **默认取值**：不涉及。
+        **参数解释**：用户自定义的SQL Gateway访问鉴权Token，调用方通过HTTP请求头 Authorization: Bearer {token} 携带。 **约束限制**：至少包含大写字母、小写字母、数字、特殊字符中的3类，不得包含3个连续相同字符，不得为常见弱口令。 **取值范围**：长度为8~128个字符。 **默认取值**：不涉及。
 
         :param sql_gateway_token: The sql_gateway_token of this FlinkJobArtifact.
         :type sql_gateway_token: str

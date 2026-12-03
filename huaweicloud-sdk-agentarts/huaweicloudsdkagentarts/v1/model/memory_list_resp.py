@@ -33,13 +33,13 @@ class MemoryListResp:
 
         The model defined in huaweicloud sdk
 
-        :param items: **参数解释：**  记忆记录列表，包含当前页的所有记忆记录。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :param items: **参数解释：** 记忆记录列表，包含当前页的所有记忆记录。 **取值范围：** 0-100个。 
         :type items: list[:class:`huaweicloudsdkagentarts.v1.MemoryRecord`]
-        :param total: **参数解释：**  符合条件的记录总数，用于计算总页数。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :param total: **参数解释：** 符合条件的记录总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
         :type total: int
-        :param limit: **参数解释：**  每页返回的记录数量，用于分页查询。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :param limit: **参数解释：** 每页返回的记录数量（单位：条），用于分页查询。 **取值范围：** 1-100。 
         :type limit: int
-        :param offset: **参数解释：**  偏移量，用于分页查询时指定起始位置，从0开始。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        :param offset: **参数解释：** 偏移量（单位：条），用于分页查询时指定起始位置，从0开始。 **取值范围：** 0-2147483647。 
         :type offset: int
         """
         
@@ -60,7 +60,7 @@ class MemoryListResp:
     def items(self):
         r"""Gets the items of this MemoryListResp.
 
-        **参数解释：**  记忆记录列表，包含当前页的所有记忆记录。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 记忆记录列表，包含当前页的所有记忆记录。 **取值范围：** 0-100个。 
 
         :return: The items of this MemoryListResp.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.MemoryRecord`]
@@ -71,7 +71,7 @@ class MemoryListResp:
     def items(self, items):
         r"""Sets the items of this MemoryListResp.
 
-        **参数解释：**  记忆记录列表，包含当前页的所有记忆记录。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 记忆记录列表，包含当前页的所有记忆记录。 **取值范围：** 0-100个。 
 
         :param items: The items of this MemoryListResp.
         :type items: list[:class:`huaweicloudsdkagentarts.v1.MemoryRecord`]
@@ -82,7 +82,7 @@ class MemoryListResp:
     def total(self):
         r"""Gets the total of this MemoryListResp.
 
-        **参数解释：**  符合条件的记录总数，用于计算总页数。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 符合条件的记录总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
 
         :return: The total of this MemoryListResp.
         :rtype: int
@@ -93,7 +93,7 @@ class MemoryListResp:
     def total(self, total):
         r"""Sets the total of this MemoryListResp.
 
-        **参数解释：**  符合条件的记录总数，用于计算总页数。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 符合条件的记录总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
 
         :param total: The total of this MemoryListResp.
         :type total: int
@@ -104,7 +104,7 @@ class MemoryListResp:
     def limit(self):
         r"""Gets the limit of this MemoryListResp.
 
-        **参数解释：**  每页返回的记录数量，用于分页查询。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 每页返回的记录数量（单位：条），用于分页查询。 **取值范围：** 1-100。 
 
         :return: The limit of this MemoryListResp.
         :rtype: int
@@ -115,7 +115,7 @@ class MemoryListResp:
     def limit(self, limit):
         r"""Sets the limit of this MemoryListResp.
 
-        **参数解释：**  每页返回的记录数量，用于分页查询。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 每页返回的记录数量（单位：条），用于分页查询。 **取值范围：** 1-100。 
 
         :param limit: The limit of this MemoryListResp.
         :type limit: int
@@ -126,7 +126,7 @@ class MemoryListResp:
     def offset(self):
         r"""Gets the offset of this MemoryListResp.
 
-        **参数解释：**  偏移量，用于分页查询时指定起始位置，从0开始。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 偏移量（单位：条），用于分页查询时指定起始位置，从0开始。 **取值范围：** 0-2147483647。 
 
         :return: The offset of this MemoryListResp.
         :rtype: int
@@ -137,7 +137,7 @@ class MemoryListResp:
     def offset(self, offset):
         r"""Sets the offset of this MemoryListResp.
 
-        **参数解释：**  偏移量，用于分页查询时指定起始位置，从0开始。 **取值范围：**  不涉及。 **默认取值：** 不涉及。 
+        **参数解释：** 偏移量（单位：条），用于分页查询时指定起始位置，从0开始。 **取值范围：** 0-2147483647。 
 
         :param offset: The offset of this MemoryListResp.
         :type offset: int

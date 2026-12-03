@@ -16,29 +16,58 @@ class ListProviderTemplatesResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
+        'total': 'int',
         'templates': 'list[ProviderTemplateInfo]'
     }
 
     attribute_map = {
+        'total': 'total',
         'templates': 'templates'
     }
 
-    def __init__(self, templates=None):
+    def __init__(self, total=None, templates=None):
         r"""ListProviderTemplatesResponse
 
         The model defined in huaweicloud sdk
 
+        :param total: 供应商模板总数。
+        :type total: int
         :param templates: 供应商模板列表。
         :type templates: list[:class:`huaweicloudsdkworkspace.v2.ProviderTemplateInfo`]
         """
         
         super().__init__()
 
+        self._total = None
         self._templates = None
         self.discriminator = None
 
+        if total is not None:
+            self.total = total
         if templates is not None:
             self.templates = templates
+
+    @property
+    def total(self):
+        r"""Gets the total of this ListProviderTemplatesResponse.
+
+        供应商模板总数。
+
+        :return: The total of this ListProviderTemplatesResponse.
+        :rtype: int
+        """
+        return self._total
+
+    @total.setter
+    def total(self, total):
+        r"""Sets the total of this ListProviderTemplatesResponse.
+
+        供应商模板总数。
+
+        :param total: The total of this ListProviderTemplatesResponse.
+        :type total: int
+        """
+        self._total = total
 
     @property
     def templates(self):

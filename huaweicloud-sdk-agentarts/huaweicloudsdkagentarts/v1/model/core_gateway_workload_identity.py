@@ -27,7 +27,7 @@ class CoreGatewayWorkloadIdentity:
 
         The model defined in huaweicloud sdk
 
-        :param urn: 工作负载标识的统一资源名称。
+        :param urn: **参数解释：** 工作负载标识的统一资源名称，格式为&#39;&#39;agentIdentity:\\&lt;region-id&gt;:\\&lt;account-id&gt;:workloadIdentity:gateway_\\&lt;gateway-name&gt;&#39;&#39;。 **取值范围：** 长度为 1-200 个字符。 
         :type urn: str
         """
         
@@ -43,7 +43,7 @@ class CoreGatewayWorkloadIdentity:
     def urn(self):
         r"""Gets the urn of this CoreGatewayWorkloadIdentity.
 
-        工作负载标识的统一资源名称。
+        **参数解释：** 工作负载标识的统一资源名称，格式为''agentIdentity:\\<region-id>:\\<account-id>:workloadIdentity:gateway_\\<gateway-name>''。 **取值范围：** 长度为 1-200 个字符。 
 
         :return: The urn of this CoreGatewayWorkloadIdentity.
         :rtype: str
@@ -54,7 +54,7 @@ class CoreGatewayWorkloadIdentity:
     def urn(self, urn):
         r"""Sets the urn of this CoreGatewayWorkloadIdentity.
 
-        工作负载标识的统一资源名称。
+        **参数解释：** 工作负载标识的统一资源名称，格式为''agentIdentity:\\<region-id>:\\<account-id>:workloadIdentity:gateway_\\<gateway-name>''。 **取值范围：** 长度为 1-200 个字符。 
 
         :param urn: The urn of this CoreGatewayWorkloadIdentity.
         :type urn: str

@@ -27,6 +27,7 @@ class ServerlessAssetBaseInfo:
         'pod_id': 'str',
         'pod_name': 'str',
         'pod_ip': 'str',
+        'protect_status': 'str',
         'image_id': 'str',
         'image_name': 'str',
         'create_time': 'int',
@@ -46,13 +47,14 @@ class ServerlessAssetBaseInfo:
         'pod_id': 'pod_id',
         'pod_name': 'pod_name',
         'pod_ip': 'pod_ip',
+        'protect_status': 'protect_status',
         'image_id': 'image_id',
         'image_name': 'image_name',
         'create_time': 'create_time',
         'labels': 'labels'
     }
 
-    def __init__(self, container_id=None, container_name=None, container_status=None, workload_id=None, workload_name=None, workload_type=None, cluster_id=None, cluster_name=None, namespace=None, pod_id=None, pod_name=None, pod_ip=None, image_id=None, image_name=None, create_time=None, labels=None):
+    def __init__(self, container_id=None, container_name=None, container_status=None, workload_id=None, workload_name=None, workload_type=None, cluster_id=None, cluster_name=None, namespace=None, pod_id=None, pod_name=None, pod_ip=None, protect_status=None, image_id=None, image_name=None, create_time=None, labels=None):
         r"""ServerlessAssetBaseInfo
 
         The model defined in huaweicloud sdk
@@ -81,6 +83,8 @@ class ServerlessAssetBaseInfo:
         :type pod_name: str
         :param pod_ip: **参数解释**: 实例ip **取值范围**: 字符长度0-255位 
         :type pod_ip: str
+        :param protect_status: **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断 
+        :type protect_status: str
         :param image_id: **参数解释**: 镜像id **取值范围**: 字符长度0-255位 
         :type image_id: str
         :param image_name: **参数解释**: 镜像名称 **取值范围**: 字符长度0-255位 
@@ -105,6 +109,7 @@ class ServerlessAssetBaseInfo:
         self._pod_id = None
         self._pod_name = None
         self._pod_ip = None
+        self._protect_status = None
         self._image_id = None
         self._image_name = None
         self._create_time = None
@@ -135,6 +140,8 @@ class ServerlessAssetBaseInfo:
             self.pod_name = pod_name
         if pod_ip is not None:
             self.pod_ip = pod_ip
+        if protect_status is not None:
+            self.protect_status = protect_status
         if image_id is not None:
             self.image_id = image_id
         if image_name is not None:
@@ -407,6 +414,28 @@ class ServerlessAssetBaseInfo:
         :type pod_ip: str
         """
         self._pod_ip = pod_ip
+
+    @property
+    def protect_status(self):
+        r"""Gets the protect_status of this ServerlessAssetBaseInfo.
+
+        **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断 
+
+        :return: The protect_status of this ServerlessAssetBaseInfo.
+        :rtype: str
+        """
+        return self._protect_status
+
+    @protect_status.setter
+    def protect_status(self, protect_status):
+        r"""Sets the protect_status of this ServerlessAssetBaseInfo.
+
+        **参数解释**: 防护状态 **取值范围**: - unprotect：未防护 - protecting：防护中 - abnormal_protection：防护异常 - degradation_protection：防护降级 - interruption_protection：防护中断 
+
+        :param protect_status: The protect_status of this ServerlessAssetBaseInfo.
+        :type protect_status: str
+        """
+        self._protect_status = protect_status
 
     @property
     def image_id(self):

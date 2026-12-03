@@ -27,7 +27,7 @@ class CoreGatewaySessionConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: 会话管理开关。
+        :param enabled: **参数解释：** 会话管理开关。 **约束限制 ：** 不涉及。 **取值范围：** - ture: 启用会话管理； - false: 禁用会话管理； **默认取值：** false 
         :type enabled: bool
         """
         
@@ -43,7 +43,7 @@ class CoreGatewaySessionConfiguration:
     def enabled(self):
         r"""Gets the enabled of this CoreGatewaySessionConfiguration.
 
-        会话管理开关。
+        **参数解释：** 会话管理开关。 **约束限制 ：** 不涉及。 **取值范围：** - ture: 启用会话管理； - false: 禁用会话管理； **默认取值：** false 
 
         :return: The enabled of this CoreGatewaySessionConfiguration.
         :rtype: bool
@@ -54,7 +54,7 @@ class CoreGatewaySessionConfiguration:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreGatewaySessionConfiguration.
 
-        会话管理开关。
+        **参数解释：** 会话管理开关。 **约束限制 ：** 不涉及。 **取值范围：** - ture: 启用会话管理； - false: 禁用会话管理； **默认取值：** false 
 
         :param enabled: The enabled of this CoreGatewaySessionConfiguration.
         :type enabled: bool

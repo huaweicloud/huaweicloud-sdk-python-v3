@@ -30,7 +30,9 @@ class ShowCoreGatewayResponse(SdkResponse):
         'workload_identity': 'CoreGatewayWorkloadIdentity',
         'agent_gateway_id': 'str',
         'outbound_network_configuration': 'CoreGatewayOutboundNetworkConfiguration',
+        'is_check_permission': 'bool',
         'tags': 'list[CoreGatewayTag]',
+        'policy_engine_configuration': 'CoreGatewayPolicyEngineConfiguration',
         'created_at': 'datetime',
         'updated_at': 'datetime'
     }
@@ -50,49 +52,55 @@ class ShowCoreGatewayResponse(SdkResponse):
         'workload_identity': 'workload_identity',
         'agent_gateway_id': 'agent_gateway_id',
         'outbound_network_configuration': 'outbound_network_configuration',
+        'is_check_permission': 'is_check_permission',
         'tags': 'tags',
+        'policy_engine_configuration': 'policy_engine_configuration',
         'created_at': 'created_at',
         'updated_at': 'updated_at'
     }
 
-    def __init__(self, gateway_id=None, name=None, description=None, status=None, protocol_type=None, protocol_configuration=None, authorizer_type=None, agency_name=None, endpoint_url=None, endpoint_urls=None, log_delivery_configuration=None, workload_identity=None, agent_gateway_id=None, outbound_network_configuration=None, tags=None, created_at=None, updated_at=None):
+    def __init__(self, gateway_id=None, name=None, description=None, status=None, protocol_type=None, protocol_configuration=None, authorizer_type=None, agency_name=None, endpoint_url=None, endpoint_urls=None, log_delivery_configuration=None, workload_identity=None, agent_gateway_id=None, outbound_network_configuration=None, is_check_permission=None, tags=None, policy_engine_configuration=None, created_at=None, updated_at=None):
         r"""ShowCoreGatewayResponse
 
         The model defined in huaweicloud sdk
 
-        :param gateway_id: 网关的唯一标识符。
+        :param gateway_id: **参数解释：** 网关的唯一标识符。 网关ID获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 &gt; 网关”，进入网关界面。 2. 在网关列表中“网关名称/ID”处复制网关ID即可。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type gateway_id: str
-        :param name: 网关名称。
+        :param name: **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
         :type name: str
-        :param description: 网关的详细描述。
+        :param description: **参数解释：** 网关的详细描述。 **取值范围：** 长度为 1-1000 个字符。 
         :type description: str
-        :param status: 网关的当前状态。
+        :param status: **参数解释：** 网关的当前状态。 **取值范围：** - &#x60;active&#x60;: 运行中 - &#x60;inactive&#x60;: 已停用 - &#x60;creating&#x60;: 创建中 - &#x60;deleting&#x60;: 删除中 - &#x60;updating&#x60;: 更新中 - &#x60;failed&#x60;: 创建或运行失败 
         :type status: str
-        :param protocol_type: 网关协议类型。
+        :param protocol_type: **参数解释：** 网关协议类型。 **取值范围：** - &#x60;mcp&#x60;: 模型上下文协议（Model Context Protocol） 
         :type protocol_type: str
         :param protocol_configuration: 
         :type protocol_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayProtocolConfiguration`
-        :param authorizer_type: 入站认证类型。
+        :param authorizer_type: **参数解释：** 入站认证类型，查询响应中不返回配置详情，可通过 workload_identity.urn 获取入站认证配置详情。 **取值范围：** - &#x60;custom_jwt&#x60;: 使用自定义 JWT 认证 - &#x60;iam&#x60;: 使用 IAM 认证 - &#x60;api_key&#x60;: 使用 API 密钥认证 
         :type authorizer_type: str
-        :param agency_name: 委托名称。
+        :param agency_name: **参数解释：** 委托名称，用于指定网关使用的委托身份。 **取值范围：** 长度为 1-64 个字符。 
         :type agency_name: str
-        :param endpoint_url: 访问网关的 URL 端点。
+        :param endpoint_url: **参数解释：** 访问网关的 URL 端点。 **取值范围：** 长度为 1-512 个字符。 - 示例：https://gateway-fo2ao8pg-beta1-gw-gu2geoldgz.cn-southwest-301.huaweicloud-agentarts.com 
         :type endpoint_url: str
-        :param endpoint_urls: 访问网关的URL列表。
+        :param endpoint_urls: **参数解释：** 访问网关的URL列表。 **取值范围：** 数组长度为1-10个。 
         :type endpoint_urls: list[str]
         :param log_delivery_configuration: 
         :type log_delivery_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayLogDeliveryConfiguration`
         :param workload_identity: 
         :type workload_identity: :class:`huaweicloudsdkagentarts.v1.CoreGatewayWorkloadIdentity`
-        :param agent_gateway_id: AgentGateway ID。
+        :param agent_gateway_id: **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type agent_gateway_id: str
         :param outbound_network_configuration: 
         :type outbound_network_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayOutboundNetworkConfiguration`
-        :param tags: 资源标签列表。
+        :param is_check_permission: **参数解释：** 是否开启细粒度鉴权。 **取值范围：** true或者false。 
+        :type is_check_permission: bool
+        :param tags: **参数解释：** 资源标签列表。 **取值范围：** 数组长度为0-20。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTag`]
-        :param created_at: 网关创建时间戳。
+        :param policy_engine_configuration: 
+        :type policy_engine_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayPolicyEngineConfiguration`
+        :param created_at: **参数解释：** 网关创建时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
         :type created_at: datetime
-        :param updated_at: 网关最后更新时间戳。
+        :param updated_at: **参数解释：** 网关最后更新时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
         :type updated_at: datetime
         """
         
@@ -112,7 +120,9 @@ class ShowCoreGatewayResponse(SdkResponse):
         self._workload_identity = None
         self._agent_gateway_id = None
         self._outbound_network_configuration = None
+        self._is_check_permission = None
         self._tags = None
+        self._policy_engine_configuration = None
         self._created_at = None
         self._updated_at = None
         self.discriminator = None
@@ -139,8 +149,12 @@ class ShowCoreGatewayResponse(SdkResponse):
             self.agent_gateway_id = agent_gateway_id
         if outbound_network_configuration is not None:
             self.outbound_network_configuration = outbound_network_configuration
+        if is_check_permission is not None:
+            self.is_check_permission = is_check_permission
         if tags is not None:
             self.tags = tags
+        if policy_engine_configuration is not None:
+            self.policy_engine_configuration = policy_engine_configuration
         self.created_at = created_at
         if updated_at is not None:
             self.updated_at = updated_at
@@ -149,7 +163,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def gateway_id(self):
         r"""Gets the gateway_id of this ShowCoreGatewayResponse.
 
-        网关的唯一标识符。
+        **参数解释：** 网关的唯一标识符。 网关ID获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 > 网关”，进入网关界面。 2. 在网关列表中“网关名称/ID”处复制网关ID即可。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :return: The gateway_id of this ShowCoreGatewayResponse.
         :rtype: str
@@ -160,7 +174,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def gateway_id(self, gateway_id):
         r"""Sets the gateway_id of this ShowCoreGatewayResponse.
 
-        网关的唯一标识符。
+        **参数解释：** 网关的唯一标识符。 网关ID获取方式： 1. 进入AgentArts平台，在左侧导航栏选择“托管与运行 > 网关”，进入网关界面。 2. 在网关列表中“网关名称/ID”处复制网关ID即可。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :param gateway_id: The gateway_id of this ShowCoreGatewayResponse.
         :type gateway_id: str
@@ -171,7 +185,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def name(self):
         r"""Gets the name of this ShowCoreGatewayResponse.
 
-        网关名称。
+        **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
 
         :return: The name of this ShowCoreGatewayResponse.
         :rtype: str
@@ -182,7 +196,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def name(self, name):
         r"""Sets the name of this ShowCoreGatewayResponse.
 
-        网关名称。
+        **参数解释：** 网关名称。 **取值范围：** 长度为 2-40 个字符，匹配以小写字母开头、以小写字母或数字结尾、中间可包含0到38个小写字母、数字或连字符的字符串，符合正则条件^[a-z][a-z0-9-]{0,38}[a-z0-9]$。 
 
         :param name: The name of this ShowCoreGatewayResponse.
         :type name: str
@@ -193,7 +207,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this ShowCoreGatewayResponse.
 
-        网关的详细描述。
+        **参数解释：** 网关的详细描述。 **取值范围：** 长度为 1-1000 个字符。 
 
         :return: The description of this ShowCoreGatewayResponse.
         :rtype: str
@@ -204,7 +218,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this ShowCoreGatewayResponse.
 
-        网关的详细描述。
+        **参数解释：** 网关的详细描述。 **取值范围：** 长度为 1-1000 个字符。 
 
         :param description: The description of this ShowCoreGatewayResponse.
         :type description: str
@@ -215,7 +229,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def status(self):
         r"""Gets the status of this ShowCoreGatewayResponse.
 
-        网关的当前状态。
+        **参数解释：** 网关的当前状态。 **取值范围：** - `active`: 运行中 - `inactive`: 已停用 - `creating`: 创建中 - `deleting`: 删除中 - `updating`: 更新中 - `failed`: 创建或运行失败 
 
         :return: The status of this ShowCoreGatewayResponse.
         :rtype: str
@@ -226,7 +240,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def status(self, status):
         r"""Sets the status of this ShowCoreGatewayResponse.
 
-        网关的当前状态。
+        **参数解释：** 网关的当前状态。 **取值范围：** - `active`: 运行中 - `inactive`: 已停用 - `creating`: 创建中 - `deleting`: 删除中 - `updating`: 更新中 - `failed`: 创建或运行失败 
 
         :param status: The status of this ShowCoreGatewayResponse.
         :type status: str
@@ -237,7 +251,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def protocol_type(self):
         r"""Gets the protocol_type of this ShowCoreGatewayResponse.
 
-        网关协议类型。
+        **参数解释：** 网关协议类型。 **取值范围：** - `mcp`: 模型上下文协议（Model Context Protocol） 
 
         :return: The protocol_type of this ShowCoreGatewayResponse.
         :rtype: str
@@ -248,7 +262,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def protocol_type(self, protocol_type):
         r"""Sets the protocol_type of this ShowCoreGatewayResponse.
 
-        网关协议类型。
+        **参数解释：** 网关协议类型。 **取值范围：** - `mcp`: 模型上下文协议（Model Context Protocol） 
 
         :param protocol_type: The protocol_type of this ShowCoreGatewayResponse.
         :type protocol_type: str
@@ -277,7 +291,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def authorizer_type(self):
         r"""Gets the authorizer_type of this ShowCoreGatewayResponse.
 
-        入站认证类型。
+        **参数解释：** 入站认证类型，查询响应中不返回配置详情，可通过 workload_identity.urn 获取入站认证配置详情。 **取值范围：** - `custom_jwt`: 使用自定义 JWT 认证 - `iam`: 使用 IAM 认证 - `api_key`: 使用 API 密钥认证 
 
         :return: The authorizer_type of this ShowCoreGatewayResponse.
         :rtype: str
@@ -288,7 +302,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def authorizer_type(self, authorizer_type):
         r"""Sets the authorizer_type of this ShowCoreGatewayResponse.
 
-        入站认证类型。
+        **参数解释：** 入站认证类型，查询响应中不返回配置详情，可通过 workload_identity.urn 获取入站认证配置详情。 **取值范围：** - `custom_jwt`: 使用自定义 JWT 认证 - `iam`: 使用 IAM 认证 - `api_key`: 使用 API 密钥认证 
 
         :param authorizer_type: The authorizer_type of this ShowCoreGatewayResponse.
         :type authorizer_type: str
@@ -299,7 +313,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def agency_name(self):
         r"""Gets the agency_name of this ShowCoreGatewayResponse.
 
-        委托名称。
+        **参数解释：** 委托名称，用于指定网关使用的委托身份。 **取值范围：** 长度为 1-64 个字符。 
 
         :return: The agency_name of this ShowCoreGatewayResponse.
         :rtype: str
@@ -310,7 +324,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def agency_name(self, agency_name):
         r"""Sets the agency_name of this ShowCoreGatewayResponse.
 
-        委托名称。
+        **参数解释：** 委托名称，用于指定网关使用的委托身份。 **取值范围：** 长度为 1-64 个字符。 
 
         :param agency_name: The agency_name of this ShowCoreGatewayResponse.
         :type agency_name: str
@@ -321,7 +335,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def endpoint_url(self):
         r"""Gets the endpoint_url of this ShowCoreGatewayResponse.
 
-        访问网关的 URL 端点。
+        **参数解释：** 访问网关的 URL 端点。 **取值范围：** 长度为 1-512 个字符。 - 示例：https://gateway-fo2ao8pg-beta1-gw-gu2geoldgz.cn-southwest-301.huaweicloud-agentarts.com 
 
         :return: The endpoint_url of this ShowCoreGatewayResponse.
         :rtype: str
@@ -332,7 +346,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def endpoint_url(self, endpoint_url):
         r"""Sets the endpoint_url of this ShowCoreGatewayResponse.
 
-        访问网关的 URL 端点。
+        **参数解释：** 访问网关的 URL 端点。 **取值范围：** 长度为 1-512 个字符。 - 示例：https://gateway-fo2ao8pg-beta1-gw-gu2geoldgz.cn-southwest-301.huaweicloud-agentarts.com 
 
         :param endpoint_url: The endpoint_url of this ShowCoreGatewayResponse.
         :type endpoint_url: str
@@ -343,7 +357,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def endpoint_urls(self):
         r"""Gets the endpoint_urls of this ShowCoreGatewayResponse.
 
-        访问网关的URL列表。
+        **参数解释：** 访问网关的URL列表。 **取值范围：** 数组长度为1-10个。 
 
         :return: The endpoint_urls of this ShowCoreGatewayResponse.
         :rtype: list[str]
@@ -354,7 +368,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def endpoint_urls(self, endpoint_urls):
         r"""Sets the endpoint_urls of this ShowCoreGatewayResponse.
 
-        访问网关的URL列表。
+        **参数解释：** 访问网关的URL列表。 **取值范围：** 数组长度为1-10个。 
 
         :param endpoint_urls: The endpoint_urls of this ShowCoreGatewayResponse.
         :type endpoint_urls: list[str]
@@ -401,7 +415,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def agent_gateway_id(self):
         r"""Gets the agent_gateway_id of this ShowCoreGatewayResponse.
 
-        AgentGateway ID。
+        **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :return: The agent_gateway_id of this ShowCoreGatewayResponse.
         :rtype: str
@@ -412,7 +426,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def agent_gateway_id(self, agent_gateway_id):
         r"""Sets the agent_gateway_id of this ShowCoreGatewayResponse.
 
-        AgentGateway ID。
+        **参数解释：** AgentGateway ID，关联底层 AgentGateway 实例。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :param agent_gateway_id: The agent_gateway_id of this ShowCoreGatewayResponse.
         :type agent_gateway_id: str
@@ -438,10 +452,32 @@ class ShowCoreGatewayResponse(SdkResponse):
         self._outbound_network_configuration = outbound_network_configuration
 
     @property
+    def is_check_permission(self):
+        r"""Gets the is_check_permission of this ShowCoreGatewayResponse.
+
+        **参数解释：** 是否开启细粒度鉴权。 **取值范围：** true或者false。 
+
+        :return: The is_check_permission of this ShowCoreGatewayResponse.
+        :rtype: bool
+        """
+        return self._is_check_permission
+
+    @is_check_permission.setter
+    def is_check_permission(self, is_check_permission):
+        r"""Sets the is_check_permission of this ShowCoreGatewayResponse.
+
+        **参数解释：** 是否开启细粒度鉴权。 **取值范围：** true或者false。 
+
+        :param is_check_permission: The is_check_permission of this ShowCoreGatewayResponse.
+        :type is_check_permission: bool
+        """
+        self._is_check_permission = is_check_permission
+
+    @property
     def tags(self):
         r"""Gets the tags of this ShowCoreGatewayResponse.
 
-        资源标签列表。
+        **参数解释：** 资源标签列表。 **取值范围：** 数组长度为0-20。 
 
         :return: The tags of this ShowCoreGatewayResponse.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTag`]
@@ -452,7 +488,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def tags(self, tags):
         r"""Sets the tags of this ShowCoreGatewayResponse.
 
-        资源标签列表。
+        **参数解释：** 资源标签列表。 **取值范围：** 数组长度为0-20。 
 
         :param tags: The tags of this ShowCoreGatewayResponse.
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTag`]
@@ -460,10 +496,28 @@ class ShowCoreGatewayResponse(SdkResponse):
         self._tags = tags
 
     @property
+    def policy_engine_configuration(self):
+        r"""Gets the policy_engine_configuration of this ShowCoreGatewayResponse.
+
+        :return: The policy_engine_configuration of this ShowCoreGatewayResponse.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreGatewayPolicyEngineConfiguration`
+        """
+        return self._policy_engine_configuration
+
+    @policy_engine_configuration.setter
+    def policy_engine_configuration(self, policy_engine_configuration):
+        r"""Sets the policy_engine_configuration of this ShowCoreGatewayResponse.
+
+        :param policy_engine_configuration: The policy_engine_configuration of this ShowCoreGatewayResponse.
+        :type policy_engine_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayPolicyEngineConfiguration`
+        """
+        self._policy_engine_configuration = policy_engine_configuration
+
+    @property
     def created_at(self):
         r"""Gets the created_at of this ShowCoreGatewayResponse.
 
-        网关创建时间戳。
+        **参数解释：** 网关创建时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
 
         :return: The created_at of this ShowCoreGatewayResponse.
         :rtype: datetime
@@ -474,7 +528,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this ShowCoreGatewayResponse.
 
-        网关创建时间戳。
+        **参数解释：** 网关创建时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
 
         :param created_at: The created_at of this ShowCoreGatewayResponse.
         :type created_at: datetime
@@ -485,7 +539,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this ShowCoreGatewayResponse.
 
-        网关最后更新时间戳。
+        **参数解释：** 网关最后更新时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
 
         :return: The updated_at of this ShowCoreGatewayResponse.
         :rtype: datetime
@@ -496,7 +550,7 @@ class ShowCoreGatewayResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this ShowCoreGatewayResponse.
 
-        网关最后更新时间戳。
+        **参数解释：** 网关最后更新时间戳。 **取值范围：** 遵循ISO 8601标准格式，例如：2022-11-09 16:37:24。 
 
         :param updated_at: The updated_at of this ShowCoreGatewayResponse.
         :type updated_at: datetime

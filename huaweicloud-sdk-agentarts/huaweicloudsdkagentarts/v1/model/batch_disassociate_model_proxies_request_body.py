@@ -27,7 +27,7 @@ class BatchDisassociateModelProxiesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param unbindings: **参数解释：** 模型提供商和模型代理解绑详情。 **取值范围：** 不涉及。 
+        :param unbindings: **参数解释：** 模型提供商和模型代理解绑详情。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
         :type unbindings: list[:class:`huaweicloudsdkagentarts.v1.CoreModelProxyDetails`]
         """
         
@@ -42,7 +42,7 @@ class BatchDisassociateModelProxiesRequestBody:
     def unbindings(self):
         r"""Gets the unbindings of this BatchDisassociateModelProxiesRequestBody.
 
-        **参数解释：** 模型提供商和模型代理解绑详情。 **取值范围：** 不涉及。 
+        **参数解释：** 模型提供商和模型代理解绑详情。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :return: The unbindings of this BatchDisassociateModelProxiesRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreModelProxyDetails`]
@@ -53,7 +53,7 @@ class BatchDisassociateModelProxiesRequestBody:
     def unbindings(self, unbindings):
         r"""Sets the unbindings of this BatchDisassociateModelProxiesRequestBody.
 
-        **参数解释：** 模型提供商和模型代理解绑详情。 **取值范围：** 不涉及。 
+        **参数解释：** 模型提供商和模型代理解绑详情。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。 
 
         :param unbindings: The unbindings of this BatchDisassociateModelProxiesRequestBody.
         :type unbindings: list[:class:`huaweicloudsdkagentarts.v1.CoreModelProxyDetails`]

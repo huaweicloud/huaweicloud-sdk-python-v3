@@ -17,6 +17,8 @@ class ShowAssistAuthConfigApplyObjectsRequest:
     openapi_types = {
         'object_type': 'str',
         'object_name': 'str',
+        'config_id': 'list[str]',
+        'keyword': 'str',
         'offset': 'int',
         'limit': 'int'
     }
@@ -24,11 +26,13 @@ class ShowAssistAuthConfigApplyObjectsRequest:
     attribute_map = {
         'object_type': 'object_type',
         'object_name': 'object_name',
+        'config_id': 'config_id',
+        'keyword': 'keyword',
         'offset': 'offset',
         'limit': 'limit'
     }
 
-    def __init__(self, object_type=None, object_name=None, offset=None, limit=None):
+    def __init__(self, object_type=None, object_name=None, config_id=None, keyword=None, offset=None, limit=None):
         r"""ShowAssistAuthConfigApplyObjectsRequest
 
         The model defined in huaweicloud sdk
@@ -37,6 +41,10 @@ class ShowAssistAuthConfigApplyObjectsRequest:
         :type object_type: str
         :param object_name: 对象名称。
         :type object_name: str
+        :param config_id: 策略 ID 列表，支持基于策略 ID 批量查询应用对象。
+        :type config_id: list[str]
+        :param keyword: 模糊查询关键词。
+        :type keyword: str
         :param offset: 用于分页查询，查询的起始记录序号，从0开始。
         :type offset: int
         :param limit: 用于分页查询，返回查询应用对象限制。取值范围1-1000，默认值是100。
@@ -47,6 +55,8 @@ class ShowAssistAuthConfigApplyObjectsRequest:
 
         self._object_type = None
         self._object_name = None
+        self._config_id = None
+        self._keyword = None
         self._offset = None
         self._limit = None
         self.discriminator = None
@@ -55,6 +65,10 @@ class ShowAssistAuthConfigApplyObjectsRequest:
             self.object_type = object_type
         if object_name is not None:
             self.object_name = object_name
+        if config_id is not None:
+            self.config_id = config_id
+        if keyword is not None:
+            self.keyword = keyword
         if offset is not None:
             self.offset = offset
         if limit is not None:
@@ -103,6 +117,50 @@ class ShowAssistAuthConfigApplyObjectsRequest:
         :type object_name: str
         """
         self._object_name = object_name
+
+    @property
+    def config_id(self):
+        r"""Gets the config_id of this ShowAssistAuthConfigApplyObjectsRequest.
+
+        策略 ID 列表，支持基于策略 ID 批量查询应用对象。
+
+        :return: The config_id of this ShowAssistAuthConfigApplyObjectsRequest.
+        :rtype: list[str]
+        """
+        return self._config_id
+
+    @config_id.setter
+    def config_id(self, config_id):
+        r"""Sets the config_id of this ShowAssistAuthConfigApplyObjectsRequest.
+
+        策略 ID 列表，支持基于策略 ID 批量查询应用对象。
+
+        :param config_id: The config_id of this ShowAssistAuthConfigApplyObjectsRequest.
+        :type config_id: list[str]
+        """
+        self._config_id = config_id
+
+    @property
+    def keyword(self):
+        r"""Gets the keyword of this ShowAssistAuthConfigApplyObjectsRequest.
+
+        模糊查询关键词。
+
+        :return: The keyword of this ShowAssistAuthConfigApplyObjectsRequest.
+        :rtype: str
+        """
+        return self._keyword
+
+    @keyword.setter
+    def keyword(self, keyword):
+        r"""Sets the keyword of this ShowAssistAuthConfigApplyObjectsRequest.
+
+        模糊查询关键词。
+
+        :param keyword: The keyword of this ShowAssistAuthConfigApplyObjectsRequest.
+        :type keyword: str
+        """
+        self._keyword = keyword
 
     @property
     def offset(self):

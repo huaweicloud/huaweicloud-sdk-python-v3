@@ -41,7 +41,7 @@ class ListMetricsRequest:
         :type start_time: str
         :param end_time: 结束时间,UTC时间。
         :type end_time: str
-        :param metric_names: 指标名称列表。
+        :param metric_names: 指标名称列表。说明：单次查询只能传同组内参数。 - 软件清单参数组：inventory_apps,inventory_services,inventory_drivers,inventory_devices。
         :type metric_names: list[str]
         :param period: 数据周期 | DAY - 天级数据 HOUR - 小时级数据。
         :type period: str
@@ -58,8 +58,10 @@ class ListMetricsRequest:
 
         if dim is not None:
             self.dim = dim
-        self.start_time = start_time
-        self.end_time = end_time
+        if start_time is not None:
+            self.start_time = start_time
+        if end_time is not None:
+            self.end_time = end_time
         self.metric_names = metric_names
         if period is not None:
             self.period = period
@@ -134,7 +136,7 @@ class ListMetricsRequest:
     def metric_names(self):
         r"""Gets the metric_names of this ListMetricsRequest.
 
-        指标名称列表。
+        指标名称列表。说明：单次查询只能传同组内参数。 - 软件清单参数组：inventory_apps,inventory_services,inventory_drivers,inventory_devices。
 
         :return: The metric_names of this ListMetricsRequest.
         :rtype: list[str]
@@ -145,7 +147,7 @@ class ListMetricsRequest:
     def metric_names(self, metric_names):
         r"""Sets the metric_names of this ListMetricsRequest.
 
-        指标名称列表。
+        指标名称列表。说明：单次查询只能传同组内参数。 - 软件清单参数组：inventory_apps,inventory_services,inventory_drivers,inventory_devices。
 
         :param metric_names: The metric_names of this ListMetricsRequest.
         :type metric_names: list[str]

@@ -15,29 +15,36 @@ class ShowAssistAuthConfigRequest:
     sensitive_list = []
 
     openapi_types = {
-        'main_auth_config_id': 'str'
+        'main_auth_config_id': 'str',
+        'config_id': 'str'
     }
 
     attribute_map = {
-        'main_auth_config_id': 'main_auth_config_id'
+        'main_auth_config_id': 'main_auth_config_id',
+        'config_id': 'config_id'
     }
 
-    def __init__(self, main_auth_config_id=None):
+    def __init__(self, main_auth_config_id=None, config_id=None):
         r"""ShowAssistAuthConfigRequest
 
         The model defined in huaweicloud sdk
 
         :param main_auth_config_id: 主认证配置id
         :type main_auth_config_id: str
+        :param config_id: 策略 ID
+        :type config_id: str
         """
         
         
 
         self._main_auth_config_id = None
+        self._config_id = None
         self.discriminator = None
 
         if main_auth_config_id is not None:
             self.main_auth_config_id = main_auth_config_id
+        if config_id is not None:
+            self.config_id = config_id
 
     @property
     def main_auth_config_id(self):
@@ -60,6 +67,28 @@ class ShowAssistAuthConfigRequest:
         :type main_auth_config_id: str
         """
         self._main_auth_config_id = main_auth_config_id
+
+    @property
+    def config_id(self):
+        r"""Gets the config_id of this ShowAssistAuthConfigRequest.
+
+        策略 ID
+
+        :return: The config_id of this ShowAssistAuthConfigRequest.
+        :rtype: str
+        """
+        return self._config_id
+
+    @config_id.setter
+    def config_id(self, config_id):
+        r"""Sets the config_id of this ShowAssistAuthConfigRequest.
+
+        策略 ID
+
+        :param config_id: The config_id of this ShowAssistAuthConfigRequest.
+        :type config_id: str
+        """
+        self._config_id = config_id
 
     def to_dict(self):
         result = {}

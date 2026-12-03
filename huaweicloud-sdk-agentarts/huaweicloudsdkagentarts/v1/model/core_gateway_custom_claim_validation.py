@@ -31,9 +31,9 @@ class CoreGatewayCustomClaimValidation:
 
         The model defined in huaweicloud sdk
 
-        :param inbound_token_claim_name: 声明名称。
+        :param inbound_token_claim_name: **参数解释：** 声明名称。 **约束限制：** 不涉及。 **取值范围：** 长度为1-255个字符，由字母、数字、下划线、点、短横线或冒号组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-:]+$。 **默认取值：** 不涉及。 
         :type inbound_token_claim_name: str
-        :param inbound_token_claim_value_type: 入站令牌声明值类型。
+        :param inbound_token_claim_value_type: **参数解释：** 入站令牌声明值类型。 **约束限制：** 不涉及。 **取值范围：** - &#x60;string&#x60;: 字符串类型 - &#x60;string_array&#x60;: 字符串数组类型 **默认取值：** 不涉及。 
         :type inbound_token_claim_value_type: str
         :param authorizing_claim_match_value: 
         :type authorizing_claim_match_value: :class:`huaweicloudsdkagentarts.v1.CoreGatewayAuthorizingClaimMatchValue`
@@ -54,7 +54,7 @@ class CoreGatewayCustomClaimValidation:
     def inbound_token_claim_name(self):
         r"""Gets the inbound_token_claim_name of this CoreGatewayCustomClaimValidation.
 
-        声明名称。
+        **参数解释：** 声明名称。 **约束限制：** 不涉及。 **取值范围：** 长度为1-255个字符，由字母、数字、下划线、点、短横线或冒号组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-:]+$。 **默认取值：** 不涉及。 
 
         :return: The inbound_token_claim_name of this CoreGatewayCustomClaimValidation.
         :rtype: str
@@ -65,7 +65,7 @@ class CoreGatewayCustomClaimValidation:
     def inbound_token_claim_name(self, inbound_token_claim_name):
         r"""Sets the inbound_token_claim_name of this CoreGatewayCustomClaimValidation.
 
-        声明名称。
+        **参数解释：** 声明名称。 **约束限制：** 不涉及。 **取值范围：** 长度为1-255个字符，由字母、数字、下划线、点、短横线或冒号组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-:]+$。 **默认取值：** 不涉及。 
 
         :param inbound_token_claim_name: The inbound_token_claim_name of this CoreGatewayCustomClaimValidation.
         :type inbound_token_claim_name: str
@@ -76,7 +76,7 @@ class CoreGatewayCustomClaimValidation:
     def inbound_token_claim_value_type(self):
         r"""Gets the inbound_token_claim_value_type of this CoreGatewayCustomClaimValidation.
 
-        入站令牌声明值类型。
+        **参数解释：** 入站令牌声明值类型。 **约束限制：** 不涉及。 **取值范围：** - `string`: 字符串类型 - `string_array`: 字符串数组类型 **默认取值：** 不涉及。 
 
         :return: The inbound_token_claim_value_type of this CoreGatewayCustomClaimValidation.
         :rtype: str
@@ -87,7 +87,7 @@ class CoreGatewayCustomClaimValidation:
     def inbound_token_claim_value_type(self, inbound_token_claim_value_type):
         r"""Sets the inbound_token_claim_value_type of this CoreGatewayCustomClaimValidation.
 
-        入站令牌声明值类型。
+        **参数解释：** 入站令牌声明值类型。 **约束限制：** 不涉及。 **取值范围：** - `string`: 字符串类型 - `string_array`: 字符串数组类型 **默认取值：** 不涉及。 
 
         :param inbound_token_claim_value_type: The inbound_token_claim_value_type of this CoreGatewayCustomClaimValidation.
         :type inbound_token_claim_value_type: str

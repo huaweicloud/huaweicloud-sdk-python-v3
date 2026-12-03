@@ -29,9 +29,9 @@ class CoreGatewayMatchValue:
 
         The model defined in huaweicloud sdk
 
-        :param match_value_string: 单个匹配值。
+        :param match_value_string: **参数解释：** 单个匹配值。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-255 个字符，由字母、数字、下划线、点或短横线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-]+$。 **默认取值：** 不涉及。 
         :type match_value_string: str
-        :param match_value_string_list: 匹配值列表。
+        :param match_value_string_list: **参数解释：** 匹配值列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 1-20。 **默认取值：** 不涉及。 
         :type match_value_string_list: list[str]
         """
         
@@ -50,7 +50,7 @@ class CoreGatewayMatchValue:
     def match_value_string(self):
         r"""Gets the match_value_string of this CoreGatewayMatchValue.
 
-        单个匹配值。
+        **参数解释：** 单个匹配值。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-255 个字符，由字母、数字、下划线、点或短横线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-]+$。 **默认取值：** 不涉及。 
 
         :return: The match_value_string of this CoreGatewayMatchValue.
         :rtype: str
@@ -61,7 +61,7 @@ class CoreGatewayMatchValue:
     def match_value_string(self, match_value_string):
         r"""Sets the match_value_string of this CoreGatewayMatchValue.
 
-        单个匹配值。
+        **参数解释：** 单个匹配值。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-255 个字符，由字母、数字、下划线、点或短横线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9_.\\-]+$。 **默认取值：** 不涉及。 
 
         :param match_value_string: The match_value_string of this CoreGatewayMatchValue.
         :type match_value_string: str
@@ -72,7 +72,7 @@ class CoreGatewayMatchValue:
     def match_value_string_list(self):
         r"""Gets the match_value_string_list of this CoreGatewayMatchValue.
 
-        匹配值列表。
+        **参数解释：** 匹配值列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 1-20。 **默认取值：** 不涉及。 
 
         :return: The match_value_string_list of this CoreGatewayMatchValue.
         :rtype: list[str]
@@ -83,7 +83,7 @@ class CoreGatewayMatchValue:
     def match_value_string_list(self, match_value_string_list):
         r"""Sets the match_value_string_list of this CoreGatewayMatchValue.
 
-        匹配值列表。
+        **参数解释：** 匹配值列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 1-20。 **默认取值：** 不涉及。 
 
         :param match_value_string_list: The match_value_string_list of this CoreGatewayMatchValue.
         :type match_value_string_list: list[str]

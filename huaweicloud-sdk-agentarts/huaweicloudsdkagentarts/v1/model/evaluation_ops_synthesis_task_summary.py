@@ -20,7 +20,7 @@ class EvaluationOpsSynthesisTaskSummary:
         'scenario_type': 'str',
         'scenario_name': 'str',
         'scenario_description': 'str',
-        'stats': 'object',
+        'stats': 'list[SynthesisTaskStats]',
         'status': 'str',
         'error_message': 'str',
         'is_free': 'bool',
@@ -60,7 +60,7 @@ class EvaluationOpsSynthesisTaskSummary:
         :param scenario_description: **参数解释：**   合成任务背景的详细描述。 **约束限制：**   1-4000字符。 **取值范围：**   场景背景文本。 **默认取值：**   不涉及。 
         :type scenario_description: str
         :param stats: **参数解释：**   合成任务的运行状态统计列表。 **约束限制：**   数组类型。 **取值范围：**   不涉及。 **默认取值：**   不涉及。 
-        :type stats: object
+        :type stats: list[:class:`huaweicloudsdkagentarts.v1.SynthesisTaskStats`]
         :param status: **参数解释：**   合成任务当前的生命周期状态。 **约束限制：**   枚举类型。 **取值范围：**   pending, running, completed, failed, stopped。 **默认取值：**   pending。 
         :type status: str
         :param error_message: **参数解释：**   任务失败时的错误信息。 **约束限制：**   不涉及。 **取值范围：**   不涉及。 **默认取值：**   不涉及。 
@@ -233,7 +233,7 @@ class EvaluationOpsSynthesisTaskSummary:
         **参数解释：**   合成任务的运行状态统计列表。 **约束限制：**   数组类型。 **取值范围：**   不涉及。 **默认取值：**   不涉及。 
 
         :return: The stats of this EvaluationOpsSynthesisTaskSummary.
-        :rtype: object
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.SynthesisTaskStats`]
         """
         return self._stats
 
@@ -244,7 +244,7 @@ class EvaluationOpsSynthesisTaskSummary:
         **参数解释：**   合成任务的运行状态统计列表。 **约束限制：**   数组类型。 **取值范围：**   不涉及。 **默认取值：**   不涉及。 
 
         :param stats: The stats of this EvaluationOpsSynthesisTaskSummary.
-        :type stats: object
+        :type stats: list[:class:`huaweicloudsdkagentarts.v1.SynthesisTaskStats`]
         """
         self._stats = stats
 

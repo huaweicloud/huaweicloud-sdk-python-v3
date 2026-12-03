@@ -33,9 +33,9 @@ class ListCustomModelProvidersByTagsRequestBody:
 
         :param without_any_tag: **参数解释：** 是否查询所有不带标签的资源。 **约束限制：** 不涉及。 **取值范围：** - true：查询所有不带标签的资源，此时忽略 “tags”字段； - false：返回所有资源或按“tags”、“matches”等条件过滤。 **默认取值：** false。 
         :type without_any_tag: bool
-        :param tags: **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度最大为20。 **默认取值：** 不涉及。 
+        :param tags: **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度0-20。 **默认取值：** 不涉及。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysTagValuesForTMS`]
-        :param matches: **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度最大为1。 **默认取值：** 不涉及。 
+        :param matches: **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度0或1。 **默认取值：** 不涉及。 
         :type matches: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysMatchForTMS`]
         """
         
@@ -79,7 +79,7 @@ class ListCustomModelProvidersByTagsRequestBody:
     def tags(self):
         r"""Gets the tags of this ListCustomModelProvidersByTagsRequestBody.
 
-        **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度最大为20。 **默认取值：** 不涉及。 
+        **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度0-20。 **默认取值：** 不涉及。 
 
         :return: The tags of this ListCustomModelProvidersByTagsRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysTagValuesForTMS`]
@@ -90,7 +90,7 @@ class ListCustomModelProvidersByTagsRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this ListCustomModelProvidersByTagsRequestBody.
 
-        **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度最大为20。 **默认取值：** 不涉及。 
+        **参数解释：** 指定查询的资源中需要包含哪些标签，结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 **约束限制：** 数组内key不能重复，同一个key中values不能重复，每个key对应的value可以为空数组但结构体不能缺失。 **取值范围：** 数组长度0-20。 **默认取值：** 不涉及。 
 
         :param tags: The tags of this ListCustomModelProvidersByTagsRequestBody.
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysTagValuesForTMS`]
@@ -101,7 +101,7 @@ class ListCustomModelProvidersByTagsRequestBody:
     def matches(self):
         r"""Gets the matches of this ListCustomModelProvidersByTagsRequestBody.
 
-        **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度最大为1。 **默认取值：** 不涉及。 
+        **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度0或1。 **默认取值：** 不涉及。 
 
         :return: The matches of this ListCustomModelProvidersByTagsRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysMatchForTMS`]
@@ -112,7 +112,7 @@ class ListCustomModelProvidersByTagsRequestBody:
     def matches(self, matches):
         r"""Sets the matches of this ListCustomModelProvidersByTagsRequestBody.
 
-        **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度最大为1。 **默认取值：** 不涉及。 
+        **参数解释：** 标签键值匹配字段，key为要匹配的字段。 **约束限制：** key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。支持根据value的值做前缀搜索。 **取值范围：** 数组长度0或1。 **默认取值：** 不涉及。 
 
         :param matches: The matches of this ListCustomModelProvidersByTagsRequestBody.
         :type matches: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewaysMatchForTMS`]

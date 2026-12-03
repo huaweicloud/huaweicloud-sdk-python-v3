@@ -15,29 +15,43 @@ class CoreRunStorageConfig:
     sensitive_list = []
 
     openapi_types = {
-        'sfs_turbo': 'list[CoreRunSfsTurboStorageConfig]'
+        'sfs_turbo': 'list[CoreRunSfsTurboStorageConfig]',
+        'obs_bucket': 'list[CoreRunObsBucketStorageConfig]',
+        'session_storage': 'CoreRunSessionStorageConfig'
     }
 
     attribute_map = {
-        'sfs_turbo': 'sfs_turbo'
+        'sfs_turbo': 'sfs_turbo',
+        'obs_bucket': 'obs_bucket',
+        'session_storage': 'session_storage'
     }
 
-    def __init__(self, sfs_turbo=None):
+    def __init__(self, sfs_turbo=None, obs_bucket=None, session_storage=None):
         r"""CoreRunStorageConfig
 
         The model defined in huaweicloud sdk
 
         :param sfs_turbo: **参数解释**: SFS Turbo存储挂载配置列表。
         :type sfs_turbo: list[:class:`huaweicloudsdkagentarts.v1.CoreRunSfsTurboStorageConfig`]
+        :param obs_bucket: **参数解释**: OBS桶存储挂载配置列表。 **约束限制**: 最多支持5个OBS桶，10个挂载配置（每个桶可挂载多次）。 **取值范围**: 不涉及。 **默认取值**: 不涉及。
+        :type obs_bucket: list[:class:`huaweicloudsdkagentarts.v1.CoreRunObsBucketStorageConfig`]
+        :param session_storage: 
+        :type session_storage: :class:`huaweicloudsdkagentarts.v1.CoreRunSessionStorageConfig`
         """
         
         
 
         self._sfs_turbo = None
+        self._obs_bucket = None
+        self._session_storage = None
         self.discriminator = None
 
         if sfs_turbo is not None:
             self.sfs_turbo = sfs_turbo
+        if obs_bucket is not None:
+            self.obs_bucket = obs_bucket
+        if session_storage is not None:
+            self.session_storage = session_storage
 
     @property
     def sfs_turbo(self):
@@ -60,6 +74,46 @@ class CoreRunStorageConfig:
         :type sfs_turbo: list[:class:`huaweicloudsdkagentarts.v1.CoreRunSfsTurboStorageConfig`]
         """
         self._sfs_turbo = sfs_turbo
+
+    @property
+    def obs_bucket(self):
+        r"""Gets the obs_bucket of this CoreRunStorageConfig.
+
+        **参数解释**: OBS桶存储挂载配置列表。 **约束限制**: 最多支持5个OBS桶，10个挂载配置（每个桶可挂载多次）。 **取值范围**: 不涉及。 **默认取值**: 不涉及。
+
+        :return: The obs_bucket of this CoreRunStorageConfig.
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreRunObsBucketStorageConfig`]
+        """
+        return self._obs_bucket
+
+    @obs_bucket.setter
+    def obs_bucket(self, obs_bucket):
+        r"""Sets the obs_bucket of this CoreRunStorageConfig.
+
+        **参数解释**: OBS桶存储挂载配置列表。 **约束限制**: 最多支持5个OBS桶，10个挂载配置（每个桶可挂载多次）。 **取值范围**: 不涉及。 **默认取值**: 不涉及。
+
+        :param obs_bucket: The obs_bucket of this CoreRunStorageConfig.
+        :type obs_bucket: list[:class:`huaweicloudsdkagentarts.v1.CoreRunObsBucketStorageConfig`]
+        """
+        self._obs_bucket = obs_bucket
+
+    @property
+    def session_storage(self):
+        r"""Gets the session_storage of this CoreRunStorageConfig.
+
+        :return: The session_storage of this CoreRunStorageConfig.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRunSessionStorageConfig`
+        """
+        return self._session_storage
+
+    @session_storage.setter
+    def session_storage(self, session_storage):
+        r"""Sets the session_storage of this CoreRunStorageConfig.
+
+        :param session_storage: The session_storage of this CoreRunStorageConfig.
+        :type session_storage: :class:`huaweicloudsdkagentarts.v1.CoreRunSessionStorageConfig`
+        """
+        self._session_storage = session_storage
 
     def to_dict(self):
         result = {}

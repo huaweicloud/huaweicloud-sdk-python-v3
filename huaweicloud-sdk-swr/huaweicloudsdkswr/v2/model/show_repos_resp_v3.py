@@ -75,7 +75,7 @@ class ShowReposRespV3:
         :type domain_name: str
         :param namespace_name: 租户的组织名称
         :type namespace_name: str
-        :param status: 查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+        :param status: 查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
         :type status: bool
         """
         
@@ -379,7 +379,7 @@ class ShowReposRespV3:
     def status(self):
         r"""Gets the status of this ShowReposRespV3.
 
-        查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+        查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
 
         :return: The status of this ShowReposRespV3.
         :rtype: bool
@@ -390,7 +390,7 @@ class ShowReposRespV3:
     def status(self, status):
         r"""Sets the status of this ShowReposRespV3.
 
-        查询他人共享镜像：共享是否过期 查询我共享的镜像：默认为false,无意义
+        查询他人共享的镜像：true表示共享未过期（正常），false表示共享已过期；查询我共享的镜像：不返回该字段
 
         :param status: The status of this ShowReposRespV3.
         :type status: bool

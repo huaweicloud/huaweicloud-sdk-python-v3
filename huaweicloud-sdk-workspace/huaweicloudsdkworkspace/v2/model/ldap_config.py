@@ -13,6 +13,8 @@ class LdapConfig:
                             and the value is json key in definition.
     """
     sensitive_list = []
+    sensitive_list.append('administrator_password')
+    sensitive_list.append('cert_content')
 
     openapi_types = {
         'host': 'str',
@@ -25,7 +27,8 @@ class LdapConfig:
         'cert_content': 'str',
         'username_attribute': 'str',
         'object_class': 'str',
-        'security_type': 'str'
+        'security_type': 'str',
+        'platform_auth_enabled': 'bool'
     }
 
     attribute_map = {
@@ -39,10 +42,11 @@ class LdapConfig:
         'cert_content': 'cert_content',
         'username_attribute': 'username_attribute',
         'object_class': 'object_class',
-        'security_type': 'security_type'
+        'security_type': 'security_type',
+        'platform_auth_enabled': 'platform_auth_enabled'
     }
 
-    def __init__(self, host=None, port=None, base_dn=None, administrator_dn=None, administrator_password=None, user_dn=None, use_ssl=None, cert_content=None, username_attribute=None, object_class=None, security_type=None):
+    def __init__(self, host=None, port=None, base_dn=None, administrator_dn=None, administrator_password=None, user_dn=None, use_ssl=None, cert_content=None, username_attribute=None, object_class=None, security_type=None, platform_auth_enabled=None):
         r"""LdapConfig
 
         The model defined in huaweicloud sdk
@@ -67,8 +71,10 @@ class LdapConfig:
         :type username_attribute: str
         :param object_class: 用户ObjectClass。
         :type object_class: str
-        :param security_type: 安全类型。
+        :param security_type: 安全类型。 - USE_SSL - USE_TLS - CLOSE
         :type security_type: str
+        :param platform_auth_enabled: 是否启用平台认证。
+        :type platform_auth_enabled: bool
         """
         
         
@@ -84,6 +90,7 @@ class LdapConfig:
         self._username_attribute = None
         self._object_class = None
         self._security_type = None
+        self._platform_auth_enabled = None
         self.discriminator = None
 
         if host is not None:
@@ -108,6 +115,8 @@ class LdapConfig:
             self.object_class = object_class
         if security_type is not None:
             self.security_type = security_type
+        if platform_auth_enabled is not None:
+            self.platform_auth_enabled = platform_auth_enabled
 
     @property
     def host(self):
@@ -333,7 +342,7 @@ class LdapConfig:
     def security_type(self):
         r"""Gets the security_type of this LdapConfig.
 
-        安全类型。
+        安全类型。 - USE_SSL - USE_TLS - CLOSE
 
         :return: The security_type of this LdapConfig.
         :rtype: str
@@ -344,12 +353,34 @@ class LdapConfig:
     def security_type(self, security_type):
         r"""Sets the security_type of this LdapConfig.
 
-        安全类型。
+        安全类型。 - USE_SSL - USE_TLS - CLOSE
 
         :param security_type: The security_type of this LdapConfig.
         :type security_type: str
         """
         self._security_type = security_type
+
+    @property
+    def platform_auth_enabled(self):
+        r"""Gets the platform_auth_enabled of this LdapConfig.
+
+        是否启用平台认证。
+
+        :return: The platform_auth_enabled of this LdapConfig.
+        :rtype: bool
+        """
+        return self._platform_auth_enabled
+
+    @platform_auth_enabled.setter
+    def platform_auth_enabled(self, platform_auth_enabled):
+        r"""Sets the platform_auth_enabled of this LdapConfig.
+
+        是否启用平台认证。
+
+        :param platform_auth_enabled: The platform_auth_enabled of this LdapConfig.
+        :type platform_auth_enabled: bool
+        """
+        self._platform_auth_enabled = platform_auth_enabled
 
     def to_dict(self):
         result = {}

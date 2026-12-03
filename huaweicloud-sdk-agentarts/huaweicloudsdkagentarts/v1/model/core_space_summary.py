@@ -20,6 +20,7 @@ class CoreSpaceSummary:
         'description': 'str',
         'status': 'str',
         'memory_strategy_count': 'int',
+        'message_ttl_hours': 'int',
         'message_ttl_days': 'int',
         'tags': 'list[CoreSpaceTag]',
         'created_at': 'datetime',
@@ -32,18 +33,19 @@ class CoreSpaceSummary:
         'description': 'description',
         'status': 'status',
         'memory_strategy_count': 'memory_strategy_count',
+        'message_ttl_hours': 'message_ttl_hours',
         'message_ttl_days': 'message_ttl_days',
         'tags': 'tags',
         'created_at': 'created_at',
         'updated_at': 'updated_at'
     }
 
-    def __init__(self, id=None, name=None, description=None, status=None, memory_strategy_count=None, message_ttl_days=None, tags=None, created_at=None, updated_at=None):
+    def __init__(self, id=None, name=None, description=None, status=None, memory_strategy_count=None, message_ttl_hours=None, message_ttl_days=None, tags=None, created_at=None, updated_at=None):
         r"""CoreSpaceSummary
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\&quot;创建Space\&quot;接口获取。 **取值范围：** 不涉及。 
+        :param id: **参数解释：** 记忆库ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
         :type id: str
         :param name: **参数解释：** Space 名称。 **取值范围：** 不涉及。 
         :type name: str
@@ -53,9 +55,11 @@ class CoreSpaceSummary:
         :type status: str
         :param memory_strategy_count: **参数解释：** 关联的记忆策略数目（个）。 **取值范围：** 不涉及。 
         :type memory_strategy_count: int
+        :param message_ttl_hours: **参数解释：** 短期记忆过期时间（小时）。 **取值范围：** 不涉及。 
+        :type message_ttl_hours: int
         :param message_ttl_days: **参数解释：** 短期记忆过期时间（天），由 message_ttl_hours 换算。 **取值范围：** 不涉及。 
         :type message_ttl_days: int
-        :param tags: **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        :param tags: **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]
         :param created_at: **参数解释：** 记录的创建时间，由系统自动生成，格式为 ISO 8601（YYYY-MM-DDTHH:mm:ssZ）。 **取值范围：** 不涉及。 
         :type created_at: datetime
@@ -70,6 +74,7 @@ class CoreSpaceSummary:
         self._description = None
         self._status = None
         self._memory_strategy_count = None
+        self._message_ttl_hours = None
         self._message_ttl_days = None
         self._tags = None
         self._created_at = None
@@ -82,6 +87,8 @@ class CoreSpaceSummary:
             self.description = description
         self.status = status
         self.memory_strategy_count = memory_strategy_count
+        if message_ttl_hours is not None:
+            self.message_ttl_hours = message_ttl_hours
         self.message_ttl_days = message_ttl_days
         if tags is not None:
             self.tags = tags
@@ -92,7 +99,7 @@ class CoreSpaceSummary:
     def id(self):
         r"""Gets the id of this CoreSpaceSummary.
 
-        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\"创建Space\"接口获取。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
 
         :return: The id of this CoreSpaceSummary.
         :rtype: str
@@ -103,7 +110,7 @@ class CoreSpaceSummary:
     def id(self, id):
         r"""Sets the id of this CoreSpaceSummary.
 
-        **参数解释：** 记忆库 ID，唯一标识一个记忆库，可通过\"创建Space\"接口获取。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库ID，唯一标识一个记忆库，可通过“创建Space”接口获取。 **取值范围：** 不涉及。 
 
         :param id: The id of this CoreSpaceSummary.
         :type id: str
@@ -199,6 +206,28 @@ class CoreSpaceSummary:
         self._memory_strategy_count = memory_strategy_count
 
     @property
+    def message_ttl_hours(self):
+        r"""Gets the message_ttl_hours of this CoreSpaceSummary.
+
+        **参数解释：** 短期记忆过期时间（小时）。 **取值范围：** 不涉及。 
+
+        :return: The message_ttl_hours of this CoreSpaceSummary.
+        :rtype: int
+        """
+        return self._message_ttl_hours
+
+    @message_ttl_hours.setter
+    def message_ttl_hours(self, message_ttl_hours):
+        r"""Sets the message_ttl_hours of this CoreSpaceSummary.
+
+        **参数解释：** 短期记忆过期时间（小时）。 **取值范围：** 不涉及。 
+
+        :param message_ttl_hours: The message_ttl_hours of this CoreSpaceSummary.
+        :type message_ttl_hours: int
+        """
+        self._message_ttl_hours = message_ttl_hours
+
+    @property
     def message_ttl_days(self):
         r"""Gets the message_ttl_days of this CoreSpaceSummary.
 
@@ -224,7 +253,7 @@ class CoreSpaceSummary:
     def tags(self):
         r"""Gets the tags of this CoreSpaceSummary.
 
-        **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
 
         :return: The tags of this CoreSpaceSummary.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]
@@ -235,7 +264,7 @@ class CoreSpaceSummary:
     def tags(self, tags):
         r"""Sets the tags of this CoreSpaceSummary.
 
-        **参数解释：** 库标签列表。 **取值范围：** 不涉及。 
+        **参数解释：** 记忆库标签列表。 **取值范围：** 不涉及。 
 
         :param tags: The tags of this CoreSpaceSummary.
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreSpaceTag`]

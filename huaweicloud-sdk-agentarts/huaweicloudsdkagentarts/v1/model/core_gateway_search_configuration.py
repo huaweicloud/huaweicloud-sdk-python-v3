@@ -31,11 +31,11 @@ class CoreGatewaySearchConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param search_type: 搜索类型。
+        :param search_type: **参数解释：** 搜索类型，该字段用于指定网关如何处理搜索操作。 **约束限制：** 不涉及。 **取值范围：** - semantic: 语义检索 **默认取值：** 不涉及。 
         :type search_type: str
-        :param top_n: 语义检索返回的工具数量。
+        :param top_n: **参数解释：** 当search_type为semantic时，该字段可选。用于指定语义检索场景返回的工具数量。 **约束限制：** 不涉及。 **取值范围：** 取值为1-100个。 **默认取值：** 不涉及。 
         :type top_n: int
-        :param score_threshold: 语义检索相似得分阈值。
+        :param score_threshold: **参数解释：** 当search_type为semantic时，该字段可选。语义检索场景，只有工具的相似得分不低于该值时才会返回。 **约束限制：** 不涉及。 **取值范围：** 取值为0~1，满足正则表达式^(0|1|0\\.[0-9]|1\\.0)$。 **默认取值：** 0.7。 
         :type score_threshold: str
         """
         
@@ -57,7 +57,7 @@ class CoreGatewaySearchConfiguration:
     def search_type(self):
         r"""Gets the search_type of this CoreGatewaySearchConfiguration.
 
-        搜索类型。
+        **参数解释：** 搜索类型，该字段用于指定网关如何处理搜索操作。 **约束限制：** 不涉及。 **取值范围：** - semantic: 语义检索 **默认取值：** 不涉及。 
 
         :return: The search_type of this CoreGatewaySearchConfiguration.
         :rtype: str
@@ -68,7 +68,7 @@ class CoreGatewaySearchConfiguration:
     def search_type(self, search_type):
         r"""Sets the search_type of this CoreGatewaySearchConfiguration.
 
-        搜索类型。
+        **参数解释：** 搜索类型，该字段用于指定网关如何处理搜索操作。 **约束限制：** 不涉及。 **取值范围：** - semantic: 语义检索 **默认取值：** 不涉及。 
 
         :param search_type: The search_type of this CoreGatewaySearchConfiguration.
         :type search_type: str
@@ -79,7 +79,7 @@ class CoreGatewaySearchConfiguration:
     def top_n(self):
         r"""Gets the top_n of this CoreGatewaySearchConfiguration.
 
-        语义检索返回的工具数量。
+        **参数解释：** 当search_type为semantic时，该字段可选。用于指定语义检索场景返回的工具数量。 **约束限制：** 不涉及。 **取值范围：** 取值为1-100个。 **默认取值：** 不涉及。 
 
         :return: The top_n of this CoreGatewaySearchConfiguration.
         :rtype: int
@@ -90,7 +90,7 @@ class CoreGatewaySearchConfiguration:
     def top_n(self, top_n):
         r"""Sets the top_n of this CoreGatewaySearchConfiguration.
 
-        语义检索返回的工具数量。
+        **参数解释：** 当search_type为semantic时，该字段可选。用于指定语义检索场景返回的工具数量。 **约束限制：** 不涉及。 **取值范围：** 取值为1-100个。 **默认取值：** 不涉及。 
 
         :param top_n: The top_n of this CoreGatewaySearchConfiguration.
         :type top_n: int
@@ -101,7 +101,7 @@ class CoreGatewaySearchConfiguration:
     def score_threshold(self):
         r"""Gets the score_threshold of this CoreGatewaySearchConfiguration.
 
-        语义检索相似得分阈值。
+        **参数解释：** 当search_type为semantic时，该字段可选。语义检索场景，只有工具的相似得分不低于该值时才会返回。 **约束限制：** 不涉及。 **取值范围：** 取值为0~1，满足正则表达式^(0|1|0\\.[0-9]|1\\.0)$。 **默认取值：** 0.7。 
 
         :return: The score_threshold of this CoreGatewaySearchConfiguration.
         :rtype: str
@@ -112,7 +112,7 @@ class CoreGatewaySearchConfiguration:
     def score_threshold(self, score_threshold):
         r"""Sets the score_threshold of this CoreGatewaySearchConfiguration.
 
-        语义检索相似得分阈值。
+        **参数解释：** 当search_type为semantic时，该字段可选。语义检索场景，只有工具的相似得分不低于该值时才会返回。 **约束限制：** 不涉及。 **取值范围：** 取值为0~1，满足正则表达式^(0|1|0\\.[0-9]|1\\.0)$。 **默认取值：** 0.7。 
 
         :param score_threshold: The score_threshold of this CoreGatewaySearchConfiguration.
         :type score_threshold: str

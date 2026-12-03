@@ -2527,12 +2527,10 @@ class WorkspaceAppClient(Client):
         :type request: :class:`huaweicloudsdkworkspaceapp.v1.ShowSessionTypesRequest`
         :rtype: :class:`huaweicloudsdkworkspaceapp.v1.ShowSessionTypesResponse`
         """
-        warnings.warn("Method 'show_session_types' of WorkspaceAppClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._show_session_types_http_info(request)
         return self._call_api(**http_info)
 
     def show_session_types_invoker(self, request):
-        warnings.warn("Method 'show_session_types_invoker' of WorkspaceAppClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._show_session_types_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -5046,12 +5044,10 @@ class WorkspaceAppClient(Client):
         :type request: :class:`huaweicloudsdkworkspaceapp.v1.ShowJobRequest`
         :rtype: :class:`huaweicloudsdkworkspaceapp.v1.ShowJobResponse`
         """
-        warnings.warn("Method 'show_job' of WorkspaceAppClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._show_job_http_info(request)
         return self._call_api(**http_info)
 
     def show_job_invoker(self, request):
-        warnings.warn("Method 'show_job_invoker' of WorkspaceAppClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._show_job_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -8661,6 +8657,72 @@ class WorkspaceAppClient(Client):
 
         return http_info
 
+    def batch_update_sid(self, request):
+        r"""批量更新服务器SID
+
+        批量更新服务器SID。
+        该接口为异步接口，可通过返回的job_id查询任务执行状态。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchUpdateSid
+        :type request: :class:`huaweicloudsdkworkspaceapp.v1.BatchUpdateSidRequest`
+        :rtype: :class:`huaweicloudsdkworkspaceapp.v1.BatchUpdateSidResponse`
+        """
+        http_info = self._batch_update_sid_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_update_sid_invoker(self, request):
+        http_info = self._batch_update_sid_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_update_sid_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/{project_id}/app-servers/actions/batch-update-sid",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchUpdateSidResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['apig-auth-iam-used-authn5']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_update_tsvi(self, request):
         r"""批量更新服务器虚拟会话IP配置
 
@@ -8859,6 +8921,71 @@ class WorkspaceAppClient(Client):
 
         return http_info
 
+    def count_server_by_hda_version(self, request):
+        r"""按HDA版本统计云应用服务器数量
+
+        根据传入的HDA版本号和操作系统类型列表，统计每个版本和操作系统类型组合下的云应用服务器数量。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CountServerByHdaVersion
+        :type request: :class:`huaweicloudsdkworkspaceapp.v1.CountServerByHdaVersionRequest`
+        :rtype: :class:`huaweicloudsdkworkspaceapp.v1.CountServerByHdaVersionResponse`
+        """
+        http_info = self._count_server_by_hda_version_http_info(request)
+        return self._call_api(**http_info)
+
+    def count_server_by_hda_version_invoker(self, request):
+        http_info = self._count_server_by_hda_version_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _count_server_by_hda_version_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/{project_id}/app-servers/statistics/by-version",
+            "request_type": request.__class__.__name__,
+            "response_type": "CountServerByHdaVersionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['apig-auth-iam-used-authn5']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_app_servers(self, request):
         r"""创建云服务器
 
@@ -8993,6 +9120,81 @@ class WorkspaceAppClient(Client):
 
         return http_info
 
+    def export_server_hda_details(self, request):
+        r"""导出服务器的HDA相关信息
+
+        导出服务器的HDA相关信息，支持按HDA版本号和操作系统类型过滤，通过language参数指定导出语言。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ExportServerHdaDetails
+        :type request: :class:`huaweicloudsdkworkspaceapp.v1.ExportServerHdaDetailsRequest`
+        :rtype: :class:`huaweicloudsdkworkspaceapp.v1.ExportServerHdaDetailsResponse`
+        """
+        http_info = self._export_server_hda_details_http_info(request)
+        return self._call_api(**http_info)
+
+    def export_server_hda_details_invoker(self, request):
+        http_info = self._export_server_hda_details_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _export_server_hda_details_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/{project_id}/app-servers/access-agent/list/export",
+            "request_type": request.__class__.__name__,
+            "response_type": "ExportServerHdaDetailsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'server_id' in local_var_params:
+            query_params.append(('server_id', local_var_params['server_id']))
+        if 'server_group_id' in local_var_params:
+            query_params.append(('server_group_id', local_var_params['server_group_id']))
+        if 'server_name' in local_var_params:
+            query_params.append(('server_name', local_var_params['server_name']))
+        if 'agent_version' in local_var_params:
+            query_params.append(('agent_version', local_var_params['agent_version']))
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['apig-auth-iam-used-authn5']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_access_agent_latest_version(self, request):
         r"""查询租户的所有HDA最新版本
 
@@ -9059,7 +9261,7 @@ class WorkspaceAppClient(Client):
     def list_server_hda_details(self, request):
         r"""查询服务器的HDA相关信息
 
-        查询服务器的HDA相关信息。
+        查询服务器的HDA相关信息，支持按HDA版本号和操作系统类型过滤。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -9096,10 +9298,16 @@ class WorkspaceAppClient(Client):
             query_params.append(('offset', local_var_params['offset']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
+        if 'server_id' in local_var_params:
+            query_params.append(('server_id', local_var_params['server_id']))
         if 'server_group_id' in local_var_params:
             query_params.append(('server_group_id', local_var_params['server_group_id']))
         if 'server_name' in local_var_params:
             query_params.append(('server_name', local_var_params['server_name']))
+        if 'agent_version' in local_var_params:
+            query_params.append(('agent_version', local_var_params['agent_version']))
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
 
         header_params = {}
 

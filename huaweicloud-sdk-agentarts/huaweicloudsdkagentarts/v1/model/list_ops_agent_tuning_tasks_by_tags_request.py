@@ -31,9 +31,9 @@ class ListOpsAgentTuningTasksByTagsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param offset: **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        :param offset: **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
         :type offset: int
-        :param limit: **参数解释：** 限制数量。 **约束限制：** 不涉及。 **取值范围：** 正整数，最大值100。 **默认取值：** 100。
+        :param limit: **参数解释：** 分页查询时每页返回的记录数量，用于控制单次查询返回的数据量。 **约束限制：** 不涉及。 **取值范围：** 正整数，取值范围为1-1000。 **默认取值：** 1000。
         :type limit: int
         :param body: Body of the ListOpsAgentTuningTasksByTagsRequest
         :type body: :class:`huaweicloudsdkagentarts.v1.ListOpsAgentTuningTasksByTagsRequestBody`
@@ -57,7 +57,7 @@ class ListOpsAgentTuningTasksByTagsRequest:
     def offset(self):
         r"""Gets the offset of this ListOpsAgentTuningTasksByTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :return: The offset of this ListOpsAgentTuningTasksByTagsRequest.
         :rtype: int
@@ -68,7 +68,7 @@ class ListOpsAgentTuningTasksByTagsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListOpsAgentTuningTasksByTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :param offset: The offset of this ListOpsAgentTuningTasksByTagsRequest.
         :type offset: int
@@ -79,7 +79,7 @@ class ListOpsAgentTuningTasksByTagsRequest:
     def limit(self):
         r"""Gets the limit of this ListOpsAgentTuningTasksByTagsRequest.
 
-        **参数解释：** 限制数量。 **约束限制：** 不涉及。 **取值范围：** 正整数，最大值100。 **默认取值：** 100。
+        **参数解释：** 分页查询时每页返回的记录数量，用于控制单次查询返回的数据量。 **约束限制：** 不涉及。 **取值范围：** 正整数，取值范围为1-1000。 **默认取值：** 1000。
 
         :return: The limit of this ListOpsAgentTuningTasksByTagsRequest.
         :rtype: int
@@ -90,7 +90,7 @@ class ListOpsAgentTuningTasksByTagsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListOpsAgentTuningTasksByTagsRequest.
 
-        **参数解释：** 限制数量。 **约束限制：** 不涉及。 **取值范围：** 正整数，最大值100。 **默认取值：** 100。
+        **参数解释：** 分页查询时每页返回的记录数量，用于控制单次查询返回的数据量。 **约束限制：** 不涉及。 **取值范围：** 正整数，取值范围为1-1000。 **默认取值：** 1000。
 
         :param limit: The limit of this ListOpsAgentTuningTasksByTagsRequest.
         :type limit: int

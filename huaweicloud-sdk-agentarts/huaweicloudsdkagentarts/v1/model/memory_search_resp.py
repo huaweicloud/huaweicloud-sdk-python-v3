@@ -31,11 +31,11 @@ class MemorySearchResp:
 
         The model defined in huaweicloud sdk
 
-        :param results: **参数解释：** 检索结果（按 Rerank 分数降序）。 **约束限制：** 不涉及。 **取值范围：** 0-100个。 **默认取值：** 不涉及。 
+        :param results: **参数解释：** 检索记忆结果。 **取值范围：** 0-200个。 
         :type results: list[:class:`huaweicloudsdkagentarts.v1.MemorySearchRespResults`]
-        :param query: **参数解释：**  原始查询文本，与请求中的 query 参数一致。 **约束限制：**  不涉及。 **取值范围：** 长度0-2000字符。 **默认取值：** 0-2000 字符。 
+        :param query: **参数解释：** 原始查询，搜索时使用的检索文本。 **取值范围：** 长度0-2000字符。 
         :type query: str
-        :param total: **参数解释：**  符合条件的搜索结果总数，用于计算总页数。 **约束限制：**  不涉及。 **取值范围：**  0-2147483647 **默认取值：**  0-2147483647 
+        :param total: **参数解释：** 符合条件的搜索结果总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
         :type total: int
         """
         
@@ -55,7 +55,7 @@ class MemorySearchResp:
     def results(self):
         r"""Gets the results of this MemorySearchResp.
 
-        **参数解释：** 检索结果（按 Rerank 分数降序）。 **约束限制：** 不涉及。 **取值范围：** 0-100个。 **默认取值：** 不涉及。 
+        **参数解释：** 检索记忆结果。 **取值范围：** 0-200个。 
 
         :return: The results of this MemorySearchResp.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.MemorySearchRespResults`]
@@ -66,7 +66,7 @@ class MemorySearchResp:
     def results(self, results):
         r"""Sets the results of this MemorySearchResp.
 
-        **参数解释：** 检索结果（按 Rerank 分数降序）。 **约束限制：** 不涉及。 **取值范围：** 0-100个。 **默认取值：** 不涉及。 
+        **参数解释：** 检索记忆结果。 **取值范围：** 0-200个。 
 
         :param results: The results of this MemorySearchResp.
         :type results: list[:class:`huaweicloudsdkagentarts.v1.MemorySearchRespResults`]
@@ -77,7 +77,7 @@ class MemorySearchResp:
     def query(self):
         r"""Gets the query of this MemorySearchResp.
 
-        **参数解释：**  原始查询文本，与请求中的 query 参数一致。 **约束限制：**  不涉及。 **取值范围：** 长度0-2000字符。 **默认取值：** 0-2000 字符。 
+        **参数解释：** 原始查询，搜索时使用的检索文本。 **取值范围：** 长度0-2000字符。 
 
         :return: The query of this MemorySearchResp.
         :rtype: str
@@ -88,7 +88,7 @@ class MemorySearchResp:
     def query(self, query):
         r"""Sets the query of this MemorySearchResp.
 
-        **参数解释：**  原始查询文本，与请求中的 query 参数一致。 **约束限制：**  不涉及。 **取值范围：** 长度0-2000字符。 **默认取值：** 0-2000 字符。 
+        **参数解释：** 原始查询，搜索时使用的检索文本。 **取值范围：** 长度0-2000字符。 
 
         :param query: The query of this MemorySearchResp.
         :type query: str
@@ -99,7 +99,7 @@ class MemorySearchResp:
     def total(self):
         r"""Gets the total of this MemorySearchResp.
 
-        **参数解释：**  符合条件的搜索结果总数，用于计算总页数。 **约束限制：**  不涉及。 **取值范围：**  0-2147483647 **默认取值：**  0-2147483647 
+        **参数解释：** 符合条件的搜索结果总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
 
         :return: The total of this MemorySearchResp.
         :rtype: int
@@ -110,7 +110,7 @@ class MemorySearchResp:
     def total(self, total):
         r"""Sets the total of this MemorySearchResp.
 
-        **参数解释：**  符合条件的搜索结果总数，用于计算总页数。 **约束限制：**  不涉及。 **取值范围：**  0-2147483647 **默认取值：**  0-2147483647 
+        **参数解释：** 符合条件的搜索结果总数（单位：条），用于计算总页数。 **取值范围：** 0-2147483647。 
 
         :param total: The total of this MemorySearchResp.
         :type total: int

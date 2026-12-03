@@ -16,47 +16,51 @@ class CheckOpsEvaluationTaskNameResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'body': 'object'
+        'data': 'bool'
     }
 
     attribute_map = {
-        'body': 'body'
+        'data': 'data'
     }
 
-    def __init__(self, body=None):
+    def __init__(self, data=None):
         r"""CheckOpsEvaluationTaskNameResponse
 
         The model defined in huaweicloud sdk
 
-        :param body: 
-        :type body: object
+        :param data: **参数解释：** 任务名称是否已存在。 **约束限制：** 不涉及。 **取值范围：** - true：任务名称已存在 - false：任务名称可用 **默认取值：** 不涉及。
+        :type data: bool
         """
         
         super().__init__()
 
-        self._body = None
+        self._data = None
         self.discriminator = None
 
-        if body is not None:
-            self.body = body
+        if data is not None:
+            self.data = data
 
     @property
-    def body(self):
-        r"""Gets the body of this CheckOpsEvaluationTaskNameResponse.
+    def data(self):
+        r"""Gets the data of this CheckOpsEvaluationTaskNameResponse.
 
-        :return: The body of this CheckOpsEvaluationTaskNameResponse.
-        :rtype: object
+        **参数解释：** 任务名称是否已存在。 **约束限制：** 不涉及。 **取值范围：** - true：任务名称已存在 - false：任务名称可用 **默认取值：** 不涉及。
+
+        :return: The data of this CheckOpsEvaluationTaskNameResponse.
+        :rtype: bool
         """
-        return self._body
+        return self._data
 
-    @body.setter
-    def body(self, body):
-        r"""Sets the body of this CheckOpsEvaluationTaskNameResponse.
+    @data.setter
+    def data(self, data):
+        r"""Sets the data of this CheckOpsEvaluationTaskNameResponse.
 
-        :param body: The body of this CheckOpsEvaluationTaskNameResponse.
-        :type body: object
+        **参数解释：** 任务名称是否已存在。 **约束限制：** 不涉及。 **取值范围：** - true：任务名称已存在 - false：任务名称可用 **默认取值：** 不涉及。
+
+        :param data: The data of this CheckOpsEvaluationTaskNameResponse.
+        :type data: bool
         """
-        self._body = body
+        self._data = data
 
     def to_dict(self):
         import warnings

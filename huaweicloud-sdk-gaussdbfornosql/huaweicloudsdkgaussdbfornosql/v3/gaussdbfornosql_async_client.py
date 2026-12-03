@@ -169,6 +169,73 @@ class GaussDBforNoSQLAsyncClient(Client):
 
         return http_info
 
+    def batch_delete_enlarge_failed_nodes_async(self, request):
+        r"""删除扩容失败的节点
+
+        删除扩容失败的节点
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for BatchDeleteEnlargeFailedNodes
+        :type request: :class:`huaweicloudsdkgaussdbfornosql.v3.BatchDeleteEnlargeFailedNodesRequest`
+        :rtype: :class:`huaweicloudsdkgaussdbfornosql.v3.BatchDeleteEnlargeFailedNodesResponse`
+        """
+        http_info = self._batch_delete_enlarge_failed_nodes_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_enlarge_failed_nodes_async_invoker(self, request):
+        http_info = self._batch_delete_enlarge_failed_nodes_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _batch_delete_enlarge_failed_nodes_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/{project_id}/instances/{instance_id}/enlarge-failed-nodes/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteEnlargeFailedNodesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'instance_id' in local_var_params:
+            path_params['instance_id'] = local_var_params['instance_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_delete_manual_backup_async(self, request):
         r"""批量删除手动备份
 
@@ -7291,6 +7358,71 @@ class GaussDBforNoSQLAsyncClient(Client):
             "resource_path": "/v3/{project_id}/instances/{instance_id}/backups/policy",
             "request_type": request.__class__.__name__,
             "response_type": "ShowBackupPolicyResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'instance_id' in local_var_params:
+            path_params['instance_id'] = local_var_params['instance_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_cold_volume_async(self, request):
+        r"""查询实例冷数据存储信息
+
+        查询实例冷数据存储信息。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ShowColdVolume
+        :type request: :class:`huaweicloudsdkgaussdbfornosql.v3.ShowColdVolumeRequest`
+        :rtype: :class:`huaweicloudsdkgaussdbfornosql.v3.ShowColdVolumeResponse`
+        """
+        http_info = self._show_cold_volume_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_cold_volume_async_invoker(self, request):
+        http_info = self._show_cold_volume_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _show_cold_volume_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v3/{project_id}/instances/{instance_id}/cold-volume",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowColdVolumeResponse"
             }
 
         local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}

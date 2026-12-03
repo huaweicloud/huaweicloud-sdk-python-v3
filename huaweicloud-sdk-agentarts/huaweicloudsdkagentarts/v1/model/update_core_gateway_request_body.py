@@ -33,13 +33,13 @@ class UpdateCoreGatewayRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param description: 更新后的网关描述。
+        :param description: **参数解释：** 更新后的网关描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
         :type description: str
         :param protocol_configuration: 
         :type protocol_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayUpdateProtocolConfiguration`
         :param log_delivery_configuration: 
         :type log_delivery_configuration: :class:`huaweicloudsdkagentarts.v1.CoreGatewayLogDeliveryConfigurationRequestBody`
-        :param tags: 资源标签列表。
+        :param tags: **参数解释：** 资源标签列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 0-20。 **默认取值：** 不涉及。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTagForRequest`]
         """
         
@@ -64,7 +64,7 @@ class UpdateCoreGatewayRequestBody:
     def description(self):
         r"""Gets the description of this UpdateCoreGatewayRequestBody.
 
-        更新后的网关描述。
+        **参数解释：** 更新后的网关描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :return: The description of this UpdateCoreGatewayRequestBody.
         :rtype: str
@@ -75,7 +75,7 @@ class UpdateCoreGatewayRequestBody:
     def description(self, description):
         r"""Sets the description of this UpdateCoreGatewayRequestBody.
 
-        更新后的网关描述。
+        **参数解释：** 更新后的网关描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :param description: The description of this UpdateCoreGatewayRequestBody.
         :type description: str
@@ -122,7 +122,7 @@ class UpdateCoreGatewayRequestBody:
     def tags(self):
         r"""Gets the tags of this UpdateCoreGatewayRequestBody.
 
-        资源标签列表。
+        **参数解释：** 资源标签列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 0-20。 **默认取值：** 不涉及。 
 
         :return: The tags of this UpdateCoreGatewayRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTagForRequest`]
@@ -133,7 +133,7 @@ class UpdateCoreGatewayRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this UpdateCoreGatewayRequestBody.
 
-        资源标签列表。
+        **参数解释：** 资源标签列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 0-20。 **默认取值：** 不涉及。 
 
         :param tags: The tags of this UpdateCoreGatewayRequestBody.
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTagForRequest`]

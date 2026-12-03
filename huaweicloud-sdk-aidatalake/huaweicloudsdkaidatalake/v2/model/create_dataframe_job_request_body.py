@@ -18,6 +18,7 @@ class CreateDataframeJobRequestBody:
         'name': 'str',
         'description': 'str',
         'endpoint_name': 'str',
+        'worker_group_names': 'list[str]',
         'agency_name': 'str',
         'config': 'DataframeJobConfig'
     }
@@ -26,11 +27,12 @@ class CreateDataframeJobRequestBody:
         'name': 'name',
         'description': 'description',
         'endpoint_name': 'endpoint_name',
+        'worker_group_names': 'worker_group_names',
         'agency_name': 'agency_name',
         'config': 'config'
     }
 
-    def __init__(self, name=None, description=None, endpoint_name=None, agency_name=None, config=None):
+    def __init__(self, name=None, description=None, endpoint_name=None, worker_group_names=None, agency_name=None, config=None):
         r"""CreateDataframeJobRequestBody
 
         The model defined in huaweicloud sdk
@@ -41,6 +43,8 @@ class CreateDataframeJobRequestBody:
         :type description: str
         :param endpoint_name: **参数解释**：Endpoint名称。 **约束限制**：不涉及。 **取值范围**：长度为1~128个字符，支持大小写英文字母、数字、连字符。 **默认取值**：不涉及。
         :type endpoint_name: str
+        :param worker_group_names: **参数解释**：工作组名称。 **约束限制**：不涉及。 **取值范围**：长度为1~63个字符，支持字母、数字和中划线的组合。 **默认取值**：不涉及。
+        :type worker_group_names: list[str]
         :param agency_name: **参数解释**：委托名称。  **约束限制**：不涉及。 **取值范围**：长度为1~128个字符，支持大小写英文字母、数字、连字符。 **默认取值**：不涉及。
         :type agency_name: str
         :param config: 
@@ -52,6 +56,7 @@ class CreateDataframeJobRequestBody:
         self._name = None
         self._description = None
         self._endpoint_name = None
+        self._worker_group_names = None
         self._agency_name = None
         self._config = None
         self.discriminator = None
@@ -60,6 +65,8 @@ class CreateDataframeJobRequestBody:
         if description is not None:
             self.description = description
         self.endpoint_name = endpoint_name
+        if worker_group_names is not None:
+            self.worker_group_names = worker_group_names
         if agency_name is not None:
             self.agency_name = agency_name
         if config is not None:
@@ -130,6 +137,28 @@ class CreateDataframeJobRequestBody:
         :type endpoint_name: str
         """
         self._endpoint_name = endpoint_name
+
+    @property
+    def worker_group_names(self):
+        r"""Gets the worker_group_names of this CreateDataframeJobRequestBody.
+
+        **参数解释**：工作组名称。 **约束限制**：不涉及。 **取值范围**：长度为1~63个字符，支持字母、数字和中划线的组合。 **默认取值**：不涉及。
+
+        :return: The worker_group_names of this CreateDataframeJobRequestBody.
+        :rtype: list[str]
+        """
+        return self._worker_group_names
+
+    @worker_group_names.setter
+    def worker_group_names(self, worker_group_names):
+        r"""Sets the worker_group_names of this CreateDataframeJobRequestBody.
+
+        **参数解释**：工作组名称。 **约束限制**：不涉及。 **取值范围**：长度为1~63个字符，支持字母、数字和中划线的组合。 **默认取值**：不涉及。
+
+        :param worker_group_names: The worker_group_names of this CreateDataframeJobRequestBody.
+        :type worker_group_names: list[str]
+        """
+        self._worker_group_names = worker_group_names
 
     @property
     def agency_name(self):

@@ -20,7 +20,8 @@ class DesktopVersionInfo:
         'desktop_name': 'str',
         'username': 'str',
         'status': 'str',
-        'task_status': 'str'
+        'task_status': 'str',
+        'desktop_pool_id': 'str'
     }
 
     attribute_map = {
@@ -29,10 +30,11 @@ class DesktopVersionInfo:
         'desktop_name': 'desktop_name',
         'username': 'username',
         'status': 'status',
-        'task_status': 'task_status'
+        'task_status': 'task_status',
+        'desktop_pool_id': 'desktop_pool_id'
     }
 
-    def __init__(self, desktop_id=None, sid=None, desktop_name=None, username=None, status=None, task_status=None):
+    def __init__(self, desktop_id=None, sid=None, desktop_name=None, username=None, status=None, task_status=None, desktop_pool_id=None):
         r"""DesktopVersionInfo
 
         The model defined in huaweicloud sdk
@@ -49,6 +51,8 @@ class DesktopVersionInfo:
         :type status: str
         :param task_status: 桌面执行任务状态。
         :type task_status: str
+        :param desktop_pool_id: 桌面池id。
+        :type desktop_pool_id: str
         """
         
         
@@ -59,6 +63,7 @@ class DesktopVersionInfo:
         self._username = None
         self._status = None
         self._task_status = None
+        self._desktop_pool_id = None
         self.discriminator = None
 
         if desktop_id is not None:
@@ -73,6 +78,8 @@ class DesktopVersionInfo:
             self.status = status
         if task_status is not None:
             self.task_status = task_status
+        if desktop_pool_id is not None:
+            self.desktop_pool_id = desktop_pool_id
 
     @property
     def desktop_id(self):
@@ -205,6 +212,28 @@ class DesktopVersionInfo:
         :type task_status: str
         """
         self._task_status = task_status
+
+    @property
+    def desktop_pool_id(self):
+        r"""Gets the desktop_pool_id of this DesktopVersionInfo.
+
+        桌面池id。
+
+        :return: The desktop_pool_id of this DesktopVersionInfo.
+        :rtype: str
+        """
+        return self._desktop_pool_id
+
+    @desktop_pool_id.setter
+    def desktop_pool_id(self, desktop_pool_id):
+        r"""Sets the desktop_pool_id of this DesktopVersionInfo.
+
+        桌面池id。
+
+        :param desktop_pool_id: The desktop_pool_id of this DesktopVersionInfo.
+        :type desktop_pool_id: str
+        """
+        self._desktop_pool_id = desktop_pool_id
 
     def to_dict(self):
         result = {}

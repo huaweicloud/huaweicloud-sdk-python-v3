@@ -1,3 +1,856 @@
+# 3.1.225 2026-12-03
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the following APIs:
+    - `ListCoreRuntimeSpecs`
+    - `ListCoreAgents`
+    - `CreateCoreAgent`
+    - `ShowCoreAgent`
+    - `UpdateCoreAgent`
+    - `DeleteCoreAgent`
+    - `ListCoreAgentVersions`
+    - `ShowCoreAgentVersion`
+    - `ListCoreEnvironments`
+    - `CreateCoreEnvironment`
+    - `ShowCoreEnvironment`
+    - `UpdateCoreEnvironment`
+    - `DeleteCoreEnvironment`
+    - `DeleteCoreSpaceJob`
+    - `CreateCoreSpaceExportJob`
+    - `CreateCoreSpaceImportJob`
+    - `ListCoreCodeInterpretersByTags`
+    - `ShowCoreCodeInterpreterNumsByTags`
+    - `BatchCreateCoreCodeInterpreterTags`
+    - `BatchDeleteCoreCodeInterpreterTags`
+    - `ListCoreCodeInterpreterTags`
+    - `ListAllCoreCodeInterpreterTags`
+    - `ListCoreBrowsers`
+    - `CreateCoreBrowser`
+    - `ShowCoreBrowser`
+    - `UpdateCoreBrowser`
+    - `DeleteCoreBrowser`
+    - `ListCoreBrowserProfiles`
+    - `CreateCoreBrowserProfile`
+    - `ShowCoreBrowserProfile`
+    - `DeleteCoreBrowserProfile`
+    - `ShowCoreBrowserSession`
+    - `ListCoreBrowserSessions`
+    - `StopCoreBrowserSession`
+    - `ListCoreBrowsersByTags`
+    - `ShowCoreBrowserNumsByTags`
+    - `BatchCreateCoreBrowserTags`
+    - `BatchDeleteCoreBrowserTags`
+    - `ListCoreBrowserTags`
+    - `ListAllCoreBrowserTags`
+    - `ListCoreBrowserProfilesByTags`
+    - `ShowCoreBrowserProfileNumsByTags`
+    - `BatchCreateCoreBrowserProfileTags`
+    - `BatchDeleteCoreBrowserProfileTags`
+    - `ListCoreBrowserProfileTags`
+    - `ListAllCoreBrowserProfileTags`
+    - `ListCoreToolSupportedFeatures`
+    - `BatchCreateCoreEnvironmentTags`
+    - `BatchCreateCoreManagedAgentTags`
+    - `BatchDeleteCoreEnvironmentTags`
+    - `BatchDeleteCoreManagedAgentTags`
+    - `ListAllCoreEnvironmentTags`
+    - `ListAllCoreManagedAgentTags`
+    - `ListCoreEnvironmentByTags`
+    - `ListCoreEnvironmentTags`
+    - `ListCoreManagedAgentByTags`
+    - `ListCoreManagedAgentTags`
+    - `ShowCoreEnvironmentNumsByTags`
+    - `ShowCoreManagedAgentNumsByTags`
+    - `ListCoreRuntimeByTags`
+    - `ShowCoreRuntimeNumsByTags`
+    - `BatchCreateCoreRuntimeTags`
+    - `BatchDeleteCoreRuntimeTags`
+    - `ListCoreRuntimeTags`
+    - `ListAllCoreRuntimeTags`
+    - `ListCoreRuntimeEndpointByTags`
+    - `ShowCoreRuntimeEndpointNumsByTags`
+    - `BatchCreateCoreRuntimeEndpointTags`
+    - `BatchDeleteCoreRuntimeEndpointTags`
+    - `ListCoreRuntimeEndpointTags`
+    - `ListAllCoreRuntimeEndpointTags`
+    - `BatchCreateCoreSpaceTags`
+    - `BatchDeleteCoreSpaceTags`
+    - `ListAllCoreSpaceTags`
+    - `ListCoreSpaceTags`
+    - `ListCoreSpaceByTags`
+    - `ShowCoreSpaceNumsByTags`
+- _Bug Fix_
+  - None
+- _Change_
+  - Remove the API `UpdateOpsTraceFeedback`
+  - **ListCoreRuntimes**
+    - changes of request param
+      - `+ tag_key_exists`
+      - `+ tag_key_matches`
+      - `+ tag_value_matches`
+      - `+ tag_match_policy`
+      - `+ match_type`
+  - **InvokeOpsFineGrainedEvaluation**
+    - changes of response param
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsStatus**
+    - changes of response param
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsScoreStats**
+    - changes of response param
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsLabelsDistribution**
+    - changes of response param
+      - `+ data`
+  - **ShowOpsEvaluationTaskChartsScoreDistribution**
+    - changes of response param
+      - `+ data`
+  - **ShowOpsQuota**
+    - changes of response param
+      - `+ quotas`
+  - **ListCoreGateways**
+    - changes of request param
+      - `+ tag_key_exists`
+      - `+ policy_engine`
+      - `+ tag_key_matches`
+      - `+ tag_value_matches`
+      - `+ tag_match_policy`
+  - **ListCoreGatewayTargets**
+    - changes of response param
+      - `+ total`
+      - `+ size`
+      - `+ targets`
+  - **CreateCoreGatewayTarget**
+    - changes of response param
+      - `+ target`
+  - **ShowCoreGatewayTarget**
+    - changes of response param
+      - `+ target`
+  - **UpdateCoreGatewayTarget**
+    - changes of response param
+      - `+ target`
+  - **ListCoreGatewayQuotas**
+    - changes of response param
+      - `+ total`
+      - `+ quotas`
+      - `+ size`
+  - **ListCoreGatewaysByTags**
+    - changes of response param
+      - `+ total_count`
+      - `+ resources`
+  - **ShowCoreGatewayNumsByTags**
+    - changes of response param
+      - `+ total_count`
+  - **ListCoreGatewayTags**
+    - changes of response param
+      - `+ tags`
+  - **ListAllCoreGatewayTags**
+    - changes of response param
+      - `+ total_count`
+      - `+ tags`
+  - **ListCustomModelProvidersByTags**
+    - changes of response param
+      - `+ total_count`
+      - `+ resources`
+  - **ShowCustomModelProviderNumsByTags**
+    - changes of response param
+      - `+ total_count`
+  - **ListCustomModelProviderTags**
+    - changes of response param
+      - `+ tags`
+  - **ListAllCustomModelProviderTags**
+    - changes of response param
+      - `+ total_count`
+      - `+ tags`
+  - **ListCoreCodeInterpreters**
+    - changes of request param
+      - `* tag_key_exists: string -> list<string>`
+      - `* tag_key_matches: string -> list<string>`
+      - `* tag_value_matches: string -> list<string>`
+    - changes of response param
+      - `+ total_count`
+      - `+ items`
+  - **CreateCoreCodeInterpreter**
+    - changes of response param
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ auth_type`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ api_key_name`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ network_config`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **ShowCoreCodeInterpreter**
+    - changes of response param
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ auth_type`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ api_key_name`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ root_ca_certificates`
+      - `+ network_config`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **UpdateCoreCodeInterpreter**
+    - changes of response param
+      - `+ access_endpoint`
+      - `+ execution_agency_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ is_check_permission`
+      - `+ tags`
+      - `+ updated_at`
+      - `+ workload_identity`
+      - `+ name`
+      - `+ updated_by`
+      - `+ id`
+      - `+ observability`
+      - `+ agent_gateway_id`
+      - `+ status`
+  - **ListCoreSpaces**
+    - changes of request param
+      - `+ id`
+      - `+ name`
+      - `+ status`
+      - `* tag_key_exists: string -> list<string>`
+      - `* tag_key_matches: string -> list<string>`
+      - `* tag_value_matches: string -> list<string>`
+  - **ListCoreSpaceMemories**
+    - changes of request param
+      - `+ strategy_type: enum value [procedural]`
+      - `+ strategy_type: enum value [event,custom]`
+      - `* session_id: uuid -> string`
+  - **ListModelManagementQuotas**
+    - changes of response param
+      - `+ total`
+      - `+ quotas`
+      - `+ size`
+  - **ListCoreGatewaySupportedServices**
+    - changes of response param
+      - `+ supported_services`
+  - **ListCoreGatewaySupportedFeatures**
+    - changes of response param
+      - `+ total`
+      - `+ size`
+      - `+ supported_features`
+  - **ListCustomModelProviders**
+    - changes of response param
+      - `+ total`
+      - `+ size`
+      - `+ model_providers`
+  - **CreateCustomModelProvider**
+    - changes of response param
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **ShowCustomModelProvider**
+    - changes of response param
+      - `+ gateways`
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **UpdateCustomModelProvider**
+    - changes of response param
+      - `+ updated_at`
+      - `+ name`
+      - `+ base_url`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ credential_configuration`
+      - `+ network_configuration`
+      - `+ tags`
+  - **ListCustomModelProviderModels**
+    - changes of response param
+      - `+ models`
+      - `+ total`
+      - `+ size`
+  - **CreateCustomModelProviderModel**
+    - changes of response param
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **ShowCustomModelProviderModel**
+    - changes of response param
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **UpdateCustomModelProviderModel**
+    - changes of response param
+      - `+ protocol`
+      - `+ updated_at`
+      - `+ model_service_name`
+      - `+ description`
+      - `+ created_at`
+      - `+ model`
+      - `+ id`
+      - `+ type`
+  - **CreateModelProxy**
+    - changes of response param
+      - `+ inbound_authorizer_type`
+      - `+ endpoint_url`
+      - `+ updated_at`
+      - `+ name`
+      - `+ description`
+      - `+ created_at`
+      - `+ custom_model_provider_id`
+      - `+ gateway_id`
+      - `+ tags`
+  - **UpdateModelProxy**
+    - changes of response param
+      - `+ updated_at`
+      - `+ created_at`
+      - `+ gateway_id`
+      - `+ tags`
+  - **BatchDisassociateModelProxies**
+    - changes of response param
+      - `+ failed_details`
+      - `+ success_details`
+  - **UpdateOpsEvaluationTaskResult**
+    - changes of request param
+      - `+ correction.score`
+  - **ListOpsEvaluationTaskCustomLabelValues**
+    - changes of response param
+      - `+ msg`
+      - `+ total`
+      - `+ code`
+      - `+ data`
+  - **ListOpsSynthesisTasks**
+    - changes of response param
+      - `* syntheses.stats: object -> list<SynthesisTaskStats>`
+
+### HuaweiCloud SDK AIDataLake
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **CreateAuraDataframeJob**
+    - changes of request param
+      - `+ worker_group_names`
+
+### HuaweiCloud SDK GaussDBforNoSQL
+
+- _API Version_
+  - V3
+- _Features_
+  - Support the APIs `BatchDeleteEnlargeFailedNodes`, `ShowColdVolume`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK HSS
+
+- _API Version_
+  - V5
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListServerlessAssetDetail**
+    - changes of response param
+      - `+ protect_status`
+  - **ListServerlessAsset**
+    - changes of request param
+      - `+ protect_status`
+    - changes of response param
+      - `+ data_list.protect_status`
+
+### HuaweiCloud SDK IoTEdge
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowPoints**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeSoftwareVersion**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowProductConfig**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListRoutes**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListPropertyActiveControls**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ShowEdgeNodeHostsInfo**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK IoTEdge
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListAppInstances**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNamespaces**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+  - **ListClusterNodes**
+    - changes of request param
+      - `+ limit`
+      - `+ offset`
+
+### HuaweiCloud SDK SWR
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **StopGcTask**
+    - changes of request param
+      - `* gc_id: int32 -> string`
+  - **ShowGcTask**
+    - changes of request param
+      - `* gc_id: int32 -> string`
+
+### HuaweiCloud SDK Workspace
+
+- _API Version_
+  - V2
+- _Features_
+  - Support the following APIs:
+    - `ListSkillInstallations`
+    - `ListSkillInstallationEvents`
+    - `DeleteUpgradeRecordDetails`
+    - `RetryUpgradeRecordDetail`
+    - `UpdateCustomVersionConfig`
+    - `ListDesktopProcesses`
+    - `BatchStopDesktopProcesses`
+    - `BatchMoveDesktops`
+    - `ExportImages`
+    - `CountImagesByAgentVersionAndOsType`
+    - `ListAssistAuthConfigs`
+    - `BatchDeleteAssistAuthConfigs`
+    - `CheckStatus`
+    - `ShowSpeedLimitQuotas`
+    - `UpdateSpeedLimitQuotas`
+    - `ListClientVersionStatistics`
+    - `ListClientVersionUsers`
+    - `ExportClientVersionUsers`
+    - `CreateAssistAuthMethodConfig`
+- _Bug Fix_
+  - None
+- _Change_
+  - Remove the API `ExportDesktopListNew`
+  - **ListInstanceStatistics**
+    - changes of request param
+      - `+ offset`
+      - `+ limit`
+  - **ExecuteTriggerUpgrade**
+    - changes of request param
+      - `+ image_ids`
+  - **ListInconsistentStatics**
+    - changes of response param
+      - `+ disk_type`
+  - **SendEmail**
+    - changes of request param
+      - `+ site_ids`
+  - **ListImChannels**
+    - changes of request param
+      - `+ offset`
+      - `+ limit`
+  - **CreateUpgradeScheduleTask**
+    - changes of request param
+      - `+ apply_objects.object_type: enum value [IMAGE]`
+  - **UpdateUpgradeTask**
+    - changes of request param
+      - `+ apply_objects.object_type: enum value [IMAGE]`
+  - **ListTenantVersionConfig**
+    - changes of response param
+      - `+ records.origin_version_download_url`
+  - **ShowDesktopPoolDetail**
+    - changes of response param
+      - `+ site_type`
+      - `+ backup_vault_id`
+  - **UpdateDesktopPool**
+    - changes of request param
+      - `+ backup_vault_id`
+  - **ListDesktopVersion**
+    - changes of response param
+      - `+ desktops.desktop_pool_id`
+  - **ListImages**
+    - changes of response param
+      - `+ images.tags`
+  - **ShowAssistAuthConfigApplyObjects**
+    - changes of request param
+      - `+ config_id`
+      - `+ keyword`
+    - changes of response param
+      - `+ objects.effect_type`
+      - `+ objects.config_id`
+      - `* objects: list<ApplyObjects> -> list<ApplyObjectsForStrategy>`
+  - **UpdateAssistAuthConfigApplyObjects**
+    - changes of request param
+      - `+ config_id`
+      - `+ add.effect_type`
+      - `+ add.config_id`
+      - `* add: list<ApplyObjects> -> list<ApplyObjectsForStrategy>`
+  - **ListMetrics**
+    - changes of request param
+      - `* start_time: required -> optional`
+      - `* end_time: required -> optional`
+    - changes of response param
+      - `+ string_value`
+  - **ListAgentInstances**
+    - changes of response param
+      - `+ agent_instances.project_id`
+  - **ListProviderTemplates**
+    - changes of request param
+      - `+ offset`
+      - `+ limit`
+    - changes of response param
+      - `+ total`
+  - **CreateDesktopPool**
+    - changes of request param
+      - `+ backup_vault_id`
+  - **ListDesktopPools**
+    - changes of response param
+      - `+ site_type`
+      - `+ backup_vault_id`
+      - `+ desktop_pools.site_type`
+      - `+ desktop_pools.backup_vault_id`
+  - **CreateDesktop**
+    - changes of request param
+      - `+ disable_scheduled_stop_vm`
+      - `+ backup_vault_id`
+      - `+ backup_id`
+  - **ListAccessPolicies**
+    - changes of response param
+      - `+ policies.blacklist_type: enum value [DEDICATED]`
+  - **CreateAccessPolicy**
+    - changes of request param
+      - `+ policy.blacklist_type: enum value [DEDICATED]`
+  - **ListVolumeProductInfo**
+    - changes of response param
+      - `+ volumes.support_mode`
+  - **ShowAssistAuthConfig**
+    - changes of request param
+      - `+ config_id`
+    - changes of response param
+      - `+ auth_type`
+      - `+ config_id`
+      - `+ name`
+      - `+ description`
+      - `+ priority`
+      - `+ access_mode`
+      - `+ enabled`
+  - **UpdateAssistAuthMethodConfig**
+    - changes of request param
+      - `+ config_id`
+      - `+ name`
+      - `+ priority`
+      - `+ access_mode`
+      - `+ description`
+      - `+ enabled`
+      - `+ auth_type: enum value [SMS_MFA]`
+  - **ListNatMappingConfigs**
+    - changes of response param
+      - `+ internet_port_enabled`
+  - **ListWorkspaces**
+    - changes of request param
+      - `+ language`
+  - **ListMetricsTrend**
+    - changes of response param
+      - `+ metrics.string_value`
+  - **ListDesktopUsageMetric**
+    - changes of response param
+      - `+ items.metric.string_value`
+  - **ListUserUsageMetric**
+    - changes of response param
+      - `+ items.metric.string_value`
+  - **ListPoolDesktopsDetail**
+    - changes of request param
+      - `+ agent_version`
+      - `+ inconsistent_type: enum value [DISK_TYPE]`
+    - changes of response param
+      - `+ inconsistent_type: enum value [disk_type]`
+      - `+ pool_desktops.desktop_pool_type`
+  - **ShowDesktopDetail**
+    - changes of response param
+      - `+ desktop.desktop_pool_type`
+  - **ListDesktopsDetail**
+    - changes of response param
+      - `+ desktops.desktop_pool_type`
+  - **CreateDesktopOrder**
+    - changes of request param
+      - `+ hour_package_resources.create_desktops.disable_scheduled_stop_vm`
+      - `+ hour_package_resources.create_desktops.backup_vault_id`
+      - `+ hour_package_resources.create_desktops.backup_id`
+  - **ShowAuthConfig**
+    - changes of response param
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **UpdateAuthMethodConfig**
+    - changes of request param
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ auth_type: enum value [KERBEROS_THIRD_SSO]`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **ValidateConfig**
+    - changes of request param
+      - `+ third_gateway_config`
+      - `+ ad_emergency_mode`
+      - `+ auth_type: enum value [KERBEROS_THIRD_SSO]`
+      - `+ saml2_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.platform_auth_enabled`
+      - `+ third_party_auth_config.ldap_configs.platform_auth_enabled`
+  - **ListSiteConfigs**
+    - changes of response param
+      - `+ site_infos.net_flag`
+  - **CreateOrder**
+    - changes of request param
+      - `+ resources.create_desktops.disable_scheduled_stop_vm`
+      - `+ resources.create_desktops.backup_vault_id`
+      - `+ resources.create_desktops.backup_id`
+      - `+ resources.create_desktop_pool.backup_vault_id`
+  - **ListPoliciesOfPolicyGroup**
+    - changes of response param
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **UpdatePoliciesOfPolicyGroup**
+    - changes of request param
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+    - changes of response param
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **ListOriginalPolicyInfo**
+    - changes of response param
+      - `+ policies.file_and_clipboard.file_transfer_enable`
+      - `+ policies.record_audit.obs_location`
+  - **CreatePolicyGroup**
+    - changes of request param
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **ListPolicyDetailInfoById**
+    - changes of response param
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **UpdatePolicyGroup**
+    - changes of request param
+      - `+ policy_group.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_group.policies.record_audit.obs_location`
+  - **ListPolicyGroupInfo**
+    - changes of response param
+      - `+ policy_groups.policies.file_and_clipboard.file_transfer_enable`
+      - `+ policy_groups.policies.record_audit.obs_location`
+
+### HuaweiCloud SDK WorkspaceApp
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the APIs `BatchUpdateSid`, `ExportServerHdaDetails`, `CountServerByHdaVersion`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListSubJobs**
+    - changes of response param
+      - `+ items.job_type: enum value [UPDATE_SERVER_SID]`
+      - `+ items.job_resource_info.cloud_service_type`
+      - `+ items.job_resource_info.resource_type`
+      - `+ items.job_resource_info.resource_spec_code`
+      - `+ items.job_resource_info.spec_type`
+      - `+ items.job_resource_info.spec_size`
+      - `+ items.job_resource_info.measure`
+      - `+ items.job_resource_info.processed_time`
+      - `+ items.job_resource_info.is_main_resource`
+      - `+ items.job_resource_info.main_resources`
+      - `+ items.job_resource_info.extend_params`
+      - `+ items.job_resource_info.old_resource_id`
+      - `+ items.job_resource_info.old_cloud_service_type`
+      - `+ items.job_resource_info.old_resource_type`
+      - `* items.job_resource_info: object<ApsJobResourceInfo> -> object<JobResourceInfo>`
+  - **ShowServer**
+    - changes of response param
+      - `+ job_type: enum value [UPDATE_SERVER_SID]`
+  - **ListServerHdaDetails**
+    - changes of request param
+      - `+ server_id`
+      - `+ agent_version`
+      - `+ os_type`
+    - changes of response param
+      - `+ items.os_type`
+  - **ListVolumeType**
+    - changes of response param
+      - `+ volume_types.support_mode`
+  - **ListServers**
+    - changes of response param
+      - `+ items.job_type: enum value [UPDATE_SERVER_SID]`
+  - **ShowJobDetail**
+    - changes of response param
+      - `+ job_type: enum value [UPDATE_SERVER_SID]`
+
+# 3.1.226 2026-12-03
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **33 operations marked `x-support-sdk: N` re-added to the API contract (31 tag-related + 2 OpsInsights)**
+    - these operations do not generate SDK methods and have no impact on the SDK; they are restored in the contract for API Explorer documentation and API debugging only.
+    - tag-related operations: BatchCreate/BatchDelete/List/ListAll/ByTags/NumsByTags for CoreRuntime, CoreRuntimeEndpoint, CoreSpace, CoreEnvironment, CoreManagedAgent.
+    - OpsInsights operations: `ShowOpsEvaluationTaskInsights`, `UpdateOpsEvaluationTaskInsights`.
+  - **API contract documentation refinements**
+    - top-level `tags` directory rebuilt (79 entries) so all operations are categorized and searchable on API Explorer.
+    - descriptions added for 5 tags (sourced from the published API Explorer version).
+    - OpenAPI version set to `3.0.3`.
+
+# 3.1.225 2026-11-26
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the following APIs:
+    - `CreateCoreAgent`
+    - `ListCoreAgents`
+    - `ShowCoreAgent`
+    - `UpdateCoreAgent`
+    - `DeleteCoreAgent`
+    - `ListCoreAgentVersions`
+    - `ShowCoreAgentVersion`
+    - `CreateCoreEnvironment`
+    - `ListCoreEnvironments`
+    - `ShowCoreEnvironment`
+    - `UpdateCoreEnvironment`
+    - `DeleteCoreEnvironment`
+    - `ListCoreRuntimeSpecs`
+- _Bug Fix_
+  - None
+- _Change_
+  - **CreateCoreRuntime**
+    - changes of request param
+      - `+ platform_version`
+      - `+ enable_snapshot`
+      - `+ enable_restricted_credentials`
+      - `+ lifecycle_config`
+      - `+ specs`
+    - changes of response param
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **UpdateCoreRuntime**
+    - changes of request param
+      - `+ lifecycle_config`
+      - `+ specs`
+    - changes of response param
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **ShowCoreRuntime**
+    - changes of response param
+      - `+ status`
+      - `+ is_permission_check`
+      - `+ platform_version`
+      - `+ enable_snapshot`
+  - **ListCoreRuntimes**
+    - changes of request param
+      - `+ match_type`
+      - `+ tag_key_exists`
+      - `+ tag_key_matches`
+      - `+ tag_match_policy`
+      - `+ tag_value_matches`
+  - **CreateCoreIngress**
+    - changes of response param
+      - `+ vpc`
+  - **UpdateCoreIngress**
+    - changes of request param
+      - `+ vpc`
+    - changes of response param
+      - `+ vpc`
+  - **ShowCoreIngress**
+    - changes of response param
+      - `+ vpc`
+  - **BatchCreateCoreRuntimeTags / BatchDeleteCoreRuntimeTags / BatchCreateCoreRuntimeEndpointTags / BatchDeleteCoreRuntimeEndpointTags**
+    - success status code changed from 200 to 204 (no response body). No impact on SDK calls; direct REST callers that read the 200 response body are affected.
+    - note: these operations are marked `x-support-sdk: N` and are not included in the SDK.
+
 # 3.1.224 2026-11-26
 
 ### HuaweiCloud SDK CDN

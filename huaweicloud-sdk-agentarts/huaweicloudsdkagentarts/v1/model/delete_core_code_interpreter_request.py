@@ -27,7 +27,7 @@ class DeleteCoreCodeInterpreterRequest:
 
         The model defined in huaweicloud sdk
 
-        :param code_interpreter_id: **参数解释：** 代码解释器ID，可通过[查询代码解释器列表](https://support.huaweicloud.com/api-agentarts/ListCoreCodeInterpreters.html)接口获取。 **约束限制：** 不涉及。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
+        :param code_interpreter_id: **参数解释：** 代码解释器ID，可通过[查询代码解释器列表]接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
         :type code_interpreter_id: str
         """
         
@@ -42,7 +42,7 @@ class DeleteCoreCodeInterpreterRequest:
     def code_interpreter_id(self):
         r"""Gets the code_interpreter_id of this DeleteCoreCodeInterpreterRequest.
 
-        **参数解释：** 代码解释器ID，可通过[查询代码解释器列表](https://support.huaweicloud.com/api-agentarts/ListCoreCodeInterpreters.html)接口获取。 **约束限制：** 不涉及。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
+        **参数解释：** 代码解释器ID，可通过[查询代码解释器列表]接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
 
         :return: The code_interpreter_id of this DeleteCoreCodeInterpreterRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class DeleteCoreCodeInterpreterRequest:
     def code_interpreter_id(self, code_interpreter_id):
         r"""Sets the code_interpreter_id of this DeleteCoreCodeInterpreterRequest.
 
-        **参数解释：** 代码解释器ID，可通过[查询代码解释器列表](https://support.huaweicloud.com/api-agentarts/ListCoreCodeInterpreters.html)接口获取。 **约束限制：** 不涉及。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
+        **参数解释：** 代码解释器ID，可通过[查询代码解释器列表]接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
 
         :param code_interpreter_id: The code_interpreter_id of this DeleteCoreCodeInterpreterRequest.
         :type code_interpreter_id: str

@@ -29,9 +29,9 @@ class CoreIngressVpcConfig:
 
         The model defined in huaweicloud sdk
 
-        :param vpc_id: **参数解释**： VPC ID。
+        :param vpc_id: **参数解释**： VPC ID，用于指定Ingress关联的VPC网络。获取方式：在VPC控制台获取，具体参见[查询VPC](https://support.huaweicloud.com/usermanual-vpc/vpc_vpc_0013.html)。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
         :type vpc_id: str
-        :param subnet_id: **参数解释**： 子网ID。
+        :param subnet_id: **参数解释**： 子网ID，用于指定Ingress关联的子网。获取方式：在VPC控制台获取，进入子网列表页面，在子网列表中，单击目标子网名称超链接，进入子网详情页面，在子网的\&quot;基本信息\&quot;页签中，查看子网的\&quot;网络ID\&quot;。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。子网需属于指定的VPC。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
         :type subnet_id: str
         """
         
@@ -50,7 +50,7 @@ class CoreIngressVpcConfig:
     def vpc_id(self):
         r"""Gets the vpc_id of this CoreIngressVpcConfig.
 
-        **参数解释**： VPC ID。
+        **参数解释**： VPC ID，用于指定Ingress关联的VPC网络。获取方式：在VPC控制台获取，具体参见[查询VPC](https://support.huaweicloud.com/usermanual-vpc/vpc_vpc_0013.html)。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
 
         :return: The vpc_id of this CoreIngressVpcConfig.
         :rtype: str
@@ -61,7 +61,7 @@ class CoreIngressVpcConfig:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this CoreIngressVpcConfig.
 
-        **参数解释**： VPC ID。
+        **参数解释**： VPC ID，用于指定Ingress关联的VPC网络。获取方式：在VPC控制台获取，具体参见[查询VPC](https://support.huaweicloud.com/usermanual-vpc/vpc_vpc_0013.html)。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
 
         :param vpc_id: The vpc_id of this CoreIngressVpcConfig.
         :type vpc_id: str
@@ -72,7 +72,7 @@ class CoreIngressVpcConfig:
     def subnet_id(self):
         r"""Gets the subnet_id of this CoreIngressVpcConfig.
 
-        **参数解释**： 子网ID。
+        **参数解释**： 子网ID，用于指定Ingress关联的子网。获取方式：在VPC控制台获取，进入子网列表页面，在子网列表中，单击目标子网名称超链接，进入子网详情页面，在子网的\"基本信息\"页签中，查看子网的\"网络ID\"。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。子网需属于指定的VPC。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
 
         :return: The subnet_id of this CoreIngressVpcConfig.
         :rtype: str
@@ -83,7 +83,7 @@ class CoreIngressVpcConfig:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this CoreIngressVpcConfig.
 
-        **参数解释**： 子网ID。
+        **参数解释**： 子网ID，用于指定Ingress关联的子网。获取方式：在VPC控制台获取，进入子网列表页面，在子网列表中，单击目标子网名称超链接，进入子网详情页面，在子网的\"基本信息\"页签中，查看子网的\"网络ID\"。 **约束限制**： vpc_id和subnet_id需要同时填写或不填写。子网需属于指定的VPC。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**： 不涉及。
 
         :param subnet_id: The subnet_id of this CoreIngressVpcConfig.
         :type subnet_id: str

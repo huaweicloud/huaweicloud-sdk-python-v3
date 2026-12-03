@@ -31,11 +31,11 @@ class CoreToolsLogsConfig:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。 **取值范围：** - true打开。 - false关闭。  **默认取值：** false。
+        :param enabled: **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。  **取值范围：** - true：开启日志采集； - false：关闭日志采集。  **默认取值：** false。
         :type enabled: bool
-        :param group_id: **参数解释：** 工具的日志组ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        :param group_id: **参数解释：** 工具的日志组ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
         :type group_id: str
-        :param stream_id: **参数解释：** 工具的日志流ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        :param stream_id: **参数解释：** 工具的日志流ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
         :type stream_id: str
         """
         
@@ -57,7 +57,7 @@ class CoreToolsLogsConfig:
     def enabled(self):
         r"""Gets the enabled of this CoreToolsLogsConfig.
 
-        **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。 **取值范围：** - true打开。 - false关闭。  **默认取值：** false。
+        **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。  **取值范围：** - true：开启日志采集； - false：关闭日志采集。  **默认取值：** false。
 
         :return: The enabled of this CoreToolsLogsConfig.
         :rtype: bool
@@ -68,7 +68,7 @@ class CoreToolsLogsConfig:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreToolsLogsConfig.
 
-        **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。 **取值范围：** - true打开。 - false关闭。  **默认取值：** false。
+        **参数解释：** 是否开启日志采集。 - 未开启，工具运行过程产生的日志无法上报至云日志服务(LTS)。 - 开启后，工具运行过程产生的日志会上报至云日志服务(LTS)。  **约束限制：** 不涉及。  **取值范围：** - true：开启日志采集； - false：关闭日志采集。  **默认取值：** false。
 
         :param enabled: The enabled of this CoreToolsLogsConfig.
         :type enabled: bool
@@ -79,7 +79,7 @@ class CoreToolsLogsConfig:
     def group_id(self):
         r"""Gets the group_id of this CoreToolsLogsConfig.
 
-        **参数解释：** 工具的日志组ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具的日志组ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
 
         :return: The group_id of this CoreToolsLogsConfig.
         :rtype: str
@@ -90,7 +90,7 @@ class CoreToolsLogsConfig:
     def group_id(self, group_id):
         r"""Sets the group_id of this CoreToolsLogsConfig.
 
-        **参数解释：** 工具的日志组ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具的日志组ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
 
         :param group_id: The group_id of this CoreToolsLogsConfig.
         :type group_id: str
@@ -101,7 +101,7 @@ class CoreToolsLogsConfig:
     def stream_id(self):
         r"""Gets the stream_id of this CoreToolsLogsConfig.
 
-        **参数解释：** 工具的日志流ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具的日志流ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
 
         :return: The stream_id of this CoreToolsLogsConfig.
         :rtype: str
@@ -112,7 +112,7 @@ class CoreToolsLogsConfig:
     def stream_id(self, stream_id):
         r"""Sets the stream_id of this CoreToolsLogsConfig.
 
-        **参数解释：** 工具的日志流ID。 **约束限制：** 当前不支持更新、指定。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具的日志流ID，当前不支持更新和指定。 **约束限制：** 不涉及。 **取值范围：** 长度不能超过64个字符。 **默认取值：** 不涉及。
 
         :param stream_id: The stream_id of this CoreToolsLogsConfig.
         :type stream_id: str

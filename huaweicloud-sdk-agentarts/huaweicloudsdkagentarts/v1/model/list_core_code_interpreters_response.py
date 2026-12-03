@@ -30,7 +30,7 @@ class ListCoreCodeInterpretersResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释：** 总记录数。 **取值范围：** 正整数。
+        :param total_count: **参数解释：** 总记录数。 **取值范围：** 0到20。
         :type total_count: int
         :param items: **参数解释：** 查询列表数组 **取值范围：** 不涉及
         :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreToolBasic`]
@@ -49,7 +49,7 @@ class ListCoreCodeInterpretersResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListCoreCodeInterpretersResponse.
 
-        **参数解释：** 总记录数。 **取值范围：** 正整数。
+        **参数解释：** 总记录数。 **取值范围：** 0到20。
 
         :return: The total_count of this ListCoreCodeInterpretersResponse.
         :rtype: int
@@ -60,7 +60,7 @@ class ListCoreCodeInterpretersResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListCoreCodeInterpretersResponse.
 
-        **参数解释：** 总记录数。 **取值范围：** 正整数。
+        **参数解释：** 总记录数。 **取值范围：** 0到20。
 
         :param total_count: The total_count of this ListCoreCodeInterpretersResponse.
         :type total_count: int

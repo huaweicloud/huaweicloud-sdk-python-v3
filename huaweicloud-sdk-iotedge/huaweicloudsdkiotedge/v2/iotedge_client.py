@@ -555,6 +555,10 @@ class IoTEdgeClient(Client):
             path_params['edge_node_id'] = local_var_params['edge_node_id']
 
         query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 
@@ -823,6 +827,10 @@ class IoTEdgeClient(Client):
             path_params['edge_node_id'] = local_var_params['edge_node_id']
 
         query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 
@@ -1099,6 +1107,10 @@ class IoTEdgeClient(Client):
             query_params.append(('service_id', local_var_params['service_id']))
         if '_property' in local_var_params:
             query_params.append(('property', local_var_params['_property']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 
@@ -1442,6 +1454,10 @@ class IoTEdgeClient(Client):
         query_params = []
         if 'protocol_type' in local_var_params:
             query_params.append(('protocol_type', local_var_params['protocol_type']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 
@@ -4412,6 +4428,10 @@ class IoTEdgeClient(Client):
         query_params = []
         if 'parsed' in local_var_params:
             query_params.append(('parsed', local_var_params['parsed']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 
@@ -5011,6 +5031,10 @@ class IoTEdgeClient(Client):
             path_params['ds_id'] = local_var_params['ds_id']
 
         query_params = []
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
 
         header_params = {}
 

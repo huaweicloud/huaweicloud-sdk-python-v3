@@ -40,7 +40,8 @@ class ListPoolDesktopsDetailRequest:
         'subnet_id': 'str',
         'is_support_internet': 'bool',
         'availability_zone': 'str',
-        'isolated': 'bool'
+        'isolated': 'bool',
+        'agent_version': 'str'
     }
 
     attribute_map = {
@@ -69,17 +70,18 @@ class ListPoolDesktopsDetailRequest:
         'subnet_id': 'subnet_id',
         'is_support_internet': 'is_support_internet',
         'availability_zone': 'availability_zone',
-        'isolated': 'isolated'
+        'isolated': 'isolated',
+        'agent_version': 'agent_version'
     }
 
-    def __init__(self, pool_id=None, inconsistent_type=None, offset=None, limit=None, status=None, user_name=None, user_names=None, sort_field=None, sort_type=None, computer_name=None, computer_names=None, desktop_ip=None, desktop_id=None, desktop_type=None, tag=None, domain_status=None, user_attached=None, enterprise_project_id=None, image_id=None, charge_mode=None, in_maintenance_mode=None, is_share_desktop=None, subnet_id=None, is_support_internet=None, availability_zone=None, isolated=None):
+    def __init__(self, pool_id=None, inconsistent_type=None, offset=None, limit=None, status=None, user_name=None, user_names=None, sort_field=None, sort_type=None, computer_name=None, computer_names=None, desktop_ip=None, desktop_id=None, desktop_type=None, tag=None, domain_status=None, user_attached=None, enterprise_project_id=None, image_id=None, charge_mode=None, in_maintenance_mode=None, is_share_desktop=None, subnet_id=None, is_support_internet=None, availability_zone=None, isolated=None, agent_version=None):
         r"""ListPoolDesktopsDetailRequest
 
         The model defined in huaweicloud sdk
 
         :param pool_id: 桌面池ID。
         :type pool_id: str
-        :param inconsistent_type: 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面
+        :param inconsistent_type: 通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面
         :type inconsistent_type: str
         :param offset: 用于分页查询，查询的起始记录序号，从0开始。
         :type offset: int
@@ -129,6 +131,8 @@ class ListPoolDesktopsDetailRequest:
         :type availability_zone: str
         :param isolated: 动态池桌面隔离状态：false表示未隔离，true表示已隔离。
         :type isolated: bool
+        :param agent_version: agent版本。
+        :type agent_version: str
         """
         
         
@@ -159,6 +163,7 @@ class ListPoolDesktopsDetailRequest:
         self._is_support_internet = None
         self._availability_zone = None
         self._isolated = None
+        self._agent_version = None
         self.discriminator = None
 
         self.pool_id = pool_id
@@ -212,6 +217,8 @@ class ListPoolDesktopsDetailRequest:
             self.availability_zone = availability_zone
         if isolated is not None:
             self.isolated = isolated
+        if agent_version is not None:
+            self.agent_version = agent_version
 
     @property
     def pool_id(self):
@@ -239,7 +246,7 @@ class ListPoolDesktopsDetailRequest:
     def inconsistent_type(self):
         r"""Gets the inconsistent_type of this ListPoolDesktopsDetailRequest.
 
-        通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面
+        通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面
 
         :return: The inconsistent_type of this ListPoolDesktopsDetailRequest.
         :rtype: str
@@ -250,7 +257,7 @@ class ListPoolDesktopsDetailRequest:
     def inconsistent_type(self, inconsistent_type):
         r"""Sets the inconsistent_type of this ListPoolDesktopsDetailRequest.
 
-        通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面
+        通过该类型过滤出与桌面池规格类型不一致的桌面 - PRODUCT_ID: 查找productID与桌面池套餐ID不一致的桌面 - IMAGE_ID: 查找imageID与桌面池镜像ID不一致的桌面 - DISK_NUM: 查找数据盘数量与桌面池配置不一致的桌面 - DISK_SIZE: 查找磁盘累加容量与桌面池配置不一致的桌面 - DISK_TYPE: 查找磁盘类型与桌面池配置不一致的桌面
 
         :param inconsistent_type: The inconsistent_type of this ListPoolDesktopsDetailRequest.
         :type inconsistent_type: str
@@ -784,6 +791,28 @@ class ListPoolDesktopsDetailRequest:
         :type isolated: bool
         """
         self._isolated = isolated
+
+    @property
+    def agent_version(self):
+        r"""Gets the agent_version of this ListPoolDesktopsDetailRequest.
+
+        agent版本。
+
+        :return: The agent_version of this ListPoolDesktopsDetailRequest.
+        :rtype: str
+        """
+        return self._agent_version
+
+    @agent_version.setter
+    def agent_version(self, agent_version):
+        r"""Sets the agent_version of this ListPoolDesktopsDetailRequest.
+
+        agent版本。
+
+        :param agent_version: The agent_version of this ListPoolDesktopsDetailRequest.
+        :type agent_version: str
+        """
+        self._agent_version = agent_version
 
     def to_dict(self):
         result = {}

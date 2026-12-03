@@ -19,17 +19,19 @@ class ListNatMappingConfigsResponse(SdkResponse):
         'site_id': 'str',
         'nat_on': 'bool',
         'vag_ips': 'list[str]',
-        'nat_vag_maps': 'list[NatMappingConfig]'
+        'nat_vag_maps': 'list[NatMappingConfig]',
+        'internet_port_enabled': 'bool'
     }
 
     attribute_map = {
         'site_id': 'site_id',
         'nat_on': 'nat_on',
         'vag_ips': 'vag_ips',
-        'nat_vag_maps': 'nat_vag_maps'
+        'nat_vag_maps': 'nat_vag_maps',
+        'internet_port_enabled': 'internet_port_enabled'
     }
 
-    def __init__(self, site_id=None, nat_on=None, vag_ips=None, nat_vag_maps=None):
+    def __init__(self, site_id=None, nat_on=None, vag_ips=None, nat_vag_maps=None, internet_port_enabled=None):
         r"""ListNatMappingConfigsResponse
 
         The model defined in huaweicloud sdk
@@ -42,6 +44,8 @@ class ListNatMappingConfigsResponse(SdkResponse):
         :type vag_ips: list[str]
         :param nat_vag_maps: NAT映射配置表。
         :type nat_vag_maps: list[:class:`huaweicloudsdkworkspace.v2.NatMappingConfig`]
+        :param internet_port_enabled: 根据部署形态在对应网络组件上放通9445端口
+        :type internet_port_enabled: bool
         """
         
         super().__init__()
@@ -50,6 +54,7 @@ class ListNatMappingConfigsResponse(SdkResponse):
         self._nat_on = None
         self._vag_ips = None
         self._nat_vag_maps = None
+        self._internet_port_enabled = None
         self.discriminator = None
 
         if site_id is not None:
@@ -60,6 +65,8 @@ class ListNatMappingConfigsResponse(SdkResponse):
             self.vag_ips = vag_ips
         if nat_vag_maps is not None:
             self.nat_vag_maps = nat_vag_maps
+        if internet_port_enabled is not None:
+            self.internet_port_enabled = internet_port_enabled
 
     @property
     def site_id(self):
@@ -148,6 +155,28 @@ class ListNatMappingConfigsResponse(SdkResponse):
         :type nat_vag_maps: list[:class:`huaweicloudsdkworkspace.v2.NatMappingConfig`]
         """
         self._nat_vag_maps = nat_vag_maps
+
+    @property
+    def internet_port_enabled(self):
+        r"""Gets the internet_port_enabled of this ListNatMappingConfigsResponse.
+
+        根据部署形态在对应网络组件上放通9445端口
+
+        :return: The internet_port_enabled of this ListNatMappingConfigsResponse.
+        :rtype: bool
+        """
+        return self._internet_port_enabled
+
+    @internet_port_enabled.setter
+    def internet_port_enabled(self, internet_port_enabled):
+        r"""Sets the internet_port_enabled of this ListNatMappingConfigsResponse.
+
+        根据部署形态在对应网络组件上放通9445端口
+
+        :param internet_port_enabled: The internet_port_enabled of this ListNatMappingConfigsResponse.
+        :type internet_port_enabled: bool
+        """
+        self._internet_port_enabled = internet_port_enabled
 
     def to_dict(self):
         import warnings

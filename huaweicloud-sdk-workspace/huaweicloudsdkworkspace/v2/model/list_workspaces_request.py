@@ -15,20 +15,51 @@ class ListWorkspacesRequest:
     sensitive_list = []
 
     openapi_types = {
+        'language': 'str'
     }
 
     attribute_map = {
+        'language': 'language'
     }
 
-    def __init__(self):
+    def __init__(self, language=None):
         r"""ListWorkspacesRequest
 
         The model defined in huaweicloud sdk
 
+        :param language: 语种，如 zh_CN、en_US。
+        :type language: str
         """
         
         
+
+        self._language = None
         self.discriminator = None
+
+        if language is not None:
+            self.language = language
+
+    @property
+    def language(self):
+        r"""Gets the language of this ListWorkspacesRequest.
+
+        语种，如 zh_CN、en_US。
+
+        :return: The language of this ListWorkspacesRequest.
+        :rtype: str
+        """
+        return self._language
+
+    @language.setter
+    def language(self, language):
+        r"""Sets the language of this ListWorkspacesRequest.
+
+        语种，如 zh_CN、en_US。
+
+        :param language: The language of this ListWorkspacesRequest.
+        :type language: str
+        """
+        self._language = language
 
     def to_dict(self):
         result = {}

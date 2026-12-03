@@ -29,7 +29,7 @@ class CoreGatewaysTagValuesForTMS:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。  **默认取值：** 不涉及。 
+        :param key: **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。 **默认取值：** 不涉及。 
         :type key: str
         :param values: **参数解释：** 标签值列表。 **约束限制：** 如果values为空列表，则表示查询任意value。value之间为或的关系。 **取值范围：** 数组长度0-20，每个值最大长度255个unicode字符。 **默认取值：** 不涉及。 
         :type values: list[str]
@@ -48,7 +48,7 @@ class CoreGatewaysTagValuesForTMS:
     def key(self):
         r"""Gets the key of this CoreGatewaysTagValuesForTMS.
 
-        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。  **默认取值：** 不涉及。 
+        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。 **默认取值：** 不涉及。 
 
         :return: The key of this CoreGatewaysTagValuesForTMS.
         :rtype: str
@@ -59,7 +59,7 @@ class CoreGatewaysTagValuesForTMS:
     def key(self, key):
         r"""Sets the key of this CoreGatewaysTagValuesForTMS.
 
-        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。  **默认取值：** 不涉及。 
+        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符。 **默认取值：** 不涉及。 
 
         :param key: The key of this CoreGatewaysTagValuesForTMS.
         :type key: str

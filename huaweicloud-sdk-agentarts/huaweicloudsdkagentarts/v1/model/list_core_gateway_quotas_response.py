@@ -32,11 +32,11 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param quotas: **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-2。 
+        :param quotas: **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-100。 
         :type quotas: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayQuota`]
-        :param size: **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0-2个。 
+        :param size: **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0~100。 
         :type size: int
-        :param total: **参数解释：** 配额总数。 **取值范围：** 取值为 0-2个。 
+        :param total: **参数解释：** 配额总数。 **取值范围：** 取值为 0~1000000。 
         :type total: int
         """
         
@@ -58,7 +58,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def quotas(self):
         r"""Gets the quotas of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-2。 
+        **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-100。 
 
         :return: The quotas of this ListCoreGatewayQuotasResponse.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayQuota`]
@@ -69,7 +69,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def quotas(self, quotas):
         r"""Sets the quotas of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-2。 
+        **参数解释：** 配额列表。 **取值范围：** 数组长度为 1-100。 
 
         :param quotas: The quotas of this ListCoreGatewayQuotasResponse.
         :type quotas: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayQuota`]
@@ -80,7 +80,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def size(self):
         r"""Gets the size of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0-2个。 
+        **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0~100。 
 
         :return: The size of this ListCoreGatewayQuotasResponse.
         :rtype: int
@@ -91,7 +91,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def size(self, size):
         r"""Sets the size of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0-2个。 
+        **参数解释：** 当前页返回的配额数量。 **取值范围：** 取值为 0~100。 
 
         :param size: The size of this ListCoreGatewayQuotasResponse.
         :type size: int
@@ -102,7 +102,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def total(self):
         r"""Gets the total of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 配额总数。 **取值范围：** 取值为 0-2个。 
+        **参数解释：** 配额总数。 **取值范围：** 取值为 0~1000000。 
 
         :return: The total of this ListCoreGatewayQuotasResponse.
         :rtype: int
@@ -113,7 +113,7 @@ class ListCoreGatewayQuotasResponse(SdkResponse):
     def total(self, total):
         r"""Sets the total of this ListCoreGatewayQuotasResponse.
 
-        **参数解释：** 配额总数。 **取值范围：** 取值为 0-2个。 
+        **参数解释：** 配额总数。 **取值范围：** 取值为 0~1000000。 
 
         :param total: The total of this ListCoreGatewayQuotasResponse.
         :type total: int

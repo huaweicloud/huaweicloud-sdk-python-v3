@@ -29,7 +29,7 @@ class ScheduleObj:
 
         The model defined in huaweicloud sdk
 
-        :param type: 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。  Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
+        :param type: 计划类型。有效值为&#39;None&#39;（无）和 &#39;Custom&#39;（自定义）。 &#39;Custom&#39; 表示按照指定的 cron 计划触发，而 &#39;None&#39; 则表示取消定时计划。 
         :type type: str
         :param cron: cron表达式，一种基于时间的任务调度器，type设置为Custom时，需要配置此值。
         :type cron: str
@@ -49,7 +49,7 @@ class ScheduleObj:
     def type(self):
         r"""Gets the type of this ScheduleObj.
 
-        计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。 
+        计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。 
 
         :return: The type of this ScheduleObj.
         :rtype: str
@@ -60,7 +60,7 @@ class ScheduleObj:
     def type(self, type):
         r"""Sets the type of this ScheduleObj.
 
-        计划类型。有效值为'None'（无）和 'Custom'（自定义）。  Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。 
+        计划类型。有效值为'None'（无）和 'Custom'（自定义）。 'Custom' 表示按照指定的 cron 计划触发，而 'None' 则表示取消定时计划。 
 
         :param type: The type of this ScheduleObj.
         :type type: str

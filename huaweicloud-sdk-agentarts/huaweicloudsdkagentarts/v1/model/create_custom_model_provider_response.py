@@ -52,7 +52,7 @@ class CreateCustomModelProviderResponse(SdkResponse):
         :type credential_configuration: :class:`huaweicloudsdkagentarts.v1.CoreModelProviderCredentialConfiguration`
         :param network_configuration: 
         :type network_configuration: :class:`huaweicloudsdkagentarts.v1.CoreModelProviderOutboundNetworkConfiguration`
-        :param description: **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        :param description: **参数解释：** 模型提供商的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
         :type description: str
         :param tags: **参数解释：** 资源标签列表。 **约束限制：** 不涉及。 **取值范围：** 数组长度为 0-20。 **默认取值：** 不涉及。 
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreModelProviderTag`]
@@ -180,7 +180,7 @@ class CreateCustomModelProviderResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this CreateCustomModelProviderResponse.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型提供商的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :return: The description of this CreateCustomModelProviderResponse.
         :rtype: str
@@ -191,7 +191,7 @@ class CreateCustomModelProviderResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this CreateCustomModelProviderResponse.
 
-        **参数解释：** 模型的详细描述。 **取值范围：** 长度为 0-1000 个字符。 
+        **参数解释：** 模型提供商的详细描述。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-1000 个字符。 **默认取值：** 不涉及。 
 
         :param description: The description of this CreateCustomModelProviderResponse.
         :type description: str

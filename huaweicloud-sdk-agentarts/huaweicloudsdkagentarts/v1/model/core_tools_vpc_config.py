@@ -33,9 +33,9 @@ class CoreToolsVpcConfig:
 
         :param vpc_id: **参数解释：** 工具使用的VPC的ID，获取方式请参见[创建VPC](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013935842.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及\&quot;-\&quot;组成，且长度为36个字符。 **默认取值：** 不涉及。
         :type vpc_id: str
-        :param subnet_id: **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及“-”组成，且长度为36个字符。 **默认取值：** 不涉及。
+        :param subnet_id: **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及”-”组成，且长度为36个字符。 **默认取值：** 不涉及。
         :type subnet_id: str
-        :param security_group_ids: **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及\&quot;-\&quot;组成，且长度为36个字符。 **默认取值：** 不涉及。
+        :param security_group_ids: **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。数组内每个元素只能由英文字母、数字及\&quot;-\&quot;组成，且长度为36个字符。 **约束限制：** 不涉及。
         :type security_group_ids: list[str]
         """
         
@@ -77,7 +77,7 @@ class CoreToolsVpcConfig:
     def subnet_id(self):
         r"""Gets the subnet_id of this CoreToolsVpcConfig.
 
-        **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及“-”组成，且长度为36个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及”-”组成，且长度为36个字符。 **默认取值：** 不涉及。
 
         :return: The subnet_id of this CoreToolsVpcConfig.
         :rtype: str
@@ -88,7 +88,7 @@ class CoreToolsVpcConfig:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this CoreToolsVpcConfig.
 
-        **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及“-”组成，且长度为36个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具使用的VPC子网的ID，获取方式请参见[创建VPC子网](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748726.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及”-”组成，且长度为36个字符。 **默认取值：** 不涉及。
 
         :param subnet_id: The subnet_id of this CoreToolsVpcConfig.
         :type subnet_id: str
@@ -99,7 +99,7 @@ class CoreToolsVpcConfig:
     def security_group_ids(self):
         r"""Gets the security_group_ids of this CoreToolsVpcConfig.
 
-        **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及\"-\"组成，且长度为36个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。数组内每个元素只能由英文字母、数字及\"-\"组成，且长度为36个字符。 **约束限制：** 不涉及。
 
         :return: The security_group_ids of this CoreToolsVpcConfig.
         :rtype: list[str]
@@ -110,7 +110,7 @@ class CoreToolsVpcConfig:
     def security_group_ids(self, security_group_ids):
         r"""Sets the security_group_ids of this CoreToolsVpcConfig.
 
-        **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。 **约束限制：** 不涉及。 **取值范围：** 只能由英文字母、数字及\"-\"组成，且长度为36个字符。 **默认取值：** 不涉及。
+        **参数解释：** 工具使用的安全组id列表，获取方式请参见[创建安全组](https://support.huaweicloud.com/usermanual-vpc/zh-cn_topic_0013748715.html)。数组内每个元素只能由英文字母、数字及\"-\"组成，且长度为36个字符。 **约束限制：** 不涉及。
 
         :param security_group_ids: The security_group_ids of this CoreToolsVpcConfig.
         :type security_group_ids: list[str]

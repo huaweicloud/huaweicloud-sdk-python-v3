@@ -35,15 +35,15 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param discovery_url: JWT 发现 URL。
+        :param discovery_url: **参数解释：** JWT 发现 URL。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-2048 个字符，匹配以 https:// 开头、中间至少包含一个任意字符、并以 /.well-known/openid-configuration 结尾的 URL，符合正则条件^https://.+/\\.well-known/openid-configuration$。 **默认取值：** 不涉及。 
         :type discovery_url: str
-        :param allowed_audience: 允许的 JWT 受众列表。
+        :param allowed_audience: **参数解释：** 允许的 JWT 受众（aud）列表，用于验证令牌的预期接收者。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
         :type allowed_audience: list[str]
-        :param allowed_clients: 允许的客户端 ID 列表。
+        :param allowed_clients: **参数解释：** 允许的客户端 ID 列表，用于限制哪些客户端可以访问。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
         :type allowed_clients: list[str]
-        :param allowed_scopes: 允许的 JWT 作用域列表。
+        :param allowed_scopes: **参数解释：** 允许的 JWT 作用域（scope）列表，用于控制访问权限。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
         :type allowed_scopes: list[str]
-        :param custom_claims: 自定义声明验证规则列表。
+        :param custom_claims: **参数解释：** 自定义声明验证规则列表，用于验证 JWT 中的自定义声明。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
         :type custom_claims: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayCustomClaimValidation`]
         """
         
@@ -70,7 +70,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def discovery_url(self):
         r"""Gets the discovery_url of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        JWT 发现 URL。
+        **参数解释：** JWT 发现 URL。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-2048 个字符，匹配以 https:// 开头、中间至少包含一个任意字符、并以 /.well-known/openid-configuration 结尾的 URL，符合正则条件^https://.+/\\.well-known/openid-configuration$。 **默认取值：** 不涉及。 
 
         :return: The discovery_url of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :rtype: str
@@ -81,7 +81,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def discovery_url(self, discovery_url):
         r"""Sets the discovery_url of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        JWT 发现 URL。
+        **参数解释：** JWT 发现 URL。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-2048 个字符，匹配以 https:// 开头、中间至少包含一个任意字符、并以 /.well-known/openid-configuration 结尾的 URL，符合正则条件^https://.+/\\.well-known/openid-configuration$。 **默认取值：** 不涉及。 
 
         :param discovery_url: The discovery_url of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :type discovery_url: str
@@ -92,7 +92,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_audience(self):
         r"""Gets the allowed_audience of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的 JWT 受众列表。
+        **参数解释：** 允许的 JWT 受众（aud）列表，用于验证令牌的预期接收者。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :return: The allowed_audience of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :rtype: list[str]
@@ -103,7 +103,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_audience(self, allowed_audience):
         r"""Sets the allowed_audience of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的 JWT 受众列表。
+        **参数解释：** 允许的 JWT 受众（aud）列表，用于验证令牌的预期接收者。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :param allowed_audience: The allowed_audience of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :type allowed_audience: list[str]
@@ -114,7 +114,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_clients(self):
         r"""Gets the allowed_clients of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的客户端 ID 列表。
+        **参数解释：** 允许的客户端 ID 列表，用于限制哪些客户端可以访问。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :return: The allowed_clients of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :rtype: list[str]
@@ -125,7 +125,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_clients(self, allowed_clients):
         r"""Sets the allowed_clients of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的客户端 ID 列表。
+        **参数解释：** 允许的客户端 ID 列表，用于限制哪些客户端可以访问。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :param allowed_clients: The allowed_clients of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :type allowed_clients: list[str]
@@ -136,7 +136,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_scopes(self):
         r"""Gets the allowed_scopes of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的 JWT 作用域列表。
+        **参数解释：** 允许的 JWT 作用域（scope）列表，用于控制访问权限。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :return: The allowed_scopes of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :rtype: list[str]
@@ -147,7 +147,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def allowed_scopes(self, allowed_scopes):
         r"""Sets the allowed_scopes of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        允许的 JWT 作用域列表。
+        **参数解释：** 允许的 JWT 作用域（scope）列表，用于控制访问权限。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :param allowed_scopes: The allowed_scopes of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :type allowed_scopes: list[str]
@@ -158,7 +158,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def custom_claims(self):
         r"""Gets the custom_claims of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        自定义声明验证规则列表。
+        **参数解释：** 自定义声明验证规则列表，用于验证 JWT 中的自定义声明。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :return: The custom_claims of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayCustomClaimValidation`]
@@ -169,7 +169,7 @@ class CoreGatewayCustomJWTAuthorizerConfiguration:
     def custom_claims(self, custom_claims):
         r"""Sets the custom_claims of this CoreGatewayCustomJWTAuthorizerConfiguration.
 
-        自定义声明验证规则列表。
+        **参数解释：** 自定义声明验证规则列表，用于验证 JWT 中的自定义声明。 **约束限制：** 不允许重复。 **取值范围：** 数组长度为 0-100。 **默认取值：** 不涉及。 
 
         :param custom_claims: The custom_claims of this CoreGatewayCustomJWTAuthorizerConfiguration.
         :type custom_claims: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayCustomClaimValidation`]

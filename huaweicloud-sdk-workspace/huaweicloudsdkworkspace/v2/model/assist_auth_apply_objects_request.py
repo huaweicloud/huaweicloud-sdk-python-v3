@@ -15,36 +15,43 @@ class AssistAuthApplyObjectsRequest:
     sensitive_list = []
 
     openapi_types = {
-        'add': 'list[ApplyObjects]',
-        'delete': 'list[ApplyObjects]'
+        'add': 'list[ApplyObjectsForStrategy]',
+        'delete': 'list[ApplyObjectsForStrategy]',
+        'config_id': 'str'
     }
 
     attribute_map = {
         'add': 'add',
-        'delete': 'delete'
+        'delete': 'delete',
+        'config_id': 'config_id'
     }
 
-    def __init__(self, add=None, delete=None):
+    def __init__(self, add=None, delete=None, config_id=None):
         r"""AssistAuthApplyObjectsRequest
 
         The model defined in huaweicloud sdk
 
         :param add: 需要新增的应用对象。
-        :type add: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type add: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         :param delete: 要移除的应用对象。
-        :type delete: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type delete: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
+        :param config_id: 策略ID
+        :type config_id: str
         """
         
         
 
         self._add = None
         self._delete = None
+        self._config_id = None
         self.discriminator = None
 
         if add is not None:
             self.add = add
         if delete is not None:
             self.delete = delete
+        if config_id is not None:
+            self.config_id = config_id
 
     @property
     def add(self):
@@ -53,7 +60,7 @@ class AssistAuthApplyObjectsRequest:
         需要新增的应用对象。
 
         :return: The add of this AssistAuthApplyObjectsRequest.
-        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         return self._add
 
@@ -64,7 +71,7 @@ class AssistAuthApplyObjectsRequest:
         需要新增的应用对象。
 
         :param add: The add of this AssistAuthApplyObjectsRequest.
-        :type add: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type add: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         self._add = add
 
@@ -75,7 +82,7 @@ class AssistAuthApplyObjectsRequest:
         要移除的应用对象。
 
         :return: The delete of this AssistAuthApplyObjectsRequest.
-        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :rtype: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         return self._delete
 
@@ -86,9 +93,31 @@ class AssistAuthApplyObjectsRequest:
         要移除的应用对象。
 
         :param delete: The delete of this AssistAuthApplyObjectsRequest.
-        :type delete: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjects`]
+        :type delete: list[:class:`huaweicloudsdkworkspace.v2.ApplyObjectsForStrategy`]
         """
         self._delete = delete
+
+    @property
+    def config_id(self):
+        r"""Gets the config_id of this AssistAuthApplyObjectsRequest.
+
+        策略ID
+
+        :return: The config_id of this AssistAuthApplyObjectsRequest.
+        :rtype: str
+        """
+        return self._config_id
+
+    @config_id.setter
+    def config_id(self, config_id):
+        r"""Sets the config_id of this AssistAuthApplyObjectsRequest.
+
+        策略ID
+
+        :param config_id: The config_id of this AssistAuthApplyObjectsRequest.
+        :type config_id: str
+        """
+        self._config_id = config_id
 
     def to_dict(self):
         result = {}

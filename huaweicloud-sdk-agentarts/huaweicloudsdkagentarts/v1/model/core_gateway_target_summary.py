@@ -51,11 +51,11 @@ class CoreGatewayTargetSummary:
         :type status: str
         :param inactive_reason: **参数解释：** 目标服务离线状态原因。 **取值范围：** 长度为 1-100 个字符。 
         :type inactive_reason: str
-        :param target_type: **参数解释：** 目标服务类型。 **取值范围：** - &#x60;mcp_server&#x60;: MCP 服务器 - &#x60;openapi&#x60;: 基于 OpenAPI 规范的 REST API 
+        :param target_type: **参数解释：** 目标服务类型。 **取值范围：** - &#x60;mcp_server&#x60;: MCP 服务器 - &#x60;openapi&#x60;: 基于 OpenAPI 规范的 REST API - &#x60;dedicated_gateway_api&#x60;: APIG专享版API - &#x60;cloud_service_open_api&#x60;: 云服务Open API - &#x60;inference&#x60;: 推理目标 
         :type target_type: str
-        :param created_at: **参数解释：** 创建时间。 **取值范围：** 不涉及。 
+        :param created_at: **参数解释：** 创建时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
         :type created_at: datetime
-        :param updated_at: **参数解释：** 更新时间。 **取值范围：** 不涉及。 
+        :param updated_at: **参数解释：** 最后更新时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
         :type updated_at: datetime
         """
         
@@ -195,7 +195,7 @@ class CoreGatewayTargetSummary:
     def target_type(self):
         r"""Gets the target_type of this CoreGatewayTargetSummary.
 
-        **参数解释：** 目标服务类型。 **取值范围：** - `mcp_server`: MCP 服务器 - `openapi`: 基于 OpenAPI 规范的 REST API 
+        **参数解释：** 目标服务类型。 **取值范围：** - `mcp_server`: MCP 服务器 - `openapi`: 基于 OpenAPI 规范的 REST API - `dedicated_gateway_api`: APIG专享版API - `cloud_service_open_api`: 云服务Open API - `inference`: 推理目标 
 
         :return: The target_type of this CoreGatewayTargetSummary.
         :rtype: str
@@ -206,7 +206,7 @@ class CoreGatewayTargetSummary:
     def target_type(self, target_type):
         r"""Sets the target_type of this CoreGatewayTargetSummary.
 
-        **参数解释：** 目标服务类型。 **取值范围：** - `mcp_server`: MCP 服务器 - `openapi`: 基于 OpenAPI 规范的 REST API 
+        **参数解释：** 目标服务类型。 **取值范围：** - `mcp_server`: MCP 服务器 - `openapi`: 基于 OpenAPI 规范的 REST API - `dedicated_gateway_api`: APIG专享版API - `cloud_service_open_api`: 云服务Open API - `inference`: 推理目标 
 
         :param target_type: The target_type of this CoreGatewayTargetSummary.
         :type target_type: str
@@ -217,7 +217,7 @@ class CoreGatewayTargetSummary:
     def created_at(self):
         r"""Gets the created_at of this CoreGatewayTargetSummary.
 
-        **参数解释：** 创建时间。 **取值范围：** 不涉及。 
+        **参数解释：** 创建时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
 
         :return: The created_at of this CoreGatewayTargetSummary.
         :rtype: datetime
@@ -228,7 +228,7 @@ class CoreGatewayTargetSummary:
     def created_at(self, created_at):
         r"""Sets the created_at of this CoreGatewayTargetSummary.
 
-        **参数解释：** 创建时间。 **取值范围：** 不涉及。 
+        **参数解释：** 创建时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
 
         :param created_at: The created_at of this CoreGatewayTargetSummary.
         :type created_at: datetime
@@ -239,7 +239,7 @@ class CoreGatewayTargetSummary:
     def updated_at(self):
         r"""Gets the updated_at of this CoreGatewayTargetSummary.
 
-        **参数解释：** 更新时间。 **取值范围：** 不涉及。 
+        **参数解释：** 最后更新时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
 
         :return: The updated_at of this CoreGatewayTargetSummary.
         :rtype: datetime
@@ -250,7 +250,7 @@ class CoreGatewayTargetSummary:
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this CoreGatewayTargetSummary.
 
-        **参数解释：** 更新时间。 **取值范围：** 不涉及。 
+        **参数解释：** 最后更新时间。遵循ISO 8601标准格式，例如：2022-11-09T16:37:24Z。 **取值范围：** 不涉及。 
 
         :param updated_at: The updated_at of this CoreGatewayTargetSummary.
         :type updated_at: datetime

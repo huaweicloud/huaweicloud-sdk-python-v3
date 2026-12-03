@@ -22,7 +22,8 @@ class PoliciesFileAndClipboard:
         'clip_length_limit_s2c': 'int',
         'fd_mobile_client_redir_enable': 'bool',
         'clipboard_redirection': 'str',
-        'clipboard_redirection_options': 'PoliciesFileAndClipboardClipboardRedirectionOptions'
+        'clipboard_redirection_options': 'PoliciesFileAndClipboardClipboardRedirectionOptions',
+        'file_transfer_enable': 'str'
     }
 
     attribute_map = {
@@ -33,10 +34,11 @@ class PoliciesFileAndClipboard:
         'clip_length_limit_s2c': 'clip_length_limit_s2c',
         'fd_mobile_client_redir_enable': 'fd_mobile_client_redir_enable',
         'clipboard_redirection': 'clipboard_redirection',
-        'clipboard_redirection_options': 'clipboard_redirection_options'
+        'clipboard_redirection_options': 'clipboard_redirection_options',
+        'file_transfer_enable': 'file_transfer_enable'
     }
 
-    def __init__(self, file_redirection=None, clip_length_limit_flag_c2s=None, clip_length_limit_c2s=None, clip_length_limit_flag_s2c=None, clip_length_limit_s2c=None, fd_mobile_client_redir_enable=None, clipboard_redirection=None, clipboard_redirection_options=None):
+    def __init__(self, file_redirection=None, clip_length_limit_flag_c2s=None, clip_length_limit_c2s=None, clip_length_limit_flag_s2c=None, clip_length_limit_s2c=None, fd_mobile_client_redir_enable=None, clipboard_redirection=None, clipboard_redirection_options=None, file_transfer_enable=None):
         r"""PoliciesFileAndClipboard
 
         The model defined in huaweicloud sdk
@@ -57,6 +59,8 @@ class PoliciesFileAndClipboard:
         :type clipboard_redirection: str
         :param clipboard_redirection_options: 
         :type clipboard_redirection_options: :class:`huaweicloudsdkworkspace.v2.PoliciesFileAndClipboardClipboardRedirectionOptions`
+        :param file_transfer_enable: 文件传输开关。取值为： 0：表示禁用。 1：表示单向（客户端到服务端）。 2：表示单向（服务端到客户端）。 3：表示双向。（默认）
+        :type file_transfer_enable: str
         """
         
         
@@ -69,6 +73,7 @@ class PoliciesFileAndClipboard:
         self._fd_mobile_client_redir_enable = None
         self._clipboard_redirection = None
         self._clipboard_redirection_options = None
+        self._file_transfer_enable = None
         self.discriminator = None
 
         if file_redirection is not None:
@@ -87,6 +92,8 @@ class PoliciesFileAndClipboard:
             self.clipboard_redirection = clipboard_redirection
         if clipboard_redirection_options is not None:
             self.clipboard_redirection_options = clipboard_redirection_options
+        if file_transfer_enable is not None:
+            self.file_transfer_enable = file_transfer_enable
 
     @property
     def file_redirection(self):
@@ -255,6 +262,28 @@ class PoliciesFileAndClipboard:
         :type clipboard_redirection_options: :class:`huaweicloudsdkworkspace.v2.PoliciesFileAndClipboardClipboardRedirectionOptions`
         """
         self._clipboard_redirection_options = clipboard_redirection_options
+
+    @property
+    def file_transfer_enable(self):
+        r"""Gets the file_transfer_enable of this PoliciesFileAndClipboard.
+
+        文件传输开关。取值为： 0：表示禁用。 1：表示单向（客户端到服务端）。 2：表示单向（服务端到客户端）。 3：表示双向。（默认）
+
+        :return: The file_transfer_enable of this PoliciesFileAndClipboard.
+        :rtype: str
+        """
+        return self._file_transfer_enable
+
+    @file_transfer_enable.setter
+    def file_transfer_enable(self, file_transfer_enable):
+        r"""Sets the file_transfer_enable of this PoliciesFileAndClipboard.
+
+        文件传输开关。取值为： 0：表示禁用。 1：表示单向（客户端到服务端）。 2：表示单向（服务端到客户端）。 3：表示双向。（默认）
+
+        :param file_transfer_enable: The file_transfer_enable of this PoliciesFileAndClipboard.
+        :type file_transfer_enable: str
+        """
+        self._file_transfer_enable = file_transfer_enable
 
     def to_dict(self):
         result = {}

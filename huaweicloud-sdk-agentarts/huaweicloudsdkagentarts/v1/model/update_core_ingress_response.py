@@ -21,6 +21,7 @@ class UpdateCoreIngressResponse(SdkResponse):
         'description': 'str',
         'status': 'str',
         'enable_public_network': 'bool',
+        'vpc': 'CoreIngressVpcConfig',
         'public_domain_name': 'str',
         'created_at': 'datetime',
         'updated_at': 'datetime'
@@ -32,12 +33,13 @@ class UpdateCoreIngressResponse(SdkResponse):
         'description': 'description',
         'status': 'status',
         'enable_public_network': 'enable_public_network',
+        'vpc': 'vpc',
         'public_domain_name': 'public_domain_name',
         'created_at': 'created_at',
         'updated_at': 'updated_at'
     }
 
-    def __init__(self, id=None, name=None, description=None, status=None, enable_public_network=None, public_domain_name=None, created_at=None, updated_at=None):
+    def __init__(self, id=None, name=None, description=None, status=None, enable_public_network=None, vpc=None, public_domain_name=None, created_at=None, updated_at=None):
         r"""UpdateCoreIngressResponse
 
         The model defined in huaweicloud sdk
@@ -52,6 +54,8 @@ class UpdateCoreIngressResponse(SdkResponse):
         :type status: str
         :param enable_public_network: **参数解释**: 是否启用公网访问。
         :type enable_public_network: bool
+        :param vpc: 
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
         :param public_domain_name: **参数解释**: 公网域名。
         :type public_domain_name: str
         :param created_at: **参数解释**: 资源创建时间。
@@ -67,6 +71,7 @@ class UpdateCoreIngressResponse(SdkResponse):
         self._description = None
         self._status = None
         self._enable_public_network = None
+        self._vpc = None
         self._public_domain_name = None
         self._created_at = None
         self._updated_at = None
@@ -82,6 +87,8 @@ class UpdateCoreIngressResponse(SdkResponse):
             self.status = status
         if enable_public_network is not None:
             self.enable_public_network = enable_public_network
+        if vpc is not None:
+            self.vpc = vpc
         if public_domain_name is not None:
             self.public_domain_name = public_domain_name
         if created_at is not None:
@@ -198,6 +205,24 @@ class UpdateCoreIngressResponse(SdkResponse):
         :type enable_public_network: bool
         """
         self._enable_public_network = enable_public_network
+
+    @property
+    def vpc(self):
+        r"""Gets the vpc of this UpdateCoreIngressResponse.
+
+        :return: The vpc of this UpdateCoreIngressResponse.
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        """
+        return self._vpc
+
+    @vpc.setter
+    def vpc(self, vpc):
+        r"""Sets the vpc of this UpdateCoreIngressResponse.
+
+        :param vpc: The vpc of this UpdateCoreIngressResponse.
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        """
+        self._vpc = vpc
 
     @property
     def public_domain_name(self):

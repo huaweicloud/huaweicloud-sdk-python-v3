@@ -31,11 +31,11 @@ class CoreGatewayLogDeliveryConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param enabled: 是否启用日志。
+        :param enabled: **参数解释：** 是否启用日志。 **取值范围：** 当取值为true时，表示启用日志。当取值为false时，表示不启用日志。 
         :type enabled: bool
-        :param log_group_id: LTS日志组ID。
+        :param log_group_id: **参数解释：** LTS日志组ID，云日志服务的日志组唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type log_group_id: str
-        :param log_stream_id: LTS日志流ID。
+        :param log_stream_id: **参数解释：** LTS日志流ID，云日志服务的日志流唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
         :type log_stream_id: str
         """
         
@@ -56,7 +56,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def enabled(self):
         r"""Gets the enabled of this CoreGatewayLogDeliveryConfiguration.
 
-        是否启用日志。
+        **参数解释：** 是否启用日志。 **取值范围：** 当取值为true时，表示启用日志。当取值为false时，表示不启用日志。 
 
         :return: The enabled of this CoreGatewayLogDeliveryConfiguration.
         :rtype: bool
@@ -67,7 +67,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def enabled(self, enabled):
         r"""Sets the enabled of this CoreGatewayLogDeliveryConfiguration.
 
-        是否启用日志。
+        **参数解释：** 是否启用日志。 **取值范围：** 当取值为true时，表示启用日志。当取值为false时，表示不启用日志。 
 
         :param enabled: The enabled of this CoreGatewayLogDeliveryConfiguration.
         :type enabled: bool
@@ -78,7 +78,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def log_group_id(self):
         r"""Gets the log_group_id of this CoreGatewayLogDeliveryConfiguration.
 
-        LTS日志组ID。
+        **参数解释：** LTS日志组ID，云日志服务的日志组唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :return: The log_group_id of this CoreGatewayLogDeliveryConfiguration.
         :rtype: str
@@ -89,7 +89,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def log_group_id(self, log_group_id):
         r"""Sets the log_group_id of this CoreGatewayLogDeliveryConfiguration.
 
-        LTS日志组ID。
+        **参数解释：** LTS日志组ID，云日志服务的日志组唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :param log_group_id: The log_group_id of this CoreGatewayLogDeliveryConfiguration.
         :type log_group_id: str
@@ -100,7 +100,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def log_stream_id(self):
         r"""Gets the log_stream_id of this CoreGatewayLogDeliveryConfiguration.
 
-        LTS日志流ID。
+        **参数解释：** LTS日志流ID，云日志服务的日志流唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :return: The log_stream_id of this CoreGatewayLogDeliveryConfiguration.
         :rtype: str
@@ -111,7 +111,7 @@ class CoreGatewayLogDeliveryConfiguration:
     def log_stream_id(self, log_stream_id):
         r"""Sets the log_stream_id of this CoreGatewayLogDeliveryConfiguration.
 
-        LTS日志流ID。
+        **参数解释：** LTS日志流ID，云日志服务的日志流唯一标识。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 
 
         :param log_stream_id: The log_stream_id of this CoreGatewayLogDeliveryConfiguration.
         :type log_stream_id: str

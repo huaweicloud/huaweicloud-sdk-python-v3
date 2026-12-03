@@ -16,8 +16,8 @@ class CoreGatewayTargetInferenceConfiguration:
 
     openapi_types = {
         'endpoint': 'str',
-        'operations': 'list[CoreGatewayTargetInferenceConfigurationOperations]',
-        'model_mapping': 'CoreGatewayTargetInferenceConfigurationModelMapping'
+        'operations': 'list[CoreGatewayTargetInferenceOperationConfiguration]',
+        'model_mapping': 'CoreGatewayTargetInferenceModelMapping'
     }
 
     attribute_map = {
@@ -31,12 +31,12 @@ class CoreGatewayTargetInferenceConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param endpoint: 推理提供者的HTTPS端点。
+        :param endpoint: **参数解释：** 网关转发请求时，推理提供者的HTTPS端点。 **约束限制：** 不涉及。 **取值范围：** 长度为1-2048个字符。以https://开头的完整URL。 **默认取值：** 不涉及。 
         :type endpoint: str
-        :param operations: 推理操作配置列表。
-        :type operations: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationOperations`]
+        :param operations: **参数解释：** 特定推理操作的配置，包括其请求路径以及该操作支持的模型。 **约束限制：** 不涉及。 **取值范围：** 数组长度为1-10个，可联系技术调整配额。 **默认取值：** 不涉及。 
+        :type operations: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceOperationConfiguration`]
         :param model_mapping: 
-        :type model_mapping: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationModelMapping`
+        :type model_mapping: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceModelMapping`
         """
         
         
@@ -46,10 +46,8 @@ class CoreGatewayTargetInferenceConfiguration:
         self._model_mapping = None
         self.discriminator = None
 
-        if endpoint is not None:
-            self.endpoint = endpoint
-        if operations is not None:
-            self.operations = operations
+        self.endpoint = endpoint
+        self.operations = operations
         if model_mapping is not None:
             self.model_mapping = model_mapping
 
@@ -57,7 +55,7 @@ class CoreGatewayTargetInferenceConfiguration:
     def endpoint(self):
         r"""Gets the endpoint of this CoreGatewayTargetInferenceConfiguration.
 
-        推理提供者的HTTPS端点。
+        **参数解释：** 网关转发请求时，推理提供者的HTTPS端点。 **约束限制：** 不涉及。 **取值范围：** 长度为1-2048个字符。以https://开头的完整URL。 **默认取值：** 不涉及。 
 
         :return: The endpoint of this CoreGatewayTargetInferenceConfiguration.
         :rtype: str
@@ -68,7 +66,7 @@ class CoreGatewayTargetInferenceConfiguration:
     def endpoint(self, endpoint):
         r"""Sets the endpoint of this CoreGatewayTargetInferenceConfiguration.
 
-        推理提供者的HTTPS端点。
+        **参数解释：** 网关转发请求时，推理提供者的HTTPS端点。 **约束限制：** 不涉及。 **取值范围：** 长度为1-2048个字符。以https://开头的完整URL。 **默认取值：** 不涉及。 
 
         :param endpoint: The endpoint of this CoreGatewayTargetInferenceConfiguration.
         :type endpoint: str
@@ -79,10 +77,10 @@ class CoreGatewayTargetInferenceConfiguration:
     def operations(self):
         r"""Gets the operations of this CoreGatewayTargetInferenceConfiguration.
 
-        推理操作配置列表。
+        **参数解释：** 特定推理操作的配置，包括其请求路径以及该操作支持的模型。 **约束限制：** 不涉及。 **取值范围：** 数组长度为1-10个，可联系技术调整配额。 **默认取值：** 不涉及。 
 
         :return: The operations of this CoreGatewayTargetInferenceConfiguration.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationOperations`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceOperationConfiguration`]
         """
         return self._operations
 
@@ -90,10 +88,10 @@ class CoreGatewayTargetInferenceConfiguration:
     def operations(self, operations):
         r"""Sets the operations of this CoreGatewayTargetInferenceConfiguration.
 
-        推理操作配置列表。
+        **参数解释：** 特定推理操作的配置，包括其请求路径以及该操作支持的模型。 **约束限制：** 不涉及。 **取值范围：** 数组长度为1-10个，可联系技术调整配额。 **默认取值：** 不涉及。 
 
         :param operations: The operations of this CoreGatewayTargetInferenceConfiguration.
-        :type operations: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationOperations`]
+        :type operations: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceOperationConfiguration`]
         """
         self._operations = operations
 
@@ -102,7 +100,7 @@ class CoreGatewayTargetInferenceConfiguration:
         r"""Gets the model_mapping of this CoreGatewayTargetInferenceConfiguration.
 
         :return: The model_mapping of this CoreGatewayTargetInferenceConfiguration.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationModelMapping`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceModelMapping`
         """
         return self._model_mapping
 
@@ -111,7 +109,7 @@ class CoreGatewayTargetInferenceConfiguration:
         r"""Sets the model_mapping of this CoreGatewayTargetInferenceConfiguration.
 
         :param model_mapping: The model_mapping of this CoreGatewayTargetInferenceConfiguration.
-        :type model_mapping: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceConfigurationModelMapping`
+        :type model_mapping: :class:`huaweicloudsdkagentarts.v1.CoreGatewayTargetInferenceModelMapping`
         """
         self._model_mapping = model_mapping
 

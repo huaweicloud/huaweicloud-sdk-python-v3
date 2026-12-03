@@ -29,9 +29,9 @@ class ListAllCustomModelProviderTagsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param offset: **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        :param offset: **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
         :type offset: int
-        :param limit: **参数解释：** 查询记录数。 **约束限制：** 必须为正整数。 **取值范围：** 1-100。 **默认取值：** 100。 
+        :param limit: **参数解释：** 查询记录数。 用于分页查询时指定每次查询返回的记录数量。 **约束限制：** 必须为正整数。 **取值范围：** 1-1000。 **默认取值：** 1000。 
         :type limit: int
         """
         
@@ -50,7 +50,7 @@ class ListAllCustomModelProviderTagsRequest:
     def offset(self):
         r"""Gets the offset of this ListAllCustomModelProviderTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :return: The offset of this ListAllCustomModelProviderTagsRequest.
         :rtype: int
@@ -61,7 +61,7 @@ class ListAllCustomModelProviderTagsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListAllCustomModelProviderTagsRequest.
 
-        **参数解释：** 返回结果偏移量。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
+        **参数解释：** 返回结果偏移量。 用于分页查询时指定返回结果的起始位置，表示从第几条记录开始返回。 **约束限制：** 必须为非负整数。 **取值范围：** 0-100000。 **默认取值：** 0。 
 
         :param offset: The offset of this ListAllCustomModelProviderTagsRequest.
         :type offset: int
@@ -72,7 +72,7 @@ class ListAllCustomModelProviderTagsRequest:
     def limit(self):
         r"""Gets the limit of this ListAllCustomModelProviderTagsRequest.
 
-        **参数解释：** 查询记录数。 **约束限制：** 必须为正整数。 **取值范围：** 1-100。 **默认取值：** 100。 
+        **参数解释：** 查询记录数。 用于分页查询时指定每次查询返回的记录数量。 **约束限制：** 必须为正整数。 **取值范围：** 1-1000。 **默认取值：** 1000。 
 
         :return: The limit of this ListAllCustomModelProviderTagsRequest.
         :rtype: int
@@ -83,7 +83,7 @@ class ListAllCustomModelProviderTagsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListAllCustomModelProviderTagsRequest.
 
-        **参数解释：** 查询记录数。 **约束限制：** 必须为正整数。 **取值范围：** 1-100。 **默认取值：** 100。 
+        **参数解释：** 查询记录数。 用于分页查询时指定每次查询返回的记录数量。 **约束限制：** 必须为正整数。 **取值范围：** 1-1000。 **默认取值：** 1000。 
 
         :param limit: The limit of this ListAllCustomModelProviderTagsRequest.
         :type limit: int

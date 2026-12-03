@@ -16,15 +16,19 @@ class ShowPointsRequest:
 
     openapi_types = {
         'edge_node_id': 'str',
-        'ds_id': 'str'
+        'ds_id': 'str',
+        'limit': 'int',
+        'offset': 'int'
     }
 
     attribute_map = {
         'edge_node_id': 'edge_node_id',
-        'ds_id': 'ds_id'
+        'ds_id': 'ds_id',
+        'limit': 'limit',
+        'offset': 'offset'
     }
 
-    def __init__(self, edge_node_id=None, ds_id=None):
+    def __init__(self, edge_node_id=None, ds_id=None, limit=None, offset=None):
         r"""ShowPointsRequest
 
         The model defined in huaweicloud sdk
@@ -33,16 +37,26 @@ class ShowPointsRequest:
         :type edge_node_id: str
         :param ds_id: 采集数据源id，创建数据源配置时设置，节点下唯一。
         :type ds_id: str
+        :param limit: 每页记录数，默认值为10，取值区间为1-1000
+        :type limit: int
+        :param offset: 查询的起始位置，取值范围为非负整数，默认为0
+        :type offset: int
         """
         
         
 
         self._edge_node_id = None
         self._ds_id = None
+        self._limit = None
+        self._offset = None
         self.discriminator = None
 
         self.edge_node_id = edge_node_id
         self.ds_id = ds_id
+        if limit is not None:
+            self.limit = limit
+        if offset is not None:
+            self.offset = offset
 
     @property
     def edge_node_id(self):
@@ -87,6 +101,50 @@ class ShowPointsRequest:
         :type ds_id: str
         """
         self._ds_id = ds_id
+
+    @property
+    def limit(self):
+        r"""Gets the limit of this ShowPointsRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :return: The limit of this ShowPointsRequest.
+        :rtype: int
+        """
+        return self._limit
+
+    @limit.setter
+    def limit(self, limit):
+        r"""Sets the limit of this ShowPointsRequest.
+
+        每页记录数，默认值为10，取值区间为1-1000
+
+        :param limit: The limit of this ShowPointsRequest.
+        :type limit: int
+        """
+        self._limit = limit
+
+    @property
+    def offset(self):
+        r"""Gets the offset of this ShowPointsRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :return: The offset of this ShowPointsRequest.
+        :rtype: int
+        """
+        return self._offset
+
+    @offset.setter
+    def offset(self, offset):
+        r"""Sets the offset of this ShowPointsRequest.
+
+        查询的起始位置，取值范围为非负整数，默认为0
+
+        :param offset: The offset of this ShowPointsRequest.
+        :type offset: int
+        """
+        self._offset = offset
 
     def to_dict(self):
         result = {}

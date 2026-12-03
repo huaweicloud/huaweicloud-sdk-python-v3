@@ -29,7 +29,7 @@ class CoreGatewayOutboundNetworkConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param network_mode: 网络模式。
+        :param network_mode: **参数解释：** 网络模式。 **约束限制：** 不涉及。 **取值范围：** - &#x60;public&#x60;: 使用公网访问 - &#x60;vpc&#x60;: 使用VPC网络访问（需配置vpc_config） **默认取值：** public。 
         :type network_mode: str
         :param vpc_config: 
         :type vpc_config: :class:`huaweicloudsdkagentarts.v1.CoreGatewayVpcConfig`
@@ -49,7 +49,7 @@ class CoreGatewayOutboundNetworkConfiguration:
     def network_mode(self):
         r"""Gets the network_mode of this CoreGatewayOutboundNetworkConfiguration.
 
-        网络模式。
+        **参数解释：** 网络模式。 **约束限制：** 不涉及。 **取值范围：** - `public`: 使用公网访问 - `vpc`: 使用VPC网络访问（需配置vpc_config） **默认取值：** public。 
 
         :return: The network_mode of this CoreGatewayOutboundNetworkConfiguration.
         :rtype: str
@@ -60,7 +60,7 @@ class CoreGatewayOutboundNetworkConfiguration:
     def network_mode(self, network_mode):
         r"""Sets the network_mode of this CoreGatewayOutboundNetworkConfiguration.
 
-        网络模式。
+        **参数解释：** 网络模式。 **约束限制：** 不涉及。 **取值范围：** - `public`: 使用公网访问 - `vpc`: 使用VPC网络访问（需配置vpc_config） **默认取值：** public。 
 
         :param network_mode: The network_mode of this CoreGatewayOutboundNetworkConfiguration.
         :type network_mode: str

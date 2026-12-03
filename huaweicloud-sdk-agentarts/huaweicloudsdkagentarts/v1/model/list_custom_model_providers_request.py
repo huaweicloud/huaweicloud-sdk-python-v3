@@ -43,7 +43,7 @@ class ListCustomModelProvidersRequest:
 
         :param name: **参数解释：** 按名称过滤模型提供商，支持模糊匹配。 **约束限制：** 不涉及。 **取值范围：** 长度为 2-40 个字符。 **默认取值：** 不涉及。 
         :type name: str
-        :param id: **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id&#x3D;id1&amp;id&#x3D;id2 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        :param id: **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id&#x3D;id1&amp;id&#x3D;id2 获取方式：可通过调用本接口（不传id参数）获取返回列表中的id字段。 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
         :type id: str
         :param tag_key_exists: **参数解释：** 需要匹配的包含该标签名称的资源。 **约束限制：** 支持批量查询多个标签名，最多支持10个标签。 **取值范围：** 最小数量 1，最大数量 10。 **默认取值：** 不涉及。 
         :type tag_key_exists: list[str]
@@ -114,7 +114,7 @@ class ListCustomModelProvidersRequest:
     def id(self):
         r"""Gets the id of this ListCustomModelProvidersRequest.
 
-        **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id=id1&id=id2 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id=id1&id=id2 获取方式：可通过调用本接口（不传id参数）获取返回列表中的id字段。 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :return: The id of this ListCustomModelProvidersRequest.
         :rtype: str
@@ -125,7 +125,7 @@ class ListCustomModelProvidersRequest:
     def id(self, id):
         r"""Sets the id of this ListCustomModelProvidersRequest.
 
-        **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id=id1&id=id2 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
+        **参数解释：** 按模型提供商ID过滤，支持多个ID（最多支持20个ID）。 示例: id=id1&id=id2 获取方式：可通过调用本接口（不传id参数）获取返回列表中的id字段。 **约束限制：** 长度固定为36字符，必须为UUID格式。 **取值范围：** 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值：** 不涉及。 
 
         :param id: The id of this ListCustomModelProvidersRequest.
         :type id: str

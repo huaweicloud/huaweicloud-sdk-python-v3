@@ -31,7 +31,7 @@ class CoreRunVersionWeight:
 
         :param version_name: **参数解释**: 版本名称。 
         :type version_name: str
-        :param weight: **参数解释**: 流量权重比例 (0.0 - 1.0)。 
+        :param weight: **参数解释**: 流量权重比例 (0 - 100)。 **约束限制**: 两个version_name对应weight参数之和固定为100 **取值范围**: [0, 100] **默认取值**: 不涉及。 
         :type weight: float
         """
         
@@ -72,7 +72,7 @@ class CoreRunVersionWeight:
     def weight(self):
         r"""Gets the weight of this CoreRunVersionWeight.
 
-        **参数解释**: 流量权重比例 (0.0 - 1.0)。 
+        **参数解释**: 流量权重比例 (0 - 100)。 **约束限制**: 两个version_name对应weight参数之和固定为100 **取值范围**: [0, 100] **默认取值**: 不涉及。 
 
         :return: The weight of this CoreRunVersionWeight.
         :rtype: float
@@ -83,7 +83,7 @@ class CoreRunVersionWeight:
     def weight(self, weight):
         r"""Sets the weight of this CoreRunVersionWeight.
 
-        **参数解释**: 流量权重比例 (0.0 - 1.0)。 
+        **参数解释**: 流量权重比例 (0 - 100)。 **约束限制**: 两个version_name对应weight参数之和固定为100 **取值范围**: [0, 100] **默认取值**: 不涉及。 
 
         :param weight: The weight of this CoreRunVersionWeight.
         :type weight: float

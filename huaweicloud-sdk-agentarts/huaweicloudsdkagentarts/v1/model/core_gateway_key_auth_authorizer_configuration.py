@@ -27,7 +27,7 @@ class CoreGatewayKeyAuthAuthorizerConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param api_keys: API 密钥列表。
+        :param api_keys: **参数解释：** API 密钥列表。 **约束限制：** - 支持多个 API 密钥同时有效（用于密钥轮换） - 每个密钥为独立对象，包含密钥值和可选的名称 注意：数组为空时系统将自动生成1个有效的 API 密钥。 **取值范围：** 数组长度为 0-10。 **默认取值：** 不涉及。 
         :type api_keys: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayApiKeyConfiguration`]
         """
         
@@ -42,7 +42,7 @@ class CoreGatewayKeyAuthAuthorizerConfiguration:
     def api_keys(self):
         r"""Gets the api_keys of this CoreGatewayKeyAuthAuthorizerConfiguration.
 
-        API 密钥列表。
+        **参数解释：** API 密钥列表。 **约束限制：** - 支持多个 API 密钥同时有效（用于密钥轮换） - 每个密钥为独立对象，包含密钥值和可选的名称 注意：数组为空时系统将自动生成1个有效的 API 密钥。 **取值范围：** 数组长度为 0-10。 **默认取值：** 不涉及。 
 
         :return: The api_keys of this CoreGatewayKeyAuthAuthorizerConfiguration.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayApiKeyConfiguration`]
@@ -53,7 +53,7 @@ class CoreGatewayKeyAuthAuthorizerConfiguration:
     def api_keys(self, api_keys):
         r"""Sets the api_keys of this CoreGatewayKeyAuthAuthorizerConfiguration.
 
-        API 密钥列表。
+        **参数解释：** API 密钥列表。 **约束限制：** - 支持多个 API 密钥同时有效（用于密钥轮换） - 每个密钥为独立对象，包含密钥值和可选的名称 注意：数组为空时系统将自动生成1个有效的 API 密钥。 **取值范围：** 数组长度为 0-10。 **默认取值：** 不涉及。 
 
         :param api_keys: The api_keys of this CoreGatewayKeyAuthAuthorizerConfiguration.
         :type api_keys: list[:class:`huaweicloudsdkagentarts.v1.CoreGatewayApiKeyConfiguration`]

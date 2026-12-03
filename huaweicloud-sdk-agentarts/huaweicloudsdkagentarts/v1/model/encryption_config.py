@@ -27,7 +27,7 @@ class EncryptionConfig:
 
         The model defined in huaweicloud sdk
 
-        :param key_id: **参数解释：** KMS 密钥 ID。 **取值范围：** 不涉及。
+        :param key_id: **参数解释：** KMS 密钥 ID，获取方式：通过KMS服务控制台或查询密钥列表接口获取。 **取值范围：** 不涉及。 **约束限制：** 不涉及。 **默认取值：** 不涉及。
         :type key_id: str
         """
         
@@ -42,7 +42,7 @@ class EncryptionConfig:
     def key_id(self):
         r"""Gets the key_id of this EncryptionConfig.
 
-        **参数解释：** KMS 密钥 ID。 **取值范围：** 不涉及。
+        **参数解释：** KMS 密钥 ID，获取方式：通过KMS服务控制台或查询密钥列表接口获取。 **取值范围：** 不涉及。 **约束限制：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The key_id of this EncryptionConfig.
         :rtype: str
@@ -53,7 +53,7 @@ class EncryptionConfig:
     def key_id(self, key_id):
         r"""Sets the key_id of this EncryptionConfig.
 
-        **参数解释：** KMS 密钥 ID。 **取值范围：** 不涉及。
+        **参数解释：** KMS 密钥 ID，获取方式：通过KMS服务控制台或查询密钥列表接口获取。 **取值范围：** 不涉及。 **约束限制：** 不涉及。 **默认取值：** 不涉及。
 
         :param key_id: The key_id of this EncryptionConfig.
         :type key_id: str

@@ -29,9 +29,9 @@ class CoreModelProviderTag:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / &#x3D; + - @。 **默认取值：** 不涉及。
+        :param key: **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / &#x3D; + - @。 **默认取值：** 不涉及。 
         :type key: str
-        :param value: **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / &#x3D; + - @。 **默认取值：** 不涉及。
+        :param value: **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / &#x3D; + - @。 **默认取值：** 不涉及。 
         :type value: str
         """
         
@@ -48,7 +48,7 @@ class CoreModelProviderTag:
     def key(self):
         r"""Gets the key of this CoreModelProviderTag.
 
-        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。
+        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。 
 
         :return: The key of this CoreModelProviderTag.
         :rtype: str
@@ -59,7 +59,7 @@ class CoreModelProviderTag:
     def key(self, key):
         r"""Sets the key of this CoreModelProviderTag.
 
-        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。
+        **参数解释：** 标签键。 **约束限制：** key不能为空或者空字符串，不能为空格。 **取值范围：** 最大长度128个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。 
 
         :param key: The key of this CoreModelProviderTag.
         :type key: str
@@ -70,7 +70,7 @@ class CoreModelProviderTag:
     def value(self):
         r"""Gets the value of this CoreModelProviderTag.
 
-        **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。
+        **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。 
 
         :return: The value of this CoreModelProviderTag.
         :rtype: str
@@ -81,7 +81,7 @@ class CoreModelProviderTag:
     def value(self, value):
         r"""Sets the value of this CoreModelProviderTag.
 
-        **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。
+        **参数解释：** 标签值。 **约束限制：** value可以为空字符串。 **取值范围：** 最大长度255个unicode字符，可用 UTF-8 格式表示的字母、数字和空格，以及以下字符：_ . : / = + - @。 **默认取值：** 不涉及。 
 
         :param value: The value of this CoreModelProviderTag.
         :type value: str

@@ -29,7 +29,7 @@ class CoreToolsOutboundNetwork:
 
         The model defined in huaweicloud sdk
 
-        :param network_mode: **参数解释：** 工具可以访问的网络类型。 **约束限制：** 2选1。 **取值范围：** - PUBLIC表示公网。 - VPC表示私有网络。 **默认取值：** 不涉及。
+        :param network_mode: **参数解释：** 工具可以访问的网络类型，PUBLIC和VPC二选一。 **约束限制：** 不涉及。 **取值范围：** - PUBLIC：公网； - VPC：私有网络。  **默认取值：** 不涉及。
         :type network_mode: str
         :param vpc_config: 
         :type vpc_config: :class:`huaweicloudsdkagentarts.v1.CoreToolsVpcConfig`
@@ -49,7 +49,7 @@ class CoreToolsOutboundNetwork:
     def network_mode(self):
         r"""Gets the network_mode of this CoreToolsOutboundNetwork.
 
-        **参数解释：** 工具可以访问的网络类型。 **约束限制：** 2选1。 **取值范围：** - PUBLIC表示公网。 - VPC表示私有网络。 **默认取值：** 不涉及。
+        **参数解释：** 工具可以访问的网络类型，PUBLIC和VPC二选一。 **约束限制：** 不涉及。 **取值范围：** - PUBLIC：公网； - VPC：私有网络。  **默认取值：** 不涉及。
 
         :return: The network_mode of this CoreToolsOutboundNetwork.
         :rtype: str
@@ -60,7 +60,7 @@ class CoreToolsOutboundNetwork:
     def network_mode(self, network_mode):
         r"""Sets the network_mode of this CoreToolsOutboundNetwork.
 
-        **参数解释：** 工具可以访问的网络类型。 **约束限制：** 2选1。 **取值范围：** - PUBLIC表示公网。 - VPC表示私有网络。 **默认取值：** 不涉及。
+        **参数解释：** 工具可以访问的网络类型，PUBLIC和VPC二选一。 **约束限制：** 不涉及。 **取值范围：** - PUBLIC：公网； - VPC：私有网络。  **默认取值：** 不涉及。
 
         :param network_mode: The network_mode of this CoreToolsOutboundNetwork.
         :type network_mode: str

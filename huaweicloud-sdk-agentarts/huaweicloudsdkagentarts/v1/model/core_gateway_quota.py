@@ -15,80 +15,58 @@ class CoreGatewayQuota:
     sensitive_list = []
 
     openapi_types = {
-        'type': 'str',
         'min': 'int',
         'max': 'int',
         'quota': 'int',
-        'used': 'int'
+        'used': 'int',
+        'type': 'str'
     }
 
     attribute_map = {
-        'type': 'type',
         'min': 'min',
         'max': 'max',
         'quota': 'quota',
-        'used': 'used'
+        'used': 'used',
+        'type': 'type'
     }
 
-    def __init__(self, type=None, min=None, max=None, quota=None, used=None):
+    def __init__(self, min=None, max=None, quota=None, used=None, type=None):
         r"""CoreGatewayQuota
 
         The model defined in huaweicloud sdk
 
-        :param type: **参数解释：** 配额类型。 **取值范围：** - &#x60;gateway_count&#x60;: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - &#x60;target_count_per_gateway&#x60;: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
-        :type type: str
-        :param min: **参数解释：** 最小允许值。 **取值范围：** 取值为 1-10000个。 
+        :param min: **参数解释：** 最小允许值。 **取值范围：** 1~10000 
         :type min: int
-        :param max: **参数解释：** 最大允许值。 **取值范围：** 取值为 1-10000个。 
+        :param max: **参数解释：** 最大允许值。 **取值范围：** 1~10000 
         :type max: int
-        :param quota: **参数解释：** 当前配置的配额值。 **取值范围：** 取值为 1-10000个。 
+        :param quota: **参数解释：** 当前配置的配额值。 **取值范围：** 1~10000 
         :type quota: int
-        :param used: **参数解释：** 已使用数量（实时计算）。 **取值范围：** 取值为 0-10000个。 
+        :param used: **参数解释：** 已使用数量（实时计算）。 **取值范围：** 0~10000 
         :type used: int
+        :param type: **参数解释：** 配额类型。 **取值范围：** - &#x60;gateway_count&#x60;: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - &#x60;target_count_per_gateway&#x60;: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 - &#x60;operations_count_per_inference_target&#x60;: 网关添加inference目标时，operations的长度配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
+        :type type: str
         """
         
         
 
-        self._type = None
         self._min = None
         self._max = None
         self._quota = None
         self._used = None
+        self._type = None
         self.discriminator = None
 
-        self.type = type
         self.min = min
         self.max = max
         self.quota = quota
         self.used = used
-
-    @property
-    def type(self):
-        r"""Gets the type of this CoreGatewayQuota.
-
-        **参数解释：** 配额类型。 **取值范围：** - `gateway_count`: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - `target_count_per_gateway`: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
-
-        :return: The type of this CoreGatewayQuota.
-        :rtype: str
-        """
-        return self._type
-
-    @type.setter
-    def type(self, type):
-        r"""Sets the type of this CoreGatewayQuota.
-
-        **参数解释：** 配额类型。 **取值范围：** - `gateway_count`: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - `target_count_per_gateway`: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
-
-        :param type: The type of this CoreGatewayQuota.
-        :type type: str
-        """
-        self._type = type
+        self.type = type
 
     @property
     def min(self):
         r"""Gets the min of this CoreGatewayQuota.
 
-        **参数解释：** 最小允许值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 最小允许值。 **取值范围：** 1~10000 
 
         :return: The min of this CoreGatewayQuota.
         :rtype: int
@@ -99,7 +77,7 @@ class CoreGatewayQuota:
     def min(self, min):
         r"""Sets the min of this CoreGatewayQuota.
 
-        **参数解释：** 最小允许值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 最小允许值。 **取值范围：** 1~10000 
 
         :param min: The min of this CoreGatewayQuota.
         :type min: int
@@ -110,7 +88,7 @@ class CoreGatewayQuota:
     def max(self):
         r"""Gets the max of this CoreGatewayQuota.
 
-        **参数解释：** 最大允许值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 最大允许值。 **取值范围：** 1~10000 
 
         :return: The max of this CoreGatewayQuota.
         :rtype: int
@@ -121,7 +99,7 @@ class CoreGatewayQuota:
     def max(self, max):
         r"""Sets the max of this CoreGatewayQuota.
 
-        **参数解释：** 最大允许值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 最大允许值。 **取值范围：** 1~10000 
 
         :param max: The max of this CoreGatewayQuota.
         :type max: int
@@ -132,7 +110,7 @@ class CoreGatewayQuota:
     def quota(self):
         r"""Gets the quota of this CoreGatewayQuota.
 
-        **参数解释：** 当前配置的配额值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 当前配置的配额值。 **取值范围：** 1~10000 
 
         :return: The quota of this CoreGatewayQuota.
         :rtype: int
@@ -143,7 +121,7 @@ class CoreGatewayQuota:
     def quota(self, quota):
         r"""Sets the quota of this CoreGatewayQuota.
 
-        **参数解释：** 当前配置的配额值。 **取值范围：** 取值为 1-10000个。 
+        **参数解释：** 当前配置的配额值。 **取值范围：** 1~10000 
 
         :param quota: The quota of this CoreGatewayQuota.
         :type quota: int
@@ -154,7 +132,7 @@ class CoreGatewayQuota:
     def used(self):
         r"""Gets the used of this CoreGatewayQuota.
 
-        **参数解释：** 已使用数量（实时计算）。 **取值范围：** 取值为 0-10000个。 
+        **参数解释：** 已使用数量（实时计算）。 **取值范围：** 0~10000 
 
         :return: The used of this CoreGatewayQuota.
         :rtype: int
@@ -165,12 +143,34 @@ class CoreGatewayQuota:
     def used(self, used):
         r"""Sets the used of this CoreGatewayQuota.
 
-        **参数解释：** 已使用数量（实时计算）。 **取值范围：** 取值为 0-10000个。 
+        **参数解释：** 已使用数量（实时计算）。 **取值范围：** 0~10000 
 
         :param used: The used of this CoreGatewayQuota.
         :type used: int
         """
         self._used = used
+
+    @property
+    def type(self):
+        r"""Gets the type of this CoreGatewayQuota.
+
+        **参数解释：** 配额类型。 **取值范围：** - `gateway_count`: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - `target_count_per_gateway`: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 - `operations_count_per_inference_target`: 网关添加inference目标时，operations的长度配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
+
+        :return: The type of this CoreGatewayQuota.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this CoreGatewayQuota.
+
+        **参数解释：** 配额类型。 **取值范围：** - `gateway_count`: 网关数量配额，当指定gateway id时，不返回该类型的配额详情。 - `target_count_per_gateway`: 每个网关的目标服务数量配额，仅当指定了gateway id时，才会返回该类型的配额详情。 - `operations_count_per_inference_target`: 网关添加inference目标时，operations的长度配额，仅当指定了gateway id时，才会返回该类型的配额详情。 
+
+        :param type: The type of this CoreGatewayQuota.
+        :type type: str
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}

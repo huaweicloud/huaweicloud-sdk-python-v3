@@ -17,18 +17,24 @@ class ListServerHdaDetailsRequest:
     openapi_types = {
         'offset': 'int',
         'limit': 'int',
+        'server_id': 'str',
         'server_group_id': 'str',
-        'server_name': 'str'
+        'server_name': 'str',
+        'agent_version': 'str',
+        'os_type': 'str'
     }
 
     attribute_map = {
         'offset': 'offset',
         'limit': 'limit',
+        'server_id': 'server_id',
         'server_group_id': 'server_group_id',
-        'server_name': 'server_name'
+        'server_name': 'server_name',
+        'agent_version': 'agent_version',
+        'os_type': 'os_type'
     }
 
-    def __init__(self, offset=None, limit=None, server_group_id=None, server_name=None):
+    def __init__(self, offset=None, limit=None, server_id=None, server_group_id=None, server_name=None, agent_version=None, os_type=None):
         r"""ListServerHdaDetailsRequest
 
         The model defined in huaweicloud sdk
@@ -37,28 +43,43 @@ class ListServerHdaDetailsRequest:
         :type offset: int
         :param limit: 查询的数量，值区间[1-100]，默认值10。
         :type limit: int
+        :param server_id: 服务器id。
+        :type server_id: str
         :param server_group_id: 服务器组id。
         :type server_group_id: str
         :param server_name: 服务器名称。
         :type server_name: str
+        :param agent_version: HDA版本号。
+        :type agent_version: str
+        :param os_type: 操作系统类型： * &#x60;Windows&#x60; - Windows操作系统 * &#x60;Linux&#x60; - Linux操作系统
+        :type os_type: str
         """
         
         
 
         self._offset = None
         self._limit = None
+        self._server_id = None
         self._server_group_id = None
         self._server_name = None
+        self._agent_version = None
+        self._os_type = None
         self.discriminator = None
 
         if offset is not None:
             self.offset = offset
         if limit is not None:
             self.limit = limit
+        if server_id is not None:
+            self.server_id = server_id
         if server_group_id is not None:
             self.server_group_id = server_group_id
         if server_name is not None:
             self.server_name = server_name
+        if agent_version is not None:
+            self.agent_version = agent_version
+        if os_type is not None:
+            self.os_type = os_type
 
     @property
     def offset(self):
@@ -105,6 +126,28 @@ class ListServerHdaDetailsRequest:
         self._limit = limit
 
     @property
+    def server_id(self):
+        r"""Gets the server_id of this ListServerHdaDetailsRequest.
+
+        服务器id。
+
+        :return: The server_id of this ListServerHdaDetailsRequest.
+        :rtype: str
+        """
+        return self._server_id
+
+    @server_id.setter
+    def server_id(self, server_id):
+        r"""Sets the server_id of this ListServerHdaDetailsRequest.
+
+        服务器id。
+
+        :param server_id: The server_id of this ListServerHdaDetailsRequest.
+        :type server_id: str
+        """
+        self._server_id = server_id
+
+    @property
     def server_group_id(self):
         r"""Gets the server_group_id of this ListServerHdaDetailsRequest.
 
@@ -147,6 +190,50 @@ class ListServerHdaDetailsRequest:
         :type server_name: str
         """
         self._server_name = server_name
+
+    @property
+    def agent_version(self):
+        r"""Gets the agent_version of this ListServerHdaDetailsRequest.
+
+        HDA版本号。
+
+        :return: The agent_version of this ListServerHdaDetailsRequest.
+        :rtype: str
+        """
+        return self._agent_version
+
+    @agent_version.setter
+    def agent_version(self, agent_version):
+        r"""Sets the agent_version of this ListServerHdaDetailsRequest.
+
+        HDA版本号。
+
+        :param agent_version: The agent_version of this ListServerHdaDetailsRequest.
+        :type agent_version: str
+        """
+        self._agent_version = agent_version
+
+    @property
+    def os_type(self):
+        r"""Gets the os_type of this ListServerHdaDetailsRequest.
+
+        操作系统类型： * `Windows` - Windows操作系统 * `Linux` - Linux操作系统
+
+        :return: The os_type of this ListServerHdaDetailsRequest.
+        :rtype: str
+        """
+        return self._os_type
+
+    @os_type.setter
+    def os_type(self, os_type):
+        r"""Sets the os_type of this ListServerHdaDetailsRequest.
+
+        操作系统类型： * `Windows` - Windows操作系统 * `Linux` - Linux操作系统
+
+        :param os_type: The os_type of this ListServerHdaDetailsRequest.
+        :type os_type: str
+        """
+        self._os_type = os_type
 
     def to_dict(self):
         result = {}

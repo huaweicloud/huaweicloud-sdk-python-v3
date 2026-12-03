@@ -26,7 +26,8 @@ class ImageInfo:
         'min_disk': 'int',
         'product_code': 'str',
         'created_at': 'str',
-        'kms_id': 'str'
+        'kms_id': 'str',
+        'tags': 'list[str]'
     }
 
     attribute_map = {
@@ -41,10 +42,11 @@ class ImageInfo:
         'min_disk': 'min_disk',
         'product_code': 'product_code',
         'created_at': 'created_at',
-        'kms_id': 'kms_id'
+        'kms_id': 'kms_id',
+        'tags': 'tags'
     }
 
-    def __init__(self, id=None, image_type=None, os_type=None, architecture=None, os_version=None, disk_format=None, name=None, min_ram=None, min_disk=None, product_code=None, created_at=None, kms_id=None):
+    def __init__(self, id=None, image_type=None, os_type=None, architecture=None, os_version=None, disk_format=None, name=None, min_ram=None, min_disk=None, product_code=None, created_at=None, kms_id=None, tags=None):
         r"""ImageInfo
 
         The model defined in huaweicloud sdk
@@ -73,6 +75,8 @@ class ImageInfo:
         :type created_at: str
         :param kms_id: 镜像kmsId。
         :type kms_id: str
+        :param tags: 镜像标签列表。
+        :type tags: list[str]
         """
         
         
@@ -89,6 +93,7 @@ class ImageInfo:
         self._product_code = None
         self._created_at = None
         self._kms_id = None
+        self._tags = None
         self.discriminator = None
 
         if id is not None:
@@ -115,6 +120,8 @@ class ImageInfo:
             self.created_at = created_at
         if kms_id is not None:
             self.kms_id = kms_id
+        if tags is not None:
+            self.tags = tags
 
     @property
     def id(self):
@@ -379,6 +386,28 @@ class ImageInfo:
         :type kms_id: str
         """
         self._kms_id = kms_id
+
+    @property
+    def tags(self):
+        r"""Gets the tags of this ImageInfo.
+
+        镜像标签列表。
+
+        :return: The tags of this ImageInfo.
+        :rtype: list[str]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        r"""Sets the tags of this ImageInfo.
+
+        镜像标签列表。
+
+        :param tags: The tags of this ImageInfo.
+        :type tags: list[str]
+        """
+        self._tags = tags
 
     def to_dict(self):
         result = {}

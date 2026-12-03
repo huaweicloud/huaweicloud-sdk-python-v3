@@ -29,9 +29,9 @@ class CoreGatewayApiKeyConfiguration:
 
         The model defined in huaweicloud sdk
 
-        :param api_key_name: API 密钥的资源名称。
+        :param api_key_name: **参数解释：** API 密钥的资源名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-64个字符，由字母、数字、下划线或短横线组成的一个或多个字符的完整字符串，符合正则条件^[a-zA-Z0-9_-]+$。为空时系统将自动生成随机名称。 **默认取值：** 自动生成随机名称。 
         :type api_key_name: str
-        :param api_key: API 密钥值。
+        :param api_key: **参数解释：** API 密钥值。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-512个字符，由字母、数字、短横线或下划线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9\\-_]+$。 **默认取值：** 不涉及。 
         :type api_key: str
         """
         
@@ -49,7 +49,7 @@ class CoreGatewayApiKeyConfiguration:
     def api_key_name(self):
         r"""Gets the api_key_name of this CoreGatewayApiKeyConfiguration.
 
-        API 密钥的资源名称。
+        **参数解释：** API 密钥的资源名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-64个字符，由字母、数字、下划线或短横线组成的一个或多个字符的完整字符串，符合正则条件^[a-zA-Z0-9_-]+$。为空时系统将自动生成随机名称。 **默认取值：** 自动生成随机名称。 
 
         :return: The api_key_name of this CoreGatewayApiKeyConfiguration.
         :rtype: str
@@ -60,7 +60,7 @@ class CoreGatewayApiKeyConfiguration:
     def api_key_name(self, api_key_name):
         r"""Sets the api_key_name of this CoreGatewayApiKeyConfiguration.
 
-        API 密钥的资源名称。
+        **参数解释：** API 密钥的资源名称。 **约束限制：** 不涉及。 **取值范围：** 长度为 1-64个字符，由字母、数字、下划线或短横线组成的一个或多个字符的完整字符串，符合正则条件^[a-zA-Z0-9_-]+$。为空时系统将自动生成随机名称。 **默认取值：** 自动生成随机名称。 
 
         :param api_key_name: The api_key_name of this CoreGatewayApiKeyConfiguration.
         :type api_key_name: str
@@ -71,7 +71,7 @@ class CoreGatewayApiKeyConfiguration:
     def api_key(self):
         r"""Gets the api_key of this CoreGatewayApiKeyConfiguration.
 
-        API 密钥值。
+        **参数解释：** API 密钥值。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-512个字符，由字母、数字、短横线或下划线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9\\-_]+$。 **默认取值：** 不涉及。 
 
         :return: The api_key of this CoreGatewayApiKeyConfiguration.
         :rtype: str
@@ -82,7 +82,7 @@ class CoreGatewayApiKeyConfiguration:
     def api_key(self, api_key):
         r"""Sets the api_key of this CoreGatewayApiKeyConfiguration.
 
-        API 密钥值。
+        **参数解释：** API 密钥值。 **约束限制：** 不涉及。 **取值范围：** 长度为 0-512个字符，由字母、数字、短横线或下划线组成的一个或多个字符的完整字符串，符合正则条件^[A-Za-z0-9\\-_]+$。 **默认取值：** 不涉及。 
 
         :param api_key: The api_key of this CoreGatewayApiKeyConfiguration.
         :type api_key: str

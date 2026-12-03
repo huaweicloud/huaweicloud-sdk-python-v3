@@ -31,7 +31,7 @@ class MemorySearchRespResults:
 
         :param record: 
         :type record: :class:`huaweicloudsdkagentarts.v1.MemoryRecord`
-        :param score: **参数解释：**  相似度分数（0.0-1.0）。 **约束限制：**  不涉及。 **取值范围：**  0.0-1.0 **默认取值：**  0.0-1.0 
+        :param score: **参数解释：** 相似度分数，表示检索结果与查询的相关程度。 **取值范围：** 0.0-1.0。 
         :type score: float
         """
         
@@ -66,7 +66,7 @@ class MemorySearchRespResults:
     def score(self):
         r"""Gets the score of this MemorySearchRespResults.
 
-        **参数解释：**  相似度分数（0.0-1.0）。 **约束限制：**  不涉及。 **取值范围：**  0.0-1.0 **默认取值：**  0.0-1.0 
+        **参数解释：** 相似度分数，表示检索结果与查询的相关程度。 **取值范围：** 0.0-1.0。 
 
         :return: The score of this MemorySearchRespResults.
         :rtype: float
@@ -77,7 +77,7 @@ class MemorySearchRespResults:
     def score(self, score):
         r"""Sets the score of this MemorySearchRespResults.
 
-        **参数解释：**  相似度分数（0.0-1.0）。 **约束限制：**  不涉及。 **取值范围：**  0.0-1.0 **默认取值：**  0.0-1.0 
+        **参数解释：** 相似度分数，表示检索结果与查询的相关程度。 **取值范围：** 0.0-1.0。 
 
         :param score: The score of this MemorySearchRespResults.
         :type score: float
