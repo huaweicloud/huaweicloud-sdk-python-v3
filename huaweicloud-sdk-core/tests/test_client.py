@@ -17,6 +17,7 @@
  specific language governing permissions and limitations
  under the LICENSE.
 """
+import datetime
 import random
 import pytest
 import responses
@@ -170,6 +171,26 @@ def test_build_request_with_ua_in_headers(mocked_client):
     ).result()
 
     assert request.header_params.get("User-Agent") == "huaweicloud-usdk-python/3.0; test"
+
+
+@pytest.mark.parametrize("value, offset_minutes", [
+    ("2026-01-02T03:04:05+05:30", 330),
+    ("2026-01-02T03:04:05-08:00", -480),
+    ("2026-01-02T03:04:05Z", 0),
+    ("2026-01-02T03:04:05", 0),
+])
+def test_deserialize_datetime_offset(value, offset_minutes):
+    pytest.importorskip("dateutil.parser")
+    result = Client()._deserialize(value, "datetime")
+    assert isinstance(result, datetime.datetime)
+    assert result.replace(tzinfo=None) == datetime.datetime(2026, 1, 2, 3, 4, 5)
+    assert result.utcoffset() == datetime.timedelta(minutes=offset_minutes)
+
+
+@pytest.mark.parametrize("value", ["2026-01-02", "2026-01-02T00:15:00+08:00"])
+def test_deserialize_calendar_date(value):
+    pytest.importorskip("dateutil.parser")
+    assert Client()._deserialize(value, "date") == datetime.date(2026, 1, 2)
 
 
 if __name__ == '__main__':
