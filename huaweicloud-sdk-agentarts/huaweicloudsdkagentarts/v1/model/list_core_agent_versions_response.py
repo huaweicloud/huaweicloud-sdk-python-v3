@@ -16,7 +16,7 @@ class ListCoreAgentVersionsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'items': 'list[CoreAgentVersionItem]',
+        'items': 'list[AgentVersionItem]',
         'total': 'int'
     }
 
@@ -31,7 +31,7 @@ class ListCoreAgentVersionsResponse(SdkResponse):
         The model defined in huaweicloud sdk
 
         :param items: **参数解释**： 智能体版本摘要列表，按版本号倒序排列，元素个数0-100个。 **取值范围**： 不涉及。
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentVersionItem`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.AgentVersionItem`]
         :param total: **参数解释**： 该智能体的版本总数。 **取值范围**： 0-100000。
         :type total: int
         """
@@ -54,7 +54,7 @@ class ListCoreAgentVersionsResponse(SdkResponse):
         **参数解释**： 智能体版本摘要列表，按版本号倒序排列，元素个数0-100个。 **取值范围**： 不涉及。
 
         :return: The items of this ListCoreAgentVersionsResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentVersionItem`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.AgentVersionItem`]
         """
         return self._items
 
@@ -65,7 +65,7 @@ class ListCoreAgentVersionsResponse(SdkResponse):
         **参数解释**： 智能体版本摘要列表，按版本号倒序排列，元素个数0-100个。 **取值范围**： 不涉及。
 
         :param items: The items of this ListCoreAgentVersionsResponse.
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentVersionItem`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.AgentVersionItem`]
         """
         self._items = items
 

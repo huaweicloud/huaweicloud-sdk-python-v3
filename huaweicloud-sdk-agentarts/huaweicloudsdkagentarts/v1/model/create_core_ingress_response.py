@@ -21,7 +21,7 @@ class CreateCoreIngressResponse(SdkResponse):
         'description': 'str',
         'status': 'str',
         'enable_public_network': 'bool',
-        'vpc': 'CoreIngressVpcConfig',
+        'vpc': 'IngressVpcConfig',
         'public_domain_name': 'str',
         'created_at': 'datetime',
         'updated_at': 'datetime'
@@ -55,7 +55,7 @@ class CreateCoreIngressResponse(SdkResponse):
         :param enable_public_network: **参数解释**: 是否启用公网访问。
         :type enable_public_network: bool
         :param vpc: 
-        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.IngressVpcConfig`
         :param public_domain_name: **参数解释**: 公网域名。
         :type public_domain_name: str
         :param created_at: **参数解释**: 资源创建时间。
@@ -211,7 +211,7 @@ class CreateCoreIngressResponse(SdkResponse):
         r"""Gets the vpc of this CreateCoreIngressResponse.
 
         :return: The vpc of this CreateCoreIngressResponse.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.IngressVpcConfig`
         """
         return self._vpc
 
@@ -220,7 +220,7 @@ class CreateCoreIngressResponse(SdkResponse):
         r"""Sets the vpc of this CreateCoreIngressResponse.
 
         :param vpc: The vpc of this CreateCoreIngressResponse.
-        :type vpc: :class:`huaweicloudsdkagentarts.v1.CoreIngressVpcConfig`
+        :type vpc: :class:`huaweicloudsdkagentarts.v1.IngressVpcConfig`
         """
         self._vpc = vpc
 

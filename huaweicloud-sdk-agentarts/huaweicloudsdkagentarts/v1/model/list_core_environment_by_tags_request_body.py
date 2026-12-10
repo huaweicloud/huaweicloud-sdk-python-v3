@@ -16,8 +16,8 @@ class ListCoreEnvironmentByTagsRequestBody:
 
     openapi_types = {
         'without_any_tag': 'bool',
-        'tags': 'list[ManagedAgentTagValuesForTMS]',
-        'matches': 'list[ManagedAgentTagForTMS]'
+        'tags': 'list[EnvironmentTagValuesForTMS]',
+        'matches': 'list[EnvironmentMatchForTMS]'
     }
 
     attribute_map = {
@@ -31,12 +31,12 @@ class ListCoreEnvironmentByTagsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param without_any_tag: **参数解释**: 是否查询所有不带标签的资源。 **取值范围**: - true：查询所有不带标签的资源。 - false：查询范围包括所有带标签的资源。 **默认取值**: false
+        :param without_any_tag: **参数解释**： 是否查询所有不带标签的资源。 **约束限制**： 取值为true时忽略tags、matches过滤条件，仅返回不带标签的资源；取值为false时按tags、matches过滤条件查询。 **取值范围**： - true：查询所有不带标签的资源。 - false：仅按标签条件过滤，返回符合tags、matches过滤条件的资源。 **默认取值**： false
         :type without_any_tag: bool
-        :param tags: **参数解释**: 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 最多包含20个key，每个key下面的value最多20个。 **约束限制**: Key不能重复，同一个key中values不能重复。
-        :type tags: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagValuesForTMS`]
-        :param matches: **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
-        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :param tags: **参数解释**： 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。每个元素为EnvironmentTagValuesForTMS对象。 **约束限制**： key不能重复，同一个key中values不能重复。
+        :type tags: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentTagValuesForTMS`]
+        :param matches: **参数解释**： 搜索字段，按资源名称做前缀搜索。每个元素为EnvironmentMatchForTMS对象。 **约束限制**： key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        :type matches: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentMatchForTMS`]
         """
         
         
@@ -57,7 +57,7 @@ class ListCoreEnvironmentByTagsRequestBody:
     def without_any_tag(self):
         r"""Gets the without_any_tag of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 是否查询所有不带标签的资源。 **取值范围**: - true：查询所有不带标签的资源。 - false：查询范围包括所有带标签的资源。 **默认取值**: false
+        **参数解释**： 是否查询所有不带标签的资源。 **约束限制**： 取值为true时忽略tags、matches过滤条件，仅返回不带标签的资源；取值为false时按tags、matches过滤条件查询。 **取值范围**： - true：查询所有不带标签的资源。 - false：仅按标签条件过滤，返回符合tags、matches过滤条件的资源。 **默认取值**： false
 
         :return: The without_any_tag of this ListCoreEnvironmentByTagsRequestBody.
         :rtype: bool
@@ -68,7 +68,7 @@ class ListCoreEnvironmentByTagsRequestBody:
     def without_any_tag(self, without_any_tag):
         r"""Sets the without_any_tag of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 是否查询所有不带标签的资源。 **取值范围**: - true：查询所有不带标签的资源。 - false：查询范围包括所有带标签的资源。 **默认取值**: false
+        **参数解释**： 是否查询所有不带标签的资源。 **约束限制**： 取值为true时忽略tags、matches过滤条件，仅返回不带标签的资源；取值为false时按tags、matches过滤条件查询。 **取值范围**： - true：查询所有不带标签的资源。 - false：仅按标签条件过滤，返回符合tags、matches过滤条件的资源。 **默认取值**： false
 
         :param without_any_tag: The without_any_tag of this ListCoreEnvironmentByTagsRequestBody.
         :type without_any_tag: bool
@@ -79,10 +79,10 @@ class ListCoreEnvironmentByTagsRequestBody:
     def tags(self):
         r"""Gets the tags of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 最多包含20个key，每个key下面的value最多20个。 **约束限制**: Key不能重复，同一个key中values不能重复。
+        **参数解释**： 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。每个元素为EnvironmentTagValuesForTMS对象。 **约束限制**： key不能重复，同一个key中values不能重复。
 
         :return: The tags of this ListCoreEnvironmentByTagsRequestBody.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagValuesForTMS`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentTagValuesForTMS`]
         """
         return self._tags
 
@@ -90,10 +90,10 @@ class ListCoreEnvironmentByTagsRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 最多包含20个key，每个key下面的value最多20个。 **约束限制**: Key不能重复，同一个key中values不能重复。
+        **参数解释**： 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。每个元素为EnvironmentTagValuesForTMS对象。 **约束限制**： key不能重复，同一个key中values不能重复。
 
         :param tags: The tags of this ListCoreEnvironmentByTagsRequestBody.
-        :type tags: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagValuesForTMS`]
+        :type tags: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentTagValuesForTMS`]
         """
         self._tags = tags
 
@@ -101,10 +101,10 @@ class ListCoreEnvironmentByTagsRequestBody:
     def matches(self):
         r"""Gets the matches of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        **参数解释**： 搜索字段，按资源名称做前缀搜索。每个元素为EnvironmentMatchForTMS对象。 **约束限制**： key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
 
         :return: The matches of this ListCoreEnvironmentByTagsRequestBody.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentMatchForTMS`]
         """
         return self._matches
 
@@ -112,10 +112,10 @@ class ListCoreEnvironmentByTagsRequestBody:
     def matches(self, matches):
         r"""Sets the matches of this ListCoreEnvironmentByTagsRequestBody.
 
-        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        **参数解释**： 搜索字段，按资源名称做前缀搜索。每个元素为EnvironmentMatchForTMS对象。 **约束限制**： key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
 
         :param matches: The matches of this ListCoreEnvironmentByTagsRequestBody.
-        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :type matches: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentMatchForTMS`]
         """
         self._matches = matches
 

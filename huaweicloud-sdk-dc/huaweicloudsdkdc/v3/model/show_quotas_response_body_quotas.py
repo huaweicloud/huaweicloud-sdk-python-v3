@@ -27,7 +27,7 @@ class ShowQuotasResponseBodyQuotas:
 
         The model defined in huaweicloud sdk
 
-        :param resources: 不同资源配额使用详情列表
+        :param resources: **参数解释：** 不同资源配额使用详情列表
         :type resources: list[:class:`huaweicloudsdkdc.v3.Info`]
         """
         
@@ -43,7 +43,7 @@ class ShowQuotasResponseBodyQuotas:
     def resources(self):
         r"""Gets the resources of this ShowQuotasResponseBodyQuotas.
 
-        不同资源配额使用详情列表
+        **参数解释：** 不同资源配额使用详情列表
 
         :return: The resources of this ShowQuotasResponseBodyQuotas.
         :rtype: list[:class:`huaweicloudsdkdc.v3.Info`]
@@ -54,7 +54,7 @@ class ShowQuotasResponseBodyQuotas:
     def resources(self, resources):
         r"""Sets the resources of this ShowQuotasResponseBodyQuotas.
 
-        不同资源配额使用详情列表
+        **参数解释：** 不同资源配额使用详情列表
 
         :param resources: The resources of this ShowQuotasResponseBodyQuotas.
         :type resources: list[:class:`huaweicloudsdkdc.v3.Info`]

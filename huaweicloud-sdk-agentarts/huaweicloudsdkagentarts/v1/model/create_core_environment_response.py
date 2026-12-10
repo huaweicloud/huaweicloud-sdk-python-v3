@@ -20,9 +20,9 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         'name': 'str',
         'description': 'str',
         'container_image_url': 'str',
-        'network_config': 'CoreEnvironmentNetworkConfig',
-        'storage_config': 'CoreEnvironmentStorageConfig',
-        'associated_agents': 'list[CoreEnvironmentAgentBinding]',
+        'network_config': 'EnvironmentNetworkConfig',
+        'storage_config': 'EnvironmentStorageConfig',
+        'associated_agents': 'list[EnvironmentAgentBinding]',
         'created_at': 'datetime',
         'updated_at': 'datetime',
         'tags': 'list[CoreAgentTagItem]'
@@ -55,11 +55,11 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         :param container_image_url: **参数解释**： 自定义镜像URL，指定运行时使用的容器镜像。 **取值范围**： 长度为0-512个字符。
         :type container_image_url: str
         :param network_config: 
-        :type network_config: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentNetworkConfig`
+        :type network_config: :class:`huaweicloudsdkagentarts.v1.EnvironmentNetworkConfig`
         :param storage_config: 
-        :type storage_config: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentStorageConfig`
+        :type storage_config: :class:`huaweicloudsdkagentarts.v1.EnvironmentStorageConfig`
         :param associated_agents: **参数解释**： 关联到此环境的智能体列表，元素个数0-100个，列表非空时该环境禁止删除（返回409）。 **取值范围**： 不涉及。
-        :type associated_agents: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentAgentBinding`]
+        :type associated_agents: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentAgentBinding`]
         :param created_at: **参数解释**： 创建时间，UTC时间格式，格式为YYYY-MM-DDTHH:mm:ssZ，由系统自动生成。 **取值范围**： 不涉及。
         :type created_at: datetime
         :param updated_at: **参数解释**： 更新时间，UTC时间格式，格式为YYYY-MM-DDTHH:mm:ssZ，由系统自动生成。 **取值范围**： 不涉及。
@@ -196,7 +196,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         r"""Gets the network_config of this CreateCoreEnvironmentResponse.
 
         :return: The network_config of this CreateCoreEnvironmentResponse.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentNetworkConfig`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.EnvironmentNetworkConfig`
         """
         return self._network_config
 
@@ -205,7 +205,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         r"""Sets the network_config of this CreateCoreEnvironmentResponse.
 
         :param network_config: The network_config of this CreateCoreEnvironmentResponse.
-        :type network_config: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentNetworkConfig`
+        :type network_config: :class:`huaweicloudsdkagentarts.v1.EnvironmentNetworkConfig`
         """
         self._network_config = network_config
 
@@ -214,7 +214,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         r"""Gets the storage_config of this CreateCoreEnvironmentResponse.
 
         :return: The storage_config of this CreateCoreEnvironmentResponse.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentStorageConfig`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.EnvironmentStorageConfig`
         """
         return self._storage_config
 
@@ -223,7 +223,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         r"""Sets the storage_config of this CreateCoreEnvironmentResponse.
 
         :param storage_config: The storage_config of this CreateCoreEnvironmentResponse.
-        :type storage_config: :class:`huaweicloudsdkagentarts.v1.CoreEnvironmentStorageConfig`
+        :type storage_config: :class:`huaweicloudsdkagentarts.v1.EnvironmentStorageConfig`
         """
         self._storage_config = storage_config
 
@@ -234,7 +234,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         **参数解释**： 关联到此环境的智能体列表，元素个数0-100个，列表非空时该环境禁止删除（返回409）。 **取值范围**： 不涉及。
 
         :return: The associated_agents of this CreateCoreEnvironmentResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentAgentBinding`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentAgentBinding`]
         """
         return self._associated_agents
 
@@ -245,7 +245,7 @@ class CreateCoreEnvironmentResponse(SdkResponse):
         **参数解释**： 关联到此环境的智能体列表，元素个数0-100个，列表非空时该环境禁止删除（返回409）。 **取值范围**： 不涉及。
 
         :param associated_agents: The associated_agents of this CreateCoreEnvironmentResponse.
-        :type associated_agents: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentAgentBinding`]
+        :type associated_agents: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentAgentBinding`]
         """
         self._associated_agents = associated_agents
 

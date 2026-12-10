@@ -18,8 +18,6 @@ class ListTrafficMirrorFiltersRequest:
         'id': 'str',
         'name': 'str',
         'description': 'str',
-        'created_at': 'str',
-        'updated_at': 'str',
         'limit': 'int',
         'marker': 'str'
     }
@@ -28,13 +26,11 @@ class ListTrafficMirrorFiltersRequest:
         'id': 'id',
         'name': 'name',
         'description': 'description',
-        'created_at': 'created_at',
-        'updated_at': 'updated_at',
         'limit': 'limit',
         'marker': 'marker'
     }
 
-    def __init__(self, id=None, name=None, description=None, created_at=None, updated_at=None, limit=None, marker=None):
+    def __init__(self, id=None, name=None, description=None, limit=None, marker=None):
         r"""ListTrafficMirrorFiltersRequest
 
         The model defined in huaweicloud sdk
@@ -45,10 +41,6 @@ class ListTrafficMirrorFiltersRequest:
         :type name: str
         :param description: 使用description过滤查询
         :type description: str
-        :param created_at: 使用创建时间戳排序
-        :type created_at: str
-        :param updated_at: 使用更新时间戳排序
-        :type updated_at: str
         :param limit: 功能说明：每页返回的个数 取值范围：0-2000
         :type limit: int
         :param marker: 分页查询起始的资源ID，为空时查询第一页
@@ -60,8 +52,6 @@ class ListTrafficMirrorFiltersRequest:
         self._id = None
         self._name = None
         self._description = None
-        self._created_at = None
-        self._updated_at = None
         self._limit = None
         self._marker = None
         self.discriminator = None
@@ -72,10 +62,6 @@ class ListTrafficMirrorFiltersRequest:
             self.name = name
         if description is not None:
             self.description = description
-        if created_at is not None:
-            self.created_at = created_at
-        if updated_at is not None:
-            self.updated_at = updated_at
         if limit is not None:
             self.limit = limit
         if marker is not None:
@@ -146,50 +132,6 @@ class ListTrafficMirrorFiltersRequest:
         :type description: str
         """
         self._description = description
-
-    @property
-    def created_at(self):
-        r"""Gets the created_at of this ListTrafficMirrorFiltersRequest.
-
-        使用创建时间戳排序
-
-        :return: The created_at of this ListTrafficMirrorFiltersRequest.
-        :rtype: str
-        """
-        return self._created_at
-
-    @created_at.setter
-    def created_at(self, created_at):
-        r"""Sets the created_at of this ListTrafficMirrorFiltersRequest.
-
-        使用创建时间戳排序
-
-        :param created_at: The created_at of this ListTrafficMirrorFiltersRequest.
-        :type created_at: str
-        """
-        self._created_at = created_at
-
-    @property
-    def updated_at(self):
-        r"""Gets the updated_at of this ListTrafficMirrorFiltersRequest.
-
-        使用更新时间戳排序
-
-        :return: The updated_at of this ListTrafficMirrorFiltersRequest.
-        :rtype: str
-        """
-        return self._updated_at
-
-    @updated_at.setter
-    def updated_at(self, updated_at):
-        r"""Sets the updated_at of this ListTrafficMirrorFiltersRequest.
-
-        使用更新时间戳排序
-
-        :param updated_at: The updated_at of this ListTrafficMirrorFiltersRequest.
-        :type updated_at: str
-        """
-        self._updated_at = updated_at
 
     @property
     def limit(self):

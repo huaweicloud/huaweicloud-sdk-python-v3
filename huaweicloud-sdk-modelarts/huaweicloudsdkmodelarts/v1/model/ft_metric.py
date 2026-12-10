@@ -24,7 +24,9 @@ class FtMetric:
         'group_by': 'list[str]',
         'x_axis': 'str',
         'tags': 'list[str]',
+        'tabs': 'list[str]',
         'unit': 'str',
+        'i18n': 'list[Extend]',
         'data': 'object'
     }
 
@@ -38,11 +40,13 @@ class FtMetric:
         'group_by': 'group_by',
         'x_axis': 'x_axis',
         'tags': 'tags',
+        'tabs': 'tabs',
         'unit': 'unit',
+        'i18n': 'i18n',
         'data': 'data'
     }
 
-    def __init__(self, name_cn=None, name_en=None, des_en=None, des_cn=None, type=None, group=None, group_by=None, x_axis=None, tags=None, unit=None, data=None):
+    def __init__(self, name_cn=None, name_en=None, des_en=None, des_cn=None, type=None, group=None, group_by=None, x_axis=None, tags=None, tabs=None, unit=None, i18n=None, data=None):
         r"""FtMetric
 
         The model defined in huaweicloud sdk
@@ -65,8 +69,12 @@ class FtMetric:
         :type x_axis: str
         :param tags: 逻辑分组，如 表面loss，用于前端分组或过滤
         :type tags: list[str]
+        :param tabs: **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+        :type tabs: list[str]
         :param unit: 单位，如 %、samples/sec，仅用于展示
         :type unit: str
+        :param i18n: **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+        :type i18n: list[:class:`huaweicloudsdkmodelarts.v1.Extend`]
         :param data: 数据点数组，严格按时间/步序升序排列
         :type data: object
         """
@@ -82,7 +90,9 @@ class FtMetric:
         self._group_by = None
         self._x_axis = None
         self._tags = None
+        self._tabs = None
         self._unit = None
+        self._i18n = None
         self._data = None
         self.discriminator = None
 
@@ -100,8 +110,12 @@ class FtMetric:
             self.x_axis = x_axis
         if tags is not None:
             self.tags = tags
+        if tabs is not None:
+            self.tabs = tabs
         if unit is not None:
             self.unit = unit
+        if i18n is not None:
+            self.i18n = i18n
         self.data = data
 
     @property
@@ -303,6 +317,28 @@ class FtMetric:
         self._tags = tags
 
     @property
+    def tabs(self):
+        r"""Gets the tabs of this FtMetric.
+
+        **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+
+        :return: The tabs of this FtMetric.
+        :rtype: list[str]
+        """
+        return self._tabs
+
+    @tabs.setter
+    def tabs(self, tabs):
+        r"""Sets the tabs of this FtMetric.
+
+        **参数解释**：存在tab页签时使用，如四维度数据中的评价指标。 **取值范围**：不涉及。
+
+        :param tabs: The tabs of this FtMetric.
+        :type tabs: list[str]
+        """
+        self._tabs = tabs
+
+    @property
     def unit(self):
         r"""Gets the unit of this FtMetric.
 
@@ -323,6 +359,28 @@ class FtMetric:
         :type unit: str
         """
         self._unit = unit
+
+    @property
+    def i18n(self):
+        r"""Gets the i18n of this FtMetric.
+
+        **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+
+        :return: The i18n of this FtMetric.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.Extend`]
+        """
+        return self._i18n
+
+    @i18n.setter
+    def i18n(self, i18n):
+        r"""Sets the i18n of this FtMetric.
+
+        **参数解释**：指标扩展字段(extend)名称国际化配置对象。 **取值范围**：不涉及。
+
+        :param i18n: The i18n of this FtMetric.
+        :type i18n: list[:class:`huaweicloudsdkmodelarts.v1.Extend`]
+        """
+        self._i18n = i18n
 
     @property
     def data(self):

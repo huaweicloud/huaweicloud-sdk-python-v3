@@ -15,7 +15,7 @@ class CreateCoreEnvironmentRequest:
     sensitive_list = []
 
     openapi_types = {
-        'body': 'CreateCoreEnvironmentRequestBody'
+        'body': 'CreateEnvironmentRequestBody'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class CreateCoreEnvironmentRequest:
         The model defined in huaweicloud sdk
 
         :param body: Body of the CreateCoreEnvironmentRequest
-        :type body: :class:`huaweicloudsdkagentarts.v1.CreateCoreEnvironmentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.CreateEnvironmentRequestBody`
         """
         
         
@@ -44,7 +44,7 @@ class CreateCoreEnvironmentRequest:
         r"""Gets the body of this CreateCoreEnvironmentRequest.
 
         :return: The body of this CreateCoreEnvironmentRequest.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreEnvironmentRequestBody`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateEnvironmentRequestBody`
         """
         return self._body
 
@@ -53,7 +53,7 @@ class CreateCoreEnvironmentRequest:
         r"""Sets the body of this CreateCoreEnvironmentRequest.
 
         :param body: The body of this CreateCoreEnvironmentRequest.
-        :type body: :class:`huaweicloudsdkagentarts.v1.CreateCoreEnvironmentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.CreateEnvironmentRequestBody`
         """
         self._body = body
 

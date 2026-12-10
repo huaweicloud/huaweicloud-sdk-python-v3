@@ -16,17 +16,14 @@ class CreateCoreRuntimeRequestBody:
 
     openapi_types = {
         'name': 'str',
-        'platform_version': 'str',
-        'enable_snapshot': 'bool',
         'description': 'str',
         'artifact_source': 'CoreRunArtifactSource',
         'environment_variables': 'list[CoreRunEnvironmentVariable]',
         'identity_configuration': 'CoreRunIdentityCreateReqBody',
         'execution_agency_name': 'str',
-        'enable_restricted_credentials': 'bool',
         'network_config': 'CoreRunOutboundNetwork',
         'agent_gateway_id': 'str',
-        'invoke_config': 'CreateCoreRuntimeRequestBodyInvokeConfig',
+        'invoke_config': 'CoreRunInvokeConfig',
         'observability': 'CoreRunObservability',
         'storage_config': 'CoreRunStorageConfig',
         'tags': 'list[CoreRunTagItem]',
@@ -37,14 +34,11 @@ class CreateCoreRuntimeRequestBody:
 
     attribute_map = {
         'name': 'name',
-        'platform_version': 'platform_version',
-        'enable_snapshot': 'enable_snapshot',
         'description': 'description',
         'artifact_source': 'artifact_source',
         'environment_variables': 'environment_variables',
         'identity_configuration': 'identity_configuration',
         'execution_agency_name': 'execution_agency_name',
-        'enable_restricted_credentials': 'enable_restricted_credentials',
         'network_config': 'network_config',
         'agent_gateway_id': 'agent_gateway_id',
         'invoke_config': 'invoke_config',
@@ -56,35 +50,29 @@ class CreateCoreRuntimeRequestBody:
         'specs': 'specs'
     }
 
-    def __init__(self, name=None, platform_version=None, enable_snapshot=None, description=None, artifact_source=None, environment_variables=None, identity_configuration=None, execution_agency_name=None, enable_restricted_credentials=None, network_config=None, agent_gateway_id=None, invoke_config=None, observability=None, storage_config=None, tags=None, arch=None, lifecycle_config=None, specs=None):
+    def __init__(self, name=None, description=None, artifact_source=None, environment_variables=None, identity_configuration=None, execution_agency_name=None, network_config=None, agent_gateway_id=None, invoke_config=None, observability=None, storage_config=None, tags=None, arch=None, lifecycle_config=None, specs=None):
         r"""CreateCoreRuntimeRequestBody
 
         The model defined in huaweicloud sdk
 
         :param name: **参数解释**： Agent运行时名称，用于在租户内部唯一标识一个Agent运行时。 **约束限制**: 同一账号下名称不可重复。 **取值范围**： 以小写字母开头，以小写字母或数字结尾，可以包含小写字母、数字和中划线，长度为2-48个字符。 **默认取值**: 不涉及。
         :type name: str
-        :param platform_version: **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-        :type platform_version: str
-        :param enable_snapshot: **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-        :type enable_snapshot: bool
         :param description: **参数解释**： 描述信息，用于对Agent运行时的内容和用途进行简要说明。 **约束限制**: 不涉及。 **取值范围**： 长度为 0 - 4096 个字符。 **默认取值**: 不涉及。
         :type description: str
         :param artifact_source: 
         :type artifact_source: :class:`huaweicloudsdkagentarts.v1.CoreRunArtifactSource`
-        :param environment_variables: **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        :param environment_variables: **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
         :type environment_variables: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]
         :param identity_configuration: 
         :type identity_configuration: :class:`huaweicloudsdkagentarts.v1.CoreRunIdentityCreateReqBody`
         :param execution_agency_name: **参数解释**：  运行时委托名称。 **约束限制**: 必须是一个存在的信任委托名称，且该委托授权对象为安全沙箱元数据。 **取值范围**： 长度为 1 - 64 个字符。 **默认取值**: 不涉及。
         :type execution_agency_name: str
-        :param enable_restricted_credentials: **参数解释**： 凭证防盗取开关。开启后运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断。 **约束限制**: - 仅私网（VPC）出网模式支持该功能。 - 创建后不支持修改。 **取值范围**： - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
-        :type enable_restricted_credentials: bool
         :param network_config: 
         :type network_config: :class:`huaweicloudsdkagentarts.v1.CoreRunOutboundNetwork`
         :param agent_gateway_id: **参数解释**： Agent网关的唯一ID，用户可以通过AgentGateway的查询网关实例列表接口来查询到对应的网关ID。 **约束限制**: 不涉及。 **取值范围**： 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值**: 不涉及。
         :type agent_gateway_id: str
         :param invoke_config: 
-        :type invoke_config: :class:`huaweicloudsdkagentarts.v1.CreateCoreRuntimeRequestBodyInvokeConfig`
+        :type invoke_config: :class:`huaweicloudsdkagentarts.v1.CoreRunInvokeConfig`
         :param observability: 
         :type observability: :class:`huaweicloudsdkagentarts.v1.CoreRunObservability`
         :param storage_config: 
@@ -102,14 +90,11 @@ class CreateCoreRuntimeRequestBody:
         
 
         self._name = None
-        self._platform_version = None
-        self._enable_snapshot = None
         self._description = None
         self._artifact_source = None
         self._environment_variables = None
         self._identity_configuration = None
         self._execution_agency_name = None
-        self._enable_restricted_credentials = None
         self._network_config = None
         self._agent_gateway_id = None
         self._invoke_config = None
@@ -122,10 +107,6 @@ class CreateCoreRuntimeRequestBody:
         self.discriminator = None
 
         self.name = name
-        if platform_version is not None:
-            self.platform_version = platform_version
-        if enable_snapshot is not None:
-            self.enable_snapshot = enable_snapshot
         if description is not None:
             self.description = description
         self.artifact_source = artifact_source
@@ -134,8 +115,6 @@ class CreateCoreRuntimeRequestBody:
         self.identity_configuration = identity_configuration
         if execution_agency_name is not None:
             self.execution_agency_name = execution_agency_name
-        if enable_restricted_credentials is not None:
-            self.enable_restricted_credentials = enable_restricted_credentials
         if network_config is not None:
             self.network_config = network_config
         if agent_gateway_id is not None:
@@ -176,50 +155,6 @@ class CreateCoreRuntimeRequestBody:
         :type name: str
         """
         self._name = name
-
-    @property
-    def platform_version(self):
-        r"""Gets the platform_version of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-
-        :return: The platform_version of this CreateCoreRuntimeRequestBody.
-        :rtype: str
-        """
-        return self._platform_version
-
-    @platform_version.setter
-    def platform_version(self, platform_version):
-        r"""Sets the platform_version of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-
-        :param platform_version: The platform_version of this CreateCoreRuntimeRequestBody.
-        :type platform_version: str
-        """
-        self._platform_version = platform_version
-
-    @property
-    def enable_snapshot(self):
-        r"""Gets the enable_snapshot of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :return: The enable_snapshot of this CreateCoreRuntimeRequestBody.
-        :rtype: bool
-        """
-        return self._enable_snapshot
-
-    @enable_snapshot.setter
-    def enable_snapshot(self, enable_snapshot):
-        r"""Sets the enable_snapshot of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :param enable_snapshot: The enable_snapshot of this CreateCoreRuntimeRequestBody.
-        :type enable_snapshot: bool
-        """
-        self._enable_snapshot = enable_snapshot
 
     @property
     def description(self):
@@ -265,7 +200,7 @@ class CreateCoreRuntimeRequestBody:
     def environment_variables(self):
         r"""Gets the environment_variables of this CreateCoreRuntimeRequestBody.
 
-        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
 
         :return: The environment_variables of this CreateCoreRuntimeRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]
@@ -276,7 +211,7 @@ class CreateCoreRuntimeRequestBody:
     def environment_variables(self, environment_variables):
         r"""Sets the environment_variables of this CreateCoreRuntimeRequestBody.
 
-        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
 
         :param environment_variables: The environment_variables of this CreateCoreRuntimeRequestBody.
         :type environment_variables: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]
@@ -324,28 +259,6 @@ class CreateCoreRuntimeRequestBody:
         self._execution_agency_name = execution_agency_name
 
     @property
-    def enable_restricted_credentials(self):
-        r"""Gets the enable_restricted_credentials of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**： 凭证防盗取开关。开启后运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断。 **约束限制**: - 仅私网（VPC）出网模式支持该功能。 - 创建后不支持修改。 **取值范围**： - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
-
-        :return: The enable_restricted_credentials of this CreateCoreRuntimeRequestBody.
-        :rtype: bool
-        """
-        return self._enable_restricted_credentials
-
-    @enable_restricted_credentials.setter
-    def enable_restricted_credentials(self, enable_restricted_credentials):
-        r"""Sets the enable_restricted_credentials of this CreateCoreRuntimeRequestBody.
-
-        **参数解释**： 凭证防盗取开关。开启后运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断。 **约束限制**: - 仅私网（VPC）出网模式支持该功能。 - 创建后不支持修改。 **取值范围**： - true：开启凭证防盗取，凭证绑定当前VPC - false：不开启，凭证可在任意网络使用 **默认取值**: false
-
-        :param enable_restricted_credentials: The enable_restricted_credentials of this CreateCoreRuntimeRequestBody.
-        :type enable_restricted_credentials: bool
-        """
-        self._enable_restricted_credentials = enable_restricted_credentials
-
-    @property
     def network_config(self):
         r"""Gets the network_config of this CreateCoreRuntimeRequestBody.
 
@@ -390,7 +303,7 @@ class CreateCoreRuntimeRequestBody:
         r"""Gets the invoke_config of this CreateCoreRuntimeRequestBody.
 
         :return: The invoke_config of this CreateCoreRuntimeRequestBody.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreRuntimeRequestBodyInvokeConfig`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreRunInvokeConfig`
         """
         return self._invoke_config
 
@@ -399,7 +312,7 @@ class CreateCoreRuntimeRequestBody:
         r"""Sets the invoke_config of this CreateCoreRuntimeRequestBody.
 
         :param invoke_config: The invoke_config of this CreateCoreRuntimeRequestBody.
-        :type invoke_config: :class:`huaweicloudsdkagentarts.v1.CreateCoreRuntimeRequestBodyInvokeConfig`
+        :type invoke_config: :class:`huaweicloudsdkagentarts.v1.CoreRunInvokeConfig`
         """
         self._invoke_config = invoke_config
 

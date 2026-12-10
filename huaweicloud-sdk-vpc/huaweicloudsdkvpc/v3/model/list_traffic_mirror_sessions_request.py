@@ -26,8 +26,6 @@ class ListTrafficMirrorSessionsRequest:
         'priority': 'str',
         'enabled': 'str',
         'type': 'str',
-        'created_at': 'str',
-        'updated_at': 'str',
         'limit': 'int',
         'marker': 'str'
     }
@@ -44,13 +42,11 @@ class ListTrafficMirrorSessionsRequest:
         'priority': 'priority',
         'enabled': 'enabled',
         'type': 'type',
-        'created_at': 'created_at',
-        'updated_at': 'updated_at',
         'limit': 'limit',
         'marker': 'marker'
     }
 
-    def __init__(self, id=None, name=None, description=None, traffic_mirror_filter_id=None, traffic_mirror_target_id=None, traffic_mirror_target_type=None, virtual_network_id=None, packet_length=None, priority=None, enabled=None, type=None, created_at=None, updated_at=None, limit=None, marker=None):
+    def __init__(self, id=None, name=None, description=None, traffic_mirror_filter_id=None, traffic_mirror_target_id=None, traffic_mirror_target_type=None, virtual_network_id=None, packet_length=None, priority=None, enabled=None, type=None, limit=None, marker=None):
         r"""ListTrafficMirrorSessionsRequest
 
         The model defined in huaweicloud sdk
@@ -77,10 +73,6 @@ class ListTrafficMirrorSessionsRequest:
         :type enabled: str
         :param type: 使用镜像源类型过滤
         :type type: str
-        :param created_at: 使用创建时间戳排序
-        :type created_at: str
-        :param updated_at: 使用更新时间戳排序
-        :type updated_at: str
         :param limit: 功能说明：每页返回的个数 取值范围：0-2000
         :type limit: int
         :param marker: 分页查询起始的资源ID，为空时查询第一页
@@ -100,8 +92,6 @@ class ListTrafficMirrorSessionsRequest:
         self._priority = None
         self._enabled = None
         self._type = None
-        self._created_at = None
-        self._updated_at = None
         self._limit = None
         self._marker = None
         self.discriminator = None
@@ -128,10 +118,6 @@ class ListTrafficMirrorSessionsRequest:
             self.enabled = enabled
         if type is not None:
             self.type = type
-        if created_at is not None:
-            self.created_at = created_at
-        if updated_at is not None:
-            self.updated_at = updated_at
         if limit is not None:
             self.limit = limit
         if marker is not None:
@@ -378,50 +364,6 @@ class ListTrafficMirrorSessionsRequest:
         :type type: str
         """
         self._type = type
-
-    @property
-    def created_at(self):
-        r"""Gets the created_at of this ListTrafficMirrorSessionsRequest.
-
-        使用创建时间戳排序
-
-        :return: The created_at of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
-        """
-        return self._created_at
-
-    @created_at.setter
-    def created_at(self, created_at):
-        r"""Sets the created_at of this ListTrafficMirrorSessionsRequest.
-
-        使用创建时间戳排序
-
-        :param created_at: The created_at of this ListTrafficMirrorSessionsRequest.
-        :type created_at: str
-        """
-        self._created_at = created_at
-
-    @property
-    def updated_at(self):
-        r"""Gets the updated_at of this ListTrafficMirrorSessionsRequest.
-
-        使用更新时间戳排序
-
-        :return: The updated_at of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
-        """
-        return self._updated_at
-
-    @updated_at.setter
-    def updated_at(self, updated_at):
-        r"""Sets the updated_at of this ListTrafficMirrorSessionsRequest.
-
-        使用更新时间戳排序
-
-        :param updated_at: The updated_at of this ListTrafficMirrorSessionsRequest.
-        :type updated_at: str
-        """
-        self._updated_at = updated_at
 
     @property
     def limit(self):

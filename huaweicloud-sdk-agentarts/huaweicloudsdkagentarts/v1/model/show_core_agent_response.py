@@ -21,16 +21,15 @@ class ShowCoreAgentResponse(SdkResponse):
         'description': 'str',
         'environment_id': 'str',
         'agent_gateway_id': 'str',
-        'model': 'list[CoreAgentModelConfigResp]',
+        'model': 'list[AgentModelConfigResp]',
         'system_prompt': 'str',
         'allowed_tools': 'list[str]',
-        'skills': 'list[CoreAgentSkill]',
+        'skills': 'list[AgentSkill]',
         'identity_configuration': 'CoreAgentIdentityConfiguration',
         'workload_identity_urn': 'str',
         'access_endpoint': 'str',
         'execution_agency_name': 'str',
-        'enable_restricted_credentials': 'bool',
-        'lifecycle_config': 'CoreAgentResponseBodyLifecycleConfig',
+        'lifecycle_config': 'AgentResponseBodyLifecycleConfig',
         'observability': 'CoreAgentObservabilityConfiguration',
         'latest_version': 'str',
         'created_by': 'str',
@@ -53,7 +52,6 @@ class ShowCoreAgentResponse(SdkResponse):
         'workload_identity_urn': 'workload_identity_urn',
         'access_endpoint': 'access_endpoint',
         'execution_agency_name': 'execution_agency_name',
-        'enable_restricted_credentials': 'enable_restricted_credentials',
         'lifecycle_config': 'lifecycle_config',
         'observability': 'observability',
         'latest_version': 'latest_version',
@@ -63,7 +61,7 @@ class ShowCoreAgentResponse(SdkResponse):
         'tags': 'tags'
     }
 
-    def __init__(self, agent_id=None, name=None, description=None, environment_id=None, agent_gateway_id=None, model=None, system_prompt=None, allowed_tools=None, skills=None, identity_configuration=None, workload_identity_urn=None, access_endpoint=None, execution_agency_name=None, enable_restricted_credentials=None, lifecycle_config=None, observability=None, latest_version=None, created_by=None, created_at=None, updated_at=None, tags=None):
+    def __init__(self, agent_id=None, name=None, description=None, environment_id=None, agent_gateway_id=None, model=None, system_prompt=None, allowed_tools=None, skills=None, identity_configuration=None, workload_identity_urn=None, access_endpoint=None, execution_agency_name=None, lifecycle_config=None, observability=None, latest_version=None, created_by=None, created_at=None, updated_at=None, tags=None):
         r"""ShowCoreAgentResponse
 
         The model defined in huaweicloud sdk
@@ -79,13 +77,13 @@ class ShowCoreAgentResponse(SdkResponse):
         :param agent_gateway_id: **参数解释**： 智能体网关的唯一ID，用于智能体的入站流量路由。获取方式：通过AgentGateway的查询网关实例列表接口获取。 **取值范围**： 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），例如0451ff49-3c47-4049-851c-51c23fe7fe69。
         :type agent_gateway_id: str
         :param model: **参数解释**： 模型配置列表，包含模型提供商和模型的详细信息，元素个数1个。 **取值范围**： 不涉及。
-        :type model: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentModelConfigResp`]
+        :type model: list[:class:`huaweicloudsdkagentarts.v1.AgentModelConfigResp`]
         :param system_prompt: **参数解释**： 系统提示词。 **取值范围**： 长度为0-32768个字符。
         :type system_prompt: str
         :param allowed_tools: **参数解释**： 允许智能体使用的工具列表。*表示允许所有工具，也可指定具体工具名称（如bash、write_file、read_file、glob、edit_file、list_files、grep），元素个数0-100个，每个工具名的长度为1-128个字符。 **取值范围**： 不涉及。
         :type allowed_tools: list[str]
         :param skills: **参数解释**： 技能列表，来源于我的资产，上限50个。 **取值范围**： 不涉及。
-        :type skills: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentSkill`]
+        :type skills: list[:class:`huaweicloudsdkagentarts.v1.AgentSkill`]
         :param identity_configuration: 
         :type identity_configuration: :class:`huaweicloudsdkagentarts.v1.CoreAgentIdentityConfiguration`
         :param workload_identity_urn: **参数解释**： 工作负载身份URN，由系统自动生成，用于运行时身份认证。未配置时为null。 **取值范围**： 长度为0-512个字符，可包含小写字母、数字、冒号、下划线和中划线（IAMURN格式）。
@@ -94,10 +92,8 @@ class ShowCoreAgentResponse(SdkResponse):
         :type access_endpoint: str
         :param execution_agency_name: **参数解释**： 执行委托名称（华为云IAM委托格式），运行时以此委托身份访问云资源。未配置时为null。 **取值范围**： 长度为1-64个字符。
         :type execution_agency_name: str
-        :param enable_restricted_credentials: **参数解释**： 凭证防盗取开关。true表示智能体运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：已开启凭证防盗取 - false：未开启
-        :type enable_restricted_credentials: bool
         :param lifecycle_config: 
-        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreAgentResponseBodyLifecycleConfig`
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.AgentResponseBodyLifecycleConfig`
         :param observability: 
         :type observability: :class:`huaweicloudsdkagentarts.v1.CoreAgentObservabilityConfiguration`
         :param latest_version: **参数解释**： 最新版本号。创建时为v1，每次更新由平台自动递增。 **取值范围**： 匹配小写字母开头、数字结尾的版本号格式，如v1、v2。
@@ -127,7 +123,6 @@ class ShowCoreAgentResponse(SdkResponse):
         self._workload_identity_urn = None
         self._access_endpoint = None
         self._execution_agency_name = None
-        self._enable_restricted_credentials = None
         self._lifecycle_config = None
         self._observability = None
         self._latest_version = None
@@ -163,8 +158,6 @@ class ShowCoreAgentResponse(SdkResponse):
             self.access_endpoint = access_endpoint
         if execution_agency_name is not None:
             self.execution_agency_name = execution_agency_name
-        if enable_restricted_credentials is not None:
-            self.enable_restricted_credentials = enable_restricted_credentials
         if lifecycle_config is not None:
             self.lifecycle_config = lifecycle_config
         if observability is not None:
@@ -297,7 +290,7 @@ class ShowCoreAgentResponse(SdkResponse):
         **参数解释**： 模型配置列表，包含模型提供商和模型的详细信息，元素个数1个。 **取值范围**： 不涉及。
 
         :return: The model of this ShowCoreAgentResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentModelConfigResp`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.AgentModelConfigResp`]
         """
         return self._model
 
@@ -308,7 +301,7 @@ class ShowCoreAgentResponse(SdkResponse):
         **参数解释**： 模型配置列表，包含模型提供商和模型的详细信息，元素个数1个。 **取值范围**： 不涉及。
 
         :param model: The model of this ShowCoreAgentResponse.
-        :type model: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentModelConfigResp`]
+        :type model: list[:class:`huaweicloudsdkagentarts.v1.AgentModelConfigResp`]
         """
         self._model = model
 
@@ -363,7 +356,7 @@ class ShowCoreAgentResponse(SdkResponse):
         **参数解释**： 技能列表，来源于我的资产，上限50个。 **取值范围**： 不涉及。
 
         :return: The skills of this ShowCoreAgentResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentSkill`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.AgentSkill`]
         """
         return self._skills
 
@@ -374,7 +367,7 @@ class ShowCoreAgentResponse(SdkResponse):
         **参数解释**： 技能列表，来源于我的资产，上限50个。 **取值范围**： 不涉及。
 
         :param skills: The skills of this ShowCoreAgentResponse.
-        :type skills: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentSkill`]
+        :type skills: list[:class:`huaweicloudsdkagentarts.v1.AgentSkill`]
         """
         self._skills = skills
 
@@ -463,33 +456,11 @@ class ShowCoreAgentResponse(SdkResponse):
         self._execution_agency_name = execution_agency_name
 
     @property
-    def enable_restricted_credentials(self):
-        r"""Gets the enable_restricted_credentials of this ShowCoreAgentResponse.
-
-        **参数解释**： 凭证防盗取开关。true表示智能体运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：已开启凭证防盗取 - false：未开启
-
-        :return: The enable_restricted_credentials of this ShowCoreAgentResponse.
-        :rtype: bool
-        """
-        return self._enable_restricted_credentials
-
-    @enable_restricted_credentials.setter
-    def enable_restricted_credentials(self, enable_restricted_credentials):
-        r"""Sets the enable_restricted_credentials of this ShowCoreAgentResponse.
-
-        **参数解释**： 凭证防盗取开关。true表示智能体运行时凭证仅限当前VPC网络环境内使用，凭证脱离绑定VPC后被下游云服务鉴权直接阻断；false表示不绑定。 **取值范围**: - true：已开启凭证防盗取 - false：未开启
-
-        :param enable_restricted_credentials: The enable_restricted_credentials of this ShowCoreAgentResponse.
-        :type enable_restricted_credentials: bool
-        """
-        self._enable_restricted_credentials = enable_restricted_credentials
-
-    @property
     def lifecycle_config(self):
         r"""Gets the lifecycle_config of this ShowCoreAgentResponse.
 
         :return: The lifecycle_config of this ShowCoreAgentResponse.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CoreAgentResponseBodyLifecycleConfig`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.AgentResponseBodyLifecycleConfig`
         """
         return self._lifecycle_config
 
@@ -498,7 +469,7 @@ class ShowCoreAgentResponse(SdkResponse):
         r"""Sets the lifecycle_config of this ShowCoreAgentResponse.
 
         :param lifecycle_config: The lifecycle_config of this ShowCoreAgentResponse.
-        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.CoreAgentResponseBodyLifecycleConfig`
+        :type lifecycle_config: :class:`huaweicloudsdkagentarts.v1.AgentResponseBodyLifecycleConfig`
         """
         self._lifecycle_config = lifecycle_config
 

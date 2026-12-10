@@ -44,10 +44,12 @@ class ImsClient(Client):
         :type request: :class:`huaweicloudsdkims.v2.AddImageTagRequest`
         :rtype: :class:`huaweicloudsdkims.v2.AddImageTagResponse`
         """
+        warnings.warn("Method 'add_image_tag' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._add_image_tag_http_info(request)
         return self._call_api(**http_info)
 
     def add_image_tag_invoker(self, request):
+        warnings.warn("Method 'add_image_tag_invoker' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._add_image_tag_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -310,10 +312,12 @@ class ImsClient(Client):
         :type request: :class:`huaweicloudsdkims.v2.BatchDeleteTagsRequest`
         :rtype: :class:`huaweicloudsdkims.v2.BatchDeleteTagsResponse`
         """
+        warnings.warn("Method 'batch_delete_tags' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_delete_tags_http_info(request)
         return self._call_api(**http_info)
 
     def batch_delete_tags_invoker(self, request):
+        warnings.warn("Method 'batch_delete_tags_invoker' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_delete_tags_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -930,10 +934,12 @@ class ImsClient(Client):
         :type request: :class:`huaweicloudsdkims.v2.CreateOrUpdateTagsRequest`
         :rtype: :class:`huaweicloudsdkims.v2.CreateOrUpdateTagsResponse`
         """
+        warnings.warn("Method 'create_or_update_tags' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._create_or_update_tags_http_info(request)
         return self._call_api(**http_info)
 
     def create_or_update_tags_invoker(self, request):
+        warnings.warn("Method 'create_or_update_tags_invoker' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._create_or_update_tags_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -1060,10 +1066,12 @@ class ImsClient(Client):
         :type request: :class:`huaweicloudsdkims.v2.DeleteImageTagRequest`
         :rtype: :class:`huaweicloudsdkims.v2.DeleteImageTagResponse`
         """
+        warnings.warn("Method 'delete_image_tag' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._delete_image_tag_http_info(request)
         return self._call_api(**http_info)
 
     def delete_image_tag_invoker(self, request):
+        warnings.warn("Method 'delete_image_tag_invoker' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._delete_image_tag_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -1860,10 +1868,12 @@ class ImsClient(Client):
         :type request: :class:`huaweicloudsdkims.v2.ListTagsRequest`
         :rtype: :class:`huaweicloudsdkims.v2.ListTagsResponse`
         """
+        warnings.warn("Method 'list_tags' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_tags_http_info(request)
         return self._call_api(**http_info)
 
     def list_tags_invoker(self, request):
+        warnings.warn("Method 'list_tags_invoker' of ImsClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_tags_http_info(request)
         return SyncInvoker(self, http_info)
 

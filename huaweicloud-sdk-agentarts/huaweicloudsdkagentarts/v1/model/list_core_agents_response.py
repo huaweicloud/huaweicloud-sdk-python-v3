@@ -16,7 +16,7 @@ class ListCoreAgentsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'items': 'list[CoreAgentItem]',
+        'items': 'list[AgentItem]',
         'total': 'int'
     }
 
@@ -31,7 +31,7 @@ class ListCoreAgentsResponse(SdkResponse):
         The model defined in huaweicloud sdk
 
         :param items: **参数解释**： 智能体列表（列表模式仅返回摘要字段，详情请调用获取智能体详情接口），元素个数0-100个。 **取值范围**： 不涉及。
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentItem`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.AgentItem`]
         :param total: **参数解释**： 符合条件的智能体总数。 **取值范围**： 0-100000。
         :type total: int
         """
@@ -54,7 +54,7 @@ class ListCoreAgentsResponse(SdkResponse):
         **参数解释**： 智能体列表（列表模式仅返回摘要字段，详情请调用获取智能体详情接口），元素个数0-100个。 **取值范围**： 不涉及。
 
         :return: The items of this ListCoreAgentsResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentItem`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.AgentItem`]
         """
         return self._items
 
@@ -65,7 +65,7 @@ class ListCoreAgentsResponse(SdkResponse):
         **参数解释**： 智能体列表（列表模式仅返回摘要字段，详情请调用获取智能体详情接口），元素个数0-100个。 **取值范围**： 不涉及。
 
         :param items: The items of this ListCoreAgentsResponse.
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreAgentItem`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.AgentItem`]
         """
         self._items = items
 

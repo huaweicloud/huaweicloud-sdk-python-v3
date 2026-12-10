@@ -53,7 +53,7 @@ class UpdateCoreRuntimeRequestBody:
         :type description: str
         :param artifact_source: 
         :type artifact_source: :class:`huaweicloudsdkagentarts.v1.CoreRunArtifactSource`
-        :param environment_variables: **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        :param environment_variables: **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
         :type environment_variables: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]
         :param invoke_config: 
         :type invoke_config: :class:`huaweicloudsdkagentarts.v1.UpdateCoreRunInvokeConfig`
@@ -175,7 +175,7 @@ class UpdateCoreRuntimeRequestBody:
     def environment_variables(self):
         r"""Gets the environment_variables of this UpdateCoreRuntimeRequestBody.
 
-        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
 
         :return: The environment_variables of this UpdateCoreRuntimeRequestBody.
         :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]
@@ -186,7 +186,7 @@ class UpdateCoreRuntimeRequestBody:
     def environment_variables(self, environment_variables):
         r"""Sets the environment_variables of this UpdateCoreRuntimeRequestBody.
 
-        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 1024个元素。 **默认取值**: 不涉及。 
+        **参数解释**: 环境变量配置列表，用于配置运行时环境变量。 **约束限制**: 总大小约束2MB。 **取值范围**: 支持0 - 500个元素。 **默认取值**: 不涉及。 
 
         :param environment_variables: The environment_variables of this UpdateCoreRuntimeRequestBody.
         :type environment_variables: list[:class:`huaweicloudsdkagentarts.v1.CoreRunEnvironmentVariable`]

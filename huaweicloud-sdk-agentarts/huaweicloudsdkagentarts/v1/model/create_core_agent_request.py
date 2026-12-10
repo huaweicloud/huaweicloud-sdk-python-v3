@@ -15,7 +15,7 @@ class CreateCoreAgentRequest:
     sensitive_list = []
 
     openapi_types = {
-        'body': 'CreateCoreAgentRequestBody'
+        'body': 'CreateAgentRequestBody'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class CreateCoreAgentRequest:
         The model defined in huaweicloud sdk
 
         :param body: Body of the CreateCoreAgentRequest
-        :type body: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.CreateAgentRequestBody`
         """
         
         
@@ -44,7 +44,7 @@ class CreateCoreAgentRequest:
         r"""Gets the body of this CreateCoreAgentRequest.
 
         :return: The body of this CreateCoreAgentRequest.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentRequestBody`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateAgentRequestBody`
         """
         return self._body
 
@@ -53,7 +53,7 @@ class CreateCoreAgentRequest:
         r"""Sets the body of this CreateCoreAgentRequest.
 
         :param body: The body of this CreateCoreAgentRequest.
-        :type body: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.CreateAgentRequestBody`
         """
         self._body = body
 

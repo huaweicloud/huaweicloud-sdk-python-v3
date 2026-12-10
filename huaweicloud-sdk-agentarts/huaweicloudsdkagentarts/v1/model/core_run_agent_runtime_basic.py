@@ -25,10 +25,7 @@ class CoreRunAgentRuntimeBasic:
         'workload_identity_urn': 'str',
         'tags': 'list[CoreRunTagItemResp]',
         'arch': 'str',
-        'status': 'str',
-        'is_permission_check': 'bool',
-        'platform_version': 'str',
-        'enable_snapshot': 'bool'
+        'status': 'str'
     }
 
     attribute_map = {
@@ -42,13 +39,10 @@ class CoreRunAgentRuntimeBasic:
         'workload_identity_urn': 'workload_identity_urn',
         'tags': 'tags',
         'arch': 'arch',
-        'status': 'status',
-        'is_permission_check': 'is_permission_check',
-        'platform_version': 'platform_version',
-        'enable_snapshot': 'enable_snapshot'
+        'status': 'status'
     }
 
-    def __init__(self, id=None, description=None, name=None, latest_version=None, created_at=None, agent_gateway_id=None, updated_at=None, workload_identity_urn=None, tags=None, arch=None, status=None, is_permission_check=None, platform_version=None, enable_snapshot=None):
+    def __init__(self, id=None, description=None, name=None, latest_version=None, created_at=None, agent_gateway_id=None, updated_at=None, workload_identity_urn=None, tags=None, arch=None, status=None):
         r"""CoreRunAgentRuntimeBasic
 
         The model defined in huaweicloud sdk
@@ -75,12 +69,6 @@ class CoreRunAgentRuntimeBasic:
         :type arch: str
         :param status: **参数解释**: 运行时状态。 **取值范围**: - READY：就绪 - DELETING：删除中 
         :type status: str
-        :param is_permission_check: **参数解释**: 是否支持IAM细粒度鉴权。 - true：支持细粒度鉴权 - false：不支持细粒度鉴权 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-        :type is_permission_check: bool
-        :param platform_version: **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-        :type platform_version: str
-        :param enable_snapshot: **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-        :type enable_snapshot: bool
         """
         
         
@@ -96,9 +84,6 @@ class CoreRunAgentRuntimeBasic:
         self._tags = None
         self._arch = None
         self._status = None
-        self._is_permission_check = None
-        self._platform_version = None
-        self._enable_snapshot = None
         self.discriminator = None
 
         if id is not None:
@@ -123,12 +108,6 @@ class CoreRunAgentRuntimeBasic:
             self.arch = arch
         if status is not None:
             self.status = status
-        if is_permission_check is not None:
-            self.is_permission_check = is_permission_check
-        if platform_version is not None:
-            self.platform_version = platform_version
-        if enable_snapshot is not None:
-            self.enable_snapshot = enable_snapshot
 
     @property
     def id(self):
@@ -371,72 +350,6 @@ class CoreRunAgentRuntimeBasic:
         :type status: str
         """
         self._status = status
-
-    @property
-    def is_permission_check(self):
-        r"""Gets the is_permission_check of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**: 是否支持IAM细粒度鉴权。 - true：支持细粒度鉴权 - false：不支持细粒度鉴权 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :return: The is_permission_check of this CoreRunAgentRuntimeBasic.
-        :rtype: bool
-        """
-        return self._is_permission_check
-
-    @is_permission_check.setter
-    def is_permission_check(self, is_permission_check):
-        r"""Sets the is_permission_check of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**: 是否支持IAM细粒度鉴权。 - true：支持细粒度鉴权 - false：不支持细粒度鉴权 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :param is_permission_check: The is_permission_check of this CoreRunAgentRuntimeBasic.
-        :type is_permission_check: bool
-        """
-        self._is_permission_check = is_permission_check
-
-    @property
-    def platform_version(self):
-        r"""Gets the platform_version of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-
-        :return: The platform_version of this CoreRunAgentRuntimeBasic.
-        :rtype: str
-        """
-        return self._platform_version
-
-    @platform_version.setter
-    def platform_version(self, platform_version):
-        r"""Sets the platform_version of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**： 平台版本，控制运行时可使用的功能范围，v1版本提供基础运行能力，v2版本新增了快照启动、session级存储挂载、凭证防盗取等功能。后续新功能仅在v2中提供。 **约束限制**: 无 **取值范围**： v1或v2。 **默认取值**: v1。
-
-        :param platform_version: The platform_version of this CoreRunAgentRuntimeBasic.
-        :type platform_version: str
-        """
-        self._platform_version = platform_version
-
-    @property
-    def enable_snapshot(self):
-        r"""Gets the enable_snapshot of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :return: The enable_snapshot of this CoreRunAgentRuntimeBasic.
-        :rtype: bool
-        """
-        return self._enable_snapshot
-
-    @enable_snapshot.setter
-    def enable_snapshot(self, enable_snapshot):
-        r"""Sets the enable_snapshot of this CoreRunAgentRuntimeBasic.
-
-        **参数解释**: 是否启用快照，控制AgentArts如何启动运行时。若为false，则使用镜像启动运行时，启动速度慢。若为true，则使用快照启动运行时，启动速度快，但您需要优化运行时代码实现。 - true：启用快照 - false：不启用快照 **约束限制**: 不涉及。 **取值范围**: 不涉及。 **默认取值**: false
-
-        :param enable_snapshot: The enable_snapshot of this CoreRunAgentRuntimeBasic.
-        :type enable_snapshot: bool
-        """
-        self._enable_snapshot = enable_snapshot
 
     def to_dict(self):
         result = {}

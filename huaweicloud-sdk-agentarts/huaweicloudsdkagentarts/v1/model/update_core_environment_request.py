@@ -16,7 +16,7 @@ class UpdateCoreEnvironmentRequest:
 
     openapi_types = {
         'environment_id': 'str',
-        'body': 'UpdateCoreEnvironmentRequestBody'
+        'body': 'UpdateEnvironmentRequestBody'
     }
 
     attribute_map = {
@@ -32,7 +32,7 @@ class UpdateCoreEnvironmentRequest:
         :param environment_id: **参数解释**： 环境ID，用于唯一标识一个环境实例。获取方式：通过创建环境接口返回的environment_id字段获取，或通过查询环境列表接口获取，具体参见[查询环境列表](ListCoreEnvironments.xml)。 **约束限制**： 不涉及。 **取值范围**： 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），例如0451ff49-3c47-4049-851c-51c23fe7fe69。 **默认取值**： 不涉及。
         :type environment_id: str
         :param body: Body of the UpdateCoreEnvironmentRequest
-        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateCoreEnvironmentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateEnvironmentRequestBody`
         """
         
         
@@ -72,7 +72,7 @@ class UpdateCoreEnvironmentRequest:
         r"""Gets the body of this UpdateCoreEnvironmentRequest.
 
         :return: The body of this UpdateCoreEnvironmentRequest.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreEnvironmentRequestBody`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateEnvironmentRequestBody`
         """
         return self._body
 
@@ -81,7 +81,7 @@ class UpdateCoreEnvironmentRequest:
         r"""Sets the body of this UpdateCoreEnvironmentRequest.
 
         :param body: The body of this UpdateCoreEnvironmentRequest.
-        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateCoreEnvironmentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateEnvironmentRequestBody`
         """
         self._body = body
 

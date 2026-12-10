@@ -16,17 +16,15 @@ class CoreRunArtifactSource:
 
     openapi_types = {
         'url': 'str',
-        'commands': 'list[str]',
-        'swr_instance_id': 'str'
+        'commands': 'list[str]'
     }
 
     attribute_map = {
         'url': 'url',
-        'commands': 'commands',
-        'swr_instance_id': 'swr_instance_id'
+        'commands': 'commands'
     }
 
-    def __init__(self, url=None, commands=None, swr_instance_id=None):
+    def __init__(self, url=None, commands=None):
         r"""CoreRunArtifactSource
 
         The model defined in huaweicloud sdk
@@ -35,22 +33,17 @@ class CoreRunArtifactSource:
         :type url: str
         :param commands: **参数解释**: 启动镜像的命令，示例：python main.py --port&#x3D;8080。 **约束限制**: 不涉及。 **取值范围**: 最多 10 个元素，每个元素长度为 1 - 256 个字符。 **默认取值**: 不涉及。 
         :type commands: list[str]
-        :param swr_instance_id: **参数解释**: SWR企业版实例ID。 **约束限制**: 不涉及。 **取值范围**: 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值**: 不涉及。
-        :type swr_instance_id: str
         """
         
         
 
         self._url = None
         self._commands = None
-        self._swr_instance_id = None
         self.discriminator = None
 
         self.url = url
         if commands is not None:
             self.commands = commands
-        if swr_instance_id is not None:
-            self.swr_instance_id = swr_instance_id
 
     @property
     def url(self):
@@ -95,28 +88,6 @@ class CoreRunArtifactSource:
         :type commands: list[str]
         """
         self._commands = commands
-
-    @property
-    def swr_instance_id(self):
-        r"""Gets the swr_instance_id of this CoreRunArtifactSource.
-
-        **参数解释**: SWR企业版实例ID。 **约束限制**: 不涉及。 **取值范围**: 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值**: 不涉及。
-
-        :return: The swr_instance_id of this CoreRunArtifactSource.
-        :rtype: str
-        """
-        return self._swr_instance_id
-
-    @swr_instance_id.setter
-    def swr_instance_id(self, swr_instance_id):
-        r"""Sets the swr_instance_id of this CoreRunArtifactSource.
-
-        **参数解释**: SWR企业版实例ID。 **约束限制**: 不涉及。 **取值范围**: 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），符合正则条件^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$。 **默认取值**: 不涉及。
-
-        :param swr_instance_id: The swr_instance_id of this CoreRunArtifactSource.
-        :type swr_instance_id: str
-        """
-        self._swr_instance_id = swr_instance_id
 
     def to_dict(self):
         result = {}

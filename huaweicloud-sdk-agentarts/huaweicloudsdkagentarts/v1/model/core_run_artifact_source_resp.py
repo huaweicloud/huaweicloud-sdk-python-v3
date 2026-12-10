@@ -16,17 +16,15 @@ class CoreRunArtifactSourceResp:
 
     openapi_types = {
         'url': 'str',
-        'commands': 'list[str]',
-        'swr_instance_id': 'str'
+        'commands': 'list[str]'
     }
 
     attribute_map = {
         'url': 'url',
-        'commands': 'commands',
-        'swr_instance_id': 'swr_instance_id'
+        'commands': 'commands'
     }
 
-    def __init__(self, url=None, commands=None, swr_instance_id=None):
+    def __init__(self, url=None, commands=None):
         r"""CoreRunArtifactSourceResp
 
         The model defined in huaweicloud sdk
@@ -35,22 +33,17 @@ class CoreRunArtifactSourceResp:
         :type url: str
         :param commands: **参数解释**: 启动镜像的命令。 **取值范围**: 最多 10 个元素，每个元素长度为 1 - 256 个字符。 
         :type commands: list[str]
-        :param swr_instance_id: **参数解释**: SWR企业版实例ID。 **取值范围**: 匹配标准的UUID格式。
-        :type swr_instance_id: str
         """
         
         
 
         self._url = None
         self._commands = None
-        self._swr_instance_id = None
         self.discriminator = None
 
         self.url = url
         if commands is not None:
             self.commands = commands
-        if swr_instance_id is not None:
-            self.swr_instance_id = swr_instance_id
 
     @property
     def url(self):
@@ -95,28 +88,6 @@ class CoreRunArtifactSourceResp:
         :type commands: list[str]
         """
         self._commands = commands
-
-    @property
-    def swr_instance_id(self):
-        r"""Gets the swr_instance_id of this CoreRunArtifactSourceResp.
-
-        **参数解释**: SWR企业版实例ID。 **取值范围**: 匹配标准的UUID格式。
-
-        :return: The swr_instance_id of this CoreRunArtifactSourceResp.
-        :rtype: str
-        """
-        return self._swr_instance_id
-
-    @swr_instance_id.setter
-    def swr_instance_id(self, swr_instance_id):
-        r"""Sets the swr_instance_id of this CoreRunArtifactSourceResp.
-
-        **参数解释**: SWR企业版实例ID。 **取值范围**: 匹配标准的UUID格式。
-
-        :param swr_instance_id: The swr_instance_id of this CoreRunArtifactSourceResp.
-        :type swr_instance_id: str
-        """
-        self._swr_instance_id = swr_instance_id
 
     def to_dict(self):
         result = {}

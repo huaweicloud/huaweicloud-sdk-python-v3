@@ -17,7 +17,7 @@ class BindGlobalEipsResponse(SdkResponse):
 
     openapi_types = {
         'request_id': 'str',
-        'global_eips': 'ListBindingGeip'
+        'global_eips': 'list[ListBindingGeip]'
     }
 
     attribute_map = {
@@ -33,7 +33,7 @@ class BindGlobalEipsResponse(SdkResponse):
         :param request_id: 请求ID
         :type request_id: str
         :param global_eips: 
-        :type global_eips: :class:`huaweicloudsdkdc.v3.ListBindingGeip`
+        :type global_eips: list[:class:`huaweicloudsdkdc.v3.ListBindingGeip`]
         """
         
         super().__init__()
@@ -74,7 +74,7 @@ class BindGlobalEipsResponse(SdkResponse):
         r"""Gets the global_eips of this BindGlobalEipsResponse.
 
         :return: The global_eips of this BindGlobalEipsResponse.
-        :rtype: :class:`huaweicloudsdkdc.v3.ListBindingGeip`
+        :rtype: list[:class:`huaweicloudsdkdc.v3.ListBindingGeip`]
         """
         return self._global_eips
 
@@ -83,7 +83,7 @@ class BindGlobalEipsResponse(SdkResponse):
         r"""Sets the global_eips of this BindGlobalEipsResponse.
 
         :param global_eips: The global_eips of this BindGlobalEipsResponse.
-        :type global_eips: :class:`huaweicloudsdkdc.v3.ListBindingGeip`
+        :type global_eips: list[:class:`huaweicloudsdkdc.v3.ListBindingGeip`]
         """
         self._global_eips = global_eips
 

@@ -17,7 +17,7 @@ class ListCoreManagedAgentByTagsRequestBody:
     openapi_types = {
         'without_any_tag': 'bool',
         'tags': 'list[ManagedAgentTagValuesForTMS]',
-        'matches': 'list[ManagedAgentTagForTMS]'
+        'matches': 'list[ManagedAgentMatchForTMS]'
     }
 
     attribute_map = {
@@ -35,8 +35,8 @@ class ListCoreManagedAgentByTagsRequestBody:
         :type without_any_tag: bool
         :param tags: **参数解释**: 指定查询的资源中需要包含哪些标签。结果返回包含所有标签的资源列表，key之间是与的关系，key-value结构中value是或的关系。 最多包含20个key，每个key下面的value最多20个。 **约束限制**: Key不能重复，同一个key中values不能重复。
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagValuesForTMS`]
-        :param matches: **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
-        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :param matches: **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含1个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentMatchForTMS`]
         """
         
         
@@ -101,10 +101,10 @@ class ListCoreManagedAgentByTagsRequestBody:
     def matches(self):
         r"""Gets the matches of this ListCoreManagedAgentByTagsRequestBody.
 
-        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含1个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
 
         :return: The matches of this ListCoreManagedAgentByTagsRequestBody.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentMatchForTMS`]
         """
         return self._matches
 
@@ -112,10 +112,10 @@ class ListCoreManagedAgentByTagsRequestBody:
     def matches(self, matches):
         r"""Sets the matches of this ListCoreManagedAgentByTagsRequestBody.
 
-        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含20个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
+        **参数解释**: 搜索字段，key为要匹配的字段，当前只支持resource_name。key固定填写resource_name，value为资源名称，支持根据value的值做前缀搜索。 最多包含1个key。 **约束限制**: key为固定字典值，只支持resource_name，不能包含重复的key或不支持的key。
 
         :param matches: The matches of this ListCoreManagedAgentByTagsRequestBody.
-        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentTagForTMS`]
+        :type matches: list[:class:`huaweicloudsdkagentarts.v1.ManagedAgentMatchForTMS`]
         """
         self._matches = matches
 

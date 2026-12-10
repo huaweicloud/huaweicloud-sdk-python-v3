@@ -28,7 +28,15 @@ class StatementRecord:
         'user_name': 'str',
         'create_time': 'datetime',
         'start_time': 'datetime',
-        'finish_time': 'datetime'
+        'finish_time': 'datetime',
+        'tuple_processed': 'int',
+        'statement_type': 'str',
+        'statement_name': 'str',
+        'wait_timeout': 'int',
+        'max_retry_times': 'int',
+        'priority': 'int',
+        'source': 'int',
+        'error': 'ErrorMessage'
     }
 
     attribute_map = {
@@ -45,10 +53,18 @@ class StatementRecord:
         'user_name': 'user_name',
         'create_time': 'create_time',
         'start_time': 'start_time',
-        'finish_time': 'finish_time'
+        'finish_time': 'finish_time',
+        'tuple_processed': 'tuple_processed',
+        'statement_type': 'statement_type',
+        'statement_name': 'statement_name',
+        'wait_timeout': 'wait_timeout',
+        'max_retry_times': 'max_retry_times',
+        'priority': 'priority',
+        'source': 'source',
+        'error': 'error'
     }
 
-    def __init__(self, id=None, workspace_id=None, endpoint_id=None, session_id=None, database_name=None, statement_content=None, dpu_duration=None, duration=None, dpu_cost=None, status=None, user_name=None, create_time=None, start_time=None, finish_time=None):
+    def __init__(self, id=None, workspace_id=None, endpoint_id=None, session_id=None, database_name=None, statement_content=None, dpu_duration=None, duration=None, dpu_cost=None, status=None, user_name=None, create_time=None, start_time=None, finish_time=None, tuple_processed=None, statement_type=None, statement_name=None, wait_timeout=None, max_retry_times=None, priority=None, source=None, error=None):
         r"""StatementRecord
 
         The model defined in huaweicloud sdk
@@ -81,6 +97,22 @@ class StatementRecord:
         :type start_time: datetime
         :param finish_time: **参数解释**：sql执行结束时间，时间戳，单位：毫秒。 **取值范围**：不涉及。
         :type finish_time: datetime
+        :param tuple_processed: **参数解释**：已处理行数，仅JOB类型返回，SQL类型返回null。 **取值范围**：不涉及。
+        :type tuple_processed: int
+        :param statement_type: **参数解释**：作业类型（SQL/JOB）。 **取值范围**：SQL、JOB。
+        :type statement_type: str
+        :param statement_name: **参数解释**：作业名称。 **取值范围**：不涉及。
+        :type statement_name: str
+        :param wait_timeout: **参数解释**：sql作业排队超时时间（秒）。 **取值范围**：不涉及。
+        :type wait_timeout: int
+        :param max_retry_times: **参数解释**：sql作业排队最大重试次数。 **取值范围**：不涉及。
+        :type max_retry_times: int
+        :param priority: **参数解释**：sql作业所属会话的优先级。 **取值范围**：不涉及。
+        :type priority: int
+        :param source: **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
+        :type source: int
+        :param error: 
+        :type error: :class:`huaweicloudsdkaidatalake.v2.ErrorMessage`
         """
         
         
@@ -99,6 +131,14 @@ class StatementRecord:
         self._create_time = None
         self._start_time = None
         self._finish_time = None
+        self._tuple_processed = None
+        self._statement_type = None
+        self._statement_name = None
+        self._wait_timeout = None
+        self._max_retry_times = None
+        self._priority = None
+        self._source = None
+        self._error = None
         self.discriminator = None
 
         if id is not None:
@@ -129,6 +169,22 @@ class StatementRecord:
             self.start_time = start_time
         if finish_time is not None:
             self.finish_time = finish_time
+        if tuple_processed is not None:
+            self.tuple_processed = tuple_processed
+        if statement_type is not None:
+            self.statement_type = statement_type
+        if statement_name is not None:
+            self.statement_name = statement_name
+        if wait_timeout is not None:
+            self.wait_timeout = wait_timeout
+        if max_retry_times is not None:
+            self.max_retry_times = max_retry_times
+        if priority is not None:
+            self.priority = priority
+        if source is not None:
+            self.source = source
+        if error is not None:
+            self.error = error
 
     @property
     def id(self):
@@ -437,6 +493,178 @@ class StatementRecord:
         :type finish_time: datetime
         """
         self._finish_time = finish_time
+
+    @property
+    def tuple_processed(self):
+        r"""Gets the tuple_processed of this StatementRecord.
+
+        **参数解释**：已处理行数，仅JOB类型返回，SQL类型返回null。 **取值范围**：不涉及。
+
+        :return: The tuple_processed of this StatementRecord.
+        :rtype: int
+        """
+        return self._tuple_processed
+
+    @tuple_processed.setter
+    def tuple_processed(self, tuple_processed):
+        r"""Sets the tuple_processed of this StatementRecord.
+
+        **参数解释**：已处理行数，仅JOB类型返回，SQL类型返回null。 **取值范围**：不涉及。
+
+        :param tuple_processed: The tuple_processed of this StatementRecord.
+        :type tuple_processed: int
+        """
+        self._tuple_processed = tuple_processed
+
+    @property
+    def statement_type(self):
+        r"""Gets the statement_type of this StatementRecord.
+
+        **参数解释**：作业类型（SQL/JOB）。 **取值范围**：SQL、JOB。
+
+        :return: The statement_type of this StatementRecord.
+        :rtype: str
+        """
+        return self._statement_type
+
+    @statement_type.setter
+    def statement_type(self, statement_type):
+        r"""Sets the statement_type of this StatementRecord.
+
+        **参数解释**：作业类型（SQL/JOB）。 **取值范围**：SQL、JOB。
+
+        :param statement_type: The statement_type of this StatementRecord.
+        :type statement_type: str
+        """
+        self._statement_type = statement_type
+
+    @property
+    def statement_name(self):
+        r"""Gets the statement_name of this StatementRecord.
+
+        **参数解释**：作业名称。 **取值范围**：不涉及。
+
+        :return: The statement_name of this StatementRecord.
+        :rtype: str
+        """
+        return self._statement_name
+
+    @statement_name.setter
+    def statement_name(self, statement_name):
+        r"""Sets the statement_name of this StatementRecord.
+
+        **参数解释**：作业名称。 **取值范围**：不涉及。
+
+        :param statement_name: The statement_name of this StatementRecord.
+        :type statement_name: str
+        """
+        self._statement_name = statement_name
+
+    @property
+    def wait_timeout(self):
+        r"""Gets the wait_timeout of this StatementRecord.
+
+        **参数解释**：sql作业排队超时时间（秒）。 **取值范围**：不涉及。
+
+        :return: The wait_timeout of this StatementRecord.
+        :rtype: int
+        """
+        return self._wait_timeout
+
+    @wait_timeout.setter
+    def wait_timeout(self, wait_timeout):
+        r"""Sets the wait_timeout of this StatementRecord.
+
+        **参数解释**：sql作业排队超时时间（秒）。 **取值范围**：不涉及。
+
+        :param wait_timeout: The wait_timeout of this StatementRecord.
+        :type wait_timeout: int
+        """
+        self._wait_timeout = wait_timeout
+
+    @property
+    def max_retry_times(self):
+        r"""Gets the max_retry_times of this StatementRecord.
+
+        **参数解释**：sql作业排队最大重试次数。 **取值范围**：不涉及。
+
+        :return: The max_retry_times of this StatementRecord.
+        :rtype: int
+        """
+        return self._max_retry_times
+
+    @max_retry_times.setter
+    def max_retry_times(self, max_retry_times):
+        r"""Sets the max_retry_times of this StatementRecord.
+
+        **参数解释**：sql作业排队最大重试次数。 **取值范围**：不涉及。
+
+        :param max_retry_times: The max_retry_times of this StatementRecord.
+        :type max_retry_times: int
+        """
+        self._max_retry_times = max_retry_times
+
+    @property
+    def priority(self):
+        r"""Gets the priority of this StatementRecord.
+
+        **参数解释**：sql作业所属会话的优先级。 **取值范围**：不涉及。
+
+        :return: The priority of this StatementRecord.
+        :rtype: int
+        """
+        return self._priority
+
+    @priority.setter
+    def priority(self, priority):
+        r"""Sets the priority of this StatementRecord.
+
+        **参数解释**：sql作业所属会话的优先级。 **取值范围**：不涉及。
+
+        :param priority: The priority of this StatementRecord.
+        :type priority: int
+        """
+        self._priority = priority
+
+    @property
+    def source(self):
+        r"""Gets the source of this StatementRecord.
+
+        **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
+
+        :return: The source of this StatementRecord.
+        :rtype: int
+        """
+        return self._source
+
+    @source.setter
+    def source(self, source):
+        r"""Sets the source of this StatementRecord.
+
+        **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
+
+        :param source: The source of this StatementRecord.
+        :type source: int
+        """
+        self._source = source
+
+    @property
+    def error(self):
+        r"""Gets the error of this StatementRecord.
+
+        :return: The error of this StatementRecord.
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.ErrorMessage`
+        """
+        return self._error
+
+    @error.setter
+    def error(self, error):
+        r"""Sets the error of this StatementRecord.
+
+        :param error: The error of this StatementRecord.
+        :type error: :class:`huaweicloudsdkaidatalake.v2.ErrorMessage`
+        """
+        self._error = error
 
     def to_dict(self):
         result = {}

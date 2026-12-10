@@ -52,7 +52,8 @@ class CoreGatewayApiKeyCredentialProvider:
         self.discriminator = None
 
         self.provider_name = provider_name
-        self.credential_location = credential_location
+        if credential_location is not None:
+            self.credential_location = credential_location
         if credential_parameter_name is not None:
             self.credential_parameter_name = credential_parameter_name
         if credential_prefix is not None:

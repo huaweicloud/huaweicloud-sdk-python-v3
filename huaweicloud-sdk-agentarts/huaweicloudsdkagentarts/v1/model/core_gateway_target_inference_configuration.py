@@ -46,8 +46,10 @@ class CoreGatewayTargetInferenceConfiguration:
         self._model_mapping = None
         self.discriminator = None
 
-        self.endpoint = endpoint
-        self.operations = operations
+        if endpoint is not None:
+            self.endpoint = endpoint
+        if operations is not None:
+            self.operations = operations
         if model_mapping is not None:
             self.model_mapping = model_mapping
 

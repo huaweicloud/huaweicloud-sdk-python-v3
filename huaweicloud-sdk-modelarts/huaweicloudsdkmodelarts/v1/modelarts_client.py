@@ -15940,6 +15940,69 @@ class ModelArtsClient(Client):
 
         return http_info
 
+    def show_workspace_user_roles_detail(self, request):
+        r"""查询用户角色信息
+
+        查询用户角色信息接口用于获取指定用户在系统中的角色信息。该接口适用于以下场景：当需要了解用户在系统中的权限和角色时，管理员或系统可以通过此接口查询用户的角色信息。使用该接口的前提条件是用户已存在且系统中已定义了角色信息。查询操作完成后，接口将返回用户的角色列表；若用户不存在或系统中未定义角色信息，接口将返回相应的错误信息。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowWorkspaceUserRolesDetail
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowWorkspaceUserRolesDetailRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowWorkspaceUserRolesDetailResponse`
+        """
+        http_info = self._show_workspace_user_roles_detail_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_workspace_user_roles_detail_invoker(self, request):
+        http_info = self._show_workspace_user_roles_detail_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_workspace_user_roles_detail_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/{project_id}/workspaces/users/roles",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowWorkspaceUserRolesDetailResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def start_dev_server(self, request):
         r"""启动Lite Server实例
 

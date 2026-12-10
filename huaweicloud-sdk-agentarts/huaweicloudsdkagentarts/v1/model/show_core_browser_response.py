@@ -32,7 +32,7 @@ class ShowCoreBrowserResponse(SdkResponse):
         'auth_type': 'str',
         'api_key_name': 'str',
         'network_config': 'CoreToolsVpcConfig',
-        'root_ca_certificates': 'list[object]'
+        'root_ca_certificates': 'list[RootCaCertificate]'
     }
 
     attribute_map = {
@@ -92,8 +92,8 @@ class ShowCoreBrowserResponse(SdkResponse):
         :type api_key_name: str
         :param network_config: 
         :type network_config: :class:`huaweicloudsdkagentarts.v1.CoreToolsVpcConfig`
-        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$；id 为 36 位 UUID。
-        :type root_ca_certificates: list[object]
+        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$。
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         
         super().__init__()
@@ -496,10 +496,10 @@ class ShowCoreBrowserResponse(SdkResponse):
     def root_ca_certificates(self):
         r"""Gets the root_ca_certificates of this ShowCoreBrowserResponse.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$；id 为 36 位 UUID。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$。
 
         :return: The root_ca_certificates of this ShowCoreBrowserResponse.
-        :rtype: list[object]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         return self._root_ca_certificates
 
@@ -507,10 +507,10 @@ class ShowCoreBrowserResponse(SdkResponse):
     def root_ca_certificates(self, root_ca_certificates):
         r"""Sets the root_ca_certificates of this ShowCoreBrowserResponse.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$；id 为 36 位 UUID。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **取值范围：** 最多 10 个；name 匹配 ^[a-zA-Z0-9_-]{1,64}$。
 
         :param root_ca_certificates: The root_ca_certificates of this ShowCoreBrowserResponse.
-        :type root_ca_certificates: list[object]
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         self._root_ca_certificates = root_ca_certificates
 

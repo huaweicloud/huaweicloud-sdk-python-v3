@@ -7,6 +7,7 @@ from huaweicloudsdkdcos.v1.model.access_white_list import AccessWhiteList
 from huaweicloudsdkdcos.v1.model.asset import Asset
 from huaweicloudsdkdcos.v1.model.asset_info import AssetInfo
 from huaweicloudsdkdcos.v1.model.asset_list_request_body import AssetListRequestBody
+from huaweicloudsdkdcos.v1.model.asset_record import AssetRecord
 from huaweicloudsdkdcos.v1.model.asset_service_details import AssetServiceDetails
 from huaweicloudsdkdcos.v1.model.contact_information import ContactInformation
 from huaweicloudsdkdcos.v1.model.contact_service_details import ContactServiceDetails
@@ -14,6 +15,8 @@ from huaweicloudsdkdcos.v1.model.default_sop import DefaultSop
 from huaweicloudsdkdcos.v1.model.delivery_info import DeliveryInfo
 from huaweicloudsdkdcos.v1.model.device_service_details import DeviceServiceDetails
 from huaweicloudsdkdcos.v1.model.field_entity import FieldEntity
+from huaweicloudsdkdcos.v1.model.list_assets_records_request import ListAssetsRecordsRequest
+from huaweicloudsdkdcos.v1.model.list_assets_records_response import ListAssetsRecordsResponse
 from huaweicloudsdkdcos.v1.model.list_order_request import ListOrderRequest
 from huaweicloudsdkdcos.v1.model.list_order_response import ListOrderResponse
 from huaweicloudsdkdcos.v1.model.operation_object import OperationObject

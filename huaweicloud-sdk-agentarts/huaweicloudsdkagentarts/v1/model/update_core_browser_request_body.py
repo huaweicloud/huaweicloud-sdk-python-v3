@@ -17,7 +17,7 @@ class UpdateCoreBrowserRequestBody:
     openapi_types = {
         'observability': 'CoreToolsObservability',
         'tags': 'list[CoreToolsTag]',
-        'root_ca_certificates': 'list[CreateCoreCodeInterpreterRequestBodyRootCaCertificates]'
+        'root_ca_certificates': 'list[RootCaCertificate]'
     }
 
     attribute_map = {
@@ -35,8 +35,8 @@ class UpdateCoreBrowserRequestBody:
         :type observability: :class:`huaweicloudsdkagentarts.v1.CoreToolsObservability`
         :param tags: **参数解释：** 资源标签。 **约束限制：** 最多20个，且键值不能重复。
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreToolsTag`]
-        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **更新语义：** 字段缺省（不出现该键）&#x3D; 保留原有配置，不是删除；显式传空数组 &#x3D; 清空；非空数组 &#x3D; 全量替换。 **默认取值：** 不传表示不修改既有配置。
-        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **更新语义：** 字段缺省（不出现该键）&#x3D; 保留原有配置，不是删除；显式传空数组 &#x3D; 清空；非空数组 &#x3D; 全量替换。 **默认取值：** 不传表示不修改既有配置。
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         
         
@@ -97,10 +97,10 @@ class UpdateCoreBrowserRequestBody:
     def root_ca_certificates(self):
         r"""Gets the root_ca_certificates of this UpdateCoreBrowserRequestBody.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **更新语义：** 字段缺省（不出现该键）= 保留原有配置，不是删除；显式传空数组 = 清空；非空数组 = 全量替换。 **默认取值：** 不传表示不修改既有配置。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **更新语义：** 字段缺省（不出现该键）= 保留原有配置，不是删除；显式传空数组 = 清空；非空数组 = 全量替换。 **默认取值：** 不传表示不修改既有配置。
 
         :return: The root_ca_certificates of this UpdateCoreBrowserRequestBody.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         return self._root_ca_certificates
 
@@ -108,10 +108,10 @@ class UpdateCoreBrowserRequestBody:
     def root_ca_certificates(self, root_ca_certificates):
         r"""Sets the root_ca_certificates of this UpdateCoreBrowserRequestBody.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **更新语义：** 字段缺省（不出现该键）= 保留原有配置，不是删除；显式传空数组 = 清空；非空数组 = 全量替换。 **默认取值：** 不传表示不修改既有配置。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **更新语义：** 字段缺省（不出现该键）= 保留原有配置，不是删除；显式传空数组 = 清空；非空数组 = 全量替换。 **默认取值：** 不传表示不修改既有配置。
 
         :param root_ca_certificates: The root_ca_certificates of this UpdateCoreBrowserRequestBody.
-        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         self._root_ca_certificates = root_ca_certificates
 

@@ -16,7 +16,7 @@ class UpdateCoreAgentRequest:
 
     openapi_types = {
         'agent_id': 'str',
-        'body': 'UpdateCoreAgentRequestBody'
+        'body': 'UpdateAgentRequestBody'
     }
 
     attribute_map = {
@@ -32,7 +32,7 @@ class UpdateCoreAgentRequest:
         :param agent_id: **参数解释**： 智能体ID，用于唯一标识一个智能体实例。获取方式：通过创建智能体接口返回的agent_id字段获取，或通过查询智能体列表接口获取，具体参见[查询智能体列表](ListCoreAgents.xml)。 **约束限制**： 不涉及。 **取值范围**： 匹配标准的UUID格式（8-4-4-4-12的十六进制数字串，由连字符分隔），例如0451ff49-3c47-4049-851c-51c23fe7fe69。 **默认取值**： 不涉及。
         :type agent_id: str
         :param body: Body of the UpdateCoreAgentRequest
-        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateAgentRequestBody`
         """
         
         
@@ -72,7 +72,7 @@ class UpdateCoreAgentRequest:
         r"""Gets the body of this UpdateCoreAgentRequest.
 
         :return: The body of this UpdateCoreAgentRequest.
-        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentRequestBody`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateAgentRequestBody`
         """
         return self._body
 
@@ -81,7 +81,7 @@ class UpdateCoreAgentRequest:
         r"""Sets the body of this UpdateCoreAgentRequest.
 
         :param body: The body of this UpdateCoreAgentRequest.
-        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentRequestBody`
+        :type body: :class:`huaweicloudsdkagentarts.v1.UpdateAgentRequestBody`
         """
         self._body = body
 

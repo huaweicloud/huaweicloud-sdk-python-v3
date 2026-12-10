@@ -16,7 +16,7 @@ class ListCoreEnvironmentsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'items': 'list[CoreEnvironmentSummary]',
+        'items': 'list[EnvironmentSummary]',
         'total': 'int'
     }
 
@@ -31,7 +31,7 @@ class ListCoreEnvironmentsResponse(SdkResponse):
         The model defined in huaweicloud sdk
 
         :param items: **参数解释**： 环境列表（列表模式仅返回摘要字段，详情请调用获取环境详情接口），元素个数0-100个。 **取值范围**： 不涉及。
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentSummary`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentSummary`]
         :param total: **参数解释**： 符合条件的环境总数。 **取值范围**： 0-100000。
         :type total: int
         """
@@ -54,7 +54,7 @@ class ListCoreEnvironmentsResponse(SdkResponse):
         **参数解释**： 环境列表（列表模式仅返回摘要字段，详情请调用获取环境详情接口），元素个数0-100个。 **取值范围**： 不涉及。
 
         :return: The items of this ListCoreEnvironmentsResponse.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentSummary`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentSummary`]
         """
         return self._items
 
@@ -65,7 +65,7 @@ class ListCoreEnvironmentsResponse(SdkResponse):
         **参数解释**： 环境列表（列表模式仅返回摘要字段，详情请调用获取环境详情接口），元素个数0-100个。 **取值范围**： 不涉及。
 
         :param items: The items of this ListCoreEnvironmentsResponse.
-        :type items: list[:class:`huaweicloudsdkagentarts.v1.CoreEnvironmentSummary`]
+        :type items: list[:class:`huaweicloudsdkagentarts.v1.EnvironmentSummary`]
         """
         self._items = items
 

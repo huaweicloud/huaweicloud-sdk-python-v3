@@ -193,7 +193,7 @@ class FlavorExtraSpec:
         :type infoasic_accelerators: str
         :param infofeatures: 规格特性
         :type infofeatures: str
-        :param hwcpu_policy: 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+        :param hwcpu_policy: 规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
         :type hwcpu_policy: str
         :param hwcpu_threads: 规格的CPU超线程数（每核线程数）。（该字段是否返回根据云服务器规格而定）  - 1，每核1线程，未开启超线程。 - 2，每核2线程，开启超线程。
         :type hwcpu_threads: str
@@ -1239,7 +1239,7 @@ class FlavorExtraSpec:
     def hwcpu_policy(self):
         r"""Gets the hwcpu_policy of this FlavorExtraSpec.
 
-        规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+        规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
 
         :return: The hwcpu_policy of this FlavorExtraSpec.
         :rtype: str
@@ -1250,7 +1250,7 @@ class FlavorExtraSpec:
     def hwcpu_policy(self, hwcpu_policy):
         r"""Sets the hwcpu_policy of this FlavorExtraSpec.
 
-        规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。
+        规格的CPU资源绑定策略。（该字段是否返回根据云服务器规格而定）  - dedicated，CPU资源独占绑定。 - shared，CPU资源共享调度。
 
         :param hwcpu_policy: The hwcpu_policy of this FlavorExtraSpec.
         :type hwcpu_policy: str

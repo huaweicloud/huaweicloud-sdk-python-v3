@@ -1,3 +1,320 @@
+# 3.1.226 2026-12-10
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowCoreIngress**
+    - changes of response param
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **UpdateCoreIngress**
+    - changes of response param
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ShowCoreEnvironment**
+    - changes of response param
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **UpdateCoreEnvironment**
+    - changes of response param
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **ShowCoreEnvironmentNumsByTags**
+    - changes of request param
+      - `* tags: list<ManagedAgentTagValuesForTMS> -> list<EnvironmentTagValuesForTMS>`
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<EnvironmentMatchForTMS>`
+  - **ShowCoreManagedAgentNumsByTags**
+    - changes of request param
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<ManagedAgentMatchForTMS>`
+  - **CreateCoreIngress**
+    - changes of response param
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ListCoreIngresses**
+    - changes of response param
+      - `+ items.vpc.status`
+      - `+ items.vpc.ip_address`
+      - `+ items.vpc.default_private_zone_domain_name`
+      - `- items.vpc.vpc_id`
+      - `* items.vpc.subnet_id: string -> uuid`
+      - `* items.vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ShowCoreRuntimeEndpoint**
+    - changes of response param
+      - `* routing_config.version_weights.weight: float -> int`
+  - **UpdateCoreRuntimeEndpoint**
+    - changes of request param
+      - `* routing_config.version_weights.weight: float -> int`
+    - changes of response param
+      - `* routing_config.version_weights.weight: float -> int`
+  - **ListCoreAgents**
+    - changes of response param
+      - `+ items.tags`
+      - `* items: list<CoreAgentItem> -> list<AgentItem>`
+  - **CreateCoreAgent**
+    - changes of request param
+      - `- enable_restricted_credentials`
+      - `* body: object<CreateCoreAgentRequestBody> -> object<CreateAgentRequestBody>`
+    - changes of response param
+      - `- enable_restricted_credentials`
+  - **ShowCoreAgent**
+    - changes of response param
+      - `- enable_restricted_credentials`
+  - **UpdateCoreAgent**
+    - changes of request param
+      - `- enable_restricted_credentials`
+      - `* body: object<UpdateCoreAgentRequestBody> -> object<UpdateAgentRequestBody>`
+    - changes of response param
+      - `- enable_restricted_credentials`
+  - **ShowCoreAgentVersion**
+    - changes of response param
+      - `- enable_restricted_credentials`
+  - **CreateCoreEnvironment**
+    - changes of request param
+      - `* body: object<CreateCoreEnvironmentRequestBody> -> object<CreateEnvironmentRequestBody>`
+    - changes of response param
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **ListCoreEnvironments**
+    - changes of response param
+      - `+ items.tags`
+      - `* items.associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+      - `* items: list<CoreEnvironmentSummary> -> list<EnvironmentSummary>`
+  - **ListCoreEnvironmentByTags**
+    - changes of request param
+      - `* tags: list<ManagedAgentTagValuesForTMS> -> list<EnvironmentTagValuesForTMS>`
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<EnvironmentMatchForTMS>`
+  - **ListCoreManagedAgentByTags**
+    - changes of request param
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<ManagedAgentMatchForTMS>`
+  - **ShowCoreRuntime**
+    - changes of response param
+      - `+ access_endpoint`
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+  - **UpdateCoreRuntime**
+    - changes of request param
+      - `- artifact_source.swr_instance_id`
+    - changes of response param
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+  - **CreateCoreRuntimeEndpoint**
+    - changes of request param
+      - `* routing_config.version_weights.weight: float -> int`
+    - changes of response param
+      - `* routing_config.version_weights.weight: float -> int`
+  - **ListCoreRuntimeEndpoints**
+    - changes of response param
+      - `* items.routing_config.version_weights.weight: float -> int`
+  - **ListCoreRuntimeVersions**
+    - changes of response param
+      - `- items.artifact_source.swr_instance_id`
+  - **CreateCoreGatewayTarget**
+    - changes of request param
+      - `+ target_configuration.mcp_server.mcp_instance_id`
+      - `+ target_configuration.mcp_server.mcp_instance_source`
+      - `+ target_configuration.inference.operations.models.model`
+      - `- target_configuration.inference.operations.models.id`
+    - changes of response param
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **ShowCoreGatewayTarget**
+    - changes of response param
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **UpdateCoreGatewayTarget**
+    - changes of request param
+      - `+ target_configuration.mcp_server.mcp_instance_id`
+      - `+ target_configuration.mcp_server.mcp_instance_source`
+      - `+ target_configuration.inference.operations.models.model`
+      - `- target_configuration.inference.operations.models.id`
+    - changes of response param
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **ListCoreRuntimes**
+    - changes of response param
+      - `- items.is_permission_check`
+      - `- items.platform_version`
+      - `- items.enable_snapshot`
+  - **CreateCoreRuntime**
+    - changes of request param
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- enable_restricted_credentials`
+      - `- artifact_source.swr_instance_id`
+      - `+ identity_configuration.authorizer_type: enum value [NONE]`
+    - changes of response param
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+
+### HuaweiCloud SDK AIDataLake
+
+- _API Version_
+  - V2
+- _Features_
+  - Support the API `ExecuteAuraDataframeJobMaintenanceQuery`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListAuraStatementRecords**
+    - changes of request param
+      - `+ start_time_before`
+      - `+ start_time_after`
+      - `+ statement_type`
+    - changes of response param
+      - `+ records.tuple_processed`
+      - `+ records.statement_type`
+      - `+ records.statement_name`
+      - `+ records.wait_timeout`
+      - `+ records.max_retry_times`
+      - `+ records.priority`
+      - `+ records.source`
+      - `+ records.error`
+
+### HuaweiCloud SDK DC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowQuotas**
+    - changes of response param
+      - `+ request_id`
+  - **BindGlobalEips**
+    - changes of response param
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **UnbindGlobalEips**
+    - changes of response param
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **ListDirectConnectLocations**
+    - changes of response param
+      - `+ direct_connect_locations.location_type`
+      - `+ direct_connect_locations.city`
+      - `+ direct_connect_locations.support_region_type`
+  - **ShowDirectConnectLocation**
+    - changes of response param
+      - `+ direct_connect_location.location_type`
+      - `+ direct_connect_location.city`
+      - `+ direct_connect_location.support_region_type`
+
+### HuaweiCloud SDK DCOS
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the API `ListAssetsRecords`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK IMS
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Deprecate the following APIs:
+    - `DeleteImageTag`
+    - `ListTags`
+    - `CreateOrUpdateTags`
+    - `AddImageTag`
+    - `BatchDeleteTags`
+
+### HuaweiCloud SDK ModelArts
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the API `ShowWorkspaceUserRolesDetail`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowFtMetrics**
+    - changes of response param
+      - `+ data.metrics.tabs`
+      - `+ data.metrics.i18n`
+
+### HuaweiCloud SDK RDS
+
+- _API Version_
+  - V3
+- _Features_
+  - Support the API `ListAvailableManagementIpCidr`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK VPC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListTrafficMirrorSessions**
+    - changes of request param
+      - `- created_at`
+      - `- updated_at`
+  - **BatchCreateSubNetworkInterface**
+    - changes of request param
+      - `+ sub_network_interface.tags`
+  - **ListTrafficMirrorFilters**
+    - changes of request param
+      - `- created_at`
+      - `- updated_at`
+
+### HuaweiCloud SDK Workspace
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Remove the APIs `ListSecurityGroups`, `ListVpcInfo`, `ListSubnets`
+
+
 # 3.1.225 2026-12-03
 
 ### HuaweiCloud SDK AgentArts

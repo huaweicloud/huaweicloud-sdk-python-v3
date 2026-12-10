@@ -36,7 +36,8 @@ class TrafficMirrorSourcesOption:
         self._traffic_mirror_sources = None
         self.discriminator = None
 
-        self.traffic_mirror_sources = traffic_mirror_sources
+        if traffic_mirror_sources is not None:
+            self.traffic_mirror_sources = traffic_mirror_sources
 
     @property
     def traffic_mirror_sources(self):

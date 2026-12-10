@@ -32,11 +32,11 @@ class ListDirectConnectLocationsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param direct_connect_locations: 专线接入点列表
+        :param direct_connect_locations: **参数解释：** 专线接入点列表
         :type direct_connect_locations: list[:class:`huaweicloudsdkdc.v3.DirectConnectLocationEntry`]
         :param page_info: 
         :type page_info: :class:`huaweicloudsdkdc.v3.PageInfo`
-        :param request_id: 请求ID。
+        :param request_id: **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
         :type request_id: str
         """
         
@@ -58,7 +58,7 @@ class ListDirectConnectLocationsResponse(SdkResponse):
     def direct_connect_locations(self):
         r"""Gets the direct_connect_locations of this ListDirectConnectLocationsResponse.
 
-        专线接入点列表
+        **参数解释：** 专线接入点列表
 
         :return: The direct_connect_locations of this ListDirectConnectLocationsResponse.
         :rtype: list[:class:`huaweicloudsdkdc.v3.DirectConnectLocationEntry`]
@@ -69,7 +69,7 @@ class ListDirectConnectLocationsResponse(SdkResponse):
     def direct_connect_locations(self, direct_connect_locations):
         r"""Sets the direct_connect_locations of this ListDirectConnectLocationsResponse.
 
-        专线接入点列表
+        **参数解释：** 专线接入点列表
 
         :param direct_connect_locations: The direct_connect_locations of this ListDirectConnectLocationsResponse.
         :type direct_connect_locations: list[:class:`huaweicloudsdkdc.v3.DirectConnectLocationEntry`]
@@ -98,7 +98,7 @@ class ListDirectConnectLocationsResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this ListDirectConnectLocationsResponse.
 
-        请求ID。
+        **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
 
         :return: The request_id of this ListDirectConnectLocationsResponse.
         :rtype: str
@@ -109,7 +109,7 @@ class ListDirectConnectLocationsResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this ListDirectConnectLocationsResponse.
 
-        请求ID。
+        **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
 
         :param request_id: The request_id of this ListDirectConnectLocationsResponse.
         :type request_id: str

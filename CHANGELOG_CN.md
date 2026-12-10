@@ -1,3 +1,320 @@
+# 3.1.226 2026-12-10
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowCoreIngress**
+    - 响应参数变更
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **UpdateCoreIngress**
+    - 响应参数变更
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ShowCoreEnvironment**
+    - 响应参数变更
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **UpdateCoreEnvironment**
+    - 响应参数变更
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **ShowCoreEnvironmentNumsByTags**
+    - 请求参数变更
+      - `* tags: list<ManagedAgentTagValuesForTMS> -> list<EnvironmentTagValuesForTMS>`
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<EnvironmentMatchForTMS>`
+  - **ShowCoreManagedAgentNumsByTags**
+    - 请求参数变更
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<ManagedAgentMatchForTMS>`
+  - **CreateCoreIngress**
+    - 响应参数变更
+      - `+ vpc.status`
+      - `+ vpc.ip_address`
+      - `+ vpc.default_private_zone_domain_name`
+      - `- vpc.vpc_id`
+      - `* vpc.subnet_id: string -> uuid`
+      - `* vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ListCoreIngresses**
+    - 响应参数变更
+      - `+ items.vpc.status`
+      - `+ items.vpc.ip_address`
+      - `+ items.vpc.default_private_zone_domain_name`
+      - `- items.vpc.vpc_id`
+      - `* items.vpc.subnet_id: string -> uuid`
+      - `* items.vpc: object<CoreIngressVpcConfig> -> object<IngressVpcConfig>`
+  - **ShowCoreRuntimeEndpoint**
+    - 响应参数变更
+      - `* routing_config.version_weights.weight: float -> int`
+  - **UpdateCoreRuntimeEndpoint**
+    - 请求参数变更
+      - `* routing_config.version_weights.weight: float -> int`
+    - 响应参数变更
+      - `* routing_config.version_weights.weight: float -> int`
+  - **ListCoreAgents**
+    - 响应参数变更
+      - `+ items.tags`
+      - `* items: list<CoreAgentItem> -> list<AgentItem>`
+  - **CreateCoreAgent**
+    - 请求参数变更
+      - `- enable_restricted_credentials`
+      - `* body: object<CreateCoreAgentRequestBody> -> object<CreateAgentRequestBody>`
+    - 响应参数变更
+      - `- enable_restricted_credentials`
+  - **ShowCoreAgent**
+    - 响应参数变更
+      - `- enable_restricted_credentials`
+  - **UpdateCoreAgent**
+    - 请求参数变更
+      - `- enable_restricted_credentials`
+      - `* body: object<UpdateCoreAgentRequestBody> -> object<UpdateAgentRequestBody>`
+    - 响应参数变更
+      - `- enable_restricted_credentials`
+  - **ShowCoreAgentVersion**
+    - 响应参数变更
+      - `- enable_restricted_credentials`
+  - **CreateCoreEnvironment**
+    - 请求参数变更
+      - `* body: object<CreateCoreEnvironmentRequestBody> -> object<CreateEnvironmentRequestBody>`
+    - 响应参数变更
+      - `* associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+  - **ListCoreEnvironments**
+    - 响应参数变更
+      - `+ items.tags`
+      - `* items.associated_agents: list<CoreEnvironmentAgentBinding> -> list<EnvironmentAgentBinding>`
+      - `* items: list<CoreEnvironmentSummary> -> list<EnvironmentSummary>`
+  - **ListCoreEnvironmentByTags**
+    - 请求参数变更
+      - `* tags: list<ManagedAgentTagValuesForTMS> -> list<EnvironmentTagValuesForTMS>`
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<EnvironmentMatchForTMS>`
+  - **ListCoreManagedAgentByTags**
+    - 请求参数变更
+      - `+ matches.key: enum value [resource_name]`
+      - `* matches: list<ManagedAgentTagForTMS> -> list<ManagedAgentMatchForTMS>`
+  - **ShowCoreRuntime**
+    - 响应参数变更
+      - `+ access_endpoint`
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+  - **UpdateCoreRuntime**
+    - 请求参数变更
+      - `- artifact_source.swr_instance_id`
+    - 响应参数变更
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+  - **CreateCoreRuntimeEndpoint**
+    - 请求参数变更
+      - `* routing_config.version_weights.weight: float -> int`
+    - 响应参数变更
+      - `* routing_config.version_weights.weight: float -> int`
+  - **ListCoreRuntimeEndpoints**
+    - 响应参数变更
+      - `* items.routing_config.version_weights.weight: float -> int`
+  - **ListCoreRuntimeVersions**
+    - 响应参数变更
+      - `- items.artifact_source.swr_instance_id`
+  - **CreateCoreGatewayTarget**
+    - 请求参数变更
+      - `+ target_configuration.mcp_server.mcp_instance_id`
+      - `+ target_configuration.mcp_server.mcp_instance_source`
+      - `+ target_configuration.inference.operations.models.model`
+      - `- target_configuration.inference.operations.models.id`
+    - 响应参数变更
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **ShowCoreGatewayTarget**
+    - 响应参数变更
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **UpdateCoreGatewayTarget**
+    - 请求参数变更
+      - `+ target_configuration.mcp_server.mcp_instance_id`
+      - `+ target_configuration.mcp_server.mcp_instance_source`
+      - `+ target_configuration.inference.operations.models.model`
+      - `- target_configuration.inference.operations.models.id`
+    - 响应参数变更
+      - `+ target.target_configuration.mcp_server.mcp_instance_id`
+      - `+ target.target_configuration.mcp_server.mcp_instance_source`
+      - `+ target.target_configuration.inference.operations.models.model`
+      - `- target.target_configuration.inference.operations.models.id`
+  - **ListCoreRuntimes**
+    - 响应参数变更
+      - `- items.is_permission_check`
+      - `- items.platform_version`
+      - `- items.enable_snapshot`
+  - **CreateCoreRuntime**
+    - 请求参数变更
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- enable_restricted_credentials`
+      - `- artifact_source.swr_instance_id`
+      - `+ identity_configuration.authorizer_type: enum value [NONE]`
+    - 响应参数变更
+      - `- is_permission_check`
+      - `- platform_version`
+      - `- enable_snapshot`
+      - `- version_detail.artifact_source.swr_instance_id`
+
+### HuaweiCloud SDK AIDataLake
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 支持接口`ExecuteAuraDataframeJobMaintenanceQuery`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListAuraStatementRecords**
+    - 请求参数变更
+      - `+ start_time_before`
+      - `+ start_time_after`
+      - `+ statement_type`
+    - 响应参数变更
+      - `+ records.tuple_processed`
+      - `+ records.statement_type`
+      - `+ records.statement_name`
+      - `+ records.wait_timeout`
+      - `+ records.max_retry_times`
+      - `+ records.priority`
+      - `+ records.source`
+      - `+ records.error`
+
+### HuaweiCloud SDK DC
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowQuotas**
+    - 响应参数变更
+      - `+ request_id`
+  - **BindGlobalEips**
+    - 响应参数变更
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **UnbindGlobalEips**
+    - 响应参数变更
+      - `* global_eips: object<ListBindingGeip> -> list<ListBindingGeip>`
+  - **ListDirectConnectLocations**
+    - 响应参数变更
+      - `+ direct_connect_locations.location_type`
+      - `+ direct_connect_locations.city`
+      - `+ direct_connect_locations.support_region_type`
+  - **ShowDirectConnectLocation**
+    - 响应参数变更
+      - `+ direct_connect_location.location_type`
+      - `+ direct_connect_location.city`
+      - `+ direct_connect_location.support_region_type`
+
+### HuaweiCloud SDK DCOS
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持接口`ListAssetsRecords`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK IMS
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - 废弃以下接口：
+    - `DeleteImageTag`
+    - `ListTags`
+    - `CreateOrUpdateTags`
+    - `AddImageTag`
+    - `BatchDeleteTags`
+
+### HuaweiCloud SDK ModelArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持接口`ShowWorkspaceUserRolesDetail`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowFtMetrics**
+    - 响应参数变更
+      - `+ data.metrics.tabs`
+      - `+ data.metrics.i18n`
+
+### HuaweiCloud SDK RDS
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 支持接口`ListAvailableManagementIpCidr`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK VPC
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListTrafficMirrorSessions**
+    - 请求参数变更
+      - `- created_at`
+      - `- updated_at`
+  - **BatchCreateSubNetworkInterface**
+    - 请求参数变更
+      - `+ sub_network_interface.tags`
+  - **ListTrafficMirrorFilters**
+    - 请求参数变更
+      - `- created_at`
+      - `- updated_at`
+
+### HuaweiCloud SDK Workspace
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - 移除接口`ListSecurityGroups`、`ListVpcInfo`、`ListSubnets`
+
+
 # 3.1.225 2026-12-03
 
 ### HuaweiCloud SDK AgentArts

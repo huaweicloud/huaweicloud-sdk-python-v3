@@ -393,6 +393,7 @@ from huaweicloudsdkmodelarts.v1.model.execute_options import ExecuteOptions
 from huaweicloudsdkmodelarts.v1.model.execution_action import ExecutionAction
 from huaweicloudsdkmodelarts.v1.model.execution_action_policy import ExecutionActionPolicy
 from huaweicloudsdkmodelarts.v1.model.execution_brief import ExecutionBrief
+from huaweicloudsdkmodelarts.v1.model.extend import Extend
 from huaweicloudsdkmodelarts.v1.model.file_info import FileInfo
 from huaweicloudsdkmodelarts.v1.model.file_response import FileResponse
 from huaweicloudsdkmodelarts.v1.model.filter import Filter
@@ -1134,6 +1135,8 @@ from huaweicloudsdkmodelarts.v1.model.show_workspace_quotas_request import ShowW
 from huaweicloudsdkmodelarts.v1.model.show_workspace_quotas_response import ShowWorkspaceQuotasResponse
 from huaweicloudsdkmodelarts.v1.model.show_workspace_request import ShowWorkspaceRequest
 from huaweicloudsdkmodelarts.v1.model.show_workspace_response import ShowWorkspaceResponse
+from huaweicloudsdkmodelarts.v1.model.show_workspace_user_roles_detail_request import ShowWorkspaceUserRolesDetailRequest
+from huaweicloudsdkmodelarts.v1.model.show_workspace_user_roles_detail_response import ShowWorkspaceUserRolesDetailResponse
 from huaweicloudsdkmodelarts.v1.model.sku_info import SkuInfo
 from huaweicloudsdkmodelarts.v1.model.slo_info import SloInfo
 from huaweicloudsdkmodelarts.v1.model.slo_objectives import SloObjectives

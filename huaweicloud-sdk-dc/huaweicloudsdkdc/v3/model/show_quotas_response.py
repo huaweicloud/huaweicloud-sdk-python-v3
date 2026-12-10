@@ -16,29 +16,58 @@ class ShowQuotasResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
+        'request_id': 'str',
         'quotas': 'ShowQuotasResponseBodyQuotas'
     }
 
     attribute_map = {
+        'request_id': 'request_id',
         'quotas': 'quotas'
     }
 
-    def __init__(self, quotas=None):
+    def __init__(self, request_id=None, quotas=None):
         r"""ShowQuotasResponse
 
         The model defined in huaweicloud sdk
 
+        :param request_id: **参数解释：** 操作请求ID **取值范围：** 不涉及
+        :type request_id: str
         :param quotas: 
         :type quotas: :class:`huaweicloudsdkdc.v3.ShowQuotasResponseBodyQuotas`
         """
         
         super().__init__()
 
+        self._request_id = None
         self._quotas = None
         self.discriminator = None
 
+        if request_id is not None:
+            self.request_id = request_id
         if quotas is not None:
             self.quotas = quotas
+
+    @property
+    def request_id(self):
+        r"""Gets the request_id of this ShowQuotasResponse.
+
+        **参数解释：** 操作请求ID **取值范围：** 不涉及
+
+        :return: The request_id of this ShowQuotasResponse.
+        :rtype: str
+        """
+        return self._request_id
+
+    @request_id.setter
+    def request_id(self, request_id):
+        r"""Sets the request_id of this ShowQuotasResponse.
+
+        **参数解释：** 操作请求ID **取值范围：** 不涉及
+
+        :param request_id: The request_id of this ShowQuotasResponse.
+        :type request_id: str
+        """
+        self._request_id = request_id
 
     @property
     def quotas(self):

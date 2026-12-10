@@ -16,33 +16,33 @@ class StopCoreBrowserSessionRequest:
 
     openapi_types = {
         'browser_id': 'str',
-        'x_hw_agent_arts_code_interpreter_session_id': 'str'
+        'session_id': 'str'
     }
 
     attribute_map = {
         'browser_id': 'browser_id',
-        'x_hw_agent_arts_code_interpreter_session_id': 'X-HW-AgentArts-Code-Interpreter-Session-Id'
+        'session_id': 'session_id'
     }
 
-    def __init__(self, browser_id=None, x_hw_agent_arts_code_interpreter_session_id=None):
+    def __init__(self, browser_id=None, session_id=None):
         r"""StopCoreBrowserSessionRequest
 
         The model defined in huaweicloud sdk
 
         :param browser_id: **参数解释：** 浏览器标识符，用于路由和 WebSocket 路径。 **取值范围：** 不涉及。
         :type browser_id: str
-        :param x_hw_agent_arts_code_interpreter_session_id: **参数解释：** 使用的代码解释器会话的唯一标识符。从StartCodeInterpreterSession接口返回获得。 **约束限制：** session_id不可为空，格式不合法返回400错误，会话不存在或已过期返回404错误。 **取值范围：** 由StartCodeInterpreterSession接口返回的session_id，由字母、数字、中划线、下划线组成，长度1-128字符。 **默认取值：** 不涉及。
-        :type x_hw_agent_arts_code_interpreter_session_id: str
+        :param session_id: **参数解释：** 会话ID，可通过查询浏览器会话列表接口获取。 **约束限制：** 符合正则：^[a-zA-Z0-9_-]+$ , 长度1~128 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :type session_id: str
         """
         
         
 
         self._browser_id = None
-        self._x_hw_agent_arts_code_interpreter_session_id = None
+        self._session_id = None
         self.discriminator = None
 
         self.browser_id = browser_id
-        self.x_hw_agent_arts_code_interpreter_session_id = x_hw_agent_arts_code_interpreter_session_id
+        self.session_id = session_id
 
     @property
     def browser_id(self):
@@ -67,26 +67,26 @@ class StopCoreBrowserSessionRequest:
         self._browser_id = browser_id
 
     @property
-    def x_hw_agent_arts_code_interpreter_session_id(self):
-        r"""Gets the x_hw_agent_arts_code_interpreter_session_id of this StopCoreBrowserSessionRequest.
+    def session_id(self):
+        r"""Gets the session_id of this StopCoreBrowserSessionRequest.
 
-        **参数解释：** 使用的代码解释器会话的唯一标识符。从StartCodeInterpreterSession接口返回获得。 **约束限制：** session_id不可为空，格式不合法返回400错误，会话不存在或已过期返回404错误。 **取值范围：** 由StartCodeInterpreterSession接口返回的session_id，由字母、数字、中划线、下划线组成，长度1-128字符。 **默认取值：** 不涉及。
+        **参数解释：** 会话ID，可通过查询浏览器会话列表接口获取。 **约束限制：** 符合正则：^[a-zA-Z0-9_-]+$ , 长度1~128 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
-        :return: The x_hw_agent_arts_code_interpreter_session_id of this StopCoreBrowserSessionRequest.
+        :return: The session_id of this StopCoreBrowserSessionRequest.
         :rtype: str
         """
-        return self._x_hw_agent_arts_code_interpreter_session_id
+        return self._session_id
 
-    @x_hw_agent_arts_code_interpreter_session_id.setter
-    def x_hw_agent_arts_code_interpreter_session_id(self, x_hw_agent_arts_code_interpreter_session_id):
-        r"""Sets the x_hw_agent_arts_code_interpreter_session_id of this StopCoreBrowserSessionRequest.
+    @session_id.setter
+    def session_id(self, session_id):
+        r"""Sets the session_id of this StopCoreBrowserSessionRequest.
 
-        **参数解释：** 使用的代码解释器会话的唯一标识符。从StartCodeInterpreterSession接口返回获得。 **约束限制：** session_id不可为空，格式不合法返回400错误，会话不存在或已过期返回404错误。 **取值范围：** 由StartCodeInterpreterSession接口返回的session_id，由字母、数字、中划线、下划线组成，长度1-128字符。 **默认取值：** 不涉及。
+        **参数解释：** 会话ID，可通过查询浏览器会话列表接口获取。 **约束限制：** 符合正则：^[a-zA-Z0-9_-]+$ , 长度1~128 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
-        :param x_hw_agent_arts_code_interpreter_session_id: The x_hw_agent_arts_code_interpreter_session_id of this StopCoreBrowserSessionRequest.
-        :type x_hw_agent_arts_code_interpreter_session_id: str
+        :param session_id: The session_id of this StopCoreBrowserSessionRequest.
+        :type session_id: str
         """
-        self._x_hw_agent_arts_code_interpreter_session_id = x_hw_agent_arts_code_interpreter_session_id
+        self._session_id = session_id
 
     def to_dict(self):
         result = {}

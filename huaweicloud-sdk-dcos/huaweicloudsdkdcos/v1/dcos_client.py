@@ -33,6 +33,78 @@ class DcosClient(Client):
 
         return client_builder
 
+    def list_assets_records(self, request):
+        r"""资产变更记录
+
+        - 功能介绍：查询当前租户的资产变更（替换）记录，按工单完成时间倒序分页返回。
+        - 说明：仅支持查询近 6 个月的数据；start_completed_time 不传时默认取当前时间往前 6 个月，传入时不能早于当前时间往前 6 个月。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListAssetsRecords
+        :type request: :class:`huaweicloudsdkdcos.v1.ListAssetsRecordsRequest`
+        :rtype: :class:`huaweicloudsdkdcos.v1.ListAssetsRecordsResponse`
+        """
+        http_info = self._list_assets_records_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_assets_records_invoker(self, request):
+        http_info = self._list_assets_records_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_assets_records_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/assets/records",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListAssetsRecordsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'start_completed_time' in local_var_params:
+            query_params.append(('start_completed_time', local_var_params['start_completed_time']))
+        if 'end_completed_time' in local_var_params:
+            query_params.append(('end_completed_time', local_var_params['end_completed_time']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_order(self, request):
         r"""客户查询服务单列表
 

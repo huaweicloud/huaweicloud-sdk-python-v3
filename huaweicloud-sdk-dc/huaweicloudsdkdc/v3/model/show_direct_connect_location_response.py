@@ -32,7 +32,7 @@ class ShowDirectConnectLocationResponse(SdkResponse):
 
         :param direct_connect_location: 
         :type direct_connect_location: :class:`huaweicloudsdkdc.v3.DirectConnectLocationEntry`
-        :param request_id: 请求ID。
+        :param request_id: **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
         :type request_id: str
         """
         
@@ -69,7 +69,7 @@ class ShowDirectConnectLocationResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this ShowDirectConnectLocationResponse.
 
-        请求ID。
+        **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
 
         :return: The request_id of this ShowDirectConnectLocationResponse.
         :rtype: str
@@ -80,7 +80,7 @@ class ShowDirectConnectLocationResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this ShowDirectConnectLocationResponse.
 
-        请求ID。
+        **参数解释：** 请求ID。 **取值范围：** 长度不超过36个字符
 
         :param request_id: The request_id of this ShowDirectConnectLocationResponse.
         :type request_id: str

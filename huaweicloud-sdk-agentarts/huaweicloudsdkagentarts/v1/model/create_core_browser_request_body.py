@@ -25,7 +25,7 @@ class CreateCoreBrowserRequestBody:
         'network_config': 'CoreToolsOutboundNetwork',
         'agent_gateway_id': 'str',
         'tags': 'list[CoreToolsTag]',
-        'root_ca_certificates': 'list[CreateCoreCodeInterpreterRequestBodyRootCaCertificates]'
+        'root_ca_certificates': 'list[RootCaCertificate]'
     }
 
     attribute_map = {
@@ -67,8 +67,8 @@ class CreateCoreBrowserRequestBody:
         :type agent_gateway_id: str
         :param tags: **参数解释：** 资源标签。 **约束限制：** 最多20个标签，且标签键不能重复。数组长度0到20个元素。
         :type tags: list[:class:`huaweicloudsdkagentarts.v1.CoreToolsTag`]
-        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
-        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :param root_ca_certificates: **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         
         
@@ -324,10 +324,10 @@ class CreateCoreBrowserRequestBody:
     def root_ca_certificates(self):
         r"""Gets the root_ca_certificates of this CreateCoreBrowserRequestBody.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
 
         :return: The root_ca_certificates of this CreateCoreBrowserRequestBody.
-        :rtype: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :rtype: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         return self._root_ca_certificates
 
@@ -335,10 +335,10 @@ class CreateCoreBrowserRequestBody:
     def root_ca_certificates(self, root_ca_certificates):
         r"""Sets the root_ca_certificates of this CreateCoreBrowserRequestBody.
 
-        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$；id 必填（当前取证书流程暂未使用，仅用于展示与审计关联）。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
+        **参数解释：** CSMS 凭据（CA 证书）引用列表，元素为对象。 **约束限制：** 最多 10 个；name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **取值范围：** name 需要满足正则表达式：^[a-zA-Z0-9_-]{1,64}$。 **默认取值：** 不传表示不配置企业 RootCA。
 
         :param root_ca_certificates: The root_ca_certificates of this CreateCoreBrowserRequestBody.
-        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.CreateCoreCodeInterpreterRequestBodyRootCaCertificates`]
+        :type root_ca_certificates: list[:class:`huaweicloudsdkagentarts.v1.RootCaCertificate`]
         """
         self._root_ca_certificates = root_ca_certificates
 

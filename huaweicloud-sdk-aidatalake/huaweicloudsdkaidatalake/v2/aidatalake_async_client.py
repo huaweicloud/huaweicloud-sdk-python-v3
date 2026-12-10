@@ -3133,6 +3133,77 @@ class AIDataLakeAsyncClient(Client):
 
         return http_info
 
+    def execute_aura_dataframe_job_maintenance_query_async(self, request):
+        r"""下发python job作业的运维SQL
+
+        下发python job作业的运维SQL。
+        用户通过此接口，带job_id和session_id下发运维查询，jobserver按(job_id, session_id)寻址到cn_instance_id，调用内核维护会话执行查询并同步返回结果。
+        此接口为同步接口，无配套使用接口和特殊场景。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ExecuteAuraDataframeJobMaintenanceQuery
+        :type request: :class:`huaweicloudsdkaidatalake.v2.ExecuteAuraDataframeJobMaintenanceQueryRequest`
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.ExecuteAuraDataframeJobMaintenanceQueryResponse`
+        """
+        http_info = self._execute_aura_dataframe_job_maintenance_query_http_info(request)
+        return self._call_api(**http_info)
+
+    def execute_aura_dataframe_job_maintenance_query_async_invoker(self, request):
+        http_info = self._execute_aura_dataframe_job_maintenance_query_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _execute_aura_dataframe_job_maintenance_query_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/workspaces/{workspace_id}/aura-dataframe-jobs/{job_id}/maintenance-query",
+            "request_type": request.__class__.__name__,
+            "response_type": "ExecuteAuraDataframeJobMaintenanceQueryResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'workspace_id' in local_var_params:
+            path_params['workspace_id'] = local_var_params['workspace_id']
+        if 'job_id' in local_var_params:
+            path_params['job_id'] = local_var_params['job_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_aura_dataframe_job_async(self, request):
         r"""查看Aura Dataframe Job列表
 
@@ -3768,10 +3839,16 @@ class AIDataLakeAsyncClient(Client):
             query_params.append(('start_time', local_var_params['start_time']))
         if 'end_time' in local_var_params:
             query_params.append(('end_time', local_var_params['end_time']))
+        if 'start_time_before' in local_var_params:
+            query_params.append(('start_time_before', local_var_params['start_time_before']))
+        if 'start_time_after' in local_var_params:
+            query_params.append(('start_time_after', local_var_params['start_time_after']))
         if 'marker' in local_var_params:
             query_params.append(('marker', local_var_params['marker']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
+        if 'statement_type' in local_var_params:
+            query_params.append(('statement_type', local_var_params['statement_type']))
 
         header_params = {}
 

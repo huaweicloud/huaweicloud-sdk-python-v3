@@ -15,51 +15,50 @@ class CoreGatewayTargetInferenceModelEntry:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str'
+        'model': 'str'
     }
 
     attribute_map = {
-        'id': 'id'
+        'model': 'model'
     }
 
-    def __init__(self, id=None):
+    def __init__(self, model=None):
         r"""CoreGatewayTargetInferenceModelEntry
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 知识库ID。 **约束限制：** 最大长度64字符。 需符合正则：^[a-zA-Z0-9_-]+$。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-        :type id: str
+        :param model: **参数解释：** 模型ID或用于标识模型的通配模式（例如，anthropic.claude-opus-* 或 openai.gpt-oss-*）。 **约束限制：** 不涉及。 **取值范围：** 长度为1-256个字符。由字母、数字、连字符、点、下划线、星号、问号和@符号组成的路径格式。 **默认取值：** 不涉及。 
+        :type model: str
         """
         
         
 
-        self._id = None
+        self._model = None
         self.discriminator = None
 
-        if id is not None:
-            self.id = id
+        self.model = model
 
     @property
-    def id(self):
-        r"""Gets the id of this CoreGatewayTargetInferenceModelEntry.
+    def model(self):
+        r"""Gets the model of this CoreGatewayTargetInferenceModelEntry.
 
-        **参数解释：** 知识库ID。 **约束限制：** 最大长度64字符。 需符合正则：^[a-zA-Z0-9_-]+$。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 模型ID或用于标识模型的通配模式（例如，anthropic.claude-opus-* 或 openai.gpt-oss-*）。 **约束限制：** 不涉及。 **取值范围：** 长度为1-256个字符。由字母、数字、连字符、点、下划线、星号、问号和@符号组成的路径格式。 **默认取值：** 不涉及。 
 
-        :return: The id of this CoreGatewayTargetInferenceModelEntry.
+        :return: The model of this CoreGatewayTargetInferenceModelEntry.
         :rtype: str
         """
-        return self._id
+        return self._model
 
-    @id.setter
-    def id(self, id):
-        r"""Sets the id of this CoreGatewayTargetInferenceModelEntry.
+    @model.setter
+    def model(self, model):
+        r"""Sets the model of this CoreGatewayTargetInferenceModelEntry.
 
-        **参数解释：** 知识库ID。 **约束限制：** 最大长度64字符。 需符合正则：^[a-zA-Z0-9_-]+$。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 模型ID或用于标识模型的通配模式（例如，anthropic.claude-opus-* 或 openai.gpt-oss-*）。 **约束限制：** 不涉及。 **取值范围：** 长度为1-256个字符。由字母、数字、连字符、点、下划线、星号、问号和@符号组成的路径格式。 **默认取值：** 不涉及。 
 
-        :param id: The id of this CoreGatewayTargetInferenceModelEntry.
-        :type id: str
+        :param model: The model of this CoreGatewayTargetInferenceModelEntry.
+        :type model: str
         """
-        self._id = id
+        self._model = model
 
     def to_dict(self):
         result = {}

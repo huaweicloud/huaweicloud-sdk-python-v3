@@ -2968,10 +2968,6 @@ class VpcAsyncClient(Client):
             query_params.append(('name', local_var_params['name']))
         if 'description' in local_var_params:
             query_params.append(('description', local_var_params['description']))
-        if 'created_at' in local_var_params:
-            query_params.append(('created_at', local_var_params['created_at']))
-        if 'updated_at' in local_var_params:
-            query_params.append(('updated_at', local_var_params['updated_at']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'marker' in local_var_params:
@@ -3061,10 +3057,6 @@ class VpcAsyncClient(Client):
             query_params.append(('enabled', local_var_params['enabled']))
         if 'type' in local_var_params:
             query_params.append(('type', local_var_params['type']))
-        if 'created_at' in local_var_params:
-            query_params.append(('created_at', local_var_params['created_at']))
-        if 'updated_at' in local_var_params:
-            query_params.append(('updated_at', local_var_params['updated_at']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'marker' in local_var_params:

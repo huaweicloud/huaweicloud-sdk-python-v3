@@ -67,12 +67,12 @@ class AgentArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
+        if 'profile_id' in local_var_params:
+            path_params['profile_id'] = local_var_params['profile_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
-            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
 
         form_params = {}
 
@@ -747,12 +747,12 @@ class AgentArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
+        if 'profile_id' in local_var_params:
+            path_params['profile_id'] = local_var_params['profile_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
-            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
 
         form_params = {}
 
@@ -2907,12 +2907,12 @@ class AgentArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
+        if 'profile_id' in local_var_params:
+            path_params['profile_id'] = local_var_params['profile_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
-            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
 
         form_params = {}
 
@@ -4676,12 +4676,12 @@ class AgentArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
+        if 'profile_id' in local_var_params:
+            path_params['profile_id'] = local_var_params['profile_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
-            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
 
         form_params = {}
 
@@ -8268,12 +8268,12 @@ class AgentArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
+        if 'profile_id' in local_var_params:
+            path_params['profile_id'] = local_var_params['profile_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agentarts_browser_profile_id' in local_var_params:
-            header_params['X-Hw-Agentarts-Browser-Profile-Id'] = local_var_params['x_hw_agentarts_browser_profile_id']
 
         form_params = {}
 
@@ -8400,12 +8400,12 @@ class AgentArtsClient(Client):
         path_params = {}
         if 'browser_id' in local_var_params:
             path_params['browser_id'] = local_var_params['browser_id']
+        if 'session_id' in local_var_params:
+            path_params['session_id'] = local_var_params['session_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agent_arts_code_interpreter_session_id' in local_var_params:
-            header_params['X-HW-AgentArts-Code-Interpreter-Session-Id'] = local_var_params['x_hw_agent_arts_code_interpreter_session_id']
 
         form_params = {}
 
@@ -9793,12 +9793,12 @@ class AgentArtsClient(Client):
         path_params = {}
         if 'browser_id' in local_var_params:
             path_params['browser_id'] = local_var_params['browser_id']
+        if 'session_id' in local_var_params:
+            path_params['session_id'] = local_var_params['session_id']
 
         query_params = []
 
         header_params = {}
-        if 'x_hw_agent_arts_code_interpreter_session_id' in local_var_params:
-            header_params['X-HW-AgentArts-Code-Interpreter-Session-Id'] = local_var_params['x_hw_agent_arts_code_interpreter_session_id']
 
         form_params = {}
 

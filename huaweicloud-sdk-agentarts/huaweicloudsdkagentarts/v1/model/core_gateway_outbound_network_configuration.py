@@ -41,7 +41,8 @@ class CoreGatewayOutboundNetworkConfiguration:
         self._vpc_config = None
         self.discriminator = None
 
-        self.network_mode = network_mode
+        if network_mode is not None:
+            self.network_mode = network_mode
         if vpc_config is not None:
             self.vpc_config = vpc_config
 

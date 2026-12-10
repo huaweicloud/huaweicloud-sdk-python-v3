@@ -15,50 +15,50 @@ class DeleteCoreBrowserProfileRequest:
     sensitive_list = []
 
     openapi_types = {
-        'x_hw_agentarts_browser_profile_id': 'str'
+        'profile_id': 'str'
     }
 
     attribute_map = {
-        'x_hw_agentarts_browser_profile_id': 'X-Hw-Agentarts-Browser-Profile-Id'
+        'profile_id': 'profile_id'
     }
 
-    def __init__(self, x_hw_agentarts_browser_profile_id=None):
+    def __init__(self, profile_id=None):
         r"""DeleteCoreBrowserProfileRequest
 
         The model defined in huaweicloud sdk
 
-        :param x_hw_agentarts_browser_profile_id: **参数解释：** 浏览器 Profile 的唯一标识符。由控制面创建并返回。 **约束限制：** 长度范围：1到128个字符。 **取值范围：** 长度1到128个字符。 **默认取值：** 不涉及。
-        :type x_hw_agentarts_browser_profile_id: str
+        :param profile_id: **参数解释：** 浏览器配置ID，可通过查询浏览器配置列表接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
+        :type profile_id: str
         """
         
         
 
-        self._x_hw_agentarts_browser_profile_id = None
+        self._profile_id = None
         self.discriminator = None
 
-        self.x_hw_agentarts_browser_profile_id = x_hw_agentarts_browser_profile_id
+        self.profile_id = profile_id
 
     @property
-    def x_hw_agentarts_browser_profile_id(self):
-        r"""Gets the x_hw_agentarts_browser_profile_id of this DeleteCoreBrowserProfileRequest.
+    def profile_id(self):
+        r"""Gets the profile_id of this DeleteCoreBrowserProfileRequest.
 
-        **参数解释：** 浏览器 Profile 的唯一标识符。由控制面创建并返回。 **约束限制：** 长度范围：1到128个字符。 **取值范围：** 长度1到128个字符。 **默认取值：** 不涉及。
+        **参数解释：** 浏览器配置ID，可通过查询浏览器配置列表接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
 
-        :return: The x_hw_agentarts_browser_profile_id of this DeleteCoreBrowserProfileRequest.
+        :return: The profile_id of this DeleteCoreBrowserProfileRequest.
         :rtype: str
         """
-        return self._x_hw_agentarts_browser_profile_id
+        return self._profile_id
 
-    @x_hw_agentarts_browser_profile_id.setter
-    def x_hw_agentarts_browser_profile_id(self, x_hw_agentarts_browser_profile_id):
-        r"""Sets the x_hw_agentarts_browser_profile_id of this DeleteCoreBrowserProfileRequest.
+    @profile_id.setter
+    def profile_id(self, profile_id):
+        r"""Sets the profile_id of this DeleteCoreBrowserProfileRequest.
 
-        **参数解释：** 浏览器 Profile 的唯一标识符。由控制面创建并返回。 **约束限制：** 长度范围：1到128个字符。 **取值范围：** 长度1到128个字符。 **默认取值：** 不涉及。
+        **参数解释：** 浏览器配置ID，可通过查询浏览器配置列表接口获取。 **约束限制：** 必须为有效的UUID格式。 **取值范围：** 符合UUID正则^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$的36位字符串。 **默认取值：** 不涉及。
 
-        :param x_hw_agentarts_browser_profile_id: The x_hw_agentarts_browser_profile_id of this DeleteCoreBrowserProfileRequest.
-        :type x_hw_agentarts_browser_profile_id: str
+        :param profile_id: The profile_id of this DeleteCoreBrowserProfileRequest.
+        :type profile_id: str
         """
-        self._x_hw_agentarts_browser_profile_id = x_hw_agentarts_browser_profile_id
+        self._profile_id = profile_id
 
     def to_dict(self):
         result = {}

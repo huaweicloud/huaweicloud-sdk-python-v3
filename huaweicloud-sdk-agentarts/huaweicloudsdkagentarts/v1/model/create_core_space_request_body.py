@@ -104,7 +104,8 @@ class CreateCoreSpaceRequestBody:
         self.name = name
         if description is not None:
             self.description = description
-        self.api_key_id = api_key_id
+        if api_key_id is not None:
+            self.api_key_id = api_key_id
         if auth_type is not None:
             self.auth_type = auth_type
         self.message_ttl_hours = message_ttl_hours
@@ -120,7 +121,8 @@ class CreateCoreSpaceRequestBody:
             self.memory_strategies_builtin = memory_strategies_builtin
         if memory_strategies_customized is not None:
             self.memory_strategies_customized = memory_strategies_customized
-        self.network_access = network_access
+        if network_access is not None:
+            self.network_access = network_access
         if encryption_config is not None:
             self.encryption_config = encryption_config
         if model_configuration is not None:

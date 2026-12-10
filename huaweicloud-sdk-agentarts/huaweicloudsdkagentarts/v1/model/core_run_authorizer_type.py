@@ -10,6 +10,7 @@ class CoreRunAuthorizerType:
     CUSTOM_JWT = "CUSTOM_JWT"
     IAM = "IAM"
     API_KEY = "API_KEY"
+    NONE = "NONE"
     """
     Attributes:
       openapi_types (dict): The key is attribute name

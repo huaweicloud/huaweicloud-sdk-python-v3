@@ -24,8 +24,11 @@ class ListAuraStatementRecordsRequest:
         'status': 'str',
         'start_time': 'int',
         'end_time': 'int',
+        'start_time_before': 'int',
+        'start_time_after': 'int',
         'marker': 'str',
-        'limit': 'int'
+        'limit': 'int',
+        'statement_type': 'str'
     }
 
     attribute_map = {
@@ -38,11 +41,14 @@ class ListAuraStatementRecordsRequest:
         'status': 'status',
         'start_time': 'start_time',
         'end_time': 'end_time',
+        'start_time_before': 'start_time_before',
+        'start_time_after': 'start_time_after',
         'marker': 'marker',
-        'limit': 'limit'
+        'limit': 'limit',
+        'statement_type': 'statement_type'
     }
 
-    def __init__(self, workspace_id=None, endpoint_id=None, endpoint_name=None, session_id=None, statement_id=None, source=None, status=None, start_time=None, end_time=None, marker=None, limit=None):
+    def __init__(self, workspace_id=None, endpoint_id=None, endpoint_name=None, session_id=None, statement_id=None, source=None, status=None, start_time=None, end_time=None, start_time_before=None, start_time_after=None, marker=None, limit=None, statement_type=None):
         r"""ListAuraStatementRecordsRequest
 
         The model defined in huaweicloud sdk
@@ -57,7 +63,7 @@ class ListAuraStatementRecordsRequest:
         :type session_id: str
         :param statement_id: **参数解释**：statement id。 **约束限制**：不涉及。 **取值范围**：长度为1~36个字符，支持大小写英文字母、数字、连字符。 **默认取值**：不涉及。
         :type statement_id: str
-        :param source: **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。 **默认取值**：不涉及。
+        :param source: **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
         :type source: int
         :param status: **参数解释**：状态过滤，支持一种状态查询，默认查询所有。 **约束限制**：不涉及。 **取值范围**：   - CANCELED：已取消。   - FAILED：失败。   - SUCCESSFUL：成功。   - RUNNING：运行中。   - SUBMITTED：已提交。   - ERROR：错误。 **默认取值**：不涉及。
         :type status: str
@@ -65,10 +71,16 @@ class ListAuraStatementRecordsRequest:
         :type start_time: int
         :param end_time: **参数解释**：statement记录列表查询结束时间，该时间为statement创建时间，时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。
         :type end_time: int
+        :param start_time_before: **参数解释**：查询start_time早于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。 
+        :type start_time_before: int
+        :param start_time_after: **参数解释**：查询start_time晚于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。
+        :type start_time_after: int
         :param marker: **参数解释**：上一页中最后一条记录id，查询第一页时传空值。 **约束限制**：不涉及。 **取值范围**：长度为1~36个字符，支持大小写英文字母、数字、连字符。 **默认取值**：不涉及。
         :type marker: str
         :param limit: **参数解释**：指定每一页返回的最大条目数。 **约束限制**：不涉及。 **取值范围**：1~100。 **默认取值**：10。
         :type limit: int
+        :param statement_type: **参数解释**：作业类型过滤（SQL/JOB），不传时返回所有类型。 **约束限制**：不涉及。 **取值范围**：SQL、JOB。 **默认取值**：不涉及。
+        :type statement_type: str
         """
         
         
@@ -82,8 +94,11 @@ class ListAuraStatementRecordsRequest:
         self._status = None
         self._start_time = None
         self._end_time = None
+        self._start_time_before = None
+        self._start_time_after = None
         self._marker = None
         self._limit = None
+        self._statement_type = None
         self.discriminator = None
 
         self.workspace_id = workspace_id
@@ -102,10 +117,16 @@ class ListAuraStatementRecordsRequest:
             self.start_time = start_time
         if end_time is not None:
             self.end_time = end_time
+        if start_time_before is not None:
+            self.start_time_before = start_time_before
+        if start_time_after is not None:
+            self.start_time_after = start_time_after
         if marker is not None:
             self.marker = marker
         if limit is not None:
             self.limit = limit
+        if statement_type is not None:
+            self.statement_type = statement_type
 
     @property
     def workspace_id(self):
@@ -221,7 +242,7 @@ class ListAuraStatementRecordsRequest:
     def source(self):
         r"""Gets the source of this ListAuraStatementRecordsRequest.
 
-        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。 **默认取值**：不涉及。
+        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
 
         :return: The source of this ListAuraStatementRecordsRequest.
         :rtype: int
@@ -232,7 +253,7 @@ class ListAuraStatementRecordsRequest:
     def source(self, source):
         r"""Sets the source of this ListAuraStatementRecordsRequest.
 
-        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。 **默认取值**：不涉及。
+        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
 
         :param source: The source of this ListAuraStatementRecordsRequest.
         :type source: int
@@ -306,6 +327,50 @@ class ListAuraStatementRecordsRequest:
         self._end_time = end_time
 
     @property
+    def start_time_before(self):
+        r"""Gets the start_time_before of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：查询start_time早于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。 
+
+        :return: The start_time_before of this ListAuraStatementRecordsRequest.
+        :rtype: int
+        """
+        return self._start_time_before
+
+    @start_time_before.setter
+    def start_time_before(self, start_time_before):
+        r"""Sets the start_time_before of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：查询start_time早于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。 
+
+        :param start_time_before: The start_time_before of this ListAuraStatementRecordsRequest.
+        :type start_time_before: int
+        """
+        self._start_time_before = start_time_before
+
+    @property
+    def start_time_after(self):
+        r"""Gets the start_time_after of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：查询start_time晚于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。
+
+        :return: The start_time_after of this ListAuraStatementRecordsRequest.
+        :rtype: int
+        """
+        return self._start_time_after
+
+    @start_time_after.setter
+    def start_time_after(self, start_time_after):
+        r"""Sets the start_time_after of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：查询start_time晚于该时间点的记录（含该时间点），时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。
+
+        :param start_time_after: The start_time_after of this ListAuraStatementRecordsRequest.
+        :type start_time_after: int
+        """
+        self._start_time_after = start_time_after
+
+    @property
     def marker(self):
         r"""Gets the marker of this ListAuraStatementRecordsRequest.
 
@@ -348,6 +413,28 @@ class ListAuraStatementRecordsRequest:
         :type limit: int
         """
         self._limit = limit
+
+    @property
+    def statement_type(self):
+        r"""Gets the statement_type of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：作业类型过滤（SQL/JOB），不传时返回所有类型。 **约束限制**：不涉及。 **取值范围**：SQL、JOB。 **默认取值**：不涉及。
+
+        :return: The statement_type of this ListAuraStatementRecordsRequest.
+        :rtype: str
+        """
+        return self._statement_type
+
+    @statement_type.setter
+    def statement_type(self, statement_type):
+        r"""Sets the statement_type of this ListAuraStatementRecordsRequest.
+
+        **参数解释**：作业类型过滤（SQL/JOB），不传时返回所有类型。 **约束限制**：不涉及。 **取值范围**：SQL、JOB。 **默认取值**：不涉及。
+
+        :param statement_type: The statement_type of this ListAuraStatementRecordsRequest.
+        :type statement_type: str
+        """
+        self._statement_type = statement_type
 
     def to_dict(self):
         result = {}
