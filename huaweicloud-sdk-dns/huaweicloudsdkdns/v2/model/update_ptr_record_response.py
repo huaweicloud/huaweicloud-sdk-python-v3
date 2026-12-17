@@ -42,19 +42,19 @@ class UpdatePtrRecordResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param id: 反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        :param id: **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
         :type id: str
-        :param ptrdname: 反向解析记录对应的域名。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
         :type ptrdname: str
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
         :type ttl: int
-        :param address: 弹性公网IP的IP地址。
+        :param address: **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
         :type address: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
         :type status: str
-        :param action: 对该资源的当前操作。  取值范围：  CREATE：表示创建 UPDATE：表示更新 DELETE：表示删除 NONE：表示无操作
+        :param action: **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
         :type action: str
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
@@ -93,7 +93,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def id(self):
         r"""Gets the id of this UpdatePtrRecordResponse.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :return: The id of this UpdatePtrRecordResponse.
         :rtype: str
@@ -104,7 +104,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def id(self, id):
         r"""Sets the id of this UpdatePtrRecordResponse.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :param id: The id of this UpdatePtrRecordResponse.
         :type id: str
@@ -115,7 +115,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def ptrdname(self):
         r"""Gets the ptrdname of this UpdatePtrRecordResponse.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :return: The ptrdname of this UpdatePtrRecordResponse.
         :rtype: str
@@ -126,7 +126,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this UpdatePtrRecordResponse.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :param ptrdname: The ptrdname of this UpdatePtrRecordResponse.
         :type ptrdname: str
@@ -137,7 +137,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this UpdatePtrRecordResponse.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :return: The description of this UpdatePtrRecordResponse.
         :rtype: str
@@ -148,7 +148,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this UpdatePtrRecordResponse.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :param description: The description of this UpdatePtrRecordResponse.
         :type description: str
@@ -159,7 +159,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def ttl(self):
         r"""Gets the ttl of this UpdatePtrRecordResponse.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
 
         :return: The ttl of this UpdatePtrRecordResponse.
         :rtype: int
@@ -170,7 +170,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def ttl(self, ttl):
         r"""Sets the ttl of this UpdatePtrRecordResponse.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
 
         :param ttl: The ttl of this UpdatePtrRecordResponse.
         :type ttl: int
@@ -181,7 +181,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def address(self):
         r"""Gets the address of this UpdatePtrRecordResponse.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :return: The address of this UpdatePtrRecordResponse.
         :rtype: str
@@ -192,7 +192,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def address(self, address):
         r"""Sets the address of this UpdatePtrRecordResponse.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :param address: The address of this UpdatePtrRecordResponse.
         :type address: str
@@ -225,7 +225,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def action(self):
         r"""Gets the action of this UpdatePtrRecordResponse.
 
-        对该资源的当前操作。  取值范围：  CREATE：表示创建 UPDATE：表示更新 DELETE：表示删除 NONE：表示无操作
+        **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
 
         :return: The action of this UpdatePtrRecordResponse.
         :rtype: str
@@ -236,7 +236,7 @@ class UpdatePtrRecordResponse(SdkResponse):
     def action(self, action):
         r"""Sets the action of this UpdatePtrRecordResponse.
 
-        对该资源的当前操作。  取值范围：  CREATE：表示创建 UPDATE：表示更新 DELETE：表示删除 NONE：表示无操作
+        **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
 
         :param action: The action of this UpdatePtrRecordResponse.
         :type action: str

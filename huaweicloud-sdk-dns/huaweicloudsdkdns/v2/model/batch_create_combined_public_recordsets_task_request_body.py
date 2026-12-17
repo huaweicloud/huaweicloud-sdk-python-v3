@@ -37,15 +37,15 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param zone_names: **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_names: **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
         :type zone_names: list[str]
-        :param recordset_name_prefixes: **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param recordset_name_prefixes: **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
         :type recordset_name_prefixes: list[str]
-        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
         :type records: list[str]
         :param type: **参数解释：** 记录集的类型。 **约束限制：** 不涉及。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。  **默认取值：** 不涉及。
         :type type: str
-        :param line: **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
+        :param line: **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
         :type line: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 300
         :type ttl: int
@@ -74,7 +74,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def zone_names(self):
         r"""Gets the zone_names of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
 
         :return: The zone_names of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :rtype: list[str]
@@ -85,7 +85,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def zone_names(self, zone_names):
         r"""Sets the zone_names of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
 
         :param zone_names: The zone_names of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :type zone_names: list[str]
@@ -96,7 +96,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def recordset_name_prefixes(self):
         r"""Gets the recordset_name_prefixes of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
 
         :return: The recordset_name_prefixes of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :rtype: list[str]
@@ -107,7 +107,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def recordset_name_prefixes(self, recordset_name_prefixes):
         r"""Sets the recordset_name_prefixes of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 主机记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 主机记录。 该字段为字符串数组，每个元素为记录集名称的前缀，用于批量匹配以该前缀开头的记录集。 **约束限制：** 不涉及。
 
         :param recordset_name_prefixes: The recordset_name_prefixes of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :type recordset_name_prefixes: list[str]
@@ -118,7 +118,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def records(self):
         r"""Gets the records of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :return: The records of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :rtype: list[str]
@@ -129,7 +129,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def records(self, records):
         r"""Sets the records of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :param records: The records of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :type records: list[str]
@@ -162,7 +162,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def line(self):
         r"""Gets the line of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
+        **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
 
         :return: The line of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :rtype: str
@@ -173,7 +173,7 @@ class BatchCreateCombinedPublicRecordsetsTaskRequestBody:
     def line(self, line):
         r"""Sets the line of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
+        **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** default_view。
 
         :param line: The line of this BatchCreateCombinedPublicRecordsetsTaskRequestBody.
         :type line: str

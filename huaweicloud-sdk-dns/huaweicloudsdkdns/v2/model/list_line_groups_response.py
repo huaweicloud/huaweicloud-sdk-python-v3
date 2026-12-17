@@ -30,7 +30,7 @@ class ListLineGroupsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param linegroups: 列表对象。
+        :param linegroups: **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
         :type linegroups: list[:class:`huaweicloudsdkdns.v2.CreateLineGroupsResp`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListLineGroupsResponse(SdkResponse):
     def linegroups(self):
         r"""Gets the linegroups of this ListLineGroupsResponse.
 
-        列表对象。
+        **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
 
         :return: The linegroups of this ListLineGroupsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.CreateLineGroupsResp`]
@@ -62,7 +62,7 @@ class ListLineGroupsResponse(SdkResponse):
     def linegroups(self, linegroups):
         r"""Sets the linegroups of this ListLineGroupsResponse.
 
-        列表对象。
+        **参数解释：** 线路分组列表。 该字段为数组，每个元素包含线路分组ID、名称及所含线路等信息。
 
         :param linegroups: The linegroups of this ListLineGroupsResponse.
         :type linegroups: list[:class:`huaweicloudsdkdns.v2.CreateLineGroupsResp`]

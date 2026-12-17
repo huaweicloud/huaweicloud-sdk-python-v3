@@ -37,9 +37,9 @@ class Resource:
         :type relation_id: str
         :param namespace: **参数解释**： 服务指标命名空间。 **取值范围**： 不涉及
         :type namespace: str
-        :param dimensions: **参数解释** 指标维度信息
+        :param dimensions: **参数解释**： 指标维度信息
         :type dimensions: list[:class:`huaweicloudsdkces.v1.DimensionResp`]
-        :param status: **参数解释** 资源健康状态 **取值范围** - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
+        :param status: **参数解释**： 资源健康状态。 **取值范围**： - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
         :type status: str
         """
         
@@ -108,7 +108,7 @@ class Resource:
     def dimensions(self):
         r"""Gets the dimensions of this Resource.
 
-        **参数解释** 指标维度信息
+        **参数解释**： 指标维度信息
 
         :return: The dimensions of this Resource.
         :rtype: list[:class:`huaweicloudsdkces.v1.DimensionResp`]
@@ -119,7 +119,7 @@ class Resource:
     def dimensions(self, dimensions):
         r"""Sets the dimensions of this Resource.
 
-        **参数解释** 指标维度信息
+        **参数解释**： 指标维度信息
 
         :param dimensions: The dimensions of this Resource.
         :type dimensions: list[:class:`huaweicloudsdkces.v1.DimensionResp`]
@@ -130,7 +130,7 @@ class Resource:
     def status(self):
         r"""Gets the status of this Resource.
 
-        **参数解释** 资源健康状态 **取值范围** - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
+        **参数解释**： 资源健康状态。 **取值范围**： - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
 
         :return: The status of this Resource.
         :rtype: str
@@ -141,7 +141,7 @@ class Resource:
     def status(self, status):
         r"""Sets the status of this Resource.
 
-        **参数解释** 资源健康状态 **取值范围** - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
+        **参数解释**： 资源健康状态。 **取值范围**： - health: 表示无告警 - unhealth: 表示告警中 - no_alarm_rule: 表示未设置告警规则 
 
         :param status: The status of this Resource.
         :type status: str

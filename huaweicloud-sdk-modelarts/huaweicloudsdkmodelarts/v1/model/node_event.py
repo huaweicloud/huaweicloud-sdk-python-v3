@@ -20,6 +20,7 @@ class NodeEvent:
         'node_name': 'str',
         'instance_id': 'str',
         'instance_type': 'str',
+        'private_ip': 'str',
         'under_lying_instance_id': 'str',
         'flavor_support_redeploy': 'bool',
         'pool_name': 'str',
@@ -37,6 +38,7 @@ class NodeEvent:
         'node_name': 'nodeName',
         'instance_id': 'instanceId',
         'instance_type': 'instanceType',
+        'private_ip': 'privateIp',
         'under_lying_instance_id': 'underLyingInstanceId',
         'flavor_support_redeploy': 'flavorSupportRedeploy',
         'pool_name': 'poolName',
@@ -48,7 +50,7 @@ class NodeEvent:
         'job_progress': 'jobProgress'
     }
 
-    def __init__(self, event_id=None, is_fault_node=None, node_name=None, instance_id=None, instance_type=None, under_lying_instance_id=None, flavor_support_redeploy=None, pool_name=None, pool_display_name=None, state=None, publish_time=None, start_time=None, finish_time=None, job_progress=None):
+    def __init__(self, event_id=None, is_fault_node=None, node_name=None, instance_id=None, instance_type=None, private_ip=None, under_lying_instance_id=None, flavor_support_redeploy=None, pool_name=None, pool_display_name=None, state=None, publish_time=None, start_time=None, finish_time=None, job_progress=None):
         r"""NodeEvent
 
         The model defined in huaweicloud sdk
@@ -63,6 +65,8 @@ class NodeEvent:
         :type instance_id: str
         :param instance_type: **参数解释**：实例类型。 **取值范围**：不涉及。
         :type instance_type: str
+        :param private_ip: **参数解释**：节点私有IP。 **取值范围**：不涉及。
+        :type private_ip: str
         :param under_lying_instance_id: **参数解释**：底层实例Id。 **取值范围**：不涉及。
         :type under_lying_instance_id: str
         :param flavor_support_redeploy: **参数解释**：节点规格是否支持重部署。 **取值范围**：不涉及。
@@ -90,6 +94,7 @@ class NodeEvent:
         self._node_name = None
         self._instance_id = None
         self._instance_type = None
+        self._private_ip = None
         self._under_lying_instance_id = None
         self._flavor_support_redeploy = None
         self._pool_name = None
@@ -111,6 +116,8 @@ class NodeEvent:
             self.instance_id = instance_id
         if instance_type is not None:
             self.instance_type = instance_type
+        if private_ip is not None:
+            self.private_ip = private_ip
         if under_lying_instance_id is not None:
             self.under_lying_instance_id = under_lying_instance_id
         if flavor_support_redeploy is not None:
@@ -239,6 +246,28 @@ class NodeEvent:
         :type instance_type: str
         """
         self._instance_type = instance_type
+
+    @property
+    def private_ip(self):
+        r"""Gets the private_ip of this NodeEvent.
+
+        **参数解释**：节点私有IP。 **取值范围**：不涉及。
+
+        :return: The private_ip of this NodeEvent.
+        :rtype: str
+        """
+        return self._private_ip
+
+    @private_ip.setter
+    def private_ip(self, private_ip):
+        r"""Sets the private_ip of this NodeEvent.
+
+        **参数解释**：节点私有IP。 **取值范围**：不涉及。
+
+        :param private_ip: The private_ip of this NodeEvent.
+        :type private_ip: str
+        """
+        self._private_ip = private_ip
 
     @property
     def under_lying_instance_id(self):

@@ -31,7 +31,7 @@ class ShowBatchOperationTaskRequest:
 
         The model defined in huaweicloud sdk
 
-        :param task_id: **参数解释：** 批量操作任务的ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param task_id: **参数解释：** 批量操作任务的ID。 获取方式：通过查询批量任务列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type task_id: str
         :param error_item_limit: **参数解释：** 分页查询时配置每页返回的失败条目个数。 **约束限制：** 不涉及。 **取值范围：** 0~500。 **默认取值：** 500
         :type error_item_limit: int
@@ -56,7 +56,7 @@ class ShowBatchOperationTaskRequest:
     def task_id(self):
         r"""Gets the task_id of this ShowBatchOperationTaskRequest.
 
-        **参数解释：** 批量操作任务的ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 批量操作任务的ID。 获取方式：通过查询批量任务列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The task_id of this ShowBatchOperationTaskRequest.
         :rtype: str
@@ -67,7 +67,7 @@ class ShowBatchOperationTaskRequest:
     def task_id(self, task_id):
         r"""Sets the task_id of this ShowBatchOperationTaskRequest.
 
-        **参数解释：** 批量操作任务的ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 批量操作任务的ID。 获取方式：通过查询批量任务列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param task_id: The task_id of this ShowBatchOperationTaskRequest.
         :type task_id: str

@@ -27,7 +27,7 @@ class RouterForRule:
 
         The model defined in huaweicloud sdk
 
-        :param router_id: Router(VPC)所属VPC的ID。
+        :param router_id: **参数解释：** Router(VPC)所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type router_id: str
         """
         
@@ -42,7 +42,7 @@ class RouterForRule:
     def router_id(self):
         r"""Gets the router_id of this RouterForRule.
 
-        Router(VPC)所属VPC的ID。
+        **参数解释：** Router(VPC)所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The router_id of this RouterForRule.
         :rtype: str
@@ -53,7 +53,7 @@ class RouterForRule:
     def router_id(self, router_id):
         r"""Sets the router_id of this RouterForRule.
 
-        Router(VPC)所属VPC的ID。
+        **参数解释：** Router(VPC)所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param router_id: The router_id of this RouterForRule.
         :type router_id: str

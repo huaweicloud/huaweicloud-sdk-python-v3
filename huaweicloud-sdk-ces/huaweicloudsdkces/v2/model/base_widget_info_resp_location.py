@@ -33,13 +33,13 @@ class BaseWidgetInfoRespLocation:
 
         The model defined in huaweicloud sdk
 
-        :param top: **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647 
+        :param top: **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。 
         :type top: int
-        :param left: **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9 
+        :param left: **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。 
         :type left: int
-        :param width: **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12 
+        :param width: **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。 
         :type width: int
-        :param height: **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647 
+        :param height: **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。 
         :type height: int
         """
         
@@ -60,7 +60,7 @@ class BaseWidgetInfoRespLocation:
     def top(self):
         r"""Gets the top of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647 
+        **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。 
 
         :return: The top of this BaseWidgetInfoRespLocation.
         :rtype: int
@@ -71,7 +71,7 @@ class BaseWidgetInfoRespLocation:
     def top(self, top):
         r"""Sets the top of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图的上坐标              **取值范围** 最小值为0，最大值为2147483647 
+        **参数解释**： 监控视图的上坐标。 **取值范围**： 最小值为0，最大值为2147483647。 
 
         :param top: The top of this BaseWidgetInfoRespLocation.
         :type top: int
@@ -82,7 +82,7 @@ class BaseWidgetInfoRespLocation:
     def left(self):
         r"""Gets the left of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9 
+        **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。 
 
         :return: The left of this BaseWidgetInfoRespLocation.
         :rtype: int
@@ -93,7 +93,7 @@ class BaseWidgetInfoRespLocation:
     def left(self, left):
         r"""Sets the left of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图的左坐标              **取值范围** 最小值为0，最大值为9 
+        **参数解释**： 监控视图的左坐标。 **取值范围**： 最小值为0，最大值为9。 
 
         :param left: The left of this BaseWidgetInfoRespLocation.
         :type left: int
@@ -104,7 +104,7 @@ class BaseWidgetInfoRespLocation:
     def width(self):
         r"""Gets the width of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12 
+        **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。 
 
         :return: The width of this BaseWidgetInfoRespLocation.
         :rtype: int
@@ -115,7 +115,7 @@ class BaseWidgetInfoRespLocation:
     def width(self, width):
         r"""Sets the width of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图图表宽度               **取值范围** 最小值为3，最大值为12 
+        **参数解释**： 监控视图图表宽度。 **取值范围**： 最小值为3，最大值为12。 
 
         :param width: The width of this BaseWidgetInfoRespLocation.
         :type width: int
@@ -126,7 +126,7 @@ class BaseWidgetInfoRespLocation:
     def height(self):
         r"""Gets the height of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647 
+        **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。 
 
         :return: The height of this BaseWidgetInfoRespLocation.
         :rtype: int
@@ -137,7 +137,7 @@ class BaseWidgetInfoRespLocation:
     def height(self, height):
         r"""Sets the height of this BaseWidgetInfoRespLocation.
 
-        **参数解释** 监控视图图表高度             **取值范围** 最小值为3，最大值为2147483647 
+        **参数解释**： 监控视图图表高度。 **取值范围**： 最小值为3，最大值为2147483647。 
 
         :param height: The height of this BaseWidgetInfoRespLocation.
         :type height: int

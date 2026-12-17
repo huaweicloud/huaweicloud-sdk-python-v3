@@ -31,9 +31,9 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest:
 
         The model defined in huaweicloud sdk
 
-        :param one_click_alarm_id: **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及 
+        :param one_click_alarm_id: **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及 
         :type one_click_alarm_id: str
-        :param alarm_id: **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及 
+        :param alarm_id: **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及 
         :type alarm_id: str
         :param body: Body of the BatchUpdateOneClickAlarmPoliciesEnabledStateRequest
         :type body: :class:`huaweicloudsdkces.v2.BatchEnableAlarmPoliciesRequestBody`
@@ -55,7 +55,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest:
     def one_click_alarm_id(self):
         r"""Gets the one_click_alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
 
-        **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及 
+        **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及 
 
         :return: The one_click_alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
         :rtype: str
@@ -66,7 +66,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest:
     def one_click_alarm_id(self, one_click_alarm_id):
         r"""Sets the one_click_alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
 
-        **参数解释** 一键告警ID **约束限制** 不涉及 **取值范围** 长度为1到64字符，只能包含字母数字 **默认取值** 不涉及 
+        **参数解释**： 一键告警ID，通过[[查询一键告警列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarms.html)](tag:hc)[[查询一键告警列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarms.html)](tag:hk)[[查询一键告警列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarms.html)](tag:hws_eu)[[查询一键告警列表](ListOneClickAlarms.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取一键告警ID。 **约束限制**： 不涉及 **取值范围**： 长度为1到64字符，只能包含字母数字。 **默认取值**： 不涉及 
 
         :param one_click_alarm_id: The one_click_alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
         :type one_click_alarm_id: str
@@ -77,7 +77,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest:
     def alarm_id(self):
         r"""Gets the alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
 
-        **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及 
+        **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及 
 
         :return: The alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
         :rtype: str
@@ -88,7 +88,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateRequest:
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
 
-        **参数解释** 告警规则ID **约束限制** 不涉及 **取值范围** 以al开头，后跟22个数字或字母。 **默认取值** 不涉及 
+        **参数解释**： 告警规则ID **约束限制**： 不涉及 **取值范围**： 以al开头，后跟22个数字或字母。 **默认取值**： 不涉及 
 
         :param alarm_id: The alarm_id of this BatchUpdateOneClickAlarmPoliciesEnabledStateRequest.
         :type alarm_id: str

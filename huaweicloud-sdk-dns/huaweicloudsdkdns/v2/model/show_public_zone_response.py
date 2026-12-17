@@ -62,11 +62,11 @@ class ShowPublicZoneResponse(SdkResponse):
         :type id: str
         :param name: **参数解释：** 域名。 **取值范围：** 不涉及。
         :type name: str
-        :param description: **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+        :param description: **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
         :type description: str
         :param email: **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **取值范围：** 不涉及。
         :type email: str
-        :param zone_type: **参数解释：** 域名类型。 **取值范围：** public：公网域名
+        :param zone_type: **参数解释：** 域名类型。 **取值范围：** - public：公网域名
         :type zone_type: str
         :param ttl: **参数解释：** 该域名下SOA记录中的有效缓存时间，以秒为单位。 **取值范围：** 1~2147483647。
         :type ttl: int
@@ -78,13 +78,13 @@ class ShowPublicZoneResponse(SdkResponse):
         :type record_num: int
         :param pool_id: **参数解释：** 托管该域名的pool，由系统分配。 **取值范围：** 不涉及。
         :type pool_id: str
-        :param created_at: **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param created_at: **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
-        :param updated_at: **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param updated_at: **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。
         :type enterprise_project_id: str
-        :param masters: **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+        :param masters: **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
         :type masters: list[str]
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
@@ -193,7 +193,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+        **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
 
         :return: The description of this ShowPublicZoneResponse.
         :rtype: str
@@ -204,7 +204,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的描述信息。 **取值范围：** 长度不超过255个字符。
+        **参数解释：** 域名的描述信息，长度不超过255个字符。 **取值范围：** 不涉及。
 
         :param description: The description of this ShowPublicZoneResponse.
         :type description: str
@@ -237,7 +237,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def zone_type(self):
         r"""Gets the zone_type of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名类型。 **取值范围：** public：公网域名
+        **参数解释：** 域名类型。 **取值范围：** - public：公网域名
 
         :return: The zone_type of this ShowPublicZoneResponse.
         :rtype: str
@@ -248,7 +248,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def zone_type(self, zone_type):
         r"""Sets the zone_type of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名类型。 **取值范围：** public：公网域名
+        **参数解释：** 域名类型。 **取值范围：** - public：公网域名
 
         :param zone_type: The zone_type of this ShowPublicZoneResponse.
         :type zone_type: str
@@ -369,7 +369,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this ShowPublicZoneResponse.
         :rtype: str
@@ -380,7 +380,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 域名的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this ShowPublicZoneResponse.
         :type created_at: str
@@ -391,7 +391,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this ShowPublicZoneResponse.
         :rtype: str
@@ -402,7 +402,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this ShowPublicZoneResponse.
 
-        **参数解释：** 域名的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 域名的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this ShowPublicZoneResponse.
         :type updated_at: str
@@ -435,7 +435,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def masters(self):
         r"""Gets the masters of this ShowPublicZoneResponse.
 
-        **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+        **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
 
         :return: The masters of this ShowPublicZoneResponse.
         :rtype: list[str]
@@ -446,7 +446,7 @@ class ShowPublicZoneResponse(SdkResponse):
     def masters(self, masters):
         r"""Sets the masters of this ShowPublicZoneResponse.
 
-        **参数解释：** 主从模式中，从DNS服务器获取DNS信息。 **取值范围：** 不涉及。
+        **参数解释：** 主从模式中，从DNS服务器获取DNS信息。目前暂未使用。该字段为字符串数组，每个元素为主DNS服务器的IP地址。
 
         :param masters: The masters of this ShowPublicZoneResponse.
         :type masters: list[str]

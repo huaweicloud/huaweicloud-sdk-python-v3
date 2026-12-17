@@ -29,9 +29,9 @@ class IpaddressInfo:
 
         The model defined in huaweicloud sdk
 
-        :param subnet_id: 子网的ID。
+        :param subnet_id: **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type subnet_id: str
-        :param ip: 自定义IP地址，需在子网的网段内部。
+        :param ip: **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ip: str
         """
         
@@ -49,7 +49,7 @@ class IpaddressInfo:
     def subnet_id(self):
         r"""Gets the subnet_id of this IpaddressInfo.
 
-        子网的ID。
+        **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The subnet_id of this IpaddressInfo.
         :rtype: str
@@ -60,7 +60,7 @@ class IpaddressInfo:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this IpaddressInfo.
 
-        子网的ID。
+        **参数解释：** 子网的ID。 获取方式：通过查询虚拟私有云VPC子网列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param subnet_id: The subnet_id of this IpaddressInfo.
         :type subnet_id: str
@@ -71,7 +71,7 @@ class IpaddressInfo:
     def ip(self):
         r"""Gets the ip of this IpaddressInfo.
 
-        自定义IP地址，需在子网的网段内部。
+        **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ip of this IpaddressInfo.
         :rtype: str
@@ -82,7 +82,7 @@ class IpaddressInfo:
     def ip(self, ip):
         r"""Sets the ip of this IpaddressInfo.
 
-        自定义IP地址，需在子网的网段内部。
+        **参数解释：** 自定义IP地址，需在子网的网段内部。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ip: The ip of this IpaddressInfo.
         :type ip: str

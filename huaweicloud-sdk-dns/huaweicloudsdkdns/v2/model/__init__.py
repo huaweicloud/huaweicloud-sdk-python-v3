@@ -4,6 +4,7 @@ from __future__ import absolute_import
 
 # import models into model package
 from huaweicloudsdkdns.v2.model.alias_target import AliasTarget
+from huaweicloudsdkdns.v2.model.alias_target_req import AliasTargetReq
 from huaweicloudsdkdns.v2.model.associate_endpoint_ipaddress_request import AssociateEndpointIpaddressRequest
 from huaweicloudsdkdns.v2.model.associate_endpoint_ipaddress_response import AssociateEndpointIpaddressResponse
 from huaweicloudsdkdns.v2.model.associate_or_disassociate_router_with_rule_request_body import AssociateOrDisassociateRouterWithRuleRequestBody
@@ -243,6 +244,7 @@ from huaweicloudsdkdns.v2.model.restore_ptr_record_response import RestorePtrRec
 from huaweicloudsdkdns.v2.model.restore_ptr_req import RestorePtrReq
 from huaweicloudsdkdns.v2.model.router import Router
 from huaweicloudsdkdns.v2.model.router_for_rule import RouterForRule
+from huaweicloudsdkdns.v2.model.router_req import RouterReq
 from huaweicloudsdkdns.v2.model.router_with_status import RouterWithStatus
 from huaweicloudsdkdns.v2.model.rset_resolution_instances import RsetResolutionInstances
 from huaweicloudsdkdns.v2.model.set_private_zone_proxy_pattern_request import SetPrivateZoneProxyPatternRequest
@@ -309,7 +311,9 @@ from huaweicloudsdkdns.v2.model.show_zone_name_server_request import ShowZoneNam
 from huaweicloudsdkdns.v2.model.show_zone_name_server_response import ShowZoneNameServerResponse
 from huaweicloudsdkdns.v2.model.system_line import SystemLine
 from huaweicloudsdkdns.v2.model.tag import Tag
+from huaweicloudsdkdns.v2.model.tag_req import TagReq
 from huaweicloudsdkdns.v2.model.tag_values import TagValues
+from huaweicloudsdkdns.v2.model.tag_values_req import TagValuesReq
 from huaweicloudsdkdns.v2.model.update_custom_line_request import UpdateCustomLineRequest
 from huaweicloudsdkdns.v2.model.update_custom_line_request_body import UpdateCustomLineRequestBody
 from huaweicloudsdkdns.v2.model.update_custom_line_response import UpdateCustomLineResponse

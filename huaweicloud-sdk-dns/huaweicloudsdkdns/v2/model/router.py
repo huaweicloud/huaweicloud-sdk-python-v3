@@ -31,9 +31,9 @@ class Router:
 
         The model defined in huaweicloud sdk
 
-        :param router_id: 关联VPC的ID。
+        :param router_id: **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
         :type router_id: str
-        :param router_region: 关联VPC所在的region。
+        :param router_region: **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
         :type router_region: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
         :type status: str
@@ -56,7 +56,7 @@ class Router:
     def router_id(self):
         r"""Gets the router_id of this Router.
 
-        关联VPC的ID。
+        **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
 
         :return: The router_id of this Router.
         :rtype: str
@@ -67,7 +67,7 @@ class Router:
     def router_id(self, router_id):
         r"""Sets the router_id of this Router.
 
-        关联VPC的ID。
+        **参数解释：** 关联VPC的ID。 **取值范围：** 不涉及。
 
         :param router_id: The router_id of this Router.
         :type router_id: str
@@ -78,7 +78,7 @@ class Router:
     def router_region(self):
         r"""Gets the router_region of this Router.
 
-        关联VPC所在的region。
+        **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
 
         :return: The router_region of this Router.
         :rtype: str
@@ -89,7 +89,7 @@ class Router:
     def router_region(self, router_region):
         r"""Sets the router_region of this Router.
 
-        关联VPC所在的region。
+        **参数解释：** 关联VPC所在的region。 **取值范围：** 不涉及。
 
         :param router_region: The router_region of this Router.
         :type router_region: str

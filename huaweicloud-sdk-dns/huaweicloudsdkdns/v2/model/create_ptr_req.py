@@ -19,7 +19,7 @@ class CreatePtrReq:
         'description': 'str',
         'ttl': 'int',
         'enterprise_project_id': 'str',
-        'tags': 'list[Tag]'
+        'tags': 'list[TagReq]'
     }
 
     attribute_map = {
@@ -35,16 +35,16 @@ class CreatePtrReq:
 
         The model defined in huaweicloud sdk
 
-        :param ptrdname: 反向解析记录对应的域名。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ptrdname: str
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
         :type ttl: int
-        :param enterprise_project_id: 反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        :param enterprise_project_id: **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\&quot;-\&quot;连字符的UUID格式，或者是字符串\&quot;0\&quot;。\&quot;0\&quot;表示默认企业项目。 **默认取值：** 0
         :type enterprise_project_id: str
-        :param tags: 资源标签。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         
         
@@ -70,7 +70,7 @@ class CreatePtrReq:
     def ptrdname(self):
         r"""Gets the ptrdname of this CreatePtrReq.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ptrdname of this CreatePtrReq.
         :rtype: str
@@ -81,7 +81,7 @@ class CreatePtrReq:
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this CreatePtrReq.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ptrdname: The ptrdname of this CreatePtrReq.
         :type ptrdname: str
@@ -92,7 +92,7 @@ class CreatePtrReq:
     def description(self):
         r"""Gets the description of this CreatePtrReq.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The description of this CreatePtrReq.
         :rtype: str
@@ -103,7 +103,7 @@ class CreatePtrReq:
     def description(self, description):
         r"""Sets the description of this CreatePtrReq.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param description: The description of this CreatePtrReq.
         :type description: str
@@ -114,7 +114,7 @@ class CreatePtrReq:
     def ttl(self):
         r"""Gets the ttl of this CreatePtrReq.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :return: The ttl of this CreatePtrReq.
         :rtype: int
@@ -125,7 +125,7 @@ class CreatePtrReq:
     def ttl(self, ttl):
         r"""Sets the ttl of this CreatePtrReq.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :param ttl: The ttl of this CreatePtrReq.
         :type ttl: int
@@ -136,7 +136,7 @@ class CreatePtrReq:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreatePtrReq.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
 
         :return: The enterprise_project_id of this CreatePtrReq.
         :rtype: str
@@ -147,7 +147,7 @@ class CreatePtrReq:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreatePtrReq.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
 
         :param enterprise_project_id: The enterprise_project_id of this CreatePtrReq.
         :type enterprise_project_id: str
@@ -158,10 +158,10 @@ class CreatePtrReq:
     def tags(self):
         r"""Gets the tags of this CreatePtrReq.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :return: The tags of this CreatePtrReq.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -169,10 +169,10 @@ class CreatePtrReq:
     def tags(self, tags):
         r"""Sets the tags of this CreatePtrReq.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :param tags: The tags of this CreatePtrReq.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 

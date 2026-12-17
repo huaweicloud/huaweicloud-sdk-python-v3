@@ -31,11 +31,11 @@ class NsRecords:
 
         The model defined in huaweicloud sdk
 
-        :param hostname: 主机名。  当为内网名称服务器时，此值为空。
+        :param hostname: **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
         :type hostname: str
-        :param address: 名称服务器地址。  当为公网名称服务器时，此值为空。
+        :param address: **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
         :type address: str
-        :param priority: 优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+        :param priority: **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
         :type priority: int
         """
         
@@ -57,7 +57,7 @@ class NsRecords:
     def hostname(self):
         r"""Gets the hostname of this NsRecords.
 
-        主机名。  当为内网名称服务器时，此值为空。
+        **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
 
         :return: The hostname of this NsRecords.
         :rtype: str
@@ -68,7 +68,7 @@ class NsRecords:
     def hostname(self, hostname):
         r"""Sets the hostname of this NsRecords.
 
-        主机名。  当为内网名称服务器时，此值为空。
+        **参数解释：** 主机名。当为内网名称服务器时，此值为空。 **取值范围：** 不涉及。
 
         :param hostname: The hostname of this NsRecords.
         :type hostname: str
@@ -79,7 +79,7 @@ class NsRecords:
     def address(self):
         r"""Gets the address of this NsRecords.
 
-        名称服务器地址。  当为公网名称服务器时，此值为空。
+        **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
 
         :return: The address of this NsRecords.
         :rtype: str
@@ -90,7 +90,7 @@ class NsRecords:
     def address(self, address):
         r"""Sets the address of this NsRecords.
 
-        名称服务器地址。  当为公网名称服务器时，此值为空。
+        **参数解释：** 名称服务器地址。当为公网名称服务器时，此值为空。 **取值范围：** 不涉及。
 
         :param address: The address of this NsRecords.
         :type address: str
@@ -101,7 +101,7 @@ class NsRecords:
     def priority(self):
         r"""Gets the priority of this NsRecords.
 
-        优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+        **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
 
         :return: The priority of this NsRecords.
         :rtype: int
@@ -112,7 +112,7 @@ class NsRecords:
     def priority(self, priority):
         r"""Sets the priority of this NsRecords.
 
-        优先级。  示例：  如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。
+        **参数解释：** 优先级。示例：如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
 
         :param priority: The priority of this NsRecords.
         :type priority: int

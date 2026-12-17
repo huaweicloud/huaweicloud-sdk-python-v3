@@ -27,7 +27,7 @@ class ShowAuthorizeTxtRecordRequest:
 
         The model defined in huaweicloud sdk
 
-        :param zone_name: 待创建的子域名。
+        :param zone_name: **参数解释：** 待查询的子域名。 **约束限制：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_name: str
         """
         
@@ -42,7 +42,7 @@ class ShowAuthorizeTxtRecordRequest:
     def zone_name(self):
         r"""Gets the zone_name of this ShowAuthorizeTxtRecordRequest.
 
-        待创建的子域名。
+        **参数解释：** 待查询的子域名。 **约束限制：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_name of this ShowAuthorizeTxtRecordRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowAuthorizeTxtRecordRequest:
     def zone_name(self, zone_name):
         r"""Sets the zone_name of this ShowAuthorizeTxtRecordRequest.
 
-        待创建的子域名。
+        **参数解释：** 待查询的子域名。 **约束限制：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_name: The zone_name of this ShowAuthorizeTxtRecordRequest.
         :type zone_name: str

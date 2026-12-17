@@ -27,7 +27,8 @@ class CreateSupabaseApplicationRequestBody:
         'storage_component': 'SupabaseStorageComponentConfig',
         'manage_type': 'str',
         'managed_instance': 'SupabaseInstanceCreateRequest',
-        'existing_instance': 'SupabaseExistingInstanceRequest'
+        'existing_instance': 'SupabaseExistingInstanceRequest',
+        'eip': 'SupabaseEipConfig'
     }
 
     attribute_map = {
@@ -43,10 +44,11 @@ class CreateSupabaseApplicationRequestBody:
         'storage_component': 'storage_component',
         'manage_type': 'manage_type',
         'managed_instance': 'managed_instance',
-        'existing_instance': 'existing_instance'
+        'existing_instance': 'existing_instance',
+        'eip': 'eip'
     }
 
-    def __init__(self, name=None, basic_config=None, version=None, mode=None, flavor_ref=None, availability_zone=None, data_vip=None, security_group_id=None, password=None, storage_component=None, manage_type=None, managed_instance=None, existing_instance=None):
+    def __init__(self, name=None, basic_config=None, version=None, mode=None, flavor_ref=None, availability_zone=None, data_vip=None, security_group_id=None, password=None, storage_component=None, manage_type=None, managed_instance=None, existing_instance=None, eip=None):
         r"""CreateSupabaseApplicationRequestBody
 
         The model defined in huaweicloud sdk
@@ -57,11 +59,11 @@ class CreateSupabaseApplicationRequestBody:
         :type basic_config: :class:`huaweicloudsdkrds.v3.SupabaseAppBasicConfig`
         :param version: Supabase版本号，格式 x.y.z。
         :type version: str
-        :param mode: 部署模式。当前仅支持Single。
+        :param mode: 部署模式。Single为单机，Ha为主备（两个节点）。
         :type mode: str
-        :param flavor_ref: 规格码，格式 rds.supabase.{...}。
+        :param flavor_ref: 规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
         :type flavor_ref: str
-        :param availability_zone: 可用区ID。Single模式下为1个可用区。
+        :param availability_zone: 可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
         :type availability_zone: str
         :param data_vip: 指定实例内网IP（可选）。IPv4格式。
         :type data_vip: str
@@ -77,6 +79,8 @@ class CreateSupabaseApplicationRequestBody:
         :type managed_instance: :class:`huaweicloudsdkrds.v3.SupabaseInstanceCreateRequest`
         :param existing_instance: 
         :type existing_instance: :class:`huaweicloudsdkrds.v3.SupabaseExistingInstanceRequest`
+        :param eip: 
+        :type eip: :class:`huaweicloudsdkrds.v3.SupabaseEipConfig`
         """
         
         
@@ -94,6 +98,7 @@ class CreateSupabaseApplicationRequestBody:
         self._manage_type = None
         self._managed_instance = None
         self._existing_instance = None
+        self._eip = None
         self.discriminator = None
 
         self.name = name
@@ -114,6 +119,8 @@ class CreateSupabaseApplicationRequestBody:
             self.managed_instance = managed_instance
         if existing_instance is not None:
             self.existing_instance = existing_instance
+        if eip is not None:
+            self.eip = eip
 
     @property
     def name(self):
@@ -181,7 +188,7 @@ class CreateSupabaseApplicationRequestBody:
     def mode(self):
         r"""Gets the mode of this CreateSupabaseApplicationRequestBody.
 
-        部署模式。当前仅支持Single。
+        部署模式。Single为单机，Ha为主备（两个节点）。
 
         :return: The mode of this CreateSupabaseApplicationRequestBody.
         :rtype: str
@@ -192,7 +199,7 @@ class CreateSupabaseApplicationRequestBody:
     def mode(self, mode):
         r"""Sets the mode of this CreateSupabaseApplicationRequestBody.
 
-        部署模式。当前仅支持Single。
+        部署模式。Single为单机，Ha为主备（两个节点）。
 
         :param mode: The mode of this CreateSupabaseApplicationRequestBody.
         :type mode: str
@@ -203,7 +210,7 @@ class CreateSupabaseApplicationRequestBody:
     def flavor_ref(self):
         r"""Gets the flavor_ref of this CreateSupabaseApplicationRequestBody.
 
-        规格码，格式 rds.supabase.{...}。
+        规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
 
         :return: The flavor_ref of this CreateSupabaseApplicationRequestBody.
         :rtype: str
@@ -214,7 +221,7 @@ class CreateSupabaseApplicationRequestBody:
     def flavor_ref(self, flavor_ref):
         r"""Sets the flavor_ref of this CreateSupabaseApplicationRequestBody.
 
-        规格码，格式 rds.supabase.{...}。
+        规格码，格式 rds.supabase.{...}。Single模式如rds.supabase.n1.large.2；Ha模式必须以.ha结尾，如rds.supabase.n1.large.2.ha。
 
         :param flavor_ref: The flavor_ref of this CreateSupabaseApplicationRequestBody.
         :type flavor_ref: str
@@ -225,7 +232,7 @@ class CreateSupabaseApplicationRequestBody:
     def availability_zone(self):
         r"""Gets the availability_zone of this CreateSupabaseApplicationRequestBody.
 
-        可用区ID。Single模式下为1个可用区。
+        可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
 
         :return: The availability_zone of this CreateSupabaseApplicationRequestBody.
         :rtype: str
@@ -236,7 +243,7 @@ class CreateSupabaseApplicationRequestBody:
     def availability_zone(self, availability_zone):
         r"""Sets the availability_zone of this CreateSupabaseApplicationRequestBody.
 
-        可用区ID。Single模式下为1个可用区。
+        可用区ID。Single模式下为1个可用区；Ha模式下为2个可用区，以英文逗号分隔，第一个为主节点可用区。
 
         :param availability_zone: The availability_zone of this CreateSupabaseApplicationRequestBody.
         :type availability_zone: str
@@ -384,6 +391,24 @@ class CreateSupabaseApplicationRequestBody:
         :type existing_instance: :class:`huaweicloudsdkrds.v3.SupabaseExistingInstanceRequest`
         """
         self._existing_instance = existing_instance
+
+    @property
+    def eip(self):
+        r"""Gets the eip of this CreateSupabaseApplicationRequestBody.
+
+        :return: The eip of this CreateSupabaseApplicationRequestBody.
+        :rtype: :class:`huaweicloudsdkrds.v3.SupabaseEipConfig`
+        """
+        return self._eip
+
+    @eip.setter
+    def eip(self, eip):
+        r"""Sets the eip of this CreateSupabaseApplicationRequestBody.
+
+        :param eip: The eip of this CreateSupabaseApplicationRequestBody.
+        :type eip: :class:`huaweicloudsdkrds.v3.SupabaseEipConfig`
+        """
+        self._eip = eip
 
     def to_dict(self):
         result = {}

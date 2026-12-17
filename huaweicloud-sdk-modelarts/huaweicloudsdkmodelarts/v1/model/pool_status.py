@@ -22,7 +22,9 @@ class PoolStatus:
         'driver': 'PoolStatusDriver',
         'parent': 'str',
         'root': 'str',
-        'clusters': 'PoolStatusClusters'
+        'clusters': 'PoolStatusClusters',
+        'node_fragmentation': 'NodeFragmentation',
+        'node_pool_fragmentation': 'list[NodeFragmentation]'
     }
 
     attribute_map = {
@@ -33,10 +35,12 @@ class PoolStatus:
         'driver': 'driver',
         'parent': 'parent',
         'root': 'root',
-        'clusters': 'clusters'
+        'clusters': 'clusters',
+        'node_fragmentation': 'nodeFragmentation',
+        'node_pool_fragmentation': 'nodePoolFragmentation'
     }
 
-    def __init__(self, phase=None, message=None, resources=None, scope=None, driver=None, parent=None, root=None, clusters=None):
+    def __init__(self, phase=None, message=None, resources=None, scope=None, driver=None, parent=None, root=None, clusters=None, node_fragmentation=None, node_pool_fragmentation=None):
         r"""PoolStatus
 
         The model defined in huaweicloud sdk
@@ -57,6 +61,10 @@ class PoolStatus:
         :type root: str
         :param clusters: 
         :type clusters: :class:`huaweicloudsdkmodelarts.v1.PoolStatusClusters`
+        :param node_fragmentation: 
+        :type node_fragmentation: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
+        :param node_pool_fragmentation: 按节点池统计节点碎片。
+        :type node_pool_fragmentation: list[:class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`]
         """
         
         
@@ -69,6 +77,8 @@ class PoolStatus:
         self._parent = None
         self._root = None
         self._clusters = None
+        self._node_fragmentation = None
+        self._node_pool_fragmentation = None
         self.discriminator = None
 
         self.phase = phase
@@ -86,6 +96,10 @@ class PoolStatus:
             self.root = root
         if clusters is not None:
             self.clusters = clusters
+        if node_fragmentation is not None:
+            self.node_fragmentation = node_fragmentation
+        if node_pool_fragmentation is not None:
+            self.node_pool_fragmentation = node_pool_fragmentation
 
     @property
     def phase(self):
@@ -250,6 +264,46 @@ class PoolStatus:
         :type clusters: :class:`huaweicloudsdkmodelarts.v1.PoolStatusClusters`
         """
         self._clusters = clusters
+
+    @property
+    def node_fragmentation(self):
+        r"""Gets the node_fragmentation of this PoolStatus.
+
+        :return: The node_fragmentation of this PoolStatus.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
+        """
+        return self._node_fragmentation
+
+    @node_fragmentation.setter
+    def node_fragmentation(self, node_fragmentation):
+        r"""Sets the node_fragmentation of this PoolStatus.
+
+        :param node_fragmentation: The node_fragmentation of this PoolStatus.
+        :type node_fragmentation: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
+        """
+        self._node_fragmentation = node_fragmentation
+
+    @property
+    def node_pool_fragmentation(self):
+        r"""Gets the node_pool_fragmentation of this PoolStatus.
+
+        按节点池统计节点碎片。
+
+        :return: The node_pool_fragmentation of this PoolStatus.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`]
+        """
+        return self._node_pool_fragmentation
+
+    @node_pool_fragmentation.setter
+    def node_pool_fragmentation(self, node_pool_fragmentation):
+        r"""Sets the node_pool_fragmentation of this PoolStatus.
+
+        按节点池统计节点碎片。
+
+        :param node_pool_fragmentation: The node_pool_fragmentation of this PoolStatus.
+        :type node_pool_fragmentation: list[:class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`]
+        """
+        self._node_pool_fragmentation = node_pool_fragmentation
 
     def to_dict(self):
         result = {}

@@ -28,7 +28,7 @@ class ShowDomainQuotaResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param quotas: 配额项数据。
+        :param quotas: **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
         :type quotas: list[:class:`huaweicloudsdkdns.v2.DomainQuotaResponseQuotas`]
         """
         
@@ -44,7 +44,7 @@ class ShowDomainQuotaResponse(SdkResponse):
     def quotas(self):
         r"""Gets the quotas of this ShowDomainQuotaResponse.
 
-        配额项数据。
+        **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
 
         :return: The quotas of this ShowDomainQuotaResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.DomainQuotaResponseQuotas`]
@@ -55,7 +55,7 @@ class ShowDomainQuotaResponse(SdkResponse):
     def quotas(self, quotas):
         r"""Sets the quotas of this ShowDomainQuotaResponse.
 
-        配额项数据。
+        **参数解释：** 配额项数据。 该字段为数组，每个元素包含资源类型、配额上限及已使用数量。
 
         :param quotas: The quotas of this ShowDomainQuotaResponse.
         :type quotas: list[:class:`huaweicloudsdkdns.v2.DomainQuotaResponseQuotas`]

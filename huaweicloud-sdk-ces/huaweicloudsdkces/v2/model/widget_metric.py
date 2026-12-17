@@ -57,37 +57,37 @@ class WidgetMetric:
 
         The model defined in huaweicloud sdk
 
-        :param namespace: **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **约束限制** 不涉及 **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值** 不涉及 
+        :param namespace: **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
         :type namespace: str
         :param dimensions: 
         :type dimensions: :class:`huaweicloudsdkces.v2.DimensionInfo`
-        :param metric_name: **参数解释** 多个指标名称 **约束限制** 不涉及 **取值范围** 长度为[1,1080]个字符，多个指标名称之间用逗号隔开 **默认取值** 不涉及 
+        :param metric_name: **参数解释**： 多个指标名称。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到1080个字符，只能选择同维度下多个指标，多个指标名称之间用逗号隔开。 **默认取值**： 不涉及。 
         :type metric_name: str
-        :param alias: **参数解释** 监控视图的指标别名列表 **约束限制** 当资源类型为指定资源时才允许传该参数 包含的指标别名对象个数为[0,200] 
+        :param alias: **参数解释**： 监控视图的指标别名列表。 **约束限制**： 当filter_type为specific_instances时，才允许传该参数。 包含的指标别名对象个数为0到200。 
         :type alias: list[str]
         :param extra_info: 
         :type extra_info: :class:`huaweicloudsdkces.v2.ExtraInfo`
-        :param y_axis_position: **参数解释** 阈值线所在的Y轴位置 **约束限制** 不涉及                **取值范围** 枚举值： - left 左Y轴 - right 右Y轴 **默认取值** 不涉及 
+        :param y_axis_position: **参数解释**： 阈值线所在的Y轴位置。 **约束限制**： 当view的值为table或circular_bar时，不支持该参数。 **取值范围**： - left：左Y轴 - right：右Y轴 **默认取值**： 不涉及。 
         :type y_axis_position: str
-        :param rollup_enable: **参数解释** 是否开启聚合 **约束限制** 当rollup_enable开启时，rollup_filter和rollup_dimension必填 **取值范围** - true：表示开启聚合 - false：表示不开启聚合 **默认取值** false 
+        :param rollup_enable: **参数解释**： 是否开启聚合。 **约束限制**： 当filter_type为all_instances或resource_groups时，该值必须为true。 当前仅以下region支持开启聚合： 华东-上海一、西南-贵阳一、华北-乌兰察布一、亚太-新加坡、华北-北京一、华北-北京四、华南-广州、华东-上海二、中国-香港。 **取值范围**： - true：表示开启聚合 - false：表示不开启聚合 **默认取值**： false 
         :type rollup_enable: bool
         :param rollup_filter: 
         :type rollup_filter: :class:`huaweicloudsdkces.v2.RollupFilter`
-        :param rollup_dimension: **参数解释** 聚合维度 **约束限制** 不涉及 **取值范围** 长度为[1,32]个字符 **默认取值** 不涉及 
+        :param rollup_dimension: **参数解释**： 聚合维度。 **约束限制**： 当rollup_enable为true时必填。 **取值范围**： 长度为1到32个字符，可以聚合到指标所属维度及指标所属维度的上层维度，当指标所在维度是一维时，可以聚合到用户维度。 **默认取值**： 不涉及。 
         :type rollup_dimension: str
-        :param last_week_compare_enable: **参数解释** 是否展示同比（上周同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        :param last_week_compare_enable: **参数解释**： 是否展示同比（上周同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
         :type last_week_compare_enable: bool
-        :param yesterday_compare_enable: **参数解释** 是否展示环比（昨天同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        :param yesterday_compare_enable: **参数解释**： 是否展示环比（昨天同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
         :type yesterday_compare_enable: bool
-        :param metric_dimension: **参数解释** 维度名称，多维度用逗号分隔，各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\&quot;,\&quot;分隔，每个维度的最大长度为32。总长度为[1,131]个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **约束限制** 不涉及           **取值范围** 长度为[1,131]个字符 **默认取值** 不涉及 
+        :param metric_dimension: **参数解释**： 维度名称。各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档 **约束限制**： 不涉及。 **取值范围**： 必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\&quot;,\&quot;分隔，每个维度的最大长度为32。总长度为1到131个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **默认取值**： 不涉及。 
         :type metric_dimension: str
-        :param top_num: **参数解释** 展示数据数量 **约束限制** 不涉及                 **取值范围** 最小值为1，最大值为200 **默认取值** 不涉及 
+        :param top_num: **参数解释**： 展示数据数量。 **约束限制**： 不涉及。 **取值范围**： 最小值为1，最大值为200。 **默认取值**： 不涉及。 
         :type top_num: int
-        :param unit: **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及 
+        :param unit: **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。 
         :type unit: str
-        :param order: **参数解释** 排序字段 **约束限制** 不涉及                **取值范围** - asc:正序 - desc:倒序 **默认取值** 不涉及 
+        :param order: **参数解释**： 排序字段。 **约束限制**： 不涉及。 **取值范围**： - asc：正序 - desc：倒序 **默认取值**： 不涉及。 
         :type order: str
-        :param topn_metric_name: **参数解释** 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制** 不涉及 **取值范围** 长度为[1,96]个字符 **默认取值** 不涉及 
+        :param topn_metric_name: **参数解释**： 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到96个字符。 **默认取值**： 不涉及。 
         :type topn_metric_name: str
         """
         
@@ -145,7 +145,7 @@ class WidgetMetric:
     def namespace(self):
         r"""Gets the namespace of this WidgetMetric.
 
-        **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **约束限制** 不涉及 **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值** 不涉及 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
 
         :return: The namespace of this WidgetMetric.
         :rtype: str
@@ -156,7 +156,7 @@ class WidgetMetric:
     def namespace(self, namespace):
         r"""Sets the namespace of this WidgetMetric.
 
-        **参数解释** 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg) **约束限制** 不涉及 **取值范围** 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值** 不涉及 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
 
         :param namespace: The namespace of this WidgetMetric.
         :type namespace: str
@@ -185,7 +185,7 @@ class WidgetMetric:
     def metric_name(self):
         r"""Gets the metric_name of this WidgetMetric.
 
-        **参数解释** 多个指标名称 **约束限制** 不涉及 **取值范围** 长度为[1,1080]个字符，多个指标名称之间用逗号隔开 **默认取值** 不涉及 
+        **参数解释**： 多个指标名称。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到1080个字符，只能选择同维度下多个指标，多个指标名称之间用逗号隔开。 **默认取值**： 不涉及。 
 
         :return: The metric_name of this WidgetMetric.
         :rtype: str
@@ -196,7 +196,7 @@ class WidgetMetric:
     def metric_name(self, metric_name):
         r"""Sets the metric_name of this WidgetMetric.
 
-        **参数解释** 多个指标名称 **约束限制** 不涉及 **取值范围** 长度为[1,1080]个字符，多个指标名称之间用逗号隔开 **默认取值** 不涉及 
+        **参数解释**： 多个指标名称。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到1080个字符，只能选择同维度下多个指标，多个指标名称之间用逗号隔开。 **默认取值**： 不涉及。 
 
         :param metric_name: The metric_name of this WidgetMetric.
         :type metric_name: str
@@ -207,7 +207,7 @@ class WidgetMetric:
     def alias(self):
         r"""Gets the alias of this WidgetMetric.
 
-        **参数解释** 监控视图的指标别名列表 **约束限制** 当资源类型为指定资源时才允许传该参数 包含的指标别名对象个数为[0,200] 
+        **参数解释**： 监控视图的指标别名列表。 **约束限制**： 当filter_type为specific_instances时，才允许传该参数。 包含的指标别名对象个数为0到200。 
 
         :return: The alias of this WidgetMetric.
         :rtype: list[str]
@@ -218,7 +218,7 @@ class WidgetMetric:
     def alias(self, alias):
         r"""Sets the alias of this WidgetMetric.
 
-        **参数解释** 监控视图的指标别名列表 **约束限制** 当资源类型为指定资源时才允许传该参数 包含的指标别名对象个数为[0,200] 
+        **参数解释**： 监控视图的指标别名列表。 **约束限制**： 当filter_type为specific_instances时，才允许传该参数。 包含的指标别名对象个数为0到200。 
 
         :param alias: The alias of this WidgetMetric.
         :type alias: list[str]
@@ -247,7 +247,7 @@ class WidgetMetric:
     def y_axis_position(self):
         r"""Gets the y_axis_position of this WidgetMetric.
 
-        **参数解释** 阈值线所在的Y轴位置 **约束限制** 不涉及                **取值范围** 枚举值： - left 左Y轴 - right 右Y轴 **默认取值** 不涉及 
+        **参数解释**： 阈值线所在的Y轴位置。 **约束限制**： 当view的值为table或circular_bar时，不支持该参数。 **取值范围**： - left：左Y轴 - right：右Y轴 **默认取值**： 不涉及。 
 
         :return: The y_axis_position of this WidgetMetric.
         :rtype: str
@@ -258,7 +258,7 @@ class WidgetMetric:
     def y_axis_position(self, y_axis_position):
         r"""Sets the y_axis_position of this WidgetMetric.
 
-        **参数解释** 阈值线所在的Y轴位置 **约束限制** 不涉及                **取值范围** 枚举值： - left 左Y轴 - right 右Y轴 **默认取值** 不涉及 
+        **参数解释**： 阈值线所在的Y轴位置。 **约束限制**： 当view的值为table或circular_bar时，不支持该参数。 **取值范围**： - left：左Y轴 - right：右Y轴 **默认取值**： 不涉及。 
 
         :param y_axis_position: The y_axis_position of this WidgetMetric.
         :type y_axis_position: str
@@ -269,7 +269,7 @@ class WidgetMetric:
     def rollup_enable(self):
         r"""Gets the rollup_enable of this WidgetMetric.
 
-        **参数解释** 是否开启聚合 **约束限制** 当rollup_enable开启时，rollup_filter和rollup_dimension必填 **取值范围** - true：表示开启聚合 - false：表示不开启聚合 **默认取值** false 
+        **参数解释**： 是否开启聚合。 **约束限制**： 当filter_type为all_instances或resource_groups时，该值必须为true。 当前仅以下region支持开启聚合： 华东-上海一、西南-贵阳一、华北-乌兰察布一、亚太-新加坡、华北-北京一、华北-北京四、华南-广州、华东-上海二、中国-香港。 **取值范围**： - true：表示开启聚合 - false：表示不开启聚合 **默认取值**： false 
 
         :return: The rollup_enable of this WidgetMetric.
         :rtype: bool
@@ -280,7 +280,7 @@ class WidgetMetric:
     def rollup_enable(self, rollup_enable):
         r"""Sets the rollup_enable of this WidgetMetric.
 
-        **参数解释** 是否开启聚合 **约束限制** 当rollup_enable开启时，rollup_filter和rollup_dimension必填 **取值范围** - true：表示开启聚合 - false：表示不开启聚合 **默认取值** false 
+        **参数解释**： 是否开启聚合。 **约束限制**： 当filter_type为all_instances或resource_groups时，该值必须为true。 当前仅以下region支持开启聚合： 华东-上海一、西南-贵阳一、华北-乌兰察布一、亚太-新加坡、华北-北京一、华北-北京四、华南-广州、华东-上海二、中国-香港。 **取值范围**： - true：表示开启聚合 - false：表示不开启聚合 **默认取值**： false 
 
         :param rollup_enable: The rollup_enable of this WidgetMetric.
         :type rollup_enable: bool
@@ -309,7 +309,7 @@ class WidgetMetric:
     def rollup_dimension(self):
         r"""Gets the rollup_dimension of this WidgetMetric.
 
-        **参数解释** 聚合维度 **约束限制** 不涉及 **取值范围** 长度为[1,32]个字符 **默认取值** 不涉及 
+        **参数解释**： 聚合维度。 **约束限制**： 当rollup_enable为true时必填。 **取值范围**： 长度为1到32个字符，可以聚合到指标所属维度及指标所属维度的上层维度，当指标所在维度是一维时，可以聚合到用户维度。 **默认取值**： 不涉及。 
 
         :return: The rollup_dimension of this WidgetMetric.
         :rtype: str
@@ -320,7 +320,7 @@ class WidgetMetric:
     def rollup_dimension(self, rollup_dimension):
         r"""Sets the rollup_dimension of this WidgetMetric.
 
-        **参数解释** 聚合维度 **约束限制** 不涉及 **取值范围** 长度为[1,32]个字符 **默认取值** 不涉及 
+        **参数解释**： 聚合维度。 **约束限制**： 当rollup_enable为true时必填。 **取值范围**： 长度为1到32个字符，可以聚合到指标所属维度及指标所属维度的上层维度，当指标所在维度是一维时，可以聚合到用户维度。 **默认取值**： 不涉及。 
 
         :param rollup_dimension: The rollup_dimension of this WidgetMetric.
         :type rollup_dimension: str
@@ -331,7 +331,7 @@ class WidgetMetric:
     def last_week_compare_enable(self):
         r"""Gets the last_week_compare_enable of this WidgetMetric.
 
-        **参数解释** 是否展示同比（上周同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        **参数解释**： 是否展示同比（上周同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
 
         :return: The last_week_compare_enable of this WidgetMetric.
         :rtype: bool
@@ -342,7 +342,7 @@ class WidgetMetric:
     def last_week_compare_enable(self, last_week_compare_enable):
         r"""Sets the last_week_compare_enable of this WidgetMetric.
 
-        **参数解释** 是否展示同比（上周同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        **参数解释**： 是否展示同比（上周同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
 
         :param last_week_compare_enable: The last_week_compare_enable of this WidgetMetric.
         :type last_week_compare_enable: bool
@@ -353,7 +353,7 @@ class WidgetMetric:
     def yesterday_compare_enable(self):
         r"""Gets the yesterday_compare_enable of this WidgetMetric.
 
-        **参数解释** 是否展示环比（昨天同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        **参数解释**： 是否展示环比（昨天同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
 
         :return: The yesterday_compare_enable of this WidgetMetric.
         :rtype: bool
@@ -364,7 +364,7 @@ class WidgetMetric:
     def yesterday_compare_enable(self, yesterday_compare_enable):
         r"""Sets the yesterday_compare_enable of this WidgetMetric.
 
-        **参数解释** 是否展示环比（昨天同一时间）数据 **约束限制** 不涉及 **取值范围** - true:展示 - false:不展示 **默认取值** 不涉及 
+        **参数解释**： 是否展示环比（昨天同一时间）数据。 **约束限制**： 不涉及。 **取值范围**： - true：展示 - false：不展示 **默认取值**： 不涉及。 
 
         :param yesterday_compare_enable: The yesterday_compare_enable of this WidgetMetric.
         :type yesterday_compare_enable: bool
@@ -375,7 +375,7 @@ class WidgetMetric:
     def metric_dimension(self):
         r"""Gets the metric_dimension of this WidgetMetric.
 
-        **参数解释** 维度名称，多维度用逗号分隔，各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\",\"分隔，每个维度的最大长度为32。总长度为[1,131]个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **约束限制** 不涉及           **取值范围** 长度为[1,131]个字符 **默认取值** 不涉及 
+        **参数解释**： 维度名称。各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档 **约束限制**： 不涉及。 **取值范围**： 必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\",\"分隔，每个维度的最大长度为32。总长度为1到131个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **默认取值**： 不涉及。 
 
         :return: The metric_dimension of this WidgetMetric.
         :rtype: str
@@ -386,7 +386,7 @@ class WidgetMetric:
     def metric_dimension(self, metric_dimension):
         r"""Sets the metric_dimension of this WidgetMetric.
 
-        **参数解释** 维度名称，多维度用逗号分隔，各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\",\"分隔，每个维度的最大长度为32。总长度为[1,131]个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **约束限制** 不涉及           **取值范围** 长度为[1,131]个字符 **默认取值** 不涉及 
+        **参数解释**： 维度名称。各服务资源的维度名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档 **约束限制**： 不涉及。 **取值范围**： 必须以字母开头，只能包含0-9/a-z/A-Z/_/-，多维度用\",\"分隔，每个维度的最大长度为32。总长度为1到131个字符。目前最大支持4个维度。举例：单维度场景：instance_id；多维度场景：instance_id,disk。 **默认取值**： 不涉及。 
 
         :param metric_dimension: The metric_dimension of this WidgetMetric.
         :type metric_dimension: str
@@ -397,7 +397,7 @@ class WidgetMetric:
     def top_num(self):
         r"""Gets the top_num of this WidgetMetric.
 
-        **参数解释** 展示数据数量 **约束限制** 不涉及                 **取值范围** 最小值为1，最大值为200 **默认取值** 不涉及 
+        **参数解释**： 展示数据数量。 **约束限制**： 不涉及。 **取值范围**： 最小值为1，最大值为200。 **默认取值**： 不涉及。 
 
         :return: The top_num of this WidgetMetric.
         :rtype: int
@@ -408,7 +408,7 @@ class WidgetMetric:
     def top_num(self, top_num):
         r"""Sets the top_num of this WidgetMetric.
 
-        **参数解释** 展示数据数量 **约束限制** 不涉及                 **取值范围** 最小值为1，最大值为200 **默认取值** 不涉及 
+        **参数解释**： 展示数据数量。 **约束限制**： 不涉及。 **取值范围**： 最小值为1，最大值为200。 **默认取值**： 不涉及。 
 
         :param top_num: The top_num of this WidgetMetric.
         :type top_num: int
@@ -419,7 +419,7 @@ class WidgetMetric:
     def unit(self):
         r"""Gets the unit of this WidgetMetric.
 
-        **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及 
+        **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。 
 
         :return: The unit of this WidgetMetric.
         :rtype: str
@@ -430,7 +430,7 @@ class WidgetMetric:
     def unit(self, unit):
         r"""Sets the unit of this WidgetMetric.
 
-        **参数解释** 单位 **约束限制** 不涉及 **取值范围** 长度为[0,32]个字符 **默认取值** 不涉及 
+        **参数解释**： 单位。 **约束限制**： 不涉及。 **取值范围**： 长度为0到32个字符。 **默认取值**： 不涉及。 
 
         :param unit: The unit of this WidgetMetric.
         :type unit: str
@@ -441,7 +441,7 @@ class WidgetMetric:
     def order(self):
         r"""Gets the order of this WidgetMetric.
 
-        **参数解释** 排序字段 **约束限制** 不涉及                **取值范围** - asc:正序 - desc:倒序 **默认取值** 不涉及 
+        **参数解释**： 排序字段。 **约束限制**： 不涉及。 **取值范围**： - asc：正序 - desc：倒序 **默认取值**： 不涉及。 
 
         :return: The order of this WidgetMetric.
         :rtype: str
@@ -452,7 +452,7 @@ class WidgetMetric:
     def order(self, order):
         r"""Sets the order of this WidgetMetric.
 
-        **参数解释** 排序字段 **约束限制** 不涉及                **取值范围** - asc:正序 - desc:倒序 **默认取值** 不涉及 
+        **参数解释**： 排序字段。 **约束限制**： 不涉及。 **取值范围**： - asc：正序 - desc：倒序 **默认取值**： 不涉及。 
 
         :param order: The order of this WidgetMetric.
         :type order: str
@@ -463,7 +463,7 @@ class WidgetMetric:
     def topn_metric_name(self):
         r"""Gets the topn_metric_name of this WidgetMetric.
 
-        **参数解释** 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制** 不涉及 **取值范围** 长度为[1,96]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到96个字符。 **默认取值**： 不涉及。 
 
         :return: The topn_metric_name of this WidgetMetric.
         :rtype: str
@@ -474,7 +474,7 @@ class WidgetMetric:
     def topn_metric_name(self, topn_metric_name):
         r"""Sets the topn_metric_name of this WidgetMetric.
 
-        **参数解释** 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制** 不涉及 **取值范围** 长度为[1,96]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源的监控指标名称，必须以字母开头，只能包含0-9/a-z/A-Z/_，字符长度最短为1，最大为64；如：弹性云服务器中的监控指标cpu_util，表示弹性服务器的CPU使用率；文档数据库中的指标mongo001_command_ps，表示command执行频率；各服务资源的指标名称，请参阅具体云服务的文档。您可以直接从[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)页面导航至相应文档。 **约束限制**： 当view为table时，才能传该参数。 **取值范围**： 长度为1到96个字符。 **默认取值**： 不涉及。 
 
         :param topn_metric_name: The topn_metric_name of this WidgetMetric.
         :type topn_metric_name: str

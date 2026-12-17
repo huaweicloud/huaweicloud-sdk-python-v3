@@ -28,7 +28,7 @@ class CreateAlarmResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param alarm_id: 告警规则的ID。
+        :param alarm_id: **参数解释**： 告警规则ID。 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串。长度为24个字符。 
         :type alarm_id: str
         """
         
@@ -44,7 +44,7 @@ class CreateAlarmResponse(SdkResponse):
     def alarm_id(self):
         r"""Gets the alarm_id of this CreateAlarmResponse.
 
-        告警规则的ID。
+        **参数解释**： 告警规则ID。 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串。长度为24个字符。 
 
         :return: The alarm_id of this CreateAlarmResponse.
         :rtype: str
@@ -55,7 +55,7 @@ class CreateAlarmResponse(SdkResponse):
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this CreateAlarmResponse.
 
-        告警规则的ID。
+        **参数解释**： 告警规则ID。 **取值范围**： 以al开头，后跟22位由字母或数字组成的字符串。长度为24个字符。 
 
         :param alarm_id: The alarm_id of this CreateAlarmResponse.
         :type alarm_id: str

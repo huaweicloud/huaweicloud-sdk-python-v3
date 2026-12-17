@@ -30,9 +30,9 @@ class ListFrequencyControlRuleResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total: total
+        :param total: 总数。
         :type total: int
-        :param items: items
+        :param items: 项目。
         :type items: list[:class:`huaweicloudsdkaad.v2.FrequencyControlRule`]
         """
         
@@ -51,7 +51,7 @@ class ListFrequencyControlRuleResponse(SdkResponse):
     def total(self):
         r"""Gets the total of this ListFrequencyControlRuleResponse.
 
-        total
+        总数。
 
         :return: The total of this ListFrequencyControlRuleResponse.
         :rtype: int
@@ -62,7 +62,7 @@ class ListFrequencyControlRuleResponse(SdkResponse):
     def total(self, total):
         r"""Sets the total of this ListFrequencyControlRuleResponse.
 
-        total
+        总数。
 
         :param total: The total of this ListFrequencyControlRuleResponse.
         :type total: int
@@ -73,7 +73,7 @@ class ListFrequencyControlRuleResponse(SdkResponse):
     def items(self):
         r"""Gets the items of this ListFrequencyControlRuleResponse.
 
-        items
+        项目。
 
         :return: The items of this ListFrequencyControlRuleResponse.
         :rtype: list[:class:`huaweicloudsdkaad.v2.FrequencyControlRule`]
@@ -84,7 +84,7 @@ class ListFrequencyControlRuleResponse(SdkResponse):
     def items(self, items):
         r"""Sets the items of this ListFrequencyControlRuleResponse.
 
-        items
+        项目。
 
         :param items: The items of this ListFrequencyControlRuleResponse.
         :type items: list[:class:`huaweicloudsdkaad.v2.FrequencyControlRule`]

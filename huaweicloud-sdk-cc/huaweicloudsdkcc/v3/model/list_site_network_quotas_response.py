@@ -17,21 +17,25 @@ class ListSiteNetworkQuotasResponse(SdkResponse):
 
     openapi_types = {
         'request_id': 'str',
+        'page_info': 'PageInfo',
         'quotas': 'list[SiteNetworkQuota]'
     }
 
     attribute_map = {
         'request_id': 'request_id',
+        'page_info': 'page_info',
         'quotas': 'quotas'
     }
 
-    def __init__(self, request_id=None, quotas=None):
+    def __init__(self, request_id=None, page_info=None, quotas=None):
         r"""ListSiteNetworkQuotasResponse
 
         The model defined in huaweicloud sdk
 
         :param request_id: 请求ID。
         :type request_id: str
+        :param page_info: 
+        :type page_info: :class:`huaweicloudsdkcc.v3.PageInfo`
         :param quotas: 分支网络的配额列表。
         :type quotas: list[:class:`huaweicloudsdkcc.v3.SiteNetworkQuota`]
         """
@@ -39,10 +43,13 @@ class ListSiteNetworkQuotasResponse(SdkResponse):
         super().__init__()
 
         self._request_id = None
+        self._page_info = None
         self._quotas = None
         self.discriminator = None
 
         self.request_id = request_id
+        if page_info is not None:
+            self.page_info = page_info
         self.quotas = quotas
 
     @property
@@ -66,6 +73,24 @@ class ListSiteNetworkQuotasResponse(SdkResponse):
         :type request_id: str
         """
         self._request_id = request_id
+
+    @property
+    def page_info(self):
+        r"""Gets the page_info of this ListSiteNetworkQuotasResponse.
+
+        :return: The page_info of this ListSiteNetworkQuotasResponse.
+        :rtype: :class:`huaweicloudsdkcc.v3.PageInfo`
+        """
+        return self._page_info
+
+    @page_info.setter
+    def page_info(self, page_info):
+        r"""Sets the page_info of this ListSiteNetworkQuotasResponse.
+
+        :param page_info: The page_info of this ListSiteNetworkQuotasResponse.
+        :type page_info: :class:`huaweicloudsdkcc.v3.PageInfo`
+        """
+        self._page_info = page_info
 
     @property
     def quotas(self):

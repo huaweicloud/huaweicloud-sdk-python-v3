@@ -29,9 +29,9 @@ class DimensionNames:
 
         The model defined in huaweicloud sdk
 
-        :param metric: 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
+        :param metric: **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。 
         :type metric: list[str]
-        :param event: 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\&quot;\&quot;代表全部资源
+        :param event: **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\&quot;\&quot;代表全部资源。 **约束限制**： 不超过100个事件名称。 
         :type event: list[str]
         """
         
@@ -48,7 +48,7 @@ class DimensionNames:
     def metric(self):
         r"""Gets the metric of this DimensionNames.
 
-        启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
+        **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。 
 
         :return: The metric of this DimensionNames.
         :rtype: list[str]
@@ -59,7 +59,7 @@ class DimensionNames:
     def metric(self, metric):
         r"""Sets the metric of this DimensionNames.
 
-        启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启
+        **参数解释**： 启用一键告警关联指标告警规则的维度列表，未指定的维度默认不开启。 **约束限制**： 不超过100个指标名称。 
 
         :param metric: The metric of this DimensionNames.
         :type metric: list[str]
@@ -70,7 +70,7 @@ class DimensionNames:
     def event(self):
         r"""Gets the event of this DimensionNames.
 
-        启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+        **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。 
 
         :return: The event of this DimensionNames.
         :rtype: list[str]
@@ -81,7 +81,7 @@ class DimensionNames:
     def event(self, event):
         r"""Sets the event of this DimensionNames.
 
-        启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源
+        **参数解释**： 启用一键告警关联事件告警规则的维度列表，未指定的维度默认不开启，其中\"\"代表全部资源。 **约束限制**： 不超过100个事件名称。 
 
         :param event: The event of this DimensionNames.
         :type event: list[str]

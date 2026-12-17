@@ -33,13 +33,13 @@ class UpdateAlarmTemplateRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param template_name: **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        :param template_name: **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。           **默认取值**： 不涉及。 
         :type template_name: str
         :param template_type: 
         :type template_type: :class:`huaweicloudsdkces.v2.TemplateTypeUpdate`
-        :param template_description: **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        :param template_description: **参数解释**： 告警模板的描述。 **约束限制**： 不涉及。 **取值范围**： 长度范围0到256。 **默认取值**： 空字符串。 
         :type template_description: str
-        :param policies: 告警模板策略列表
+        :param policies: **参数解释**： 告警模板策略列表 **约束限制**： 列表长度1到1000。 
         :type policies: list[:class:`huaweicloudsdkces.v2.UpdateAlarmTemplatePolicies`]
         """
         
@@ -62,7 +62,7 @@ class UpdateAlarmTemplateRequestBody:
     def template_name(self):
         r"""Gets the template_name of this UpdateAlarmTemplateRequestBody.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。           **默认取值**： 不涉及。 
 
         :return: The template_name of this UpdateAlarmTemplateRequestBody.
         :rtype: str
@@ -73,7 +73,7 @@ class UpdateAlarmTemplateRequestBody:
     def template_name(self, template_name):
         r"""Sets the template_name of this UpdateAlarmTemplateRequestBody.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。           **默认取值**： 不涉及。 
 
         :param template_name: The template_name of this UpdateAlarmTemplateRequestBody.
         :type template_name: str
@@ -102,7 +102,7 @@ class UpdateAlarmTemplateRequestBody:
     def template_description(self):
         r"""Gets the template_description of this UpdateAlarmTemplateRequestBody.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **约束限制**： 不涉及。 **取值范围**： 长度范围0到256。 **默认取值**： 空字符串。 
 
         :return: The template_description of this UpdateAlarmTemplateRequestBody.
         :rtype: str
@@ -113,7 +113,7 @@ class UpdateAlarmTemplateRequestBody:
     def template_description(self, template_description):
         r"""Sets the template_description of this UpdateAlarmTemplateRequestBody.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **约束限制**： 不涉及。 **取值范围**： 长度范围0到256。 **默认取值**： 空字符串。 
 
         :param template_description: The template_description of this UpdateAlarmTemplateRequestBody.
         :type template_description: str
@@ -124,7 +124,7 @@ class UpdateAlarmTemplateRequestBody:
     def policies(self):
         r"""Gets the policies of this UpdateAlarmTemplateRequestBody.
 
-        告警模板策略列表
+        **参数解释**： 告警模板策略列表 **约束限制**： 列表长度1到1000。 
 
         :return: The policies of this UpdateAlarmTemplateRequestBody.
         :rtype: list[:class:`huaweicloudsdkces.v2.UpdateAlarmTemplatePolicies`]
@@ -135,7 +135,7 @@ class UpdateAlarmTemplateRequestBody:
     def policies(self, policies):
         r"""Sets the policies of this UpdateAlarmTemplateRequestBody.
 
-        告警模板策略列表
+        **参数解释**： 告警模板策略列表 **约束限制**： 列表长度1到1000。 
 
         :param policies: The policies of this UpdateAlarmTemplateRequestBody.
         :type policies: list[:class:`huaweicloudsdkces.v2.UpdateAlarmTemplatePolicies`]

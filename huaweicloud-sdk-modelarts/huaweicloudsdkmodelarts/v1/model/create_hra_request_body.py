@@ -37,7 +37,7 @@ class CreateHraRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param workspace_id: **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        :param workspace_id: **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
         :type workspace_id: str
         :param hra_rules: **参数解释：** HRA规则列表。 **约束限制：** 不涉及。
         :type hra_rules: list[:class:`huaweicloudsdkmodelarts.v1.HraRuleCreateRequest`]
@@ -76,7 +76,7 @@ class CreateHraRequestBody:
     def workspace_id(self):
         r"""Gets the workspace_id of this CreateHraRequestBody.
 
-        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The workspace_id of this CreateHraRequestBody.
         :rtype: str
@@ -87,7 +87,7 @@ class CreateHraRequestBody:
     def workspace_id(self, workspace_id):
         r"""Sets the workspace_id of this CreateHraRequestBody.
 
-        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
 
         :param workspace_id: The workspace_id of this CreateHraRequestBody.
         :type workspace_id: str

@@ -27,7 +27,7 @@ class IpInfo:
 
         The model defined in huaweicloud sdk
 
-        :param ip: IP地址。
+        :param ip: **参数解释：** IP地址。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ip: str
         """
         
@@ -43,7 +43,7 @@ class IpInfo:
     def ip(self):
         r"""Gets the ip of this IpInfo.
 
-        IP地址。
+        **参数解释：** IP地址。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ip of this IpInfo.
         :rtype: str
@@ -54,7 +54,7 @@ class IpInfo:
     def ip(self, ip):
         r"""Sets the ip of this IpInfo.
 
-        IP地址。
+        **参数解释：** IP地址。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ip: The ip of this IpInfo.
         :type ip: str

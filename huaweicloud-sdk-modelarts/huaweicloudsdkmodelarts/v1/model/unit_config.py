@@ -103,7 +103,7 @@ class UnitConfig:
         :type dumps: list[:class:`huaweicloudsdkmodelarts.v1.Dump`]
         :param count: **参数解释：** 配置实例个数。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type count: int
-        :param cpu_affinity: **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        :param cpu_affinity: **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
         :type cpu_affinity: bool
         :param cmd: **参数解释：** 启动命令。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type cmd: str
@@ -480,7 +480,7 @@ class UnitConfig:
     def cpu_affinity(self):
         r"""Gets the cpu_affinity of this UnitConfig.
 
-        **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
 
         :return: The cpu_affinity of this UnitConfig.
         :rtype: bool
@@ -491,7 +491,7 @@ class UnitConfig:
     def cpu_affinity(self, cpu_affinity):
         r"""Sets the cpu_affinity of this UnitConfig.
 
-        **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
 
         :param cpu_affinity: The cpu_affinity of this UnitConfig.
         :type cpu_affinity: bool

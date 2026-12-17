@@ -30,9 +30,9 @@ class BatchUpdateNotificationMasksResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param relation_ids: **参数解释**： 创建成功的关联ID列表 
+        :param relation_ids: **参数解释**： 创建成功的关联ID列表。 
         :type relation_ids: list[str]
-        :param notification_mask_id: **参数解释**： 屏蔽规则ID **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 
+        :param notification_mask_id: **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 &gt; 创建时relation_type&#x3D;ALARM_RULE时，所创建的告警屏蔽只属于告警规则，与其他类型的通知屏蔽不同，不在告警屏蔽页面显示，返回体中通知屏蔽ID（notification_mask_id）固定为空。  **取值范围**： 以nm开头，后跟0到62位字母或数字。 
         :type notification_mask_id: str
         """
         
@@ -51,7 +51,7 @@ class BatchUpdateNotificationMasksResponse(SdkResponse):
     def relation_ids(self):
         r"""Gets the relation_ids of this BatchUpdateNotificationMasksResponse.
 
-        **参数解释**： 创建成功的关联ID列表 
+        **参数解释**： 创建成功的关联ID列表。 
 
         :return: The relation_ids of this BatchUpdateNotificationMasksResponse.
         :rtype: list[str]
@@ -62,7 +62,7 @@ class BatchUpdateNotificationMasksResponse(SdkResponse):
     def relation_ids(self, relation_ids):
         r"""Sets the relation_ids of this BatchUpdateNotificationMasksResponse.
 
-        **参数解释**： 创建成功的关联ID列表 
+        **参数解释**： 创建成功的关联ID列表。 
 
         :param relation_ids: The relation_ids of this BatchUpdateNotificationMasksResponse.
         :type relation_ids: list[str]
@@ -73,7 +73,7 @@ class BatchUpdateNotificationMasksResponse(SdkResponse):
     def notification_mask_id(self):
         r"""Gets the notification_mask_id of this BatchUpdateNotificationMasksResponse.
 
-        **参数解释**： 屏蔽规则ID **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 
+        **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 > 创建时relation_type=ALARM_RULE时，所创建的告警屏蔽只属于告警规则，与其他类型的通知屏蔽不同，不在告警屏蔽页面显示，返回体中通知屏蔽ID（notification_mask_id）固定为空。  **取值范围**： 以nm开头，后跟0到62位字母或数字。 
 
         :return: The notification_mask_id of this BatchUpdateNotificationMasksResponse.
         :rtype: str
@@ -84,7 +84,7 @@ class BatchUpdateNotificationMasksResponse(SdkResponse):
     def notification_mask_id(self, notification_mask_id):
         r"""Sets the notification_mask_id of this BatchUpdateNotificationMasksResponse.
 
-        **参数解释**： 屏蔽规则ID **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 
+        **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 > 创建时relation_type=ALARM_RULE时，所创建的告警屏蔽只属于告警规则，与其他类型的通知屏蔽不同，不在告警屏蔽页面显示，返回体中通知屏蔽ID（notification_mask_id）固定为空。  **取值范围**： 以nm开头，后跟0到62位字母或数字。 
 
         :param notification_mask_id: The notification_mask_id of this BatchUpdateNotificationMasksResponse.
         :type notification_mask_id: str

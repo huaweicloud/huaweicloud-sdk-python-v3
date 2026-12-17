@@ -31,11 +31,11 @@ class UpdateLineGroupsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        :param name: **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1～64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         :type name: str
-        :param description: 线路分组的描述信息。长度不超过255个字符。默认值为空。
+        :param description: **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
         :type description: str
-        :param lines: 线路列表。
+        :param lines: **参数解释：** 线路列表。该字段为字符串数组，每个元素为一个解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 不涉及。
         :type lines: list[str]
         """
         
@@ -55,7 +55,7 @@ class UpdateLineGroupsRequestBody:
     def name(self):
         r"""Gets the name of this UpdateLineGroupsRequestBody.
 
-        线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1～64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :return: The name of this UpdateLineGroupsRequestBody.
         :rtype: str
@@ -66,7 +66,7 @@ class UpdateLineGroupsRequestBody:
     def name(self, name):
         r"""Sets the name of this UpdateLineGroupsRequestBody.
 
-        线路分组名称。 不能与自定义线路名称、预制线路名称重复。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 线路分组名称。 **约束限制：** 不能与自定义线路名称、预制线路名称重复。 **取值范围：** 1～64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :param name: The name of this UpdateLineGroupsRequestBody.
         :type name: str
@@ -77,7 +77,7 @@ class UpdateLineGroupsRequestBody:
     def description(self):
         r"""Gets the description of this UpdateLineGroupsRequestBody.
 
-        线路分组的描述信息。长度不超过255个字符。默认值为空。
+        **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
 
         :return: The description of this UpdateLineGroupsRequestBody.
         :rtype: str
@@ -88,7 +88,7 @@ class UpdateLineGroupsRequestBody:
     def description(self, description):
         r"""Sets the description of this UpdateLineGroupsRequestBody.
 
-        线路分组的描述信息。长度不超过255个字符。默认值为空。
+        **参数解释：** 线路分组的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
 
         :param description: The description of this UpdateLineGroupsRequestBody.
         :type description: str
@@ -99,7 +99,7 @@ class UpdateLineGroupsRequestBody:
     def lines(self):
         r"""Gets the lines of this UpdateLineGroupsRequestBody.
 
-        线路列表。
+        **参数解释：** 线路列表。该字段为字符串数组，每个元素为一个解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 不涉及。
 
         :return: The lines of this UpdateLineGroupsRequestBody.
         :rtype: list[str]
@@ -110,7 +110,7 @@ class UpdateLineGroupsRequestBody:
     def lines(self, lines):
         r"""Sets the lines of this UpdateLineGroupsRequestBody.
 
-        线路列表。
+        **参数解释：** 线路列表。该字段为字符串数组，每个元素为一个解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)。  **约束限制：** 不涉及。
 
         :param lines: The lines of this UpdateLineGroupsRequestBody.
         :type lines: list[str]

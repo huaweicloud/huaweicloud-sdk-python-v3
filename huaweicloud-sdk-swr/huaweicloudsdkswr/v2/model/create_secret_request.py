@@ -15,29 +15,36 @@ class CreateSecretRequest:
     sensitive_list = []
 
     openapi_types = {
-        'projectname': 'str'
+        'projectname': 'str',
+        'duration_seconds': 'int'
     }
 
     attribute_map = {
-        'projectname': 'projectname'
+        'projectname': 'projectname',
+        'duration_seconds': 'duration_seconds'
     }
 
-    def __init__(self, projectname=None):
+    def __init__(self, projectname=None, duration_seconds=None):
         r"""CreateSecretRequest
 
         The model defined in huaweicloud sdk
 
         :param projectname: 项目名称，缺省值默认为区域名称，例如：cn-north-1。 
         :type projectname: str
+        :param duration_seconds: 临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。 
+        :type duration_seconds: int
         """
         
         
 
         self._projectname = None
+        self._duration_seconds = None
         self.discriminator = None
 
         if projectname is not None:
             self.projectname = projectname
+        if duration_seconds is not None:
+            self.duration_seconds = duration_seconds
 
     @property
     def projectname(self):
@@ -60,6 +67,28 @@ class CreateSecretRequest:
         :type projectname: str
         """
         self._projectname = projectname
+
+    @property
+    def duration_seconds(self):
+        r"""Gets the duration_seconds of this CreateSecretRequest.
+
+        临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。 
+
+        :return: The duration_seconds of this CreateSecretRequest.
+        :rtype: int
+        """
+        return self._duration_seconds
+
+    @duration_seconds.setter
+    def duration_seconds(self, duration_seconds):
+        r"""Sets the duration_seconds of this CreateSecretRequest.
+
+        临时登录凭证的有效期，单位为秒。取值范围为900~86400，即15分钟~24小时。传入该参数时，按指定时长重新生成临时登录凭证，不复用已有凭证；不传该参数时，优先复用未过期的临时登录凭证，否则按默认有效期86400秒（24小时）生成。 
+
+        :param duration_seconds: The duration_seconds of this CreateSecretRequest.
+        :type duration_seconds: int
+        """
+        self._duration_seconds = duration_seconds
 
     def to_dict(self):
         result = {}

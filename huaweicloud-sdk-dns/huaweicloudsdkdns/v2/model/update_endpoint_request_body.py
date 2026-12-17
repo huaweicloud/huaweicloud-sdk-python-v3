@@ -27,7 +27,7 @@ class UpdateEndpointRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        :param name: **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         :type name: str
         """
         
@@ -42,7 +42,7 @@ class UpdateEndpointRequestBody:
     def name(self):
         r"""Gets the name of this UpdateEndpointRequestBody.
 
-        终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :return: The name of this UpdateEndpointRequestBody.
         :rtype: str
@@ -53,7 +53,7 @@ class UpdateEndpointRequestBody:
     def name(self, name):
         r"""Sets the name of this UpdateEndpointRequestBody.
 
-        终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :param name: The name of this UpdateEndpointRequestBody.
         :type name: str

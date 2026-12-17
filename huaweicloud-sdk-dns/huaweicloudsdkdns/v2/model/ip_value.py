@@ -27,7 +27,7 @@ class IpValue:
 
         The model defined in huaweicloud sdk
 
-        :param ip: IP地址信息。
+        :param ip: **参数解释：** IP地址信息。 **取值范围：** 不涉及。
         :type ip: str
         """
         
@@ -43,7 +43,7 @@ class IpValue:
     def ip(self):
         r"""Gets the ip of this IpValue.
 
-        IP地址信息。
+        **参数解释：** IP地址信息。 **取值范围：** 不涉及。
 
         :return: The ip of this IpValue.
         :rtype: str
@@ -54,7 +54,7 @@ class IpValue:
     def ip(self, ip):
         r"""Sets the ip of this IpValue.
 
-        IP地址信息。
+        **参数解释：** IP地址信息。 **取值范围：** 不涉及。
 
         :param ip: The ip of this IpValue.
         :type ip: str

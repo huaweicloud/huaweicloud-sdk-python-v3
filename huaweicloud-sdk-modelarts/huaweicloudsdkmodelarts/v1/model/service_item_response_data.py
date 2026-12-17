@@ -31,7 +31,11 @@ class ServiceItemResponseData:
         'task_type': 'str',
         'tags': 'list[TagsResponse]',
         'schedule': 'list[ScheduleConfigResponse]',
-        'frozen_infos': 'list[FrozenInfo]'
+        'frozen_infos': 'list[FrozenInfo]',
+        'deployment_count': 'int',
+        'resources': 'ResourceSummary',
+        'resource_details': 'list[ResourceUsageDetail]',
+        'deployment_status_count': 'list[DeploymentStatusCount]'
     }
 
     attribute_map = {
@@ -51,10 +55,14 @@ class ServiceItemResponseData:
         'task_type': 'task_type',
         'tags': 'tags',
         'schedule': 'schedule',
-        'frozen_infos': 'frozen_infos'
+        'frozen_infos': 'frozen_infos',
+        'deployment_count': 'deployment_count',
+        'resources': 'resources',
+        'resource_details': 'resource_details',
+        'deployment_status_count': 'deployment_status_count'
     }
 
-    def __init__(self, id=None, name=None, status=None, version=None, version_count=None, description=None, type=None, deploy_type=None, user_name=None, workspace_id=None, create_at=None, update_at=None, auth_type=None, task_type=None, tags=None, schedule=None, frozen_infos=None):
+    def __init__(self, id=None, name=None, status=None, version=None, version_count=None, description=None, type=None, deploy_type=None, user_name=None, workspace_id=None, create_at=None, update_at=None, auth_type=None, task_type=None, tags=None, schedule=None, frozen_infos=None, deployment_count=None, resources=None, resource_details=None, deployment_status_count=None):
         r"""ServiceItemResponseData
 
         The model defined in huaweicloud sdk
@@ -65,7 +73,7 @@ class ServiceItemResponseData:
         :type name: str
         :param status: **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中。 - FAILED：失败。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中。 - STOPPING：停止中。 - CONCERNING：告警。 - UPGRADING：升级中。 - ERROR：异常。 - INTERRUPTING：中断中。
         :type status: str
-        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
         :type version: str
         :param version_count: **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
         :type version_count: int
@@ -93,6 +101,14 @@ class ServiceItemResponseData:
         :type schedule: list[:class:`huaweicloudsdkmodelarts.v1.ScheduleConfigResponse`]
         :param frozen_infos: **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
         :type frozen_infos: list[:class:`huaweicloudsdkmodelarts.v1.FrozenInfo`]
+        :param deployment_count: **参数解释：** 部署总数 **取值范围：** 不涉及。
+        :type deployment_count: int
+        :param resources: 
+        :type resources: :class:`huaweicloudsdkmodelarts.v1.ResourceSummary`
+        :param resource_details: **参数解释：** 资源用量明细。
+        :type resource_details: list[:class:`huaweicloudsdkmodelarts.v1.ResourceUsageDetail`]
+        :param deployment_status_count: **参数解释：** 按部署状态统计数量。
+        :type deployment_status_count: list[:class:`huaweicloudsdkmodelarts.v1.DeploymentStatusCount`]
         """
         
         
@@ -114,6 +130,10 @@ class ServiceItemResponseData:
         self._tags = None
         self._schedule = None
         self._frozen_infos = None
+        self._deployment_count = None
+        self._resources = None
+        self._resource_details = None
+        self._deployment_status_count = None
         self.discriminator = None
 
         if id is not None:
@@ -149,6 +169,14 @@ class ServiceItemResponseData:
             self.schedule = schedule
         if frozen_infos is not None:
             self.frozen_infos = frozen_infos
+        if deployment_count is not None:
+            self.deployment_count = deployment_count
+        if resources is not None:
+            self.resources = resources
+        if resource_details is not None:
+            self.resource_details = resource_details
+        if deployment_status_count is not None:
+            self.deployment_status_count = deployment_status_count
 
     @property
     def id(self):
@@ -220,7 +248,7 @@ class ServiceItemResponseData:
     def version(self):
         r"""Gets the version of this ServiceItemResponseData.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
 
         :return: The version of this ServiceItemResponseData.
         :rtype: str
@@ -231,7 +259,7 @@ class ServiceItemResponseData:
     def version(self, version):
         r"""Sets the version of this ServiceItemResponseData.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。
 
         :param version: The version of this ServiceItemResponseData.
         :type version: str
@@ -523,6 +551,90 @@ class ServiceItemResponseData:
         :type frozen_infos: list[:class:`huaweicloudsdkmodelarts.v1.FrozenInfo`]
         """
         self._frozen_infos = frozen_infos
+
+    @property
+    def deployment_count(self):
+        r"""Gets the deployment_count of this ServiceItemResponseData.
+
+        **参数解释：** 部署总数 **取值范围：** 不涉及。
+
+        :return: The deployment_count of this ServiceItemResponseData.
+        :rtype: int
+        """
+        return self._deployment_count
+
+    @deployment_count.setter
+    def deployment_count(self, deployment_count):
+        r"""Sets the deployment_count of this ServiceItemResponseData.
+
+        **参数解释：** 部署总数 **取值范围：** 不涉及。
+
+        :param deployment_count: The deployment_count of this ServiceItemResponseData.
+        :type deployment_count: int
+        """
+        self._deployment_count = deployment_count
+
+    @property
+    def resources(self):
+        r"""Gets the resources of this ServiceItemResponseData.
+
+        :return: The resources of this ServiceItemResponseData.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ResourceSummary`
+        """
+        return self._resources
+
+    @resources.setter
+    def resources(self, resources):
+        r"""Sets the resources of this ServiceItemResponseData.
+
+        :param resources: The resources of this ServiceItemResponseData.
+        :type resources: :class:`huaweicloudsdkmodelarts.v1.ResourceSummary`
+        """
+        self._resources = resources
+
+    @property
+    def resource_details(self):
+        r"""Gets the resource_details of this ServiceItemResponseData.
+
+        **参数解释：** 资源用量明细。
+
+        :return: The resource_details of this ServiceItemResponseData.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.ResourceUsageDetail`]
+        """
+        return self._resource_details
+
+    @resource_details.setter
+    def resource_details(self, resource_details):
+        r"""Sets the resource_details of this ServiceItemResponseData.
+
+        **参数解释：** 资源用量明细。
+
+        :param resource_details: The resource_details of this ServiceItemResponseData.
+        :type resource_details: list[:class:`huaweicloudsdkmodelarts.v1.ResourceUsageDetail`]
+        """
+        self._resource_details = resource_details
+
+    @property
+    def deployment_status_count(self):
+        r"""Gets the deployment_status_count of this ServiceItemResponseData.
+
+        **参数解释：** 按部署状态统计数量。
+
+        :return: The deployment_status_count of this ServiceItemResponseData.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.DeploymentStatusCount`]
+        """
+        return self._deployment_status_count
+
+    @deployment_status_count.setter
+    def deployment_status_count(self, deployment_status_count):
+        r"""Sets the deployment_status_count of this ServiceItemResponseData.
+
+        **参数解释：** 按部署状态统计数量。
+
+        :param deployment_status_count: The deployment_status_count of this ServiceItemResponseData.
+        :type deployment_status_count: list[:class:`huaweicloudsdkmodelarts.v1.DeploymentStatusCount`]
+        """
+        self._deployment_status_count = deployment_status_count
 
     def to_dict(self):
         result = {}

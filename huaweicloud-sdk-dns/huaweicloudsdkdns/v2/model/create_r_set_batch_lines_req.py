@@ -39,7 +39,7 @@ class CreateRSetBatchLinesReq:
         :type description: str
         :param type: **参数解释：** 记录集的类型。 **约束限制：** 不涉及。 **取值范围：** - A：将域名解析到指定的IPv4地址。 - AAAA：将域名解析到指定的IPv6地址。 - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。 - SRV：用于记录某台服务器对外提供了哪些服务。 - NS：指定域名的权威DNS服务器。 - SOA：提供域名的基本信息和权威服务器的详细信息。 - CAA：指定为域名颁发HTTPS证书的授权CA机构，仅支持公网域名解析。  **默认取值：** 不涉及。
         :type type: str
-        :param lines: **参数解释：** 解析线路域名参数。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param lines: **参数解释：** 解析线路域名参数。 该字段为数组，每个元素包含解析线路、TTL、权重及解析记录值。 **约束限制：** 最多支持50个。
         :type lines: list[:class:`huaweicloudsdkdns.v2.BatchCreateRecordSetWithLine`]
         """
         
@@ -127,7 +127,7 @@ class CreateRSetBatchLinesReq:
     def lines(self):
         r"""Gets the lines of this CreateRSetBatchLinesReq.
 
-        **参数解释：** 解析线路域名参数。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析线路域名参数。 该字段为数组，每个元素包含解析线路、TTL、权重及解析记录值。 **约束限制：** 最多支持50个。
 
         :return: The lines of this CreateRSetBatchLinesReq.
         :rtype: list[:class:`huaweicloudsdkdns.v2.BatchCreateRecordSetWithLine`]
@@ -138,7 +138,7 @@ class CreateRSetBatchLinesReq:
     def lines(self, lines):
         r"""Sets the lines of this CreateRSetBatchLinesReq.
 
-        **参数解释：** 解析线路域名参数。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析线路域名参数。 该字段为数组，每个元素包含解析线路、TTL、权重及解析记录值。 **约束限制：** 最多支持50个。
 
         :param lines: The lines of this CreateRSetBatchLinesReq.
         :type lines: list[:class:`huaweicloudsdkdns.v2.BatchCreateRecordSetWithLine`]

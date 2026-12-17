@@ -47,8 +47,10 @@ class CoreSpacePrivateNetworkRequestBody:
         self.discriminator = None
 
         self.enable = enable
-        self.vpc_id = vpc_id
-        self.subnet_id = subnet_id
+        if vpc_id is not None:
+            self.vpc_id = vpc_id
+        if subnet_id is not None:
+            self.subnet_id = subnet_id
 
     @property
     def enable(self):

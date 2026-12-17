@@ -44,17 +44,17 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
 
         :param notification_enabled: **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
         :type notification_enabled: bool
-        :param alarm_notifications: **参数解释**： 触发告警时，通知组/主题订阅的信息。 
+        :param alarm_notifications: **参数解释**： 触发告警时，联系组/主题订阅的信息。 
         :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
-        :param ok_notifications: **参数解释**： 告警恢复时，通知组/主题订阅的信息。 
+        :param ok_notifications: **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
         :type ok_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
-        :param notification_begin_time: **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        :param notification_begin_time: **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         :type notification_begin_time: str
-        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         :type notification_end_time: str
-        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **取值范围**： 长度为[1,16]个字符。 
+        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **取值范围**： 长度为1到16个字符。 
         :type effective_timezone: str
-        :param notification_manner: **参数解释**： 告警的通知方式 **取值范围**： - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
+        :param notification_manner: **参数解释**： 告警的通知方式，若返回值为空则表示为联系组或主题订阅 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
         :type notification_manner: str
         :param notification_policy_ids: **参数解释**： 关联的通知策略ID列表 
         :type notification_policy_ids: list[str]
@@ -115,7 +115,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def alarm_notifications(self):
         r"""Gets the alarm_notifications of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 触发告警时，通知组/主题订阅的信息。 
+        **参数解释**： 触发告警时，联系组/主题订阅的信息。 
 
         :return: The alarm_notifications of this UpdateAlarmNotificationsResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
@@ -126,7 +126,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def alarm_notifications(self, alarm_notifications):
         r"""Sets the alarm_notifications of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 触发告警时，通知组/主题订阅的信息。 
+        **参数解释**： 触发告警时，联系组/主题订阅的信息。 
 
         :param alarm_notifications: The alarm_notifications of this UpdateAlarmNotificationsResponse.
         :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
@@ -137,7 +137,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def ok_notifications(self):
         r"""Gets the ok_notifications of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
 
         :return: The ok_notifications of this UpdateAlarmNotificationsResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
@@ -148,7 +148,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def ok_notifications(self, ok_notifications):
         r"""Sets the ok_notifications of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
 
         :param ok_notifications: The ok_notifications of this UpdateAlarmNotificationsResponse.
         :type ok_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
@@ -159,7 +159,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_begin_time(self):
         r"""Gets the notification_begin_time of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :return: The notification_begin_time of this UpdateAlarmNotificationsResponse.
         :rtype: str
@@ -170,7 +170,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_begin_time(self, notification_begin_time):
         r"""Sets the notification_begin_time of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :param notification_begin_time: The notification_begin_time of this UpdateAlarmNotificationsResponse.
         :type notification_begin_time: str
@@ -181,7 +181,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_end_time(self):
         r"""Gets the notification_end_time of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :return: The notification_end_time of this UpdateAlarmNotificationsResponse.
         :rtype: str
@@ -192,7 +192,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_end_time(self, notification_end_time):
         r"""Sets the notification_end_time of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :param notification_end_time: The notification_end_time of this UpdateAlarmNotificationsResponse.
         :type notification_end_time: str
@@ -203,7 +203,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def effective_timezone(self):
         r"""Gets the effective_timezone of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。 
 
         :return: The effective_timezone of this UpdateAlarmNotificationsResponse.
         :rtype: str
@@ -214,7 +214,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def effective_timezone(self, effective_timezone):
         r"""Sets the effective_timezone of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为[1,16]个字符。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。 
 
         :param effective_timezone: The effective_timezone of this UpdateAlarmNotificationsResponse.
         :type effective_timezone: str
@@ -225,7 +225,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_manner(self):
         r"""Gets the notification_manner of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警的通知方式 **取值范围**： - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
+        **参数解释**： 告警的通知方式，若返回值为空则表示为联系组或主题订阅 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
 
         :return: The notification_manner of this UpdateAlarmNotificationsResponse.
         :rtype: str
@@ -236,7 +236,7 @@ class UpdateAlarmNotificationsResponse(SdkResponse):
     def notification_manner(self, notification_manner):
         r"""Sets the notification_manner of this UpdateAlarmNotificationsResponse.
 
-        **参数解释**： 告警的通知方式 **取值范围**： - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
+        **参数解释**： 告警的通知方式，若返回值为空则表示为联系组或主题订阅 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY：通知策略 
 
         :param notification_manner: The notification_manner of this UpdateAlarmNotificationsResponse.
         :type notification_manner: str

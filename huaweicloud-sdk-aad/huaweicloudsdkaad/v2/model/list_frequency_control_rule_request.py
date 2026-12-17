@@ -15,28 +15,36 @@ class ListFrequencyControlRuleRequest:
     sensitive_list = []
 
     openapi_types = {
-        'domain_name': 'str'
+        'domain_name': 'str',
+        'overseas_type': 'int'
     }
 
     attribute_map = {
-        'domain_name': 'domain_name'
+        'domain_name': 'domain_name',
+        'overseas_type': 'overseas_type'
     }
 
-    def __init__(self, domain_name=None):
+    def __init__(self, domain_name=None, overseas_type=None):
         r"""ListFrequencyControlRuleRequest
 
         The model defined in huaweicloud sdk
 
         :param domain_name: 域名
         :type domain_name: str
+        :param overseas_type: 防护区域，默认0。 - 0：大陆。 - 1：海外。
+        :type overseas_type: int
         """
         
         
 
         self._domain_name = None
+        self._overseas_type = None
         self.discriminator = None
 
-        self.domain_name = domain_name
+        if domain_name is not None:
+            self.domain_name = domain_name
+        if overseas_type is not None:
+            self.overseas_type = overseas_type
 
     @property
     def domain_name(self):
@@ -59,6 +67,28 @@ class ListFrequencyControlRuleRequest:
         :type domain_name: str
         """
         self._domain_name = domain_name
+
+    @property
+    def overseas_type(self):
+        r"""Gets the overseas_type of this ListFrequencyControlRuleRequest.
+
+        防护区域，默认0。 - 0：大陆。 - 1：海外。
+
+        :return: The overseas_type of this ListFrequencyControlRuleRequest.
+        :rtype: int
+        """
+        return self._overseas_type
+
+    @overseas_type.setter
+    def overseas_type(self, overseas_type):
+        r"""Sets the overseas_type of this ListFrequencyControlRuleRequest.
+
+        防护区域，默认0。 - 0：大陆。 - 1：海外。
+
+        :param overseas_type: The overseas_type of this ListFrequencyControlRuleRequest.
+        :type overseas_type: int
+        """
+        self._overseas_type = overseas_type
 
     def to_dict(self):
         result = {}

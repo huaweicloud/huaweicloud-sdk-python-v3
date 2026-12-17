@@ -43,7 +43,7 @@ class BatchCreateInvocationInfo:
         :type ret_status: str
         :param error_code: **参数解释**: 错误码 **取值范围**: 以\&quot;invocationmgr.\&quot;开头且后跟4位数字的完整字符串 
         :type error_code: str
-        :param error_msg: **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128] 
+        :param error_msg: **参数解释**: 错误信息，例如：\&quot;Plugin is installed, no need to execute install operation.\&quot; **取值范围**: 字符串长度范围为[1,128] 
         :type error_msg: str
         """
         
@@ -159,7 +159,7 @@ class BatchCreateInvocationInfo:
     def error_msg(self):
         r"""Gets the error_msg of this BatchCreateInvocationInfo.
 
-        **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128] 
+        **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128] 
 
         :return: The error_msg of this BatchCreateInvocationInfo.
         :rtype: str
@@ -170,7 +170,7 @@ class BatchCreateInvocationInfo:
     def error_msg(self, error_msg):
         r"""Sets the error_msg of this BatchCreateInvocationInfo.
 
-        **参数解释**: 错误信息 **取值范围**: 数组长度范围为[1,128] 
+        **参数解释**: 错误信息，例如：\"Plugin is installed, no need to execute install operation.\" **取值范围**: 字符串长度范围为[1,128] 
 
         :param error_msg: The error_msg of this BatchCreateInvocationInfo.
         :type error_msg: str

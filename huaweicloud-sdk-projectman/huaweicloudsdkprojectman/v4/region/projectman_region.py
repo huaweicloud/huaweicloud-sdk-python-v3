@@ -24,6 +24,16 @@ class ProjectManRegion:
                         "https://projectman-ext.la-north-2.myhuaweicloud.com")
     SA_BRAZIL_1 = Region("sa-brazil-1",
                         "https://projectman-ext.sa-brazil-1.myhuaweicloud.com")
+    LA_SOUTH_2 = Region("la-south-2",
+                        "https://projectman-ext.la-south-2.myhuaweicloud.com")
+    AF_SOUTH_1 = Region("af-south-1",
+                        "https://projectman-ext.af-south-1.myhuaweicloud.com")
+    TR_WEST_1 = Region("tr-west-1",
+                        "https://projectman-ext.tr-west-1.myhuaweicloud.com")
+    AF_NORTH_1 = Region("af-north-1",
+                        "https://projectman-ext.af-north-1.myhuaweicloud.com")
+    ME_EAST_1 = Region("me-east-1",
+                        "https://projectman-ext.me-east-1.myhuaweicloud.com")
 
     static_fields = {
         "cn-north-4": CN_NORTH_4,
@@ -35,6 +45,11 @@ class ProjectManRegion:
         "ap-southeast-3": AP_SOUTHEAST_3,
         "la-north-2": LA_NORTH_2,
         "sa-brazil-1": SA_BRAZIL_1,
+        "la-south-2": LA_SOUTH_2,
+        "af-south-1": AF_SOUTH_1,
+        "tr-west-1": TR_WEST_1,
+        "af-north-1": AF_NORTH_1,
+        "me-east-1": ME_EAST_1,
     }
 
     @classmethod

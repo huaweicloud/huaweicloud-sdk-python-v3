@@ -40,19 +40,19 @@ class UpdateLineGroupsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param name: 线路分组名称。
+        :param name: **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
         :type name: str
-        :param lines: 线路分组包含的线路列表。 解析线路ID。
+        :param lines: **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
         :type lines: list[str]
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
         :type status: str
-        :param description: 线路分组的描述信息
+        :param description: **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
         :type description: str
-        :param line_id: 线路分组的ID。
+        :param line_id: **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
         :type line_id: str
-        :param created_at: 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param created_at: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
-        :param updated_at: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param updated_at: **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         """
         
@@ -86,7 +86,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def name(self):
         r"""Gets the name of this UpdateLineGroupsResponse.
 
-        线路分组名称。
+        **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
 
         :return: The name of this UpdateLineGroupsResponse.
         :rtype: str
@@ -97,7 +97,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def name(self, name):
         r"""Sets the name of this UpdateLineGroupsResponse.
 
-        线路分组名称。
+        **参数解释：** 线路分组名称。 **取值范围：** 不涉及。
 
         :param name: The name of this UpdateLineGroupsResponse.
         :type name: str
@@ -108,7 +108,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def lines(self):
         r"""Gets the lines of this UpdateLineGroupsResponse.
 
-        线路分组包含的线路列表。 解析线路ID。
+        **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
 
         :return: The lines of this UpdateLineGroupsResponse.
         :rtype: list[str]
@@ -119,7 +119,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def lines(self, lines):
         r"""Sets the lines of this UpdateLineGroupsResponse.
 
-        线路分组包含的线路列表。 解析线路ID。
+        **参数解释：** 线路分组包含的解析线路ID列表。该字段为字符串数组，每个元素为一个解析线路ID。
 
         :param lines: The lines of this UpdateLineGroupsResponse.
         :type lines: list[str]
@@ -152,7 +152,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this UpdateLineGroupsResponse.
 
-        线路分组的描述信息
+        **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
 
         :return: The description of this UpdateLineGroupsResponse.
         :rtype: str
@@ -163,7 +163,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this UpdateLineGroupsResponse.
 
-        线路分组的描述信息
+        **参数解释：** 线路分组的描述信息。 **取值范围：** 不涉及。
 
         :param description: The description of this UpdateLineGroupsResponse.
         :type description: str
@@ -174,7 +174,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def line_id(self):
         r"""Gets the line_id of this UpdateLineGroupsResponse.
 
-        线路分组的ID。
+        **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
 
         :return: The line_id of this UpdateLineGroupsResponse.
         :rtype: str
@@ -185,7 +185,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def line_id(self, line_id):
         r"""Sets the line_id of this UpdateLineGroupsResponse.
 
-        线路分组的ID。
+        **参数解释：** 线路分组的ID。 **取值范围：** 不涉及。
 
         :param line_id: The line_id of this UpdateLineGroupsResponse.
         :type line_id: str
@@ -196,7 +196,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this UpdateLineGroupsResponse.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this UpdateLineGroupsResponse.
         :rtype: str
@@ -207,7 +207,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this UpdateLineGroupsResponse.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this UpdateLineGroupsResponse.
         :type created_at: str
@@ -218,7 +218,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this UpdateLineGroupsResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this UpdateLineGroupsResponse.
         :rtype: str
@@ -229,7 +229,7 @@ class UpdateLineGroupsResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this UpdateLineGroupsResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this UpdateLineGroupsResponse.
         :type updated_at: str

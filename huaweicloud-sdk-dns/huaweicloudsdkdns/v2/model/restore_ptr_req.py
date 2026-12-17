@@ -27,7 +27,7 @@ class RestorePtrReq:
 
         The model defined in huaweicloud sdk
 
-        :param ptrdname: 反向解析记录对应的域名。  此处值为null。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名，此处值为null。 **约束限制：** 不涉及。
         :type ptrdname: object
         """
         
@@ -42,7 +42,7 @@ class RestorePtrReq:
     def ptrdname(self):
         r"""Gets the ptrdname of this RestorePtrReq.
 
-        反向解析记录对应的域名。  此处值为null。
+        **参数解释：** 反向解析记录对应的域名，此处值为null。 **约束限制：** 不涉及。
 
         :return: The ptrdname of this RestorePtrReq.
         :rtype: object
@@ -53,7 +53,7 @@ class RestorePtrReq:
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this RestorePtrReq.
 
-        反向解析记录对应的域名。  此处值为null。
+        **参数解释：** 反向解析记录对应的域名，此处值为null。 **约束限制：** 不涉及。
 
         :param ptrdname: The ptrdname of this RestorePtrReq.
         :type ptrdname: object

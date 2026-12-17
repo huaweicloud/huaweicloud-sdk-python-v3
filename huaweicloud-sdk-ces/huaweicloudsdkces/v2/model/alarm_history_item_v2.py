@@ -31,7 +31,7 @@ class AlarmHistoryItemV2:
         'condition': 'AlarmHistoryItemV2Condition',
         'additional_info': 'AdditionalInfo',
         'alarm_actions': 'list[AlarmHistoryItemV2AlarmActions]',
-        'ok_actions': 'list[AlarmHistoryItemV2AlarmActions]',
+        'ok_actions': 'list[AlarmHistoryItemV2OkActions]',
         'data_points': 'list[DataPointInfo]',
         'mask_status': 'str'
     }
@@ -63,21 +63,21 @@ class AlarmHistoryItemV2:
 
         The model defined in huaweicloud sdk
 
-        :param record_id: **参数解释**： 告警流水号。优化告警流水号生成规则，由 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
+        :param record_id: **参数解释**： 告警流水号。优化告警流水号生成规则，由ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
         :type record_id: str
         :param alarm_id: **参数解释**： 告警规则ID。 **取值范围**： 以al开头，后跟22位的字母或数字。 
         :type alarm_id: str
-        :param name: **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为[1,128]个字符。 
+        :param name: **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为1到128个字符。 
         :type name: str
-        :param status: **参数解释**： 告警规则状态 **取值范围**： 枚举值。 - ok：正常 - alarm：告警 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 手动恢复 
+        :param status: **参数解释**： 告警规则状态 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） 
         :type status: str
-        :param level: **参数解释**： 告警记录的告警级别。 **取值范围**： 值为1,2,3,4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        :param level: **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
         :type level: int
-        :param type: **参数解释**： 告警规则类型。 **取值范围**： 枚举值 - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        :param type: **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
         :type type: str
         :param action_enabled: **参数解释**： 是否发送通知 **取值范围**： - true：发送通知 - false：不发送通知 
         :type action_enabled: bool
-        :param begin_time: **参数解释**： 产生时间,UTC时间 **取值范围**： 不涉及。 
+        :param begin_time: **参数解释**： 产生时间，UTC时间 **取值范围**： 不涉及。 
         :type begin_time: datetime
         :param end_time: **参数解释**： 结束时间，UTC时间 **取值范围**： 不涉及。 
         :type end_time: datetime
@@ -93,10 +93,10 @@ class AlarmHistoryItemV2:
         :type condition: :class:`huaweicloudsdkces.v2.AlarmHistoryItemV2Condition`
         :param additional_info: 
         :type additional_info: :class:`huaweicloudsdkces.v2.AdditionalInfo`
-        :param alarm_actions: **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：  {  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notification_list\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        :param alarm_actions: **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下： {     \&quot;type\&quot;: \&quot;notification\&quot;,     \&quot;notification_list\&quot;: [         \&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;     ] } 
         :type alarm_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
-        :param ok_actions: **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：  {  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notification_list\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
-        :type ok_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
+        :param ok_actions: **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下： {     \&quot;type\&quot;: \&quot;notification\&quot;,     \&quot;notification_list\&quot;: [         \&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;     ] } 
+        :type ok_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2OkActions`]
         :param data_points: **参数解释**： 计算出该条告警记录的资源监控数据上报时间和监控数值。 
         :type data_points: list[:class:`huaweicloudsdkces.v2.DataPointInfo`]
         :param mask_status: **参数解释**： 告警屏蔽状态。 **取值范围**： - MASKED：已屏蔽 - UN_MASKED：未屏蔽 
@@ -169,7 +169,7 @@ class AlarmHistoryItemV2:
     def record_id(self):
         r"""Gets the record_id of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警流水号。优化告警流水号生成规则，由 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
+        **参数解释**： 告警流水号。优化告警流水号生成规则，由ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
 
         :return: The record_id of this AlarmHistoryItemV2.
         :rtype: str
@@ -180,7 +180,7 @@ class AlarmHistoryItemV2:
     def record_id(self, record_id):
         r"""Sets the record_id of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警流水号。优化告警流水号生成规则，由 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
+        **参数解释**： 告警流水号。优化告警流水号生成规则，由ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 
 
         :param record_id: The record_id of this AlarmHistoryItemV2.
         :type record_id: str
@@ -213,7 +213,7 @@ class AlarmHistoryItemV2:
     def name(self):
         r"""Gets the name of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为[1,128]个字符。 
+        **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为1到128个字符。 
 
         :return: The name of this AlarmHistoryItemV2.
         :rtype: str
@@ -224,7 +224,7 @@ class AlarmHistoryItemV2:
     def name(self, name):
         r"""Sets the name of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为[1,128]个字符。 
+        **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度为1到128个字符。 
 
         :param name: The name of this AlarmHistoryItemV2.
         :type name: str
@@ -235,7 +235,7 @@ class AlarmHistoryItemV2:
     def status(self):
         r"""Gets the status of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警规则状态 **取值范围**： 枚举值。 - ok：正常 - alarm：告警 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 手动恢复 
+        **参数解释**： 告警规则状态 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） 
 
         :return: The status of this AlarmHistoryItemV2.
         :rtype: str
@@ -246,7 +246,7 @@ class AlarmHistoryItemV2:
     def status(self, status):
         r"""Sets the status of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警规则状态 **取值范围**： 枚举值。 - ok：正常 - alarm：告警 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 手动恢复 
+        **参数解释**： 告警规则状态 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） 
 
         :param status: The status of this AlarmHistoryItemV2.
         :type status: str
@@ -257,7 +257,7 @@ class AlarmHistoryItemV2:
     def level(self):
         r"""Gets the level of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警记录的告警级别。 **取值范围**： 值为1,2,3,4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :return: The level of this AlarmHistoryItemV2.
         :rtype: int
@@ -268,7 +268,7 @@ class AlarmHistoryItemV2:
     def level(self, level):
         r"""Sets the level of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警记录的告警级别。 **取值范围**： 值为1,2,3,4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :param level: The level of this AlarmHistoryItemV2.
         :type level: int
@@ -279,7 +279,7 @@ class AlarmHistoryItemV2:
     def type(self):
         r"""Gets the type of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警规则类型。 **取值范围**： 枚举值 - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
 
         :return: The type of this AlarmHistoryItemV2.
         :rtype: str
@@ -290,7 +290,7 @@ class AlarmHistoryItemV2:
     def type(self, type):
         r"""Sets the type of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警规则类型。 **取值范围**： 枚举值 - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
 
         :param type: The type of this AlarmHistoryItemV2.
         :type type: str
@@ -323,7 +323,7 @@ class AlarmHistoryItemV2:
     def begin_time(self):
         r"""Gets the begin_time of this AlarmHistoryItemV2.
 
-        **参数解释**： 产生时间,UTC时间 **取值范围**： 不涉及。 
+        **参数解释**： 产生时间，UTC时间 **取值范围**： 不涉及。 
 
         :return: The begin_time of this AlarmHistoryItemV2.
         :rtype: datetime
@@ -334,7 +334,7 @@ class AlarmHistoryItemV2:
     def begin_time(self, begin_time):
         r"""Sets the begin_time of this AlarmHistoryItemV2.
 
-        **参数解释**： 产生时间,UTC时间 **取值范围**： 不涉及。 
+        **参数解释**： 产生时间，UTC时间 **取值范围**： 不涉及。 
 
         :param begin_time: The begin_time of this AlarmHistoryItemV2.
         :type begin_time: datetime
@@ -487,7 +487,7 @@ class AlarmHistoryItemV2:
     def alarm_actions(self):
         r"""Gets the alarm_actions of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：  {  \"type\": \"notification\", \"notification_list\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下： {     \"type\": \"notification\",     \"notification_list\": [         \"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"     ] } 
 
         :return: The alarm_actions of this AlarmHistoryItemV2.
         :rtype: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
@@ -498,7 +498,7 @@ class AlarmHistoryItemV2:
     def alarm_actions(self, alarm_actions):
         r"""Sets the alarm_actions of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：  {  \"type\": \"notification\", \"notification_list\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下： {     \"type\": \"notification\",     \"notification_list\": [         \"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"     ] } 
 
         :param alarm_actions: The alarm_actions of this AlarmHistoryItemV2.
         :type alarm_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
@@ -509,10 +509,10 @@ class AlarmHistoryItemV2:
     def ok_actions(self):
         r"""Gets the ok_actions of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：  {  \"type\": \"notification\", \"notification_list\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下： {     \"type\": \"notification\",     \"notification_list\": [         \"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"     ] } 
 
         :return: The ok_actions of this AlarmHistoryItemV2.
-        :rtype: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
+        :rtype: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2OkActions`]
         """
         return self._ok_actions
 
@@ -520,10 +520,10 @@ class AlarmHistoryItemV2:
     def ok_actions(self, ok_actions):
         r"""Sets the ok_actions of this AlarmHistoryItemV2.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：  {  \"type\": \"notification\", \"notification_list\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下： {     \"type\": \"notification\",     \"notification_list\": [         \"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"     ] } 
 
         :param ok_actions: The ok_actions of this AlarmHistoryItemV2.
-        :type ok_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2AlarmActions`]
+        :type ok_actions: list[:class:`huaweicloudsdkces.v2.AlarmHistoryItemV2OkActions`]
         """
         self._ok_actions = ok_actions
 

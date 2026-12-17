@@ -29,7 +29,7 @@ class UpdatePtrRequest:
 
         The model defined in huaweicloud sdk
 
-        :param ptr_id: 反向解析ID。
+        :param ptr_id: **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ptr_id: str
         :param body: Body of the UpdatePtrRequest
         :type body: :class:`huaweicloudsdkdns.v2.UpdatePtrRequestBody`
@@ -49,7 +49,7 @@ class UpdatePtrRequest:
     def ptr_id(self):
         r"""Gets the ptr_id of this UpdatePtrRequest.
 
-        反向解析ID。
+        **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ptr_id of this UpdatePtrRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class UpdatePtrRequest:
     def ptr_id(self, ptr_id):
         r"""Sets the ptr_id of this UpdatePtrRequest.
 
-        反向解析ID。
+        **参数解释：** 反向解析ID。 获取方式：通过查询反向解析列表（ListPtrRecords）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ptr_id: The ptr_id of this UpdatePtrRequest.
         :type ptr_id: str

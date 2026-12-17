@@ -31,11 +31,11 @@ class UpdateCustomLineRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 解析线路名称。
+        :param name: **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 长度限制为1～80个字符，只允许包含中文、字母、数字、&#39;-&#39;、&#39;_&#39;、&#39;.&#39;字符。 **默认取值：** 不涉及。
         :type name: str
-        :param ip_segments: P地址段。  以“-”分隔，小IP地址在前，大IP地址在后。IP段之间不能有交叉。当只有一个IP时，填写IP1-IP1。 目前只支持IPV4。
+        :param ip_segments: **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。 **约束限制：** - 以“-”分隔，小IP地址在前，大IP地址在后。 - IP段之间不能有交叉。 - 当只有一个IP时，填写IP1-IP1。 - 目前只支持IPv4。
         :type ip_segments: list[str]
-        :param description: 自定义线路的描述信息。长度不超过255个字符。
+        :param description: **参数解释：** 自定义线路的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
         :type description: str
         """
         
@@ -57,7 +57,7 @@ class UpdateCustomLineRequestBody:
     def name(self):
         r"""Gets the name of this UpdateCustomLineRequestBody.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 长度限制为1～80个字符，只允许包含中文、字母、数字、'-'、'_'、'.'字符。 **默认取值：** 不涉及。
 
         :return: The name of this UpdateCustomLineRequestBody.
         :rtype: str
@@ -68,7 +68,7 @@ class UpdateCustomLineRequestBody:
     def name(self, name):
         r"""Sets the name of this UpdateCustomLineRequestBody.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 长度限制为1～80个字符，只允许包含中文、字母、数字、'-'、'_'、'.'字符。 **默认取值：** 不涉及。
 
         :param name: The name of this UpdateCustomLineRequestBody.
         :type name: str
@@ -79,7 +79,7 @@ class UpdateCustomLineRequestBody:
     def ip_segments(self):
         r"""Gets the ip_segments of this UpdateCustomLineRequestBody.
 
-        P地址段。  以“-”分隔，小IP地址在前，大IP地址在后。IP段之间不能有交叉。当只有一个IP时，填写IP1-IP1。 目前只支持IPV4。
+        **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。 **约束限制：** - 以“-”分隔，小IP地址在前，大IP地址在后。 - IP段之间不能有交叉。 - 当只有一个IP时，填写IP1-IP1。 - 目前只支持IPv4。
 
         :return: The ip_segments of this UpdateCustomLineRequestBody.
         :rtype: list[str]
@@ -90,7 +90,7 @@ class UpdateCustomLineRequestBody:
     def ip_segments(self, ip_segments):
         r"""Sets the ip_segments of this UpdateCustomLineRequestBody.
 
-        P地址段。  以“-”分隔，小IP地址在前，大IP地址在后。IP段之间不能有交叉。当只有一个IP时，填写IP1-IP1。 目前只支持IPV4。
+        **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。 **约束限制：** - 以“-”分隔，小IP地址在前，大IP地址在后。 - IP段之间不能有交叉。 - 当只有一个IP时，填写IP1-IP1。 - 目前只支持IPv4。
 
         :param ip_segments: The ip_segments of this UpdateCustomLineRequestBody.
         :type ip_segments: list[str]
@@ -101,7 +101,7 @@ class UpdateCustomLineRequestBody:
     def description(self):
         r"""Gets the description of this UpdateCustomLineRequestBody.
 
-        自定义线路的描述信息。长度不超过255个字符。
+        **参数解释：** 自定义线路的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
 
         :return: The description of this UpdateCustomLineRequestBody.
         :rtype: str
@@ -112,7 +112,7 @@ class UpdateCustomLineRequestBody:
     def description(self, description):
         r"""Sets the description of this UpdateCustomLineRequestBody.
 
-        自定义线路的描述信息。长度不超过255个字符。
+        **参数解释：** 自定义线路的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
 
         :param description: The description of this UpdateCustomLineRequestBody.
         :type description: str

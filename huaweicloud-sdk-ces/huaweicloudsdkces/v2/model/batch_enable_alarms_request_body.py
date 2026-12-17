@@ -29,9 +29,9 @@ class BatchEnableAlarmsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param alarm_ids: **参数解释**： 需要批量启停的告警规则的ID列表。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
+        :param alarm_ids: **参数解释**： 需要批量启停的告警规则的ID列表，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
         :type alarm_ids: list[str]
-        :param alarm_enabled: **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        :param alarm_enabled: **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： false 
         :type alarm_enabled: bool
         """
         
@@ -48,7 +48,7 @@ class BatchEnableAlarmsRequestBody:
     def alarm_ids(self):
         r"""Gets the alarm_ids of this BatchEnableAlarmsRequestBody.
 
-        **参数解释**： 需要批量启停的告警规则的ID列表。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
+        **参数解释**： 需要批量启停的告警规则的ID列表，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
 
         :return: The alarm_ids of this BatchEnableAlarmsRequestBody.
         :rtype: list[str]
@@ -59,7 +59,7 @@ class BatchEnableAlarmsRequestBody:
     def alarm_ids(self, alarm_ids):
         r"""Sets the alarm_ids of this BatchEnableAlarmsRequestBody.
 
-        **参数解释**： 需要批量启停的告警规则的ID列表。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
+        **参数解释**： 需要批量启停的告警规则的ID列表，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 告警规则的ID的数量最多为100个，最少1个。 
 
         :param alarm_ids: The alarm_ids of this BatchEnableAlarmsRequestBody.
         :type alarm_ids: list[str]
@@ -70,7 +70,7 @@ class BatchEnableAlarmsRequestBody:
     def alarm_enabled(self):
         r"""Gets the alarm_enabled of this BatchEnableAlarmsRequestBody.
 
-        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： false 
 
         :return: The alarm_enabled of this BatchEnableAlarmsRequestBody.
         :rtype: bool
@@ -81,7 +81,7 @@ class BatchEnableAlarmsRequestBody:
     def alarm_enabled(self, alarm_enabled):
         r"""Sets the alarm_enabled of this BatchEnableAlarmsRequestBody.
 
-        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： false 
 
         :param alarm_enabled: The alarm_enabled of this BatchEnableAlarmsRequestBody.
         :type alarm_enabled: bool

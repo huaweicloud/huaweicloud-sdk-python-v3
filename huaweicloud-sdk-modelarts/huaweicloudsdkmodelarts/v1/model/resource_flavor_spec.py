@@ -24,7 +24,14 @@ class ResourceFlavorSpec:
         'data_volume': 'list[ResourceFlavorSpecDataVolume]',
         'billing_modes': 'list[int]',
         'billing_code': 'str',
-        'job_flavors': 'list[str]'
+        'job_flavors': 'list[str]',
+        'data_volumes': 'list[DataVolumeItem]',
+        'root_volume': 'RootVolume',
+        'node_config_template': 'str',
+        'creating_steps': 'list[FlavorCreatingStepVO]',
+        'flavor_boot_type': 'str',
+        'local_disk_detail': 'str',
+        'attachable_quantity': 'AttachableQuantityVO'
     }
 
     attribute_map = {
@@ -37,10 +44,17 @@ class ResourceFlavorSpec:
         'data_volume': 'dataVolume',
         'billing_modes': 'billingModes',
         'billing_code': 'billingCode',
-        'job_flavors': 'jobFlavors'
+        'job_flavors': 'jobFlavors',
+        'data_volumes': 'dataVolumes',
+        'root_volume': 'rootVolume',
+        'node_config_template': 'nodeConfigTemplate',
+        'creating_steps': 'creatingSteps',
+        'flavor_boot_type': 'flavorBootType',
+        'local_disk_detail': 'localDiskDetail',
+        'attachable_quantity': 'attachableQuantity'
     }
 
-    def __init__(self, type=None, cpu_arch=None, cpu=None, memory=None, gpu=None, npu=None, data_volume=None, billing_modes=None, billing_code=None, job_flavors=None):
+    def __init__(self, type=None, cpu_arch=None, cpu=None, memory=None, gpu=None, npu=None, data_volume=None, billing_modes=None, billing_code=None, job_flavors=None, data_volumes=None, root_volume=None, node_config_template=None, creating_steps=None, flavor_boot_type=None, local_disk_detail=None, attachable_quantity=None):
         r"""ResourceFlavorSpec
 
         The model defined in huaweicloud sdk
@@ -65,6 +79,20 @@ class ResourceFlavorSpec:
         :type billing_code: str
         :param job_flavors: **参数解释**：资源规格支持的作业类型列表。
         :type job_flavors: list[str]
+        :param data_volumes: **参数解释**：规格内置的数据盘列表。
+        :type data_volumes: list[:class:`huaweicloudsdkmodelarts.v1.DataVolumeItem`]
+        :param root_volume: 
+        :type root_volume: :class:`huaweicloudsdkmodelarts.v1.RootVolume`
+        :param node_config_template: **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+        :type node_config_template: str
+        :param creating_steps: **参数解释**：资源规格支持按步长创建节点的信息。
+        :type creating_steps: list[:class:`huaweicloudsdkmodelarts.v1.FlavorCreatingStepVO`]
+        :param flavor_boot_type: **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+        :type flavor_boot_type: str
+        :param local_disk_detail: **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+        :type local_disk_detail: str
+        :param attachable_quantity: 
+        :type attachable_quantity: :class:`huaweicloudsdkmodelarts.v1.AttachableQuantityVO`
         """
         
         
@@ -79,6 +107,13 @@ class ResourceFlavorSpec:
         self._billing_modes = None
         self._billing_code = None
         self._job_flavors = None
+        self._data_volumes = None
+        self._root_volume = None
+        self._node_config_template = None
+        self._creating_steps = None
+        self._flavor_boot_type = None
+        self._local_disk_detail = None
+        self._attachable_quantity = None
         self.discriminator = None
 
         if type is not None:
@@ -101,6 +136,20 @@ class ResourceFlavorSpec:
             self.billing_code = billing_code
         if job_flavors is not None:
             self.job_flavors = job_flavors
+        if data_volumes is not None:
+            self.data_volumes = data_volumes
+        if root_volume is not None:
+            self.root_volume = root_volume
+        if node_config_template is not None:
+            self.node_config_template = node_config_template
+        if creating_steps is not None:
+            self.creating_steps = creating_steps
+        if flavor_boot_type is not None:
+            self.flavor_boot_type = flavor_boot_type
+        if local_disk_detail is not None:
+            self.local_disk_detail = local_disk_detail
+        if attachable_quantity is not None:
+            self.attachable_quantity = attachable_quantity
 
     @property
     def type(self):
@@ -313,6 +362,152 @@ class ResourceFlavorSpec:
         :type job_flavors: list[str]
         """
         self._job_flavors = job_flavors
+
+    @property
+    def data_volumes(self):
+        r"""Gets the data_volumes of this ResourceFlavorSpec.
+
+        **参数解释**：规格内置的数据盘列表。
+
+        :return: The data_volumes of this ResourceFlavorSpec.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.DataVolumeItem`]
+        """
+        return self._data_volumes
+
+    @data_volumes.setter
+    def data_volumes(self, data_volumes):
+        r"""Sets the data_volumes of this ResourceFlavorSpec.
+
+        **参数解释**：规格内置的数据盘列表。
+
+        :param data_volumes: The data_volumes of this ResourceFlavorSpec.
+        :type data_volumes: list[:class:`huaweicloudsdkmodelarts.v1.DataVolumeItem`]
+        """
+        self._data_volumes = data_volumes
+
+    @property
+    def root_volume(self):
+        r"""Gets the root_volume of this ResourceFlavorSpec.
+
+        :return: The root_volume of this ResourceFlavorSpec.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.RootVolume`
+        """
+        return self._root_volume
+
+    @root_volume.setter
+    def root_volume(self, root_volume):
+        r"""Sets the root_volume of this ResourceFlavorSpec.
+
+        :param root_volume: The root_volume of this ResourceFlavorSpec.
+        :type root_volume: :class:`huaweicloudsdkmodelarts.v1.RootVolume`
+        """
+        self._root_volume = root_volume
+
+    @property
+    def node_config_template(self):
+        r"""Gets the node_config_template of this ResourceFlavorSpec.
+
+        **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+
+        :return: The node_config_template of this ResourceFlavorSpec.
+        :rtype: str
+        """
+        return self._node_config_template
+
+    @node_config_template.setter
+    def node_config_template(self, node_config_template):
+        r"""Sets the node_config_template of this ResourceFlavorSpec.
+
+        **参数解释**：资源规格使用的节点配置模板。 **取值范围**：不涉及。
+
+        :param node_config_template: The node_config_template of this ResourceFlavorSpec.
+        :type node_config_template: str
+        """
+        self._node_config_template = node_config_template
+
+    @property
+    def creating_steps(self):
+        r"""Gets the creating_steps of this ResourceFlavorSpec.
+
+        **参数解释**：资源规格支持按步长创建节点的信息。
+
+        :return: The creating_steps of this ResourceFlavorSpec.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.FlavorCreatingStepVO`]
+        """
+        return self._creating_steps
+
+    @creating_steps.setter
+    def creating_steps(self, creating_steps):
+        r"""Sets the creating_steps of this ResourceFlavorSpec.
+
+        **参数解释**：资源规格支持按步长创建节点的信息。
+
+        :param creating_steps: The creating_steps of this ResourceFlavorSpec.
+        :type creating_steps: list[:class:`huaweicloudsdkmodelarts.v1.FlavorCreatingStepVO`]
+        """
+        self._creating_steps = creating_steps
+
+    @property
+    def flavor_boot_type(self):
+        r"""Gets the flavor_boot_type of this ResourceFlavorSpec.
+
+        **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+
+        :return: The flavor_boot_type of this ResourceFlavorSpec.
+        :rtype: str
+        """
+        return self._flavor_boot_type
+
+    @flavor_boot_type.setter
+    def flavor_boot_type(self, flavor_boot_type):
+        r"""Sets the flavor_boot_type of this ResourceFlavorSpec.
+
+        **参数解释**：裸金属服务器启动源。 **取值范围**：枚举值如下： - LocalDisk：本地盘 - Volume：云硬盘（快速发放）
+
+        :param flavor_boot_type: The flavor_boot_type of this ResourceFlavorSpec.
+        :type flavor_boot_type: str
+        """
+        self._flavor_boot_type = flavor_boot_type
+
+    @property
+    def local_disk_detail(self):
+        r"""Gets the local_disk_detail of this ResourceFlavorSpec.
+
+        **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+
+        :return: The local_disk_detail of this ResourceFlavorSpec.
+        :rtype: str
+        """
+        return self._local_disk_detail
+
+    @local_disk_detail.setter
+    def local_disk_detail(self, local_disk_detail):
+        r"""Sets the local_disk_detail of this ResourceFlavorSpec.
+
+        **参数解释**：磁盘物理规格描述信息。 **取值范围**：不涉及。
+
+        :param local_disk_detail: The local_disk_detail of this ResourceFlavorSpec.
+        :type local_disk_detail: str
+        """
+        self._local_disk_detail = local_disk_detail
+
+    @property
+    def attachable_quantity(self):
+        r"""Gets the attachable_quantity of this ResourceFlavorSpec.
+
+        :return: The attachable_quantity of this ResourceFlavorSpec.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.AttachableQuantityVO`
+        """
+        return self._attachable_quantity
+
+    @attachable_quantity.setter
+    def attachable_quantity(self, attachable_quantity):
+        r"""Sets the attachable_quantity of this ResourceFlavorSpec.
+
+        :param attachable_quantity: The attachable_quantity of this ResourceFlavorSpec.
+        :type attachable_quantity: :class:`huaweicloudsdkmodelarts.v1.AttachableQuantityVO`
+        """
+        self._attachable_quantity = attachable_quantity
 
     def to_dict(self):
         result = {}

@@ -35,11 +35,11 @@ class ListAgentDimensionInfoRequest:
 
         The model defined in huaweicloud sdk
 
-        :param instance_id: **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 字符串长度为36。 **默认取值**： 不涉及。 
+        :param instance_id: **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 必须以小写字母、大写字母、数字、“/”、“#”、“(”、“)”开头，后续字符只能包含小写字母、大写字母、数字、“_”、“-”、“.”、“/”、“#”、“(”、“)”，长度为36个字符。 **默认取值**： 不涉及。 
         :type instance_id: str
-        :param dim_name: **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 **默认取值**： 不涉及。 
+        :param dim_name: **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 **默认取值**： 不涉及。 
         :type dim_name: str
-        :param dim_value: **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 32位字符串，如：2e84018fc8b4484b94e89aae212fe615。 **默认取值**： 不涉及。 
+        :param dim_value: **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 支持小写字母（a-f）、大写字母（A-F）、数字（0-9），小写字母和大写字母不能同时出现，长度为32个字符，如：2e84018fc8b4484b94e89aae212fe615或2E84018FC8B4484B94E89AAE212FE615。 **默认取值**： 不涉及。 
         :type dim_value: str
         :param offset: **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 最小值为0，最大值为2147483647。 **默认取值**： 0 
         :type offset: int
@@ -69,7 +69,7 @@ class ListAgentDimensionInfoRequest:
     def instance_id(self):
         r"""Gets the instance_id of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 字符串长度为36。 **默认取值**： 不涉及。 
+        **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 必须以小写字母、大写字母、数字、“/”、“#”、“(”、“)”开头，后续字符只能包含小写字母、大写字母、数字、“_”、“-”、“.”、“/”、“#”、“(”、“)”，长度为36个字符。 **默认取值**： 不涉及。 
 
         :return: The instance_id of this ListAgentDimensionInfoRequest.
         :rtype: str
@@ -80,7 +80,7 @@ class ListAgentDimensionInfoRequest:
     def instance_id(self, instance_id):
         r"""Sets the instance_id of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 字符串长度为36。 **默认取值**： 不涉及。 
+        **参数解释**： 资源ID，如：4270ff17-aba3-4138-89fa-820594c39755。 **约束限制**： 不涉及。 **取值范围**： 必须以小写字母、大写字母、数字、“/”、“#”、“(”、“)”开头，后续字符只能包含小写字母、大写字母、数字、“_”、“-”、“.”、“/”、“#”、“(”、“)”，长度为36个字符。 **默认取值**： 不涉及。 
 
         :param instance_id: The instance_id of this ListAgentDimensionInfoRequest.
         :type instance_id: str
@@ -91,7 +91,7 @@ class ListAgentDimensionInfoRequest:
     def dim_name(self):
         r"""Gets the dim_name of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 **默认取值**： 不涉及。 
+        **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 **默认取值**： 不涉及。 
 
         :return: The dim_name of this ListAgentDimensionInfoRequest.
         :rtype: str
@@ -102,7 +102,7 @@ class ListAgentDimensionInfoRequest:
     def dim_name(self, dim_name):
         r"""Sets the dim_name of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： 枚举类型，mount_point:挂载点，disk:磁盘，proc:进程，gpu:显卡，raid:RAID控制器。 **默认取值**： 不涉及。 
+        **参数解释**： 维度名称。 **约束限制**： 不涉及。 **取值范围**： - mount_point:挂载点 - disk:磁盘 - proc:进程 - gpu:显卡 - raid:RAID控制器 **默认取值**： 不涉及。 
 
         :param dim_name: The dim_name of this ListAgentDimensionInfoRequest.
         :type dim_name: str
@@ -113,7 +113,7 @@ class ListAgentDimensionInfoRequest:
     def dim_value(self):
         r"""Gets the dim_value of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 32位字符串，如：2e84018fc8b4484b94e89aae212fe615。 **默认取值**： 不涉及。 
+        **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 支持小写字母（a-f）、大写字母（A-F）、数字（0-9），小写字母和大写字母不能同时出现，长度为32个字符，如：2e84018fc8b4484b94e89aae212fe615或2E84018FC8B4484B94E89AAE212FE615。 **默认取值**： 不涉及。 
 
         :return: The dim_value of this ListAgentDimensionInfoRequest.
         :rtype: str
@@ -124,7 +124,7 @@ class ListAgentDimensionInfoRequest:
     def dim_value(self, dim_value):
         r"""Sets the dim_value of this ListAgentDimensionInfoRequest.
 
-        **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 32位字符串，如：2e84018fc8b4484b94e89aae212fe615。 **默认取值**： 不涉及。 
+        **参数解释**： 维度值(建议：同一个instance_id下相同dim_value对应的原始维度值origin_value是一样的，无需多次调用，建议根据instance_id + dim_value作为key进行缓存重复使用)。 **约束限制**： 不涉及。  **取值范围**： 支持小写字母（a-f）、大写字母（A-F）、数字（0-9），小写字母和大写字母不能同时出现，长度为32个字符，如：2e84018fc8b4484b94e89aae212fe615或2E84018FC8B4484B94E89AAE212FE615。 **默认取值**： 不涉及。 
 
         :param dim_value: The dim_value of this ListAgentDimensionInfoRequest.
         :type dim_value: str

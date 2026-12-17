@@ -33,13 +33,13 @@ class ResourceItem:
 
         The model defined in huaweicloud sdk
 
-        :param resource_id: 资源ID
+        :param resource_id: **参数解释：** 资源ID。 **取值范围：** 不涉及。
         :type resource_id: str
-        :param resource_detail: 资源详情。资源对象，用于扩展，默认为空。
+        :param resource_detail: **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
         :type resource_detail: object
-        :param tags: 标签列表，没有标签默认为空数组。
+        :param tags: **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
         :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
-        :param resource_name: 资源名称，没有默认为空字符串
+        :param resource_name: **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
         :type resource_name: str
         """
         
@@ -64,7 +64,7 @@ class ResourceItem:
     def resource_id(self):
         r"""Gets the resource_id of this ResourceItem.
 
-        资源ID
+        **参数解释：** 资源ID。 **取值范围：** 不涉及。
 
         :return: The resource_id of this ResourceItem.
         :rtype: str
@@ -75,7 +75,7 @@ class ResourceItem:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this ResourceItem.
 
-        资源ID
+        **参数解释：** 资源ID。 **取值范围：** 不涉及。
 
         :param resource_id: The resource_id of this ResourceItem.
         :type resource_id: str
@@ -86,7 +86,7 @@ class ResourceItem:
     def resource_detail(self):
         r"""Gets the resource_detail of this ResourceItem.
 
-        资源详情。资源对象，用于扩展，默认为空。
+        **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
 
         :return: The resource_detail of this ResourceItem.
         :rtype: object
@@ -97,7 +97,7 @@ class ResourceItem:
     def resource_detail(self, resource_detail):
         r"""Sets the resource_detail of this ResourceItem.
 
-        资源详情。资源对象，用于扩展，默认为空。
+        **参数解释：** 资源详情。资源对象，用于扩展，默认为空。
 
         :param resource_detail: The resource_detail of this ResourceItem.
         :type resource_detail: object
@@ -108,7 +108,7 @@ class ResourceItem:
     def tags(self):
         r"""Gets the tags of this ResourceItem.
 
-        标签列表，没有标签默认为空数组。
+        **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
 
         :return: The tags of this ResourceItem.
         :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
@@ -119,7 +119,7 @@ class ResourceItem:
     def tags(self, tags):
         r"""Sets the tags of this ResourceItem.
 
-        标签列表，没有标签默认为空数组。
+        **参数解释：** 标签列表。没有标签默认为空数组。 该字段为数组，每个元素包含标签键和标签值。
 
         :param tags: The tags of this ResourceItem.
         :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
@@ -130,7 +130,7 @@ class ResourceItem:
     def resource_name(self):
         r"""Gets the resource_name of this ResourceItem.
 
-        资源名称，没有默认为空字符串
+        **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
 
         :return: The resource_name of this ResourceItem.
         :rtype: str
@@ -141,7 +141,7 @@ class ResourceItem:
     def resource_name(self, resource_name):
         r"""Sets the resource_name of this ResourceItem.
 
-        资源名称，没有默认为空字符串
+        **参数解释：** 资源名称。没有默认为空字符串。 **取值范围：** 不涉及。
 
         :param resource_name: The resource_name of this ResourceItem.
         :type resource_name: str

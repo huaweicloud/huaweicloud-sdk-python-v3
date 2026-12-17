@@ -44,15 +44,15 @@ class CreateEipRecordSetResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param id: 反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        :param id: **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
         :type id: str
-        :param ptrdname: 反向解析记录对应的域名。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
         :type ptrdname: str
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
         :type ttl: int
-        :param address: 弹性公网IP的IP地址。
+        :param address: **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
         :type address: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
         :type status: str
@@ -60,7 +60,7 @@ class CreateEipRecordSetResponse(SdkResponse):
         :type action: str
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
-        :param enterprise_project_id: 反向解析关联的企业项目ID，长度不超过36个字符。
+        :param enterprise_project_id: **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\&quot;-\&quot;连字符的UUID格式，或者是字符串\&quot;0\&quot;。\&quot;0\&quot;表示默认企业项目。
         :type enterprise_project_id: str
         """
         
@@ -100,7 +100,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def id(self):
         r"""Gets the id of this CreateEipRecordSetResponse.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :return: The id of this CreateEipRecordSetResponse.
         :rtype: str
@@ -111,7 +111,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def id(self, id):
         r"""Sets the id of this CreateEipRecordSetResponse.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :param id: The id of this CreateEipRecordSetResponse.
         :type id: str
@@ -122,7 +122,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def ptrdname(self):
         r"""Gets the ptrdname of this CreateEipRecordSetResponse.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :return: The ptrdname of this CreateEipRecordSetResponse.
         :rtype: str
@@ -133,7 +133,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this CreateEipRecordSetResponse.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :param ptrdname: The ptrdname of this CreateEipRecordSetResponse.
         :type ptrdname: str
@@ -144,7 +144,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this CreateEipRecordSetResponse.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :return: The description of this CreateEipRecordSetResponse.
         :rtype: str
@@ -155,7 +155,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this CreateEipRecordSetResponse.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :param description: The description of this CreateEipRecordSetResponse.
         :type description: str
@@ -166,7 +166,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def ttl(self):
         r"""Gets the ttl of this CreateEipRecordSetResponse.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
 
         :return: The ttl of this CreateEipRecordSetResponse.
         :rtype: int
@@ -177,7 +177,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def ttl(self, ttl):
         r"""Sets the ttl of this CreateEipRecordSetResponse.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
 
         :param ttl: The ttl of this CreateEipRecordSetResponse.
         :type ttl: int
@@ -188,7 +188,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def address(self):
         r"""Gets the address of this CreateEipRecordSetResponse.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :return: The address of this CreateEipRecordSetResponse.
         :rtype: str
@@ -199,7 +199,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def address(self, address):
         r"""Sets the address of this CreateEipRecordSetResponse.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :param address: The address of this CreateEipRecordSetResponse.
         :type address: str
@@ -272,7 +272,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreateEipRecordSetResponse.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。
+        **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
 
         :return: The enterprise_project_id of this CreateEipRecordSetResponse.
         :rtype: str
@@ -283,7 +283,7 @@ class CreateEipRecordSetResponse(SdkResponse):
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreateEipRecordSetResponse.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。
+        **参数解释：** 反向解析关联的企业项目ID。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。
 
         :param enterprise_project_id: The enterprise_project_id of this CreateEipRecordSetResponse.
         :type enterprise_project_id: str

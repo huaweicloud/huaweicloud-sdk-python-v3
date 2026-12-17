@@ -27,7 +27,7 @@ class CreateAuthorizeTxtRecordVerificationRequest:
 
         The model defined in huaweicloud sdk
 
-        :param id: 授权请求ID。
+        :param id: **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         """
         
@@ -42,7 +42,7 @@ class CreateAuthorizeTxtRecordVerificationRequest:
     def id(self):
         r"""Gets the id of this CreateAuthorizeTxtRecordVerificationRequest.
 
-        授权请求ID。
+        **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this CreateAuthorizeTxtRecordVerificationRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class CreateAuthorizeTxtRecordVerificationRequest:
     def id(self, id):
         r"""Sets the id of this CreateAuthorizeTxtRecordVerificationRequest.
 
-        授权请求ID。
+        **参数解释：** 授权请求ID。 获取方式：通过查询公网子域名授权（ShowAuthorizeTxtRecord）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this CreateAuthorizeTxtRecordVerificationRequest.
         :type id: str

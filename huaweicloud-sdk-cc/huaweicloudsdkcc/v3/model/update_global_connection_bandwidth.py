@@ -21,7 +21,8 @@ class UpdateGlobalConnectionBandwidth:
         'charge_mode': 'str',
         'sla_level': 'str',
         'binding_service': 'str',
-        'spec_code_id': 'str'
+        'spec_code_id': 'str',
+        'notify': 'bool'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class UpdateGlobalConnectionBandwidth:
         'charge_mode': 'charge_mode',
         'sla_level': 'sla_level',
         'binding_service': 'binding_service',
-        'spec_code_id': 'spec_code_id'
+        'spec_code_id': 'spec_code_id',
+        'notify': 'notify'
     }
 
-    def __init__(self, name=None, description=None, size=None, charge_mode=None, sla_level=None, binding_service=None, spec_code_id=None):
+    def __init__(self, name=None, description=None, size=None, charge_mode=None, sla_level=None, binding_service=None, spec_code_id=None, notify=None):
         r"""UpdateGlobalConnectionBandwidth
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class UpdateGlobalConnectionBandwidth:
         :type binding_service: str
         :param spec_code_id: 功能说明：线路规格编码UUID。
         :type spec_code_id: str
+        :param notify: 功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调 
+        :type notify: bool
         """
         
         
@@ -64,6 +68,7 @@ class UpdateGlobalConnectionBandwidth:
         self._sla_level = None
         self._binding_service = None
         self._spec_code_id = None
+        self._notify = None
         self.discriminator = None
 
         if name is not None:
@@ -80,6 +85,8 @@ class UpdateGlobalConnectionBandwidth:
             self.binding_service = binding_service
         if spec_code_id is not None:
             self.spec_code_id = spec_code_id
+        if notify is not None:
+            self.notify = notify
 
     @property
     def name(self):
@@ -234,6 +241,28 @@ class UpdateGlobalConnectionBandwidth:
         :type spec_code_id: str
         """
         self._spec_code_id = spec_code_id
+
+    @property
+    def notify(self):
+        r"""Gets the notify of this UpdateGlobalConnectionBandwidth.
+
+        功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调 
+
+        :return: The notify of this UpdateGlobalConnectionBandwidth.
+        :rtype: bool
+        """
+        return self._notify
+
+    @notify.setter
+    def notify(self, notify):
+        r"""Sets the notify of this UpdateGlobalConnectionBandwidth.
+
+        功能说明：是否回调同步接口 取值范围： - true-回调 - false-不回调 
+
+        :param notify: The notify of this UpdateGlobalConnectionBandwidth.
+        :type notify: bool
+        """
+        self._notify = notify
 
     def to_dict(self):
         result = {}

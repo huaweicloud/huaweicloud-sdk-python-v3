@@ -19,7 +19,9 @@ class NodeResource:
         'memory': 'str',
         'nvidia_com_gpu': 'str',
         'huawei_com_ascend_snt3': 'str',
-        'huawei_com_ascend_snt9': 'str'
+        'huawei_com_ascend_snt9': 'str',
+        'huawei_com_ascend_1980': 'str',
+        'card': 'str'
     }
 
     attribute_map = {
@@ -27,10 +29,12 @@ class NodeResource:
         'memory': 'memory',
         'nvidia_com_gpu': 'nvidia.com/gpu',
         'huawei_com_ascend_snt3': 'huawei.com/ascend-snt3',
-        'huawei_com_ascend_snt9': 'huawei.com/ascend-snt9'
+        'huawei_com_ascend_snt9': 'huawei.com/ascend-snt9',
+        'huawei_com_ascend_1980': 'huawei.com/ascend-1980',
+        'card': 'card'
     }
 
-    def __init__(self, cpu=None, memory=None, nvidia_com_gpu=None, huawei_com_ascend_snt3=None, huawei_com_ascend_snt9=None):
+    def __init__(self, cpu=None, memory=None, nvidia_com_gpu=None, huawei_com_ascend_snt3=None, huawei_com_ascend_snt9=None, huawei_com_ascend_1980=None, card=None):
         r"""NodeResource
 
         The model defined in huaweicloud sdk
@@ -45,6 +49,10 @@ class NodeResource:
         :type huawei_com_ascend_snt3: str
         :param huawei_com_ascend_snt9: **参数解释**：节点的snt9型NPU卡数量。 **取值范围**：不涉及。
         :type huawei_com_ascend_snt9: str
+        :param huawei_com_ascend_1980: **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+        :type huawei_com_ascend_1980: str
+        :param card: **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+        :type card: str
         """
         
         
@@ -54,6 +62,8 @@ class NodeResource:
         self._nvidia_com_gpu = None
         self._huawei_com_ascend_snt3 = None
         self._huawei_com_ascend_snt9 = None
+        self._huawei_com_ascend_1980 = None
+        self._card = None
         self.discriminator = None
 
         self.cpu = cpu
@@ -64,6 +74,10 @@ class NodeResource:
             self.huawei_com_ascend_snt3 = huawei_com_ascend_snt3
         if huawei_com_ascend_snt9 is not None:
             self.huawei_com_ascend_snt9 = huawei_com_ascend_snt9
+        if huawei_com_ascend_1980 is not None:
+            self.huawei_com_ascend_1980 = huawei_com_ascend_1980
+        if card is not None:
+            self.card = card
 
     @property
     def cpu(self):
@@ -174,6 +188,50 @@ class NodeResource:
         :type huawei_com_ascend_snt9: str
         """
         self._huawei_com_ascend_snt9 = huawei_com_ascend_snt9
+
+    @property
+    def huawei_com_ascend_1980(self):
+        r"""Gets the huawei_com_ascend_1980 of this NodeResource.
+
+        **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+
+        :return: The huawei_com_ascend_1980 of this NodeResource.
+        :rtype: str
+        """
+        return self._huawei_com_ascend_1980
+
+    @huawei_com_ascend_1980.setter
+    def huawei_com_ascend_1980(self, huawei_com_ascend_1980):
+        r"""Sets the huawei_com_ascend_1980 of this NodeResource.
+
+        **参数解释**：昇腾1980节点的NPU资源量，包括ascend-1980。 **取值范围**：不涉及。
+
+        :param huawei_com_ascend_1980: The huawei_com_ascend_1980 of this NodeResource.
+        :type huawei_com_ascend_1980: str
+        """
+        self._huawei_com_ascend_1980 = huawei_com_ascend_1980
+
+    @property
+    def card(self):
+        r"""Gets the card of this NodeResource.
+
+        **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+
+        :return: The card of this NodeResource.
+        :rtype: str
+        """
+        return self._card
+
+    @card.setter
+    def card(self, card):
+        r"""Sets the card of this NodeResource.
+
+        **参数解释**：节点上加速卡的物理卡数量。 **取值范围**：不涉及。
+
+        :param card: The card of this NodeResource.
+        :type card: str
+        """
+        self._card = card
 
     def to_dict(self):
         result = {}

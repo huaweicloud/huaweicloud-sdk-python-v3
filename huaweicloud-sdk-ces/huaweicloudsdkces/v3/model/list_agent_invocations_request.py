@@ -39,11 +39,11 @@ class ListAgentInvocationsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param instance_id: **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
+        :param instance_id: **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
         :type instance_id: str
         :param instance_type: **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **约束限制**: 不涉及 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 **默认取值**: 不涉及 
         :type instance_type: str
-        :param invocation_id: **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及 
+        :param invocation_id: **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及 
         :type invocation_id: str
         :param invocation_type: **参数解释**: 任务类型, 仅包含：INSTALL安装, UPDATE升级, ROLLBACK回退，RETRY重试，SET_REMOTE_INSTALLER设置远程安装主机，REMOTE_INSTALL执行远程安装。 **约束限制**: 不涉及。 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回退 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 **默认取值**: 不涉及 
         :type invocation_type: str
@@ -85,7 +85,7 @@ class ListAgentInvocationsRequest:
     def instance_id(self):
         r"""Gets the instance_id of this ListAgentInvocationsRequest.
 
-        **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
+        **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
 
         :return: The instance_id of this ListAgentInvocationsRequest.
         :rtype: str
@@ -96,7 +96,7 @@ class ListAgentInvocationsRequest:
     def instance_id(self, instance_id):
         r"""Sets the instance_id of this ListAgentInvocationsRequest.
 
-        **参数解释**: 主机id **约束限制**: 不涉及 **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
+        **参数解释**: 主机id **约束限制**: 不传入时查询全量任务数据，传入时按主机id过滤 **取值范围**: 不传入时不限制；传入时为1到64个字符的字符串，且只包含字母、数字和连字符 **默认取值**: 不涉及 
 
         :param instance_id: The instance_id of this ListAgentInvocationsRequest.
         :type instance_id: str
@@ -129,7 +129,7 @@ class ListAgentInvocationsRequest:
     def invocation_id(self):
         r"""Gets the invocation_id of this ListAgentInvocationsRequest.
 
-        **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及 
+        **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及 
 
         :return: The invocation_id of this ListAgentInvocationsRequest.
         :rtype: str
@@ -140,7 +140,7 @@ class ListAgentInvocationsRequest:
     def invocation_id(self, invocation_id):
         r"""Sets the invocation_id of this ListAgentInvocationsRequest.
 
-        **参数解释**: 任务id **约束限制**: 不涉及 **取值范围**: 以字母或数字开头，后续可包含字母、数字、下划线或连字符的字符串，长度至少为 1 **默认取值**: 不涉及 
+        **参数解释**: 任务id **约束限制**: 不传入时查询全量任务数据，传入时按任务id过滤 **取值范围**: 不传入时不限制；传入时以字母或数字开头，后续可包含字母、数字、下划线或连字符，长度为1~64 **默认取值**: 不涉及 
 
         :param invocation_id: The invocation_id of this ListAgentInvocationsRequest.
         :type invocation_id: str

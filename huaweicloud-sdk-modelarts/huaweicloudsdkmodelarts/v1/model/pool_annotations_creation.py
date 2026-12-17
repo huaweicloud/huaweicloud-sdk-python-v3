@@ -25,7 +25,8 @@ class PoolAnnotationsCreation:
         'os_modelarts_service_console_url': 'str',
         'os_modelarts_order_id': 'str',
         'os_modelarts_pool_scheduler_queue_strategy': 'str',
-        'os_modelarts_pool_scheduler_queue_strategy_config': 'str'
+        'os_modelarts_pool_scheduler_queue_strategy_config': 'str',
+        'os_modelarts_fee_install_mode': 'str'
     }
 
     attribute_map = {
@@ -39,10 +40,11 @@ class PoolAnnotationsCreation:
         'os_modelarts_service_console_url': 'os.modelarts/service.console.url',
         'os_modelarts_order_id': 'os.modelarts/order.id',
         'os_modelarts_pool_scheduler_queue_strategy': 'os.modelarts.pool/scheduler.queue.strategy',
-        'os_modelarts_pool_scheduler_queue_strategy_config': 'os.modelarts.pool/scheduler.queue.strategy.config'
+        'os_modelarts_pool_scheduler_queue_strategy_config': 'os.modelarts.pool/scheduler.queue.strategy.config',
+        'os_modelarts_fee_install_mode': 'os.modelarts/fee.install.mode'
     }
 
-    def __init__(self, os_modelarts_description=None, os_modelarts_billing_mode=None, os_modelarts_period_num=None, os_modelarts_period_type=None, os_modelarts_auto_renew=None, os_modelarts_auto_pay=None, os_modelarts_promotion_info=None, os_modelarts_service_console_url=None, os_modelarts_order_id=None, os_modelarts_pool_scheduler_queue_strategy=None, os_modelarts_pool_scheduler_queue_strategy_config=None):
+    def __init__(self, os_modelarts_description=None, os_modelarts_billing_mode=None, os_modelarts_period_num=None, os_modelarts_period_type=None, os_modelarts_auto_renew=None, os_modelarts_auto_pay=None, os_modelarts_promotion_info=None, os_modelarts_service_console_url=None, os_modelarts_order_id=None, os_modelarts_pool_scheduler_queue_strategy=None, os_modelarts_pool_scheduler_queue_strategy_config=None, os_modelarts_fee_install_mode=None):
         r"""PoolAnnotationsCreation
 
         The model defined in huaweicloud sdk
@@ -69,6 +71,8 @@ class PoolAnnotationsCreation:
         :type os_modelarts_pool_scheduler_queue_strategy: str
         :param os_modelarts_pool_scheduler_queue_strategy_config: **参数解释**：资源池的调度策略配置。 **约束限制**：仅当调度策略为Step或Rank时生效。 **取值范围**：Json字符串，自行配置，示例如下： - Step: {\&quot;step_config\&quot;:{\&quot;timeout\&quot;:300}} - Rank: {\&quot;rank_config\&quot;:[{\&quot;max_priority\&quot;:3,\&quot;min_priority\&quot;:3,\&quot;rank_strategy\&quot;:\&quot;Step\&quot;,\&quot;step_config\&quot;:{\&quot;timeout\&quot;:300}},{\&quot;max_priority\&quot;:2,\&quot;min_priority\&quot;:1,\&quot;rank_strategy\&quot;:\&quot;Range\&quot;}]} **默认取值**：不涉及。
         :type os_modelarts_pool_scheduler_queue_strategy_config: str
+        :param os_modelarts_fee_install_mode: **参数解释**：包周期资源池购买策略。 **约束限制**：包周期包多年，当前只支持零预付。 **取值范围**：ZERO_PAY **默认取值**：不涉及。
+        :type os_modelarts_fee_install_mode: str
         """
         
         
@@ -84,6 +88,7 @@ class PoolAnnotationsCreation:
         self._os_modelarts_order_id = None
         self._os_modelarts_pool_scheduler_queue_strategy = None
         self._os_modelarts_pool_scheduler_queue_strategy_config = None
+        self._os_modelarts_fee_install_mode = None
         self.discriminator = None
 
         if os_modelarts_description is not None:
@@ -108,6 +113,8 @@ class PoolAnnotationsCreation:
             self.os_modelarts_pool_scheduler_queue_strategy = os_modelarts_pool_scheduler_queue_strategy
         if os_modelarts_pool_scheduler_queue_strategy_config is not None:
             self.os_modelarts_pool_scheduler_queue_strategy_config = os_modelarts_pool_scheduler_queue_strategy_config
+        if os_modelarts_fee_install_mode is not None:
+            self.os_modelarts_fee_install_mode = os_modelarts_fee_install_mode
 
     @property
     def os_modelarts_description(self):
@@ -350,6 +357,28 @@ class PoolAnnotationsCreation:
         :type os_modelarts_pool_scheduler_queue_strategy_config: str
         """
         self._os_modelarts_pool_scheduler_queue_strategy_config = os_modelarts_pool_scheduler_queue_strategy_config
+
+    @property
+    def os_modelarts_fee_install_mode(self):
+        r"""Gets the os_modelarts_fee_install_mode of this PoolAnnotationsCreation.
+
+        **参数解释**：包周期资源池购买策略。 **约束限制**：包周期包多年，当前只支持零预付。 **取值范围**：ZERO_PAY **默认取值**：不涉及。
+
+        :return: The os_modelarts_fee_install_mode of this PoolAnnotationsCreation.
+        :rtype: str
+        """
+        return self._os_modelarts_fee_install_mode
+
+    @os_modelarts_fee_install_mode.setter
+    def os_modelarts_fee_install_mode(self, os_modelarts_fee_install_mode):
+        r"""Sets the os_modelarts_fee_install_mode of this PoolAnnotationsCreation.
+
+        **参数解释**：包周期资源池购买策略。 **约束限制**：包周期包多年，当前只支持零预付。 **取值范围**：ZERO_PAY **默认取值**：不涉及。
+
+        :param os_modelarts_fee_install_mode: The os_modelarts_fee_install_mode of this PoolAnnotationsCreation.
+        :type os_modelarts_fee_install_mode: str
+        """
+        self._os_modelarts_fee_install_mode = os_modelarts_fee_install_mode
 
     def to_dict(self):
         result = {}

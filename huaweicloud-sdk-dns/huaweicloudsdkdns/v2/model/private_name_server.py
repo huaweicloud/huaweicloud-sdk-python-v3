@@ -29,7 +29,7 @@ class PrivateNameServer:
 
         The model defined in huaweicloud sdk
 
-        :param priority: **参数解释：** 优先级。如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
+        :param priority: **参数解释：** 优先级。如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
         :type priority: int
         :param address: **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
         :type address: str
@@ -50,7 +50,7 @@ class PrivateNameServer:
     def priority(self):
         r"""Gets the priority of this PrivateNameServer.
 
-        **参数解释：** 优先级。如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
+        **参数解释：** 优先级。如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
 
         :return: The priority of this PrivateNameServer.
         :rtype: int
@@ -61,7 +61,7 @@ class PrivateNameServer:
     def priority(self, priority):
         r"""Sets the priority of this PrivateNameServer.
 
-        **参数解释：** 优先级。如果priority的值为“1”，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
+        **参数解释：** 优先级。如果priority的值为「1」，表示会第一个采用该域名服务器进行解析。 **取值范围：** 不涉及。
 
         :param priority: The priority of this PrivateNameServer.
         :type priority: int

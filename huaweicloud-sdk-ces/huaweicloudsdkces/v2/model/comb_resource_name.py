@@ -31,11 +31,11 @@ class CombResourceName:
 
         The model defined in huaweicloud sdk
 
-        :param resource_name: **参数解释** 资源名称条件值 **约束限制** 不涉及 **取值范围** 长度[1,128]个字符 **默认取值** 不涉及 
+        :param resource_name: **参数解释**： 资源名称条件值。 **约束限制**： 不涉及。 **取值范围**： 长度1到128个字符。 **默认取值**： 不涉及。 
         :type resource_name: str
-        :param operator: **参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 
+        :param operator: **参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 
         :type operator: str
-        :param resource_name_is_ignore_case: **参数解释** 资源名称忽略大小写 **约束限制** 不涉及 **取值范围** - true: 名称忽略大小写 - false: 名称不忽略大小写 **默认取值** false 
+        :param resource_name_is_ignore_case: **参数解释**： 资源名称忽略大小写。 **约束限制**： 不涉及。 **取值范围**： - true: 名称忽略大小写。 - false: 名称不忽略大小写。 **默认取值**： false 
         :type resource_name_is_ignore_case: bool
         """
         
@@ -56,7 +56,7 @@ class CombResourceName:
     def resource_name(self):
         r"""Gets the resource_name of this CombResourceName.
 
-        **参数解释** 资源名称条件值 **约束限制** 不涉及 **取值范围** 长度[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源名称条件值。 **约束限制**： 不涉及。 **取值范围**： 长度1到128个字符。 **默认取值**： 不涉及。 
 
         :return: The resource_name of this CombResourceName.
         :rtype: str
@@ -67,7 +67,7 @@ class CombResourceName:
     def resource_name(self, resource_name):
         r"""Sets the resource_name of this CombResourceName.
 
-        **参数解释** 资源名称条件值 **约束限制** 不涉及 **取值范围** 长度[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源名称条件值。 **约束限制**： 不涉及。 **取值范围**： 长度1到128个字符。 **默认取值**： 不涉及。 
 
         :param resource_name: The resource_name of this CombResourceName.
         :type resource_name: str
@@ -78,7 +78,7 @@ class CombResourceName:
     def operator(self):
         r"""Gets the operator of this CombResourceName.
 
-        **参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 
+        **参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 
 
         :return: The operator of this CombResourceName.
         :rtype: str
@@ -89,7 +89,7 @@ class CombResourceName:
     def operator(self, operator):
         r"""Sets the operator of this CombResourceName.
 
-        **参数解释** 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等 **默认取值** 不涉及 
+        **参数解释**： 实例操作符，含义是真实资源的名称与资源名称条件值的运算关系。 **约束限制**： 不涉及。 **取值范围**： - include：表示包含。 - prefix：表示前缀。 - suffix：表示后缀。 - notInclude：表示不包含。 - equal：表示相等。 **默认取值**： 不涉及。 
 
         :param operator: The operator of this CombResourceName.
         :type operator: str
@@ -100,7 +100,7 @@ class CombResourceName:
     def resource_name_is_ignore_case(self):
         r"""Gets the resource_name_is_ignore_case of this CombResourceName.
 
-        **参数解释** 资源名称忽略大小写 **约束限制** 不涉及 **取值范围** - true: 名称忽略大小写 - false: 名称不忽略大小写 **默认取值** false 
+        **参数解释**： 资源名称忽略大小写。 **约束限制**： 不涉及。 **取值范围**： - true: 名称忽略大小写。 - false: 名称不忽略大小写。 **默认取值**： false 
 
         :return: The resource_name_is_ignore_case of this CombResourceName.
         :rtype: bool
@@ -111,7 +111,7 @@ class CombResourceName:
     def resource_name_is_ignore_case(self, resource_name_is_ignore_case):
         r"""Sets the resource_name_is_ignore_case of this CombResourceName.
 
-        **参数解释** 资源名称忽略大小写 **约束限制** 不涉及 **取值范围** - true: 名称忽略大小写 - false: 名称不忽略大小写 **默认取值** false 
+        **参数解释**： 资源名称忽略大小写。 **约束限制**： 不涉及。 **取值范围**： - true: 名称忽略大小写。 - false: 名称不忽略大小写。 **默认取值**： false 
 
         :param resource_name_is_ignore_case: The resource_name_is_ignore_case of this CombResourceName.
         :type resource_name_is_ignore_case: bool

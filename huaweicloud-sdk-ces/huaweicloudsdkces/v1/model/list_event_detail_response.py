@@ -40,15 +40,15 @@ class ListEventDetailResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param event_name: **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及。 
+        :param event_name: **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及 
         :type event_name: str
-        :param event_type: **参数解释**： 事件类型。 **取值范围**： 值为EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        :param event_type: **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
         :type event_type: str
-        :param sub_event_type: **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        :param sub_event_type: **参数解释**： 事件子类。 **取值范围**： - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
         :type sub_event_type: str
-        :param event_users: **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及。 
+        :param event_users: **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及 
         :type event_users: list[str]
-        :param event_sources: **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及。 
+        :param event_sources: **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及 
         :type event_sources: list[str]
         :param event_info: **参数解释**： 一条或者多条事件详细信息。 
         :type event_info: list[:class:`huaweicloudsdkces.v1.EventInfoDetailResp`]
@@ -86,7 +86,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_name(self):
         r"""Gets the event_name of this ListEventDetailResponse.
 
-        **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及。 
+        **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及 
 
         :return: The event_name of this ListEventDetailResponse.
         :rtype: str
@@ -97,7 +97,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_name(self, event_name):
         r"""Sets the event_name of this ListEventDetailResponse.
 
-        **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及。 
+        **参数解释**： 事件名称，值为系统产生的事件名称，或用户自定义上报的事件名称。 **取值范围**： 不涉及 
 
         :param event_name: The event_name of this ListEventDetailResponse.
         :type event_name: str
@@ -108,7 +108,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_type(self):
         r"""Gets the event_type of this ListEventDetailResponse.
 
-        **参数解释**： 事件类型。 **取值范围**： 值为EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
 
         :return: The event_type of this ListEventDetailResponse.
         :rtype: str
@@ -119,7 +119,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_type(self, event_type):
         r"""Sets the event_type of this ListEventDetailResponse.
 
-        **参数解释**： 事件类型。 **取值范围**： 值为EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
 
         :param event_type: The event_type of this ListEventDetailResponse.
         :type event_type: str
@@ -130,7 +130,7 @@ class ListEventDetailResponse(SdkResponse):
     def sub_event_type(self):
         r"""Gets the sub_event_type of this ListEventDetailResponse.
 
-        **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        **参数解释**： 事件子类。 **取值范围**： - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
 
         :return: The sub_event_type of this ListEventDetailResponse.
         :rtype: str
@@ -141,7 +141,7 @@ class ListEventDetailResponse(SdkResponse):
     def sub_event_type(self, sub_event_type):
         r"""Sets the sub_event_type of this ListEventDetailResponse.
 
-        **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        **参数解释**： 事件子类。 **取值范围**： - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
 
         :param sub_event_type: The sub_event_type of this ListEventDetailResponse.
         :type sub_event_type: str
@@ -152,7 +152,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_users(self):
         r"""Gets the event_users of this ListEventDetailResponse.
 
-        **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及。 
+        **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及 
 
         :return: The event_users of this ListEventDetailResponse.
         :rtype: list[str]
@@ -163,7 +163,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_users(self, event_users):
         r"""Sets the event_users of this ListEventDetailResponse.
 
-        **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及。 
+        **参数解释**： 上报事件时用户的名称，也可能为projectID。 **取值范围**： 不涉及 
 
         :param event_users: The event_users of this ListEventDetailResponse.
         :type event_users: list[str]
@@ -174,7 +174,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_sources(self):
         r"""Gets the event_sources of this ListEventDetailResponse.
 
-        **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及。 
+        **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及 
 
         :return: The event_sources of this ListEventDetailResponse.
         :rtype: list[str]
@@ -185,7 +185,7 @@ class ListEventDetailResponse(SdkResponse):
     def event_sources(self, event_sources):
         r"""Sets the event_sources of this ListEventDetailResponse.
 
-        **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及。 
+        **参数解释**： 事件来源。 如果是系统事件则值为各服务的命名空间，可查看支持监控的服务列表。如果是自定义事件，则为用户自定义上报定义。 **取值范围**： 不涉及 
 
         :param event_sources: The event_sources of this ListEventDetailResponse.
         :type event_sources: list[str]

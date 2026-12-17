@@ -29,9 +29,9 @@ class Match:
 
         The model defined in huaweicloud sdk
 
-        :param key: 键。当前值限定为resource_name。
+        :param key: **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
         :type key: str
-        :param value: 值。每个值最大长度255个unicode字符。
+        :param value: **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
         :type value: str
         """
         
@@ -49,7 +49,7 @@ class Match:
     def key(self):
         r"""Gets the key of this Match.
 
-        键。当前值限定为resource_name。
+        **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
 
         :return: The key of this Match.
         :rtype: str
@@ -60,7 +60,7 @@ class Match:
     def key(self, key):
         r"""Sets the key of this Match.
 
-        键。当前值限定为resource_name。
+        **参数解释：** 搜索条件的字段名称，用于指定按哪个字段进行搜索匹配。 **约束限制：** 不涉及。 **取值范围：** - resource_name：资源名称，按资源名称进行搜索匹配。  **默认取值：** 不涉及。
 
         :param key: The key of this Match.
         :type key: str
@@ -71,7 +71,7 @@ class Match:
     def value(self):
         r"""Gets the value of this Match.
 
-        值。每个值最大长度255个unicode字符。
+        **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
 
         :return: The value of this Match.
         :rtype: str
@@ -82,7 +82,7 @@ class Match:
     def value(self, value):
         r"""Sets the value of this Match.
 
-        值。每个值最大长度255个unicode字符。
+        **参数解释：** 搜索条件的字段值，用于匹配资源的对应字段内容。 **约束限制：** 不涉及。 **取值范围：** 每个值最大长度255个unicode字符。 **默认取值：** 不涉及。
 
         :param value: The value of this Match.
         :type value: str

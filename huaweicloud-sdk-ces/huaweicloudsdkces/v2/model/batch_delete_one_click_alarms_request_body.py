@@ -31,7 +31,7 @@ class BatchDeleteOneClickAlarmsRequestBody:
 
         :param one_click_alarm_ids: **参数解释**： 需要批量删除的一键告警ID列表。 **约束限制**： 一键告警ID数量最多为100个，至少1个。 
         :type one_click_alarm_ids: list[str]
-        :param action_type: **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。 
+        :param action_type: **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。 
         :type action_type: str
         """
         
@@ -71,7 +71,7 @@ class BatchDeleteOneClickAlarmsRequestBody:
     def action_type(self):
         r"""Gets the action_type of this BatchDeleteOneClickAlarmsRequestBody.
 
-        **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。 
+        **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。 
 
         :return: The action_type of this BatchDeleteOneClickAlarmsRequestBody.
         :rtype: str
@@ -82,7 +82,7 @@ class BatchDeleteOneClickAlarmsRequestBody:
     def action_type(self, action_type):
         r"""Sets the action_type of this BatchDeleteOneClickAlarmsRequestBody.
 
-        **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为disable - disable: 关闭一键告警 **默认取值**： 不涉及。 
+        **参数解释**： 操作类型。 **约束限制**： 不涉及。 **取值范围**： - disable：关闭一键告警 **默认取值**： 不涉及。 
 
         :param action_type: The action_type of this BatchDeleteOneClickAlarmsRequestBody.
         :type action_type: str

@@ -45,23 +45,23 @@ class ShowEventItemDetailResp:
 
         The model defined in huaweicloud sdk
 
-        :param content: **参数解释**： 事件内容。 **取值范围**： 长度为[1,4096]个字符。 
+        :param content: **参数解释**： 事件内容。 **取值范围**： 长度为1~4096个字符。 
         :type content: str
         :param group_id: **参数解释**： 所属分组。 **取值范围**： 长度只能为24个字符。 
         :type group_id: str
-        :param resource_id: **参数解释**： 资源ID。 **取值范围**： 长度为[1,128]个字符。 
+        :param resource_id: **参数解释**： 资源ID。 **取值范围**： 长度为1~128个字符。 
         :type resource_id: str
-        :param resource_name: **参数解释**： 资源名称。 **取值范围**： 长度为[1,128]个字符。 
+        :param resource_name: **参数解释**： 资源名称。 **取值范围**： 长度为1~128个字符。 
         :type resource_name: str
-        :param event_state: **参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 
+        :param event_state: **参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 
         :type event_state: str
-        :param event_level: **参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
+        :param event_level: **参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
         :type event_level: str
-        :param event_user: **参数解释**： 事件用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
+        :param event_user: **参数解释**： 触发事件的用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
         :type event_user: str
-        :param event_type: **参数解释**： 事件类型。 **取值范围**： 枚举类型：EVENT.SYS，EVENT.CUSTOM - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        :param event_type: **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
         :type event_type: str
-        :param sub_event_type: **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        :param sub_event_type: **参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
         :type sub_event_type: str
         :param dimensions: **参数解释**： 事件的维度，根据维度描述资源信息。 用于指定资源、资源分组的事件告警场景中，支持按维度配置告警规则。 **取值范围**： 目前最大支持4个维度 
         :type dimensions: list[:class:`huaweicloudsdkces.v1.MetricsDimensionResp`]
@@ -106,7 +106,7 @@ class ShowEventItemDetailResp:
     def content(self):
         r"""Gets the content of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件内容。 **取值范围**： 长度为[1,4096]个字符。 
+        **参数解释**： 事件内容。 **取值范围**： 长度为1~4096个字符。 
 
         :return: The content of this ShowEventItemDetailResp.
         :rtype: str
@@ -117,7 +117,7 @@ class ShowEventItemDetailResp:
     def content(self, content):
         r"""Sets the content of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件内容。 **取值范围**： 长度为[1,4096]个字符。 
+        **参数解释**： 事件内容。 **取值范围**： 长度为1~4096个字符。 
 
         :param content: The content of this ShowEventItemDetailResp.
         :type content: str
@@ -150,7 +150,7 @@ class ShowEventItemDetailResp:
     def resource_id(self):
         r"""Gets the resource_id of this ShowEventItemDetailResp.
 
-        **参数解释**： 资源ID。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源ID。 **取值范围**： 长度为1~128个字符。 
 
         :return: The resource_id of this ShowEventItemDetailResp.
         :rtype: str
@@ -161,7 +161,7 @@ class ShowEventItemDetailResp:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this ShowEventItemDetailResp.
 
-        **参数解释**： 资源ID。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源ID。 **取值范围**： 长度为1~128个字符。 
 
         :param resource_id: The resource_id of this ShowEventItemDetailResp.
         :type resource_id: str
@@ -172,7 +172,7 @@ class ShowEventItemDetailResp:
     def resource_name(self):
         r"""Gets the resource_name of this ShowEventItemDetailResp.
 
-        **参数解释**： 资源名称。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源名称。 **取值范围**： 长度为1~128个字符。 
 
         :return: The resource_name of this ShowEventItemDetailResp.
         :rtype: str
@@ -183,7 +183,7 @@ class ShowEventItemDetailResp:
     def resource_name(self, resource_name):
         r"""Sets the resource_name of this ShowEventItemDetailResp.
 
-        **参数解释**： 资源名称。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源名称。 **取值范围**： 长度为1~128个字符。 
 
         :param resource_name: The resource_name of this ShowEventItemDetailResp.
         :type resource_name: str
@@ -194,7 +194,7 @@ class ShowEventItemDetailResp:
     def event_state(self):
         r"""Gets the event_state of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 
+        **参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 
 
         :return: The event_state of this ShowEventItemDetailResp.
         :rtype: str
@@ -205,7 +205,7 @@ class ShowEventItemDetailResp:
     def event_state(self, event_state):
         r"""Sets the event_state of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件状态。 **取值范围**： 枚举类型：normal\\warning\\incident。 - normal: 正常 - warning: 警告 - incident: 故障 
+        **参数解释**： 事件状态。 **取值范围**： - normal: 正常 - warning: 警告 - incident: 故障 
 
         :param event_state: The event_state of this ShowEventItemDetailResp.
         :type event_state: str
@@ -216,7 +216,7 @@ class ShowEventItemDetailResp:
     def event_level(self):
         r"""Gets the event_level of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
+        **参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
 
         :return: The event_level of this ShowEventItemDetailResp.
         :rtype: str
@@ -227,7 +227,7 @@ class ShowEventItemDetailResp:
     def event_level(self, event_level):
         r"""Sets the event_level of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件级别。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
+        **参数解释**： 事件级别。 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 
 
         :param event_level: The event_level of this ShowEventItemDetailResp.
         :type event_level: str
@@ -238,7 +238,7 @@ class ShowEventItemDetailResp:
     def event_user(self):
         r"""Gets the event_user of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
+        **参数解释**： 触发事件的用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
 
         :return: The event_user of this ShowEventItemDetailResp.
         :rtype: str
@@ -249,7 +249,7 @@ class ShowEventItemDetailResp:
     def event_user(self, event_user):
         r"""Sets the event_user of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
+        **参数解释**： 触发事件的用户。 **取值范围**： 下划线、横线、斜杠、@ 符号或点号组成，长度为[0,64]个字符。 
 
         :param event_user: The event_user of this ShowEventItemDetailResp.
         :type event_user: str
@@ -260,7 +260,7 @@ class ShowEventItemDetailResp:
     def event_type(self):
         r"""Gets the event_type of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件类型。 **取值范围**： 枚举类型：EVENT.SYS，EVENT.CUSTOM - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
 
         :return: The event_type of this ShowEventItemDetailResp.
         :rtype: str
@@ -271,7 +271,7 @@ class ShowEventItemDetailResp:
     def event_type(self, event_type):
         r"""Sets the event_type of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件类型。 **取值范围**： 枚举类型：EVENT.SYS，EVENT.CUSTOM - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
+        **参数解释**： 事件类型。 **取值范围**： - EVENT.SYS: 系统事件。 - EVENT.CUSTOM: 自定义事件。 
 
         :param event_type: The event_type of this ShowEventItemDetailResp.
         :type event_type: str
@@ -282,7 +282,7 @@ class ShowEventItemDetailResp:
     def sub_event_type(self):
         r"""Gets the sub_event_type of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        **参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
 
         :return: The sub_event_type of this ShowEventItemDetailResp.
         :rtype: str
@@ -293,7 +293,7 @@ class ShowEventItemDetailResp:
     def sub_event_type(self, sub_event_type):
         r"""Sets the sub_event_type of this ShowEventItemDetailResp.
 
-        **参数解释**： 事件子类。 **取值范围**： 枚举类型。 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
+        **参数解释**： 事件子类。 **取值范围**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 - SUB_EVENT.OPS：运维事件。 - SUB_EVENT.PLAN：计划事件。 - SUB_EVENT.CUSTOM：自定义事件。 
 
         :param sub_event_type: The sub_event_type of this ShowEventItemDetailResp.
         :type sub_event_type: str

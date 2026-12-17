@@ -17,16 +17,18 @@ class Taints:
     openapi_types = {
         'key': 'str',
         'value': 'str',
-        'effect': 'str'
+        'effect': 'str',
+        'time_added': 'datetime'
     }
 
     attribute_map = {
         'key': 'key',
         'value': 'value',
-        'effect': 'effect'
+        'effect': 'effect',
+        'time_added': 'timeAdded'
     }
 
-    def __init__(self, key=None, value=None, effect=None):
+    def __init__(self, key=None, value=None, effect=None, time_added=None):
         r"""Taints
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class Taints:
         :type value: str
         :param effect: **参数解释**：作用效果。 **取值范围**：不涉及。
         :type effect: str
+        :param time_added: **参数解释**：添加污点的时间。
+        :type time_added: datetime
         """
         
         
@@ -44,12 +48,15 @@ class Taints:
         self._key = None
         self._value = None
         self._effect = None
+        self._time_added = None
         self.discriminator = None
 
         self.key = key
         if value is not None:
             self.value = value
         self.effect = effect
+        if time_added is not None:
+            self.time_added = time_added
 
     @property
     def key(self):
@@ -116,6 +123,28 @@ class Taints:
         :type effect: str
         """
         self._effect = effect
+
+    @property
+    def time_added(self):
+        r"""Gets the time_added of this Taints.
+
+        **参数解释**：添加污点的时间。
+
+        :return: The time_added of this Taints.
+        :rtype: datetime
+        """
+        return self._time_added
+
+    @time_added.setter
+    def time_added(self, time_added):
+        r"""Sets the time_added of this Taints.
+
+        **参数解释**：添加污点的时间。
+
+        :param time_added: The time_added of this Taints.
+        :type time_added: datetime
+        """
+        self._time_added = time_added
 
     def to_dict(self):
         result = {}

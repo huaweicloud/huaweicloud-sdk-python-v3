@@ -30,7 +30,7 @@ class ListEndpointVpcsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param vpcs: 终端节点VPC列表。
+        :param vpcs: **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
         :type vpcs: list[:class:`huaweicloudsdkdns.v2.VpcsData`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListEndpointVpcsResponse(SdkResponse):
     def vpcs(self):
         r"""Gets the vpcs of this ListEndpointVpcsResponse.
 
-        终端节点VPC列表。
+        **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
 
         :return: The vpcs of this ListEndpointVpcsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.VpcsData`]
@@ -62,7 +62,7 @@ class ListEndpointVpcsResponse(SdkResponse):
     def vpcs(self, vpcs):
         r"""Sets the vpcs of this ListEndpointVpcsResponse.
 
-        终端节点VPC列表。
+        **参数解释：** 终端节点VPC列表。 该字段为数组，每个元素包含VPC ID及入站/出站终端节点数量。
 
         :param vpcs: The vpcs of this ListEndpointVpcsResponse.
         :type vpcs: list[:class:`huaweicloudsdkdns.v2.VpcsData`]

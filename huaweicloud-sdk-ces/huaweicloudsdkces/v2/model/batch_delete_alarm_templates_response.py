@@ -28,7 +28,7 @@ class BatchDeleteAlarmTemplatesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param template_ids: 成功删除的告警模板ID列表
+        :param template_ids: **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。 
         :type template_ids: list[str]
         """
         
@@ -44,7 +44,7 @@ class BatchDeleteAlarmTemplatesResponse(SdkResponse):
     def template_ids(self):
         r"""Gets the template_ids of this BatchDeleteAlarmTemplatesResponse.
 
-        成功删除的告警模板ID列表
+        **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。 
 
         :return: The template_ids of this BatchDeleteAlarmTemplatesResponse.
         :rtype: list[str]
@@ -55,7 +55,7 @@ class BatchDeleteAlarmTemplatesResponse(SdkResponse):
     def template_ids(self, template_ids):
         r"""Sets the template_ids of this BatchDeleteAlarmTemplatesResponse.
 
-        成功删除的告警模板ID列表
+        **参数解释**： 成功删除的告警模板ID列表，用于确认哪些告警模板已被成功删除。 **约束限制**： 列表长度1到100。 
 
         :param template_ids: The template_ids of this BatchDeleteAlarmTemplatesResponse.
         :type template_ids: list[str]

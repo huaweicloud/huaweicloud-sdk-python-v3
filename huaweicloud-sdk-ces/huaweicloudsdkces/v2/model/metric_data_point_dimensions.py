@@ -31,11 +31,11 @@ class MetricDataPointDimensions:
 
         The model defined in huaweicloud sdk
 
-        :param name: **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32 
+        :param name: **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。 
         :type name: str
-        :param value: **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256 
+        :param value: **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。 
         :type value: str
-        :param origin_value: **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。 
+        :param origin_value: **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。 
         :type origin_value: str
         """
         
@@ -55,7 +55,7 @@ class MetricDataPointDimensions:
     def name(self):
         r"""Gets the name of this MetricDataPointDimensions.
 
-        **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32 
+        **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。 
 
         :return: The name of this MetricDataPointDimensions.
         :rtype: str
@@ -66,7 +66,7 @@ class MetricDataPointDimensions:
     def name(self, name):
         r"""Sets the name of this MetricDataPointDimensions.
 
-        **参数解释**： 资源维度名称 **取值范围**： 最小长度1，最大长度32 
+        **参数解释**： 资源维度名称。 **取值范围**： 最小长度1，最大长度32。 
 
         :param name: The name of this MetricDataPointDimensions.
         :type name: str
@@ -77,7 +77,7 @@ class MetricDataPointDimensions:
     def value(self):
         r"""Gets the value of this MetricDataPointDimensions.
 
-        **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256 
+        **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。 
 
         :return: The value of this MetricDataPointDimensions.
         :rtype: str
@@ -88,7 +88,7 @@ class MetricDataPointDimensions:
     def value(self, value):
         r"""Sets the value of this MetricDataPointDimensions.
 
-        **参数解释**： 资源维度值 **取值范围**： 最小长度1，最大长度256 
+        **参数解释**： 资源维度值。 **取值范围**： 最小长度1，最大长度256。 
 
         :param value: The value of this MetricDataPointDimensions.
         :type value: str
@@ -99,7 +99,7 @@ class MetricDataPointDimensions:
     def origin_value(self):
         r"""Gets the origin_value of this MetricDataPointDimensions.
 
-        **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。 
+        **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。 
 
         :return: The origin_value of this MetricDataPointDimensions.
         :rtype: str
@@ -110,7 +110,7 @@ class MetricDataPointDimensions:
     def origin_value(self, origin_value):
         r"""Sets the origin_value of this MetricDataPointDimensions.
 
-        **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在 1 到 1024 之间。 
+        **参数解释**： 实际维度信息。 **取值范围**： 字符串长度在1到1024之间。 
 
         :param origin_value: The origin_value of this MetricDataPointDimensions.
         :type origin_value: str

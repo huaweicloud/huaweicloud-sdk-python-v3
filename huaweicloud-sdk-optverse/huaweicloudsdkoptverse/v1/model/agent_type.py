@@ -9,7 +9,6 @@ class AgentType:
     """
     OPTVERSE = "optverse"
     PREDICT = "predict"
-    VRP = "vrp"
     DEMAND = "demand"
     """
     Attributes:

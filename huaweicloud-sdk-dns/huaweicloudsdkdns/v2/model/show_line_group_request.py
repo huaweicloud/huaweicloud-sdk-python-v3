@@ -27,7 +27,7 @@ class ShowLineGroupRequest:
 
         The model defined in huaweicloud sdk
 
-        :param linegroup_id: 线路分组ID。
+        :param linegroup_id: **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type linegroup_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowLineGroupRequest:
     def linegroup_id(self):
         r"""Gets the linegroup_id of this ShowLineGroupRequest.
 
-        线路分组ID。
+        **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The linegroup_id of this ShowLineGroupRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowLineGroupRequest:
     def linegroup_id(self, linegroup_id):
         r"""Sets the linegroup_id of this ShowLineGroupRequest.
 
-        线路分组ID。
+        **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param linegroup_id: The linegroup_id of this ShowLineGroupRequest.
         :type linegroup_id: str

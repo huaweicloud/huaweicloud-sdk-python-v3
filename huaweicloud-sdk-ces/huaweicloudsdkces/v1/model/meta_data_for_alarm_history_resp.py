@@ -27,7 +27,7 @@ class MetaDataForAlarmHistoryResp:
 
         The model defined in huaweicloud sdk
 
-        :param total: **参数解释** 查询告警历史返回的总条数。 **取值范围**： 不涉及。 
+        :param total: **参数解释**： 查询告警历史返回的总条数。 **取值范围**： 不涉及 
         :type total: int
         """
         
@@ -43,7 +43,7 @@ class MetaDataForAlarmHistoryResp:
     def total(self):
         r"""Gets the total of this MetaDataForAlarmHistoryResp.
 
-        **参数解释** 查询告警历史返回的总条数。 **取值范围**： 不涉及。 
+        **参数解释**： 查询告警历史返回的总条数。 **取值范围**： 不涉及 
 
         :return: The total of this MetaDataForAlarmHistoryResp.
         :rtype: int
@@ -54,7 +54,7 @@ class MetaDataForAlarmHistoryResp:
     def total(self, total):
         r"""Sets the total of this MetaDataForAlarmHistoryResp.
 
-        **参数解释** 查询告警历史返回的总条数。 **取值范围**： 不涉及。 
+        **参数解释**： 查询告警历史返回的总条数。 **取值范围**： 不涉及 
 
         :param total: The total of this MetaDataForAlarmHistoryResp.
         :type total: int

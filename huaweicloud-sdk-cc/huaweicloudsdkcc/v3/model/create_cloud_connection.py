@@ -17,16 +17,22 @@ class CreateCloudConnection:
     openapi_types = {
         'name': 'str',
         'description': 'str',
-        'enterprise_project_id': 'str'
+        'enterprise_project_id': 'str',
+        'used_scene': 'str',
+        'tags': 'list[Tag]',
+        'sync_tag': 'list[str]'
     }
 
     attribute_map = {
         'name': 'name',
         'description': 'description',
-        'enterprise_project_id': 'enterprise_project_id'
+        'enterprise_project_id': 'enterprise_project_id',
+        'used_scene': 'used_scene',
+        'tags': 'tags',
+        'sync_tag': 'sync_tag'
     }
 
-    def __init__(self, name=None, description=None, enterprise_project_id=None):
+    def __init__(self, name=None, description=None, enterprise_project_id=None, used_scene=None, tags=None, sync_tag=None):
         r"""CreateCloudConnection
 
         The model defined in huaweicloud sdk
@@ -37,6 +43,12 @@ class CreateCloudConnection:
         :type description: str
         :param enterprise_project_id: 实例所属企业项目ID。
         :type enterprise_project_id: str
+        :param used_scene: - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+        :type used_scene: str
+        :param tags: 实例标签。
+        :type tags: list[:class:`huaweicloudsdkcc.v3.Tag`]
+        :param sync_tag: - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+        :type sync_tag: list[str]
         """
         
         
@@ -44,6 +56,9 @@ class CreateCloudConnection:
         self._name = None
         self._description = None
         self._enterprise_project_id = None
+        self._used_scene = None
+        self._tags = None
+        self._sync_tag = None
         self.discriminator = None
 
         self.name = name
@@ -51,6 +66,12 @@ class CreateCloudConnection:
             self.description = description
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if used_scene is not None:
+            self.used_scene = used_scene
+        if tags is not None:
+            self.tags = tags
+        if sync_tag is not None:
+            self.sync_tag = sync_tag
 
     @property
     def name(self):
@@ -117,6 +138,72 @@ class CreateCloudConnection:
         :type enterprise_project_id: str
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def used_scene(self):
+        r"""Gets the used_scene of this CreateCloudConnection.
+
+        - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+
+        :return: The used_scene of this CreateCloudConnection.
+        :rtype: str
+        """
+        return self._used_scene
+
+    @used_scene.setter
+    def used_scene(self, used_scene):
+        r"""Sets the used_scene of this CreateCloudConnection.
+
+        - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+
+        :param used_scene: The used_scene of this CreateCloudConnection.
+        :type used_scene: str
+        """
+        self._used_scene = used_scene
+
+    @property
+    def tags(self):
+        r"""Gets the tags of this CreateCloudConnection.
+
+        实例标签。
+
+        :return: The tags of this CreateCloudConnection.
+        :rtype: list[:class:`huaweicloudsdkcc.v3.Tag`]
+        """
+        return self._tags
+
+    @tags.setter
+    def tags(self, tags):
+        r"""Sets the tags of this CreateCloudConnection.
+
+        实例标签。
+
+        :param tags: The tags of this CreateCloudConnection.
+        :type tags: list[:class:`huaweicloudsdkcc.v3.Tag`]
+        """
+        self._tags = tags
+
+    @property
+    def sync_tag(self):
+        r"""Gets the sync_tag of this CreateCloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :return: The sync_tag of this CreateCloudConnection.
+        :rtype: list[str]
+        """
+        return self._sync_tag
+
+    @sync_tag.setter
+    def sync_tag(self, sync_tag):
+        r"""Sets the sync_tag of this CreateCloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :param sync_tag: The sync_tag of this CreateCloudConnection.
+        :type sync_tag: list[str]
+        """
+        self._sync_tag = sync_tag
 
     def to_dict(self):
         result = {}

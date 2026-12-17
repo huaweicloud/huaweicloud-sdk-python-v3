@@ -29,9 +29,9 @@ class OverwriteResultResp:
 
         The model defined in huaweicloud sdk
 
-        :param success_ids: **参数解释**：已覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        :param success_ids: **参数解释**： 已覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
         :type success_ids: str
-        :param failed_ids: **参数解释**：未覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        :param failed_ids: **参数解释**： 未覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
         :type failed_ids: str
         """
         
@@ -50,7 +50,7 @@ class OverwriteResultResp:
     def success_ids(self):
         r"""Gets the success_ids of this OverwriteResultResp.
 
-        **参数解释**：已覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        **参数解释**： 已覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
 
         :return: The success_ids of this OverwriteResultResp.
         :rtype: str
@@ -61,7 +61,7 @@ class OverwriteResultResp:
     def success_ids(self, success_ids):
         r"""Sets the success_ids of this OverwriteResultResp.
 
-        **参数解释**：已覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        **参数解释**： 已覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
 
         :param success_ids: The success_ids of this OverwriteResultResp.
         :type success_ids: str
@@ -72,7 +72,7 @@ class OverwriteResultResp:
     def failed_ids(self):
         r"""Gets the failed_ids of this OverwriteResultResp.
 
-        **参数解释**：未覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        **参数解释**： 未覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
 
         :return: The failed_ids of this OverwriteResultResp.
         :rtype: str
@@ -83,7 +83,7 @@ class OverwriteResultResp:
     def failed_ids(self, failed_ids):
         r"""Sets the failed_ids of this OverwriteResultResp.
 
-        **参数解释**：未覆盖的模板ID值。 **取值范围**：长度为[2,64]个字符。 
+        **参数解释**： 未覆盖的模板ID值。 **取值范围**： 长度为2到64个字符。 
 
         :param failed_ids: The failed_ids of this OverwriteResultResp.
         :type failed_ids: str

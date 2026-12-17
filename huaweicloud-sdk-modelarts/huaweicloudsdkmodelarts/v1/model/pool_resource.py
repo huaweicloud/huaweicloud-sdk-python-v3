@@ -29,7 +29,9 @@ class PoolResource:
         'root_volume': 'RootVolume',
         'data_volumes': 'list[DataVolumeItem]',
         'volume_group_configs': 'list[VolumeGroupConfig]',
-        'os': 'Os'
+        'os': 'Os',
+        'auto_recovery': 'IdleAutoRecovery',
+        'variant': 'str'
     }
 
     attribute_map = {
@@ -47,10 +49,12 @@ class PoolResource:
         'root_volume': 'rootVolume',
         'data_volumes': 'dataVolumes',
         'volume_group_configs': 'volumeGroupConfigs',
-        'os': 'os'
+        'os': 'os',
+        'auto_recovery': 'autoRecovery',
+        'variant': 'variant'
     }
 
-    def __init__(self, flavor=None, count=None, max_count=None, azs=None, node_pool=None, taints=None, labels=None, tags=None, network=None, extend_params=None, creating_step=None, root_volume=None, data_volumes=None, volume_group_configs=None, os=None):
+    def __init__(self, flavor=None, count=None, max_count=None, azs=None, node_pool=None, taints=None, labels=None, tags=None, network=None, extend_params=None, creating_step=None, root_volume=None, data_volumes=None, volume_group_configs=None, os=None, auto_recovery=None, variant=None):
         r"""PoolResource
 
         The model defined in huaweicloud sdk
@@ -85,6 +89,10 @@ class PoolResource:
         :type volume_group_configs: list[:class:`huaweicloudsdkmodelarts.v1.VolumeGroupConfig`]
         :param os: 
         :type os: :class:`huaweicloudsdkmodelarts.v1.Os`
+        :param auto_recovery: 
+        :type auto_recovery: :class:`huaweicloudsdkmodelarts.v1.IdleAutoRecovery`
+        :param variant: **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :type variant: str
         """
         
         
@@ -104,6 +112,8 @@ class PoolResource:
         self._data_volumes = None
         self._volume_group_configs = None
         self._os = None
+        self._auto_recovery = None
+        self._variant = None
         self.discriminator = None
 
         self.flavor = flavor
@@ -133,6 +143,10 @@ class PoolResource:
             self.volume_group_configs = volume_group_configs
         if os is not None:
             self.os = os
+        if auto_recovery is not None:
+            self.auto_recovery = auto_recovery
+        if variant is not None:
+            self.variant = variant
 
     @property
     def flavor(self):
@@ -443,6 +457,46 @@ class PoolResource:
         :type os: :class:`huaweicloudsdkmodelarts.v1.Os`
         """
         self._os = os
+
+    @property
+    def auto_recovery(self):
+        r"""Gets the auto_recovery of this PoolResource.
+
+        :return: The auto_recovery of this PoolResource.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.IdleAutoRecovery`
+        """
+        return self._auto_recovery
+
+    @auto_recovery.setter
+    def auto_recovery(self, auto_recovery):
+        r"""Sets the auto_recovery of this PoolResource.
+
+        :param auto_recovery: The auto_recovery of this PoolResource.
+        :type auto_recovery: :class:`huaweicloudsdkmodelarts.v1.IdleAutoRecovery`
+        """
+        self._auto_recovery = auto_recovery
+
+    @property
+    def variant(self):
+        r"""Gets the variant of this PoolResource.
+
+        **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :return: The variant of this PoolResource.
+        :rtype: str
+        """
+        return self._variant
+
+    @variant.setter
+    def variant(self, variant):
+        r"""Sets the variant of this PoolResource.
+
+        **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新节点池请求中传入会被忽略。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :param variant: The variant of this PoolResource.
+        :type variant: str
+        """
+        self._variant = variant
 
     def to_dict(self):
         result = {}

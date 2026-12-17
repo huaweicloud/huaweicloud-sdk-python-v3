@@ -20,16 +20,16 @@ class ModelAssetRsp:
         'asset_name': 'str',
         'asset_version': 'str',
         'external_version': 'str',
-        'is_available': 'str',
+        'is_available': 'bool',
         'asset_location': 'str',
         'asset_desc': 'str',
         'asset_type': 'str',
         'sub_asset_type': 'str',
         'asset_code': 'str',
         'asset_source': 'str',
-        'asset_actions': 'str',
-        'update_time': 'int',
-        'create_time': 'int',
+        'asset_actions': 'list[str]',
+        'update_time': 'datetime',
+        'create_time': 'datetime',
         'creator': 'str',
         'user_id': 'str',
         'train_obs_url': 'str'
@@ -71,8 +71,8 @@ class ModelAssetRsp:
         :type asset_version: str
         :param external_version: **参数解释**： 资产对外版本。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type external_version: str
-        :param is_available: **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * 1：可见 * 0：不可见 **默认取值**： 不涉及 
-        :type is_available: str
+        :param is_available: **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * true：可见 * false：不可见 **默认取值**： 不涉及 
+        :type is_available: bool
         :param asset_location: **参数解释**： OBS存储位置。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type asset_location: str
         :param asset_desc: **参数解释**： 资产描述。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
@@ -85,12 +85,12 @@ class ModelAssetRsp:
         :type asset_code: str
         :param asset_source: **参数解释**： 资产来源。 **约束限制**： 不涉及 **取值范围**： * Preset：预置 * AIGallery：订阅 * Import：导入 * Publish：发布 **默认取值**： 不涉及 
         :type asset_source: str
-        :param asset_actions: **参数解释**： 资产应用场景，多个场景以英文逗号分隔。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-        :type asset_actions: str
-        :param update_time: **参数解释**： 更新时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-        :type update_time: int
-        :param create_time: **参数解释**： 创建时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-        :type create_time: int
+        :param asset_actions: **参数解释**： 资产应用场景。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        :type asset_actions: list[str]
+        :param update_time: **参数解释**： 更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        :type update_time: datetime
+        :param create_time: **参数解释**： 创建时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        :type create_time: datetime
         :param creator: **参数解释**： 模型创建者名称。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type creator: str
         :param user_id: **参数解释**： 模型创建者ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
@@ -258,10 +258,10 @@ class ModelAssetRsp:
     def is_available(self):
         r"""Gets the is_available of this ModelAssetRsp.
 
-        **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * 1：可见 * 0：不可见 **默认取值**： 不涉及 
+        **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * true：可见 * false：不可见 **默认取值**： 不涉及 
 
         :return: The is_available of this ModelAssetRsp.
-        :rtype: str
+        :rtype: bool
         """
         return self._is_available
 
@@ -269,10 +269,10 @@ class ModelAssetRsp:
     def is_available(self, is_available):
         r"""Sets the is_available of this ModelAssetRsp.
 
-        **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * 1：可见 * 0：不可见 **默认取值**： 不涉及 
+        **参数解释**： 对外是否可见。 **约束限制**： 不涉及 **取值范围**： * true：可见 * false：不可见 **默认取值**： 不涉及 
 
         :param is_available: The is_available of this ModelAssetRsp.
-        :type is_available: str
+        :type is_available: bool
         """
         self._is_available = is_available
 
@@ -412,10 +412,10 @@ class ModelAssetRsp:
     def asset_actions(self):
         r"""Gets the asset_actions of this ModelAssetRsp.
 
-        **参数解释**： 资产应用场景，多个场景以英文逗号分隔。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 资产应用场景。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The asset_actions of this ModelAssetRsp.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._asset_actions
 
@@ -423,10 +423,10 @@ class ModelAssetRsp:
     def asset_actions(self, asset_actions):
         r"""Sets the asset_actions of this ModelAssetRsp.
 
-        **参数解释**： 资产应用场景，多个场景以英文逗号分隔。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 资产应用场景。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param asset_actions: The asset_actions of this ModelAssetRsp.
-        :type asset_actions: str
+        :type asset_actions: list[str]
         """
         self._asset_actions = asset_actions
 
@@ -434,10 +434,10 @@ class ModelAssetRsp:
     def update_time(self):
         r"""Gets the update_time of this ModelAssetRsp.
 
-        **参数解释**： 更新时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The update_time of this ModelAssetRsp.
-        :rtype: int
+        :rtype: datetime
         """
         return self._update_time
 
@@ -445,10 +445,10 @@ class ModelAssetRsp:
     def update_time(self, update_time):
         r"""Sets the update_time of this ModelAssetRsp.
 
-        **参数解释**： 更新时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param update_time: The update_time of this ModelAssetRsp.
-        :type update_time: int
+        :type update_time: datetime
         """
         self._update_time = update_time
 
@@ -456,10 +456,10 @@ class ModelAssetRsp:
     def create_time(self):
         r"""Gets the create_time of this ModelAssetRsp.
 
-        **参数解释**： 创建时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 创建时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The create_time of this ModelAssetRsp.
-        :rtype: int
+        :rtype: datetime
         """
         return self._create_time
 
@@ -467,10 +467,10 @@ class ModelAssetRsp:
     def create_time(self, create_time):
         r"""Sets the create_time of this ModelAssetRsp.
 
-        **参数解释**： 创建时间（毫秒时间戳）。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
+        **参数解释**： 创建时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param create_time: The create_time of this ModelAssetRsp.
-        :type create_time: int
+        :type create_time: datetime
         """
         self._create_time = create_time
 

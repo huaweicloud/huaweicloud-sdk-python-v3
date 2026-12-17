@@ -33,9 +33,9 @@ class ListEndpointVpcsRequest:
 
         :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500。 **默认取值：** 500
         :type limit: int
-        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
         :type offset: int
-        :param vpc_id: 待查询的VPC的ID。
+        :param vpc_id: **参数解释：** 待查询的VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type vpc_id: str
         """
         
@@ -79,7 +79,7 @@ class ListEndpointVpcsRequest:
     def offset(self):
         r"""Gets the offset of this ListEndpointVpcsRequest.
 
-        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :return: The offset of this ListEndpointVpcsRequest.
         :rtype: int
@@ -90,7 +90,7 @@ class ListEndpointVpcsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListEndpointVpcsRequest.
 
-        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :param offset: The offset of this ListEndpointVpcsRequest.
         :type offset: int
@@ -101,7 +101,7 @@ class ListEndpointVpcsRequest:
     def vpc_id(self):
         r"""Gets the vpc_id of this ListEndpointVpcsRequest.
 
-        待查询的VPC的ID。
+        **参数解释：** 待查询的VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The vpc_id of this ListEndpointVpcsRequest.
         :rtype: str
@@ -112,7 +112,7 @@ class ListEndpointVpcsRequest:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this ListEndpointVpcsRequest.
 
-        待查询的VPC的ID。
+        **参数解释：** 待查询的VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param vpc_id: The vpc_id of this ListEndpointVpcsRequest.
         :type vpc_id: str

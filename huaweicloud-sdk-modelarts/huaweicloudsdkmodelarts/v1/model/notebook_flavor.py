@@ -59,7 +59,7 @@ class NotebookFlavor:
 
         The model defined in huaweicloud sdk
 
-        :param arch: **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+        :param arch: **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
         :type arch: str
         :param ascend: 
         :type ascend: :class:`huaweicloudsdkmodelarts.v1.AscendInfo`
@@ -69,7 +69,7 @@ class NotebookFlavor:
         :type category: str
         :param description: **参数解释**：规格描述信息。 **取值范围**：不涉及。
         :type description: str
-        :param feature: **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        :param feature: **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
         :type feature: str
         :param free: **参数解释**：是否为免费规格。 **取值范围**：布尔类型： - true：免费规格。 - false：不是免费规格。
         :type free: bool
@@ -155,7 +155,7 @@ class NotebookFlavor:
     def arch(self):
         r"""Gets the arch of this NotebookFlavor.
 
-        **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+        **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
 
         :return: The arch of this NotebookFlavor.
         :rtype: str
@@ -166,7 +166,7 @@ class NotebookFlavor:
     def arch(self, arch):
         r"""Sets the arch of this NotebookFlavor.
 
-        **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - x86_64 - aarch64
+        **参数解释**：架构类型。 **取值范围**：枚举类型，取值如下： - X86_64 - AARCH64
 
         :param arch: The arch of this NotebookFlavor.
         :type arch: str
@@ -257,7 +257,7 @@ class NotebookFlavor:
     def feature(self):
         r"""Gets the feature of this NotebookFlavor.
 
-        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
 
         :return: The feature of this NotebookFlavor.
         :rtype: str
@@ -268,7 +268,7 @@ class NotebookFlavor:
     def feature(self, feature):
         r"""Sets the feature of this NotebookFlavor.
 
-        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
 
         :param feature: The feature of this NotebookFlavor.
         :type feature: str

@@ -27,7 +27,7 @@ class CreateEventsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param body: 上报自定义事件。请求参数。
+        :param body: **参数解释**： 上报自定义事件列表。 **约束限制**： 包含的指标数据对象个数为1~100。 
         :type body: list[:class:`huaweicloudsdkces.v1.CreateEventsRequestBody`]
         """
         
@@ -43,7 +43,7 @@ class CreateEventsRequest:
     def body(self):
         r"""Gets the body of this CreateEventsRequest.
 
-        上报自定义事件。请求参数。
+        **参数解释**： 上报自定义事件列表。 **约束限制**： 包含的指标数据对象个数为1~100。 
 
         :return: The body of this CreateEventsRequest.
         :rtype: list[:class:`huaweicloudsdkces.v1.CreateEventsRequestBody`]
@@ -54,7 +54,7 @@ class CreateEventsRequest:
     def body(self, body):
         r"""Sets the body of this CreateEventsRequest.
 
-        上报自定义事件。请求参数。
+        **参数解释**： 上报自定义事件列表。 **约束限制**： 包含的指标数据对象个数为1~100。 
 
         :param body: The body of this CreateEventsRequest.
         :type body: list[:class:`huaweicloudsdkces.v1.CreateEventsRequestBody`]

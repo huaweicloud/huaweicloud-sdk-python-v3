@@ -33,13 +33,13 @@ class GetResourceGroupRespResourceStatistics:
 
         The model defined in huaweicloud sdk
 
-        :param unhealthy: **参数解释** 告警中的资源数。 **取值范围** 0-9999999 
+        :param unhealthy: **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
         :type unhealthy: int
-        :param total: **参数解释** 资源总数。 **取值范围** 0-9999999 
+        :param total: **参数解释**： 资源总数。 **取值范围**： 0-9999999 
         :type total: int
-        :param event_unhealthy: **参数解释** 已触发的资源数。 **取值范围** 0-9999999 
+        :param event_unhealthy: **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
         :type event_unhealthy: int
-        :param namespaces: **参数解释** 资源类型数。 **取值范围** 0-9999999 
+        :param namespaces: **参数解释**： 资源类型数。 **取值范围**： 0-9999999 
         :type namespaces: int
         """
         
@@ -64,7 +64,7 @@ class GetResourceGroupRespResourceStatistics:
     def unhealthy(self):
         r"""Gets the unhealthy of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 告警中的资源数。 **取值范围** 0-9999999 
+        **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
 
         :return: The unhealthy of this GetResourceGroupRespResourceStatistics.
         :rtype: int
@@ -75,7 +75,7 @@ class GetResourceGroupRespResourceStatistics:
     def unhealthy(self, unhealthy):
         r"""Sets the unhealthy of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 告警中的资源数。 **取值范围** 0-9999999 
+        **参数解释**： 该资源分组中指标告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
 
         :param unhealthy: The unhealthy of this GetResourceGroupRespResourceStatistics.
         :type unhealthy: int
@@ -86,7 +86,7 @@ class GetResourceGroupRespResourceStatistics:
     def total(self):
         r"""Gets the total of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 资源总数。 **取值范围** 0-9999999 
+        **参数解释**： 资源总数。 **取值范围**： 0-9999999 
 
         :return: The total of this GetResourceGroupRespResourceStatistics.
         :rtype: int
@@ -97,7 +97,7 @@ class GetResourceGroupRespResourceStatistics:
     def total(self, total):
         r"""Sets the total of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 资源总数。 **取值范围** 0-9999999 
+        **参数解释**： 资源总数。 **取值范围**： 0-9999999 
 
         :param total: The total of this GetResourceGroupRespResourceStatistics.
         :type total: int
@@ -108,7 +108,7 @@ class GetResourceGroupRespResourceStatistics:
     def event_unhealthy(self):
         r"""Gets the event_unhealthy of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 已触发的资源数。 **取值范围** 0-9999999 
+        **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
 
         :return: The event_unhealthy of this GetResourceGroupRespResourceStatistics.
         :rtype: int
@@ -119,7 +119,7 @@ class GetResourceGroupRespResourceStatistics:
     def event_unhealthy(self, event_unhealthy):
         r"""Sets the event_unhealthy of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 已触发的资源数。 **取值范围** 0-9999999 
+        **参数解释**： 该资源分组中事件告警当前处在告警状态的资源个数。 **取值范围**： 0-9999999 
 
         :param event_unhealthy: The event_unhealthy of this GetResourceGroupRespResourceStatistics.
         :type event_unhealthy: int
@@ -130,7 +130,7 @@ class GetResourceGroupRespResourceStatistics:
     def namespaces(self):
         r"""Gets the namespaces of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 资源类型数。 **取值范围** 0-9999999 
+        **参数解释**： 资源类型数。 **取值范围**： 0-9999999 
 
         :return: The namespaces of this GetResourceGroupRespResourceStatistics.
         :rtype: int
@@ -141,7 +141,7 @@ class GetResourceGroupRespResourceStatistics:
     def namespaces(self, namespaces):
         r"""Sets the namespaces of this GetResourceGroupRespResourceStatistics.
 
-        **参数解释** 资源类型数。 **取值范围** 0-9999999 
+        **参数解释**： 资源类型数。 **取值范围**： 0-9999999 
 
         :param namespaces: The namespaces of this GetResourceGroupRespResourceStatistics.
         :type namespaces: int

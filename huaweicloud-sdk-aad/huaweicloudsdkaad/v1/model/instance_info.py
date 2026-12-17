@@ -21,7 +21,8 @@ class InstanceInfo:
         'expire_time': 'int',
         'service_bandwidth': 'int',
         'instance_status': 'int',
-        'enterprise_project_id': 'str'
+        'enterprise_project_id': 'str',
+        'overseas_type': 'int'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class InstanceInfo:
         'expire_time': 'expire_time',
         'service_bandwidth': 'service_bandwidth',
         'instance_status': 'instance_status',
-        'enterprise_project_id': 'enterprise_project_id'
+        'enterprise_project_id': 'enterprise_project_id',
+        'overseas_type': 'overseas_type'
     }
 
-    def __init__(self, instance_id=None, instance_name=None, ips=None, expire_time=None, service_bandwidth=None, instance_status=None, enterprise_project_id=None):
+    def __init__(self, instance_id=None, instance_name=None, ips=None, expire_time=None, service_bandwidth=None, instance_status=None, enterprise_project_id=None, overseas_type=None):
         r"""InstanceInfo
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class InstanceInfo:
         :type instance_status: int
         :param enterprise_project_id: 企业项目ID
         :type enterprise_project_id: str
+        :param overseas_type: 实例类型，0-大陆，1-海外
+        :type overseas_type: int
         """
         
         
@@ -64,6 +68,7 @@ class InstanceInfo:
         self._service_bandwidth = None
         self._instance_status = None
         self._enterprise_project_id = None
+        self._overseas_type = None
         self.discriminator = None
 
         if instance_id is not None:
@@ -80,6 +85,8 @@ class InstanceInfo:
             self.instance_status = instance_status
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if overseas_type is not None:
+            self.overseas_type = overseas_type
 
     @property
     def instance_id(self):
@@ -234,6 +241,28 @@ class InstanceInfo:
         :type enterprise_project_id: str
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def overseas_type(self):
+        r"""Gets the overseas_type of this InstanceInfo.
+
+        实例类型，0-大陆，1-海外
+
+        :return: The overseas_type of this InstanceInfo.
+        :rtype: int
+        """
+        return self._overseas_type
+
+    @overseas_type.setter
+    def overseas_type(self, overseas_type):
+        r"""Sets the overseas_type of this InstanceInfo.
+
+        实例类型，0-大陆，1-海外
+
+        :param overseas_type: The overseas_type of this InstanceInfo.
+        :type overseas_type: int
+        """
+        self._overseas_type = overseas_type
 
     def to_dict(self):
         result = {}

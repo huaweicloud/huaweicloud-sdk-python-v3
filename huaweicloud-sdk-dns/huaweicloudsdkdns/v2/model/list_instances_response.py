@@ -28,7 +28,7 @@ class ListInstancesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param instances: 返回查询到的解析量资源实例。
+        :param instances: **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
         :type instances: list[:class:`huaweicloudsdkdns.v2.ResolutionInstances`]
         """
         
@@ -44,7 +44,7 @@ class ListInstancesResponse(SdkResponse):
     def instances(self):
         r"""Gets the instances of this ListInstancesResponse.
 
-        返回查询到的解析量资源实例。
+        **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
 
         :return: The instances of this ListInstancesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ResolutionInstances`]
@@ -55,7 +55,7 @@ class ListInstancesResponse(SdkResponse):
     def instances(self, instances):
         r"""Sets the instances of this ListInstancesResponse.
 
-        返回查询到的解析量资源实例。
+        **参数解释：** 返回查询到的解析量资源实例。 该字段为数组，每个元素包含公网域名ID、公网记录集ID及VPC ID等。
 
         :param instances: The instances of this ListInstancesResponse.
         :type instances: list[:class:`huaweicloudsdkdns.v2.ResolutionInstances`]

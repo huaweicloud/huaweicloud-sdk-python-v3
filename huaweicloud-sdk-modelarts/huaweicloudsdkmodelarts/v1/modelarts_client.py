@@ -574,6 +574,77 @@ class ModelArtsClient(Client):
 
         return http_info
 
+    def batch_delete_infer_deployment_pod(self, request):
+        r"""批量删除Pod
+
+        本接口用于批量删除同个实例下指定的多个Pod，适用于需要清理或释放不再使用的Pod资源的场景。调用此接口前，确保已具备相应的删除权限，并提供有效的Pod ID列表。删除成功后，指定的Pod将被彻底移除，不再对任何服务请求生效。如果提供的Pod ID无效、Pod已删除或权限不足，将返回相应的异常信息，提示用户检查输入数据的有效性和权限。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchDeleteInferDeploymentPod
+        :type request: :class:`huaweicloudsdkmodelarts.v1.BatchDeleteInferDeploymentPodRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.BatchDeleteInferDeploymentPodResponse`
+        """
+        http_info = self._batch_delete_infer_deployment_pod_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_infer_deployment_pod_invoker(self, request):
+        http_info = self._batch_delete_infer_deployment_pod_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_delete_infer_deployment_pod_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteInferDeploymentPodResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
+        if 'deployment_name' in local_var_params:
+            path_params['deployment_name'] = local_var_params['deployment_name']
+        if 'instance_name' in local_var_params:
+            path_params['instance_name'] = local_var_params['instance_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=utf-8'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_delete_infer_intranet_connections(self, request):
         r"""批量删除内网接入
 
@@ -1262,6 +1333,73 @@ class ModelArtsClient(Client):
             "resource_path": "/v2/{project_id}/pools/{pool_name}/nodes/batch-reset",
             "request_type": request.__class__.__name__,
             "response_type": "BatchResetPoolNodesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_resize_evaluate_pool_nodes(self, request):
+        r"""节点规格变更评估
+
+        节点规格变更评估接口用于根据资源池的超节点批次信息，评估并返回当前超节点可扩缩容的资源规格步长列表。该接口适用于以下场景：当用户需规划A3超节点的纵向扩缩容方案、评估不同规格的可行性或优化资源利用率时，可通过此接口获取符合资源池约束条件的规格选项。使用该接口的前提条件包括：目标资源池已存在且用户具备管理员权限，超节点批次信息完整且资源池配置支持目标规格（如硬件兼容性、网络策略匹配），同时需提供有效的资源池标识符及超节点批次ID作为输入参数。操作完成后，接口将返回可选规格步长列表，包含最大/最小规格范围及变更约束说明。若资源池不存在、用户权限不足、超节点批次信息缺失或资源池配置不支持目标规格，接口将返回对应错误信息（如404未找到资源池、403权限拒绝、400参数校验失败等）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for BatchResizeEvaluatePoolNodes
+        :type request: :class:`huaweicloudsdkmodelarts.v1.BatchResizeEvaluatePoolNodesRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.BatchResizeEvaluatePoolNodesResponse`
+        """
+        http_info = self._batch_resize_evaluate_pool_nodes_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_resize_evaluate_pool_nodes_invoker(self, request):
+        http_info = self._batch_resize_evaluate_pool_nodes_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _batch_resize_evaluate_pool_nodes_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/nodes/batch-resize-evaluation",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchResizeEvaluatePoolNodesResponse"
             }
 
         local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
@@ -5201,7 +5339,7 @@ class ModelArtsClient(Client):
     def _delete_infer_deployment_pod_http_info(cls, request):
         http_info = {
             "method": "DELETE",
-            "resource_path": "/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}",
+            "resource_path": "/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}",
             "request_type": request.__class__.__name__,
             "response_type": "DeleteInferDeploymentPodResponse"
             }
@@ -5213,8 +5351,8 @@ class ModelArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
-        if 'id' in local_var_params:
-            path_params['id'] = local_var_params['id']
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
         if 'deployment_name' in local_var_params:
             path_params['deployment_name'] = local_var_params['deployment_name']
         if 'instance_name' in local_var_params:
@@ -5496,6 +5634,73 @@ class ModelArtsClient(Client):
             path_params['pool_name'] = local_var_params['pool_name']
         if 'nodepool_name' in local_var_params:
             path_params['nodepool_name'] = local_var_params['nodepool_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_plugin(self, request):
+        r"""删除插件
+
+        删除插件接口用于移除已部署的插件实例。该接口适用于以下场景：当插件功能不再需要、需要升级替换旧版本插件或插件配置错误需清理时，管理员可通过此接口删除指定插件。使用该接口的前提条件是目标插件实例必须已存在且处于可删除状态，调用者需具备系统管理员权限，且插件未被其他服务或配置依赖。删除操作完成后，插件实例及其关联的配置数据、运行时资源将被永久清除。若插件实例不存在、用户权限不足或插件存在依赖关系，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;或\&quot;409 Conflict\&quot;）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for DeletePlugin
+        :type request: :class:`huaweicloudsdkmodelarts.v1.DeletePluginRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.DeletePluginResponse`
+        """
+        http_info = self._delete_plugin_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_plugin_invoker(self, request):
+        http_info = self._delete_plugin_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _delete_plugin_http_info(cls, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/plugins/{template_name}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeletePluginResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+        if 'template_name' in local_var_params:
+            path_params['template_name'] = local_var_params['template_name']
 
         query_params = []
 
@@ -8810,7 +9015,7 @@ class ModelArtsClient(Client):
     def _list_infer_deployment_instances_http_info(cls, request):
         http_info = {
             "method": "GET",
-            "resource_path": "/v2/{project_id}/services/{id}/deployments/{name}/instances",
+            "resource_path": "/v2/{project_id}/services/{service_id}/deployments/{deployment_id}/instances",
             "request_type": request.__class__.__name__,
             "response_type": "ListInferDeploymentInstancesResponse"
             }
@@ -8822,10 +9027,10 @@ class ModelArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
-        if 'id' in local_var_params:
-            path_params['id'] = local_var_params['id']
-        if 'name' in local_var_params:
-            path_params['name'] = local_var_params['name']
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
+        if 'deployment_id' in local_var_params:
+            path_params['deployment_id'] = local_var_params['deployment_id']
 
         query_params = []
         if 'status' in local_var_params:
@@ -8886,7 +9091,7 @@ class ModelArtsClient(Client):
     def _list_infer_deployment_pod_events_http_info(cls, request):
         http_info = {
             "method": "GET",
-            "resource_path": "/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}/events",
+            "resource_path": "/v2/{project_id}/services/{service_id}/deployments/{deployment_name}/instances/{instance_name}/pods/{name}/events",
             "request_type": request.__class__.__name__,
             "response_type": "ListInferDeploymentPodEventsResponse"
             }
@@ -8898,8 +9103,8 @@ class ModelArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
-        if 'id' in local_var_params:
-            path_params['id'] = local_var_params['id']
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
         if 'deployment_name' in local_var_params:
             path_params['deployment_name'] = local_var_params['deployment_name']
         if 'instance_name' in local_var_params:
@@ -8961,7 +9166,7 @@ class ModelArtsClient(Client):
     def _list_infer_deployment_pods_http_info(cls, request):
         http_info = {
             "method": "GET",
-            "resource_path": "/v2/{project_id}/services/{id}/deployments/{deployment_name}/instances/{name}/pods",
+            "resource_path": "/v2/{project_id}/services/{service_id}/deployments/{deployment_id}/instances/{name}/pods",
             "request_type": request.__class__.__name__,
             "response_type": "ListInferDeploymentPodsResponse"
             }
@@ -8973,10 +9178,10 @@ class ModelArtsClient(Client):
         collection_formats = {}
 
         path_params = {}
-        if 'id' in local_var_params:
-            path_params['id'] = local_var_params['id']
-        if 'deployment_name' in local_var_params:
-            path_params['deployment_name'] = local_var_params['deployment_name']
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
+        if 'deployment_id' in local_var_params:
+            path_params['deployment_id'] = local_var_params['deployment_id']
         if 'name' in local_var_params:
             path_params['name'] = local_var_params['name']
 
@@ -8998,6 +9203,8 @@ class ModelArtsClient(Client):
             query_params.append(('pod_node_name', local_var_params['pod_node_name']))
         if 'pod_role_name' in local_var_params:
             query_params.append(('pod_role_name', local_var_params['pod_role_name']))
+        if 'pod_ip' in local_var_params:
+            query_params.append(('pod_ip', local_var_params['pod_ip']))
 
         header_params = {}
 
@@ -9565,6 +9772,16 @@ class ModelArtsClient(Client):
             query_params.append(('asset_id', local_var_params['asset_id']))
         if 'node_ip' in local_var_params:
             query_params.append(('node_ip', local_var_params['node_ip']))
+        if 'os_warm_up_task_name' in local_var_params:
+            query_params.append(('os_warm_up_task_name', local_var_params['os_warm_up_task_name']))
+        if 'service_access_type' in local_var_params:
+            query_params.append(('service_access_type', local_var_params['service_access_type']))
+        if 'task_type' in local_var_params:
+            query_params.append(('task_type', local_var_params['task_type']))
+        if 'user_id' in local_var_params:
+            query_params.append(('user_id', local_var_params['user_id']))
+        if 'deploy_status' in local_var_params:
+            query_params.append(('deploy_status', local_var_params['deploy_status']))
         if 'sort_dir' in local_var_params:
             query_params.append(('sort_dir', local_var_params['sort_dir']))
         if 'limit' in local_var_params:
@@ -11063,7 +11280,7 @@ class ModelArtsClient(Client):
         return http_info
 
     def list_workloads(self, request):
-        r"""查询资源池作业列表
+        r"""查询专属资源池作业列表
 
         查询专属资源池作业列表接口用于获取指定专属资源池中的作业信息列表。该接口适用于以下场景：当需要监控专属资源池的资源使用情况、查看作业状态或管理资源分配时，用户可通过此接口获取专属资源池中作业的详细信息。使用该接口的前提条件是专属资源池已存在且用户具有相应的权限（如管理员权限或资源管理权限）。调用接口成功后，系统将返回专属资源池中作业的列表，包括作业ID、名称、状态、资源使用情况等详细信息。若专属资源池不存在、用户无权限操作或资源池当前不可用，接口将返回相应的错误信息。
         
@@ -11105,6 +11322,8 @@ class ModelArtsClient(Client):
             collection_formats['hostip'] = 'csv'
         if 'type' in local_var_params:
             query_params.append(('type', local_var_params['type']))
+        if 'user_name' in local_var_params:
+            query_params.append(('userName', local_var_params['user_name']))
         if 'status' in local_var_params:
             query_params.append(('status', local_var_params['status']))
         if 'sort' in local_var_params:
@@ -11626,6 +11845,75 @@ class ModelArtsClient(Client):
 
         return http_info
 
+    def patch_plugin(self, request):
+        r"""更新插件
+
+        更新插件接口用于对已注册的插件实例进行配置修改或版本升级。该接口适用于以下场景：当用户需要修复插件缺陷、升级功能模块、调整运行参数或适配新业务需求时，可通过此接口提交更新请求并触发插件配置的热更新。使用该接口的前提条件是目标插件已存在且处于启用状态，用户需具备插件管理权限，且更新包或配置文件需通过格式校验。更新完成后，插件将应用新配置并保持运行状态，原有配置将被覆盖，系统会记录更新操作日志。若目标插件不存在、用户权限不足、更新文件校验失败或插件处于维护锁定状态，接口将返回对应的错误码及详细失败原因。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for PatchPlugin
+        :type request: :class:`huaweicloudsdkmodelarts.v1.PatchPluginRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.PatchPluginResponse`
+        """
+        http_info = self._patch_plugin_http_info(request)
+        return self._call_api(**http_info)
+
+    def patch_plugin_invoker(self, request):
+        http_info = self._patch_plugin_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _patch_plugin_http_info(cls, request):
+        http_info = {
+            "method": "PATCH",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/plugins/{template_name}",
+            "request_type": request.__class__.__name__,
+            "response_type": "PatchPluginResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+        if 'template_name' in local_var_params:
+            path_params['template_name'] = local_var_params['template_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def patch_pool(self, request):
         r"""更新资源池
 
@@ -12007,6 +12295,73 @@ class ModelArtsClient(Client):
             body = request.get_file_stream()
 
         response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def retry_enable_pool_scope(self, request):
+        r"""重试启用失败的作业类型
+
+        重试启用失败的作业类型接口用于重新尝试启动因异常中断的作业类型。该接口适用于以下场景：当作业类型首次启用失败（如因临时网络波动、资源冲突或配置校验异常）且用户已修复相关问题（如调整资源配置、补充依赖项）时，可通过此接口触发重试流程。使用本接口的前提条件是目标作业类型处于\&quot;启用失败\&quot;状态且用户具备作业管理权限，系统需支持该作业类型的重试机制。操作成功后，系统将重新执行启用流程并更新作业状态为\&quot;启用中\&quot;，同时记录重试日志；若重试成功，作业将进入正常运行状态。若作业类型状态非\&quot;启用失败\&quot;、用户权限不足、系统资源仍不足或重试次数超过限制，接口将返回对应错误信息，且原失败状态保持不变。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for RetryEnablePoolScope
+        :type request: :class:`huaweicloudsdkmodelarts.v1.RetryEnablePoolScopeRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.RetryEnablePoolScopeResponse`
+        """
+        http_info = self._retry_enable_pool_scope_http_info(request)
+        return self._call_api(**http_info)
+
+    def retry_enable_pool_scope_invoker(self, request):
+        http_info = self._retry_enable_pool_scope_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _retry_enable_pool_scope_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/retry-scope",
+            "request_type": request.__class__.__name__,
+            "response_type": "RetryEnablePoolScopeResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json;charset=UTF-8'])
@@ -13762,6 +14117,77 @@ class ModelArtsClient(Client):
 
         return http_info
 
+    def show_infer_service_execution(self, request):
+        r"""查询服务exec登录信息
+
+        该接口适用于需要获取容器登录信息的场景，例如用户希望通过exec命令登录到在线服务的容器中进行调试或查看操作。通过调用此接口，用户可以获取到必要的登录信息，如容器ID、登录命令等。用户必须具有足够的权限，且目标容器需处于运行状态。查询成功后，返回容器的exec登录信息；若失败，返回具体的错误信息。常见异常包括权限验证错误、容器状态错误和参数验证错误。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowInferServiceExecution
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowInferServiceExecutionRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowInferServiceExecutionResponse`
+        """
+        http_info = self._show_infer_service_execution_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_infer_service_execution_invoker(self, request):
+        http_info = self._show_infer_service_execution_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_infer_service_execution_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/services/{service_id}/exec",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowInferServiceExecutionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'service_id' in local_var_params:
+            path_params['service_id'] = local_var_params['service_id']
+
+        query_params = []
+        if 'instance_group' in local_var_params:
+            query_params.append(('instance_group', local_var_params['instance_group']))
+        if 'instance_name' in local_var_params:
+            query_params.append(('instance_name', local_var_params['instance_name']))
+        if 'pod_name' in local_var_params:
+            query_params.append(('pod_name', local_var_params['pod_name']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_infer_service_tags(self, request):
         r"""查询资源标签
 
@@ -13802,6 +14228,71 @@ class ModelArtsClient(Client):
         query_params = []
         if 'workspace_id' in local_var_params:
             query_params.append(('workspace_id', local_var_params['workspace_id']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_job(self, request):
+        r"""查询任务详情
+
+        查询任务详情接口用于获取指定任务的完整信息及状态数据。该接口适用于以下场景：当用户需要查看任务的具体配置参数、执行进度、日志记录或排查任务异常时，可通过此接口获取包含任务ID、状态、创建时间、执行结果、关联资源等字段的详细信息。使用该接口的前提条件是用户已通过身份验证且具有该任务的查看权限，且目标任务在系统中已存在。接口调用后将返回任务全量数据，若任务不存在或用户无权限访问，将返回404或403错误码及对应描述。异常情况包括任务ID格式错误、数据库查询超时或权限验证失败，此时接口将返回明确的错误提示及状态码（如400 Bad Request、503 Service Unavailable）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowJob
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowJobRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowJobResponse`
+        """
+        http_info = self._show_job_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_job_invoker(self, request):
+        http_info = self._show_job_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_job_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/jobs/{job_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowJobResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'job_id' in local_var_params:
+            path_params['job_id'] = local_var_params['job_id']
+
+        query_params = []
 
         header_params = {}
 
@@ -14288,6 +14779,75 @@ class ModelArtsClient(Client):
 
         return http_info
 
+    def show_plugin(self, request):
+        r"""查询指定插件详情
+
+        查询插件详情接口用于获取指定插件实例的完整配置与状态信息。该接口适用于以下场景：当需要检查插件运行状态、验证配置参数是否生效、排查插件异常问题或进行版本兼容性核对时，管理员可通过此接口获取插件的详细信息（如版本号、依赖关系、资源占用情况等）。使用该接口的前提条件是目标插件实例必须已成功部署且处于可查询状态，调用者需具备系统查看权限。查询操作完成后，系统将返回插件的实时配置数据、运行状态及元信息，且不会对插件运行状态产生影响。若插件实例不存在、用户权限不足或接口服务不可用，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;或\&quot;503 Service Unavailable\&quot;）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowPlugin
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowPluginRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowPluginResponse`
+        """
+        http_info = self._show_plugin_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_plugin_invoker(self, request):
+        http_info = self._show_plugin_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_plugin_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/plugins/{template_name}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowPluginResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+        if 'template_name' in local_var_params:
+            path_params['template_name'] = local_var_params['template_name']
+
+        query_params = []
+        if 'detail' in local_var_params:
+            query_params.append(('detail', local_var_params['detail']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_plugin_template(self, request):
         r"""查询插件模板
 
@@ -14464,6 +15024,71 @@ class ModelArtsClient(Client):
             query_params.append(('statistics', local_var_params['statistics']))
         if 'period' in local_var_params:
             query_params.append(('period', local_var_params['period']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_pool_network_topology(self, request):
+        r"""查询资源池网络拓扑
+
+        查询指定资源池的网络拓扑信息，展示资源池内节点的网络拓扑层级关系。超平面网络互通场景下，按资源规格分组，按网络标签层级聚合展示节点拓扑树。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowPoolNetworkTopology
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowPoolNetworkTopologyRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowPoolNetworkTopologyResponse`
+        """
+        http_info = self._show_pool_network_topology_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_pool_network_topology_invoker(self, request):
+        http_info = self._show_pool_network_topology_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_pool_network_topology_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/pools/{pool_name}/networktopology",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowPoolNetworkTopologyResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+
+        query_params = []
 
         header_params = {}
 
@@ -14854,6 +15479,75 @@ class ModelArtsClient(Client):
             path_params['pool_name'] = local_var_params['pool_name']
 
         query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_resource_flavor(self, request):
+        r"""查询资源规格
+
+        查询资源规格详情接口用于获取特定资源规格的完整参数及状态信息。该接口适用于以下场景：当用户需要确认资源规格的具体配置（如CPU/内存/存储参数）、验证资源规格的可用性、监控资源规格的生命周期状态（如启用/停用）或进行资源分配前的参数校验时，可通过此接口获取精确的规格详情。使用该接口的前提条件是用户具有资源查看权限且目标资源规格在系统中已注册并处于可查询状态。调用完成后，系统将返回包含规格名称、参数详情、版本信息及状态的完整数据，系统状态不会发生改变。若用户权限不足、目标规格不存在或系统处理异常，接口将返回对应的错误码及描述信息。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowResourceFlavor
+        :type request: :class:`huaweicloudsdkmodelarts.v1.ShowResourceFlavorRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ShowResourceFlavorResponse`
+        """
+        http_info = self._show_resource_flavor_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_resource_flavor_invoker(self, request):
+        http_info = self._show_resource_flavor_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_resource_flavor_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/{project_id}/resourceflavors/{resourceflavor_name}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowResourceFlavorResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'resourceflavor_name' in local_var_params:
+            path_params['resourceflavor_name'] = local_var_params['resourceflavor_name']
+
+        query_params = []
+        if 'pool' in local_var_params:
+            query_params.append(('pool', local_var_params['pool']))
+        if 'node_pool' in local_var_params:
+            query_params.append(('nodePool', local_var_params['node_pool']))
 
         header_params = {}
 
@@ -15783,6 +16477,9 @@ class ModelArtsClient(Client):
             path_params['pool_name'] = local_var_params['pool_name']
 
         query_params = []
+        if 'hostip' in local_var_params:
+            query_params.append(('hostip', local_var_params['hostip']))
+            collection_formats['hostip'] = 'csv'
 
         header_params = {}
 
@@ -17466,6 +18163,73 @@ class ModelArtsClient(Client):
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json;charset=UTF-8'])
+
+        auth_settings = ['ApiTokenAuth']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_pool_tags(self, request):
+        r"""修改资源池的资源标签
+
+        修改资源池标签接口用于更新指定资源池的标签信息。该接口适用于以下场景：当需要修正资源分类标识（如成本归属错误、环境属性变更）、更新元数据（如负责人信息调整）或同步资源属性时，管理员可通过此接口修改标签的键值对。使用该接口的前提条件是目标资源池必须已存在且处于可管理状态，调用者需具备资源池标签管理权限，且提交的标签数据需符合格式规范（如key非空、value长度限制），系统标签管理服务需正常运行。操作完成后，系统将覆盖更新指定标签的值或新增标签，且不会影响资源池的其他配置属性。若资源池不存在、用户权限不足、标签格式错误或系统服务异常，接口将返回对应的错误信息（如\&quot;404 Not Found\&quot;、\&quot;403 Forbidden\&quot;、\&quot;400 Bad Request\&quot;或\&quot;503 Service Unavailable\&quot;）。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdatePoolTags
+        :type request: :class:`huaweicloudsdkmodelarts.v1.UpdatePoolTagsRequest`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.UpdatePoolTagsResponse`
+        """
+        http_info = self._update_pool_tags_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_pool_tags_invoker(self, request):
+        http_info = self._update_pool_tags_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_pool_tags_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/{project_id}/pools/{pool_name}/tags",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdatePoolTagsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'pool_name' in local_var_params:
+            path_params['pool_name'] = local_var_params['pool_name']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
 
         auth_settings = ['ApiTokenAuth']
 

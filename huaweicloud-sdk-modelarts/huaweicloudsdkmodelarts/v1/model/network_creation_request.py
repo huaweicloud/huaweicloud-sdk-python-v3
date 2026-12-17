@@ -18,7 +18,7 @@ class NetworkCreationRequest:
         'api_version': 'str',
         'kind': 'str',
         'metadata': 'NetworkMetadataCreation',
-        'spec': 'NetworkSpec'
+        'spec': 'NetworkSpecCreation'
     }
 
     attribute_map = {
@@ -40,7 +40,7 @@ class NetworkCreationRequest:
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkmodelarts.v1.NetworkMetadataCreation`
         :param spec: 
-        :type spec: :class:`huaweicloudsdkmodelarts.v1.NetworkSpec`
+        :type spec: :class:`huaweicloudsdkmodelarts.v1.NetworkSpecCreation`
         """
         
         
@@ -123,7 +123,7 @@ class NetworkCreationRequest:
         r"""Gets the spec of this NetworkCreationRequest.
 
         :return: The spec of this NetworkCreationRequest.
-        :rtype: :class:`huaweicloudsdkmodelarts.v1.NetworkSpec`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.NetworkSpecCreation`
         """
         return self._spec
 
@@ -132,7 +132,7 @@ class NetworkCreationRequest:
         r"""Sets the spec of this NetworkCreationRequest.
 
         :param spec: The spec of this NetworkCreationRequest.
-        :type spec: :class:`huaweicloudsdkmodelarts.v1.NetworkSpec`
+        :type spec: :class:`huaweicloudsdkmodelarts.v1.NetworkSpecCreation`
         """
         self._spec = spec
 

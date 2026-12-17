@@ -29,9 +29,9 @@ class BatchUpdatePublicRecordsetsFilter:
 
         The model defined in huaweicloud sdk
 
-        :param relation: **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
+        :param relation: **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
         :type relation: str
-        :param conditions: **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param conditions: **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
         :type conditions: list[:class:`huaweicloudsdkdns.v2.BatchUpdatePublicRecordsetsConditionvalue`]
         """
         
@@ -48,7 +48,7 @@ class BatchUpdatePublicRecordsetsFilter:
     def relation(self):
         r"""Gets the relation of this BatchUpdatePublicRecordsetsFilter.
 
-        **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
+        **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
 
         :return: The relation of this BatchUpdatePublicRecordsetsFilter.
         :rtype: str
@@ -59,7 +59,7 @@ class BatchUpdatePublicRecordsetsFilter:
     def relation(self, relation):
         r"""Sets the relation of this BatchUpdatePublicRecordsetsFilter.
 
-        **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：或 - AND：与  **默认取值：** 不涉及。
+        **参数解释：** 过滤条件之间的关系。 **约束限制：** 不涉及。 **取值范围：** - OR：表示条件之间为“或”关系，满足任一条件即可匹配。 - AND：表示条件之间为“与”关系，需同时满足所有条件才能匹配。  **默认取值：** 不涉及。
 
         :param relation: The relation of this BatchUpdatePublicRecordsetsFilter.
         :type relation: str
@@ -70,7 +70,7 @@ class BatchUpdatePublicRecordsetsFilter:
     def conditions(self):
         r"""Gets the conditions of this BatchUpdatePublicRecordsetsFilter.
 
-        **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
 
         :return: The conditions of this BatchUpdatePublicRecordsetsFilter.
         :rtype: list[:class:`huaweicloudsdkdns.v2.BatchUpdatePublicRecordsetsConditionvalue`]
@@ -81,7 +81,7 @@ class BatchUpdatePublicRecordsetsFilter:
     def conditions(self, conditions):
         r"""Sets the conditions of this BatchUpdatePublicRecordsetsFilter.
 
-        **参数解释：** 条件列表。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 条件列表。 该字段为数组，每个元素定义一条匹配规则，用于批量任务的筛选条件。 **约束限制：** 不涉及。
 
         :param conditions: The conditions of this BatchUpdatePublicRecordsetsFilter.
         :type conditions: list[:class:`huaweicloudsdkdns.v2.BatchUpdatePublicRecordsetsConditionvalue`]

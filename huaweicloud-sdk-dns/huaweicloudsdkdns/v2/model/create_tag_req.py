@@ -15,7 +15,7 @@ class CreateTagReq:
     sensitive_list = []
 
     openapi_types = {
-        'tag': 'Tag'
+        'tag': 'TagReq'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class CreateTagReq:
         The model defined in huaweicloud sdk
 
         :param tag: 
-        :type tag: :class:`huaweicloudsdkdns.v2.Tag`
+        :type tag: :class:`huaweicloudsdkdns.v2.TagReq`
         """
         
         
@@ -43,7 +43,7 @@ class CreateTagReq:
         r"""Gets the tag of this CreateTagReq.
 
         :return: The tag of this CreateTagReq.
-        :rtype: :class:`huaweicloudsdkdns.v2.Tag`
+        :rtype: :class:`huaweicloudsdkdns.v2.TagReq`
         """
         return self._tag
 
@@ -52,7 +52,7 @@ class CreateTagReq:
         r"""Sets the tag of this CreateTagReq.
 
         :param tag: The tag of this CreateTagReq.
-        :type tag: :class:`huaweicloudsdkdns.v2.Tag`
+        :type tag: :class:`huaweicloudsdkdns.v2.TagReq`
         """
         self._tag = tag
 

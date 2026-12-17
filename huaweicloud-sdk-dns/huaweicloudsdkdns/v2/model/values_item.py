@@ -27,7 +27,7 @@ class ValuesItem:
 
         The model defined in huaweicloud sdk
 
-        :param values: **参数解释：** 所有版本列表。 **取值范围：** 不涉及。
+        :param values: **参数解释：** 所有版本列表。 该字段为数组，每个元素为一个API版本信息，包含版本号、版本状态及指向该版本的URL链接等。
         :type values: list[:class:`huaweicloudsdkdns.v2.ListApiVersionsItem`]
         """
         
@@ -43,7 +43,7 @@ class ValuesItem:
     def values(self):
         r"""Gets the values of this ValuesItem.
 
-        **参数解释：** 所有版本列表。 **取值范围：** 不涉及。
+        **参数解释：** 所有版本列表。 该字段为数组，每个元素为一个API版本信息，包含版本号、版本状态及指向该版本的URL链接等。
 
         :return: The values of this ValuesItem.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ListApiVersionsItem`]
@@ -54,7 +54,7 @@ class ValuesItem:
     def values(self, values):
         r"""Sets the values of this ValuesItem.
 
-        **参数解释：** 所有版本列表。 **取值范围：** 不涉及。
+        **参数解释：** 所有版本列表。 该字段为数组，每个元素为一个API版本信息，包含版本号、版本状态及指向该版本的URL链接等。
 
         :param values: The values of this ValuesItem.
         :type values: list[:class:`huaweicloudsdkdns.v2.ListApiVersionsItem`]

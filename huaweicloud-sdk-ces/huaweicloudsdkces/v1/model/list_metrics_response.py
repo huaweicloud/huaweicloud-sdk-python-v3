@@ -30,7 +30,7 @@ class ListMetricsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param metrics: **参数解释** 指标信息列表 
+        :param metrics: **参数解释**： 指标信息列表 
         :type metrics: list[:class:`huaweicloudsdkces.v1.MetricInfoList`]
         :param meta_data: 
         :type meta_data: :class:`huaweicloudsdkces.v1.MetricListMetaDataResp`
@@ -51,7 +51,7 @@ class ListMetricsResponse(SdkResponse):
     def metrics(self):
         r"""Gets the metrics of this ListMetricsResponse.
 
-        **参数解释** 指标信息列表 
+        **参数解释**： 指标信息列表 
 
         :return: The metrics of this ListMetricsResponse.
         :rtype: list[:class:`huaweicloudsdkces.v1.MetricInfoList`]
@@ -62,7 +62,7 @@ class ListMetricsResponse(SdkResponse):
     def metrics(self, metrics):
         r"""Sets the metrics of this ListMetricsResponse.
 
-        **参数解释** 指标信息列表 
+        **参数解释**： 指标信息列表 
 
         :param metrics: The metrics of this ListMetricsResponse.
         :type metrics: list[:class:`huaweicloudsdkces.v1.MetricInfoList`]

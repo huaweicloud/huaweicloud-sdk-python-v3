@@ -22,7 +22,7 @@ class DeleteV2ComputeResponse(SdkResponse):
 
     attribute_map = {
         'compute_id': 'compute_id',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, compute_id=None, x_request_id=None):

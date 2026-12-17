@@ -65,43 +65,43 @@ class ListNotificationMaskRespNotificationMasks:
 
         The model defined in huaweicloud sdk
 
-        :param notification_mask_id: **参数解释**： 屏蔽规则ID **约束限制**： 不涉及 **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 **默认取值**： 不涉及 
+        :param notification_mask_id: **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 **约束限制**： 不涉及。 **取值范围**： 以nm开头，后跟0到62位字母或数字。 **默认取值**： 不涉及。 
         :type notification_mask_id: str
-        :param mask_name: **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        :param mask_name: **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为1到64个字符；relation_type为ALARM_RULE且mask_name未设置参数值时，会将其默认为ces-alarm-auto-mask-{relation_id}，如：ces-alarm-auto-mask-al260110T163723S8DUtBVrM    **默认取值**： 不涉及。 
         :type mask_name: str
         :param relation_type: 
         :type relation_type: :class:`huaweicloudsdkces.v2.RelationType`
-        :param relation_id: **参数解释**： 关联ID，为告警规则ID或者告警策略ID **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        :param relation_id: **参数解释**： 关联ID，为告警规则ID或者告警策略ID。 - 告警规则ID，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 - 告警策略ID，通过[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarmRules.html)](tag:hc)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarmRules.html)](tag:hk)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarmRules.html)](tag:hws_eu)[[查询一键告警关联告警规则列表](ListOneClickAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警策略ID。 **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为1到64个字符。 **默认取值**： 不涉及。 
         :type relation_id: str
         :param resource_type: 
         :type resource_type: :class:`huaweicloudsdkces.v2.MaskResourceType`
-        :param metric_names: **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段 
+        :param metric_names: **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段。 
         :type metric_names: list[str]
-        :param product_metrics: **参数解释**： 按云产品维度屏蔽时的指标信息 
+        :param product_metrics: **参数解释**： 按云产品维度屏蔽时的指标信息。 
         :type product_metrics: list[:class:`huaweicloudsdkces.v2.ProductMetricResp`]
-        :param resource_level: **参数解释**： 资源层级。 **取值范围**： 枚举值。 - product：资源层级为云产品 - dimension：资源层级为子维度 
+        :param resource_level: **参数解释**： 资源层级。 **取值范围**： - product：资源层级为云产品 - dimension：资源层级为子维度 
         :type resource_level: str
-        :param product_name: **参数解释**： 资源为云产品时的云产品名称 **取值范围**： 长度为[0,128]个字符。 
+        :param product_name: **参数解释**： 资源为云产品时的云产品名称。 **取值范围**： 长度为0到128个字符。 
         :type product_name: str
-        :param resources: **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段,只需要查询出资源的namespace+维度名即可 
+        :param resources: **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段，只需要查询出资源的namespace+维度名即可。 
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourceCategoryResp`]
         :param mask_status: 
         :type mask_status: :class:`huaweicloudsdkces.v2.MaskStatus`
         :param mask_type: 
         :type mask_type: :class:`huaweicloudsdkces.v2.MaskType`
-        :param create_time: **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        :param create_time: **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
         :type create_time: int
-        :param update_time: **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        :param update_time: **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
         :type update_time: int
-        :param start_date: **参数解释**： 屏蔽起始日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        :param start_date: **参数解释**： 屏蔽起始日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
         :type start_date: date
-        :param start_time: **参数解释**： 屏蔽起始时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        :param start_time: **参数解释**： 屏蔽起始时间。 **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
         :type start_time: str
-        :param end_date: **参数解释**： 屏蔽截止日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        :param end_date: **参数解释**： 屏蔽截止日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
         :type end_date: date
-        :param end_time: **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        :param end_time: **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
         :type end_time: str
-        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
         :type effective_timezone: str
         :param policies: **参数解释**： 告警策略列表。 
         :type policies: list[:class:`huaweicloudsdkces.v2.PoliciesInListResp`]
@@ -172,7 +172,7 @@ class ListNotificationMaskRespNotificationMasks:
     def notification_mask_id(self):
         r"""Gets the notification_mask_id of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽规则ID **约束限制**： 不涉及 **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 **默认取值**： 不涉及 
+        **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 **约束限制**： 不涉及。 **取值范围**： 以nm开头，后跟0到62位字母或数字。 **默认取值**： 不涉及。 
 
         :return: The notification_mask_id of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -183,7 +183,7 @@ class ListNotificationMaskRespNotificationMasks:
     def notification_mask_id(self, notification_mask_id):
         r"""Sets the notification_mask_id of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽规则ID **约束限制**： 不涉及 **取值范围**： 以nm开头，后跟[0,62]位字母或数字。 **默认取值**： 不涉及 
+        **参数解释**： 屏蔽规则ID，通过[[查询告警通知屏蔽列表](https://support.huaweicloud.com/api-ces/ListNotificationMasks.html)](tag:hc)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListNotificationMasks.html)](tag:hk)[[查询告警通知屏蔽列表](https://support.huaweicloud.com/eu/api-ces/ListNotificationMasks.html)](tag:hws_eu)[[查询告警通知屏蔽列表](ListNotificationMasks.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取屏蔽规则ID。 **约束限制**： 不涉及。 **取值范围**： 以nm开头，后跟0到62位字母或数字。 **默认取值**： 不涉及。 
 
         :param notification_mask_id: The notification_mask_id of this ListNotificationMaskRespNotificationMasks.
         :type notification_mask_id: str
@@ -194,7 +194,7 @@ class ListNotificationMaskRespNotificationMasks:
     def mask_name(self):
         r"""Gets the mask_name of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为1到64个字符；relation_type为ALARM_RULE且mask_name未设置参数值时，会将其默认为ces-alarm-auto-mask-{relation_id}，如：ces-alarm-auto-mask-al260110T163723S8DUtBVrM    **默认取值**： 不涉及。 
 
         :return: The mask_name of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -205,7 +205,7 @@ class ListNotificationMaskRespNotificationMasks:
     def mask_name(self, mask_name):
         r"""Sets the mask_name of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽规则名称。    **约束限制**： 不涉及。 **取值范围**： 只能为字母、数字、汉字、-、_，长度为1到64个字符；relation_type为ALARM_RULE且mask_name未设置参数值时，会将其默认为ces-alarm-auto-mask-{relation_id}，如：ces-alarm-auto-mask-al260110T163723S8DUtBVrM    **默认取值**： 不涉及。 
 
         :param mask_name: The mask_name of this ListNotificationMaskRespNotificationMasks.
         :type mask_name: str
@@ -234,7 +234,7 @@ class ListNotificationMaskRespNotificationMasks:
     def relation_id(self):
         r"""Gets the relation_id of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联ID，为告警规则ID或者告警策略ID **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        **参数解释**： 关联ID，为告警规则ID或者告警策略ID。 - 告警规则ID，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 - 告警策略ID，通过[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarmRules.html)](tag:hc)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarmRules.html)](tag:hk)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarmRules.html)](tag:hws_eu)[[查询一键告警关联告警规则列表](ListOneClickAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警策略ID。 **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为1到64个字符。 **默认取值**： 不涉及。 
 
         :return: The relation_id of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -245,7 +245,7 @@ class ListNotificationMaskRespNotificationMasks:
     def relation_id(self, relation_id):
         r"""Sets the relation_id of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联ID，为告警规则ID或者告警策略ID **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为[1,64]个字符。      **默认取值**： 不涉及。 
+        **参数解释**： 关联ID，为告警规则ID或者告警策略ID。 - 告警规则ID，通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 - 告警策略ID，通过[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/api-ces/ListOneClickAlarmRules.html)](tag:hc)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListOneClickAlarmRules.html)](tag:hk)[[查询一键告警关联告警规则列表](https://support.huaweicloud.com/eu/api-ces/ListOneClickAlarmRules.html)](tag:hws_eu)[[查询一键告警关联告警规则列表](ListOneClickAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警策略ID。 **约束限制**： 不涉及。 **取值范围**： 只能包含字母、数字、“-”，长度为1到64个字符。 **默认取值**： 不涉及。 
 
         :param relation_id: The relation_id of this ListNotificationMaskRespNotificationMasks.
         :type relation_id: str
@@ -274,7 +274,7 @@ class ListNotificationMaskRespNotificationMasks:
     def metric_names(self):
         r"""Gets the metric_names of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段 
+        **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段。 
 
         :return: The metric_names of this ListNotificationMaskRespNotificationMasks.
         :rtype: list[str]
@@ -285,7 +285,7 @@ class ListNotificationMaskRespNotificationMasks:
     def metric_names(self, metric_names):
         r"""Sets the metric_names of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段 
+        **参数解释**： 关联指标名称列表，relation_type为RESOURCE时存在该字段。 
 
         :param metric_names: The metric_names of this ListNotificationMaskRespNotificationMasks.
         :type metric_names: list[str]
@@ -296,7 +296,7 @@ class ListNotificationMaskRespNotificationMasks:
     def product_metrics(self):
         r"""Gets the product_metrics of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 按云产品维度屏蔽时的指标信息 
+        **参数解释**： 按云产品维度屏蔽时的指标信息。 
 
         :return: The product_metrics of this ListNotificationMaskRespNotificationMasks.
         :rtype: list[:class:`huaweicloudsdkces.v2.ProductMetricResp`]
@@ -307,7 +307,7 @@ class ListNotificationMaskRespNotificationMasks:
     def product_metrics(self, product_metrics):
         r"""Sets the product_metrics of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 按云产品维度屏蔽时的指标信息 
+        **参数解释**： 按云产品维度屏蔽时的指标信息。 
 
         :param product_metrics: The product_metrics of this ListNotificationMaskRespNotificationMasks.
         :type product_metrics: list[:class:`huaweicloudsdkces.v2.ProductMetricResp`]
@@ -318,7 +318,7 @@ class ListNotificationMaskRespNotificationMasks:
     def resource_level(self):
         r"""Gets the resource_level of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 资源层级。 **取值范围**： 枚举值。 - product：资源层级为云产品 - dimension：资源层级为子维度 
+        **参数解释**： 资源层级。 **取值范围**： - product：资源层级为云产品 - dimension：资源层级为子维度 
 
         :return: The resource_level of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -329,7 +329,7 @@ class ListNotificationMaskRespNotificationMasks:
     def resource_level(self, resource_level):
         r"""Sets the resource_level of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 资源层级。 **取值范围**： 枚举值。 - product：资源层级为云产品 - dimension：资源层级为子维度 
+        **参数解释**： 资源层级。 **取值范围**： - product：资源层级为云产品 - dimension：资源层级为子维度 
 
         :param resource_level: The resource_level of this ListNotificationMaskRespNotificationMasks.
         :type resource_level: str
@@ -340,7 +340,7 @@ class ListNotificationMaskRespNotificationMasks:
     def product_name(self):
         r"""Gets the product_name of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 资源为云产品时的云产品名称 **取值范围**： 长度为[0,128]个字符。 
+        **参数解释**： 资源为云产品时的云产品名称。 **取值范围**： 长度为0到128个字符。 
 
         :return: The product_name of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -351,7 +351,7 @@ class ListNotificationMaskRespNotificationMasks:
     def product_name(self, product_name):
         r"""Sets the product_name of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 资源为云产品时的云产品名称 **取值范围**： 长度为[0,128]个字符。 
+        **参数解释**： 资源为云产品时的云产品名称。 **取值范围**： 长度为0到128个字符。 
 
         :param product_name: The product_name of this ListNotificationMaskRespNotificationMasks.
         :type product_name: str
@@ -362,7 +362,7 @@ class ListNotificationMaskRespNotificationMasks:
     def resources(self):
         r"""Gets the resources of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段,只需要查询出资源的namespace+维度名即可 
+        **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段，只需要查询出资源的namespace+维度名即可。 
 
         :return: The resources of this ListNotificationMaskRespNotificationMasks.
         :rtype: list[:class:`huaweicloudsdkces.v2.ResourceCategoryResp`]
@@ -373,7 +373,7 @@ class ListNotificationMaskRespNotificationMasks:
     def resources(self, resources):
         r"""Sets the resources of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段,只需要查询出资源的namespace+维度名即可 
+        **参数解释**： 关联资源类型，relation_type为RESOURCE时存在该字段，只需要查询出资源的namespace+维度名即可。 
 
         :param resources: The resources of this ListNotificationMaskRespNotificationMasks.
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourceCategoryResp`]
@@ -420,7 +420,7 @@ class ListNotificationMaskRespNotificationMasks:
     def create_time(self):
         r"""Gets the create_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
 
         :return: The create_time of this ListNotificationMaskRespNotificationMasks.
         :rtype: int
@@ -431,7 +431,7 @@ class ListNotificationMaskRespNotificationMasks:
     def create_time(self, create_time):
         r"""Sets the create_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        **参数解释**： 告警屏蔽的创建时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
 
         :param create_time: The create_time of this ListNotificationMaskRespNotificationMasks.
         :type create_time: int
@@ -442,7 +442,7 @@ class ListNotificationMaskRespNotificationMasks:
     def update_time(self):
         r"""Gets the update_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
 
         :return: The update_time of this ListNotificationMaskRespNotificationMasks.
         :rtype: int
@@ -453,7 +453,7 @@ class ListNotificationMaskRespNotificationMasks:
     def update_time(self, update_time):
         r"""Sets the update_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**: 不涉及。 **默认取值**： 不涉及。 
+        **参数解释**： 告警屏蔽的更新时间，UNIX时间戳，单位毫秒。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。 
 
         :param update_time: The update_time of this ListNotificationMaskRespNotificationMasks.
         :type update_time: int
@@ -464,7 +464,7 @@ class ListNotificationMaskRespNotificationMasks:
     def start_date(self):
         r"""Gets the start_date of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽起始日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽起始日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
 
         :return: The start_date of this ListNotificationMaskRespNotificationMasks.
         :rtype: date
@@ -475,7 +475,7 @@ class ListNotificationMaskRespNotificationMasks:
     def start_date(self, start_date):
         r"""Sets the start_date of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽起始日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽起始日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
 
         :param start_date: The start_date of this ListNotificationMaskRespNotificationMasks.
         :type start_date: date
@@ -486,7 +486,7 @@ class ListNotificationMaskRespNotificationMasks:
     def start_time(self):
         r"""Gets the start_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽起始时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽起始时间。 **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
 
         :return: The start_time of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -497,7 +497,7 @@ class ListNotificationMaskRespNotificationMasks:
     def start_time(self, start_time):
         r"""Sets the start_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽起始时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽起始时间。 **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
 
         :param start_time: The start_time of this ListNotificationMaskRespNotificationMasks.
         :type start_time: str
@@ -508,7 +508,7 @@ class ListNotificationMaskRespNotificationMasks:
     def end_date(self):
         r"""Gets the end_date of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽截止日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽截止日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
 
         :return: The end_date of this ListNotificationMaskRespNotificationMasks.
         :rtype: date
@@ -519,7 +519,7 @@ class ListNotificationMaskRespNotificationMasks:
     def end_date(self, end_date):
         r"""Sets the end_date of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽截止日期。           **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd           **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽截止日期。 **约束限制**： 不涉及。 **取值范围**： 字符长度为10，格式为：yyyy-MM-dd。 **默认取值**： 不涉及。 
 
         :param end_date: The end_date of this ListNotificationMaskRespNotificationMasks.
         :type end_date: date
@@ -530,7 +530,7 @@ class ListNotificationMaskRespNotificationMasks:
     def end_time(self):
         r"""Gets the end_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
 
         :return: The end_time of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -541,7 +541,7 @@ class ListNotificationMaskRespNotificationMasks:
     def end_time(self, end_time):
         r"""Sets the end_time of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss         **默认取值**： 不涉及。 
+        **参数解释**： 屏蔽截止时间。          **约束限制**： 不涉及。 **取值范围**： 字符长度为8，格式为：HH:mm:ss。 **默认取值**： 不涉及。 
 
         :param end_time: The end_time of this ListNotificationMaskRespNotificationMasks.
         :type end_time: str
@@ -552,7 +552,7 @@ class ListNotificationMaskRespNotificationMasks:
     def effective_timezone(self):
         r"""Gets the effective_timezone of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
 
         :return: The effective_timezone of this ListNotificationMaskRespNotificationMasks.
         :rtype: str
@@ -563,7 +563,7 @@ class ListNotificationMaskRespNotificationMasks:
     def effective_timezone(self, effective_timezone):
         r"""Sets the effective_timezone of this ListNotificationMaskRespNotificationMasks.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
 
         :param effective_timezone: The effective_timezone of this ListNotificationMaskRespNotificationMasks.
         :type effective_timezone: str

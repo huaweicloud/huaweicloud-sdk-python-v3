@@ -45,23 +45,23 @@ class EventItemDetail:
 
         The model defined in huaweicloud sdk
 
-        :param content: **参数解释**： 事件内容 **约束限制**： 不涉及。 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及。 
+        :param content: **参数解释**： 事件内容。 **约束限制**： 不涉及 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及 
         :type content: str
-        :param group_id: **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 分组ID查询方法： 1.登录管理控制台。 2.单击“云监控服务”。 3.单击页面左侧的“资源分组”。 在名称/ID列获取具体资源分组ID。 **约束限制**： 不涉及。 **取值范围**： 长度只能为24个字符。 **默认取值**： 不涉及。 
+        :param group_id: **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 通过[[查询资源分组列表](https://support.huaweicloud.com/api-ces/ListResourceGroups.html)](tag:hc)[[查询资源分组列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListResourceGroups.html)](tag:hk)[[查询资源分组列表](https://support.huaweicloud.com/eu/api-ces/ListResourceGroups.html)](tag:hws_eu)[[查询资源分组列表](ListResourceGroups.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取资源分组ID。 **约束限制**： 不涉及 **取值范围**： 以rg开头，后跟字母、数字（大写或小写），长度只能为24个字符。 **默认取值**： 不涉及 
         :type group_id: str
-        :param resource_id: **参数解释**： 资源ID。 资源ID的查询方法： 1.登录管理控制台。 2.单击“计算 &gt; 弹性云服务器”。 在资源概览页可获取具体资源ID。 **约束限制**： 不涉及。 **取值范围**： 支持字母、数字、下划线（_）、中划线（-）和冒号（:），最大长度128个字符。例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及。 
+        :param resource_id: **参数解释**： 触发该事件的资源ID。 可以使用已有资源ID或自定义资源ID。 **约束限制**： 不涉及 **取值范围**： 支持字母、数字、下划线（\\_）、中划线（-）和冒号（:），最大长度128个字符。 例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及 
         :type resource_id: str
-        :param resource_name: **参数解释**： 资源名称。 **约束限制**： 不涉及。 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及。 
+        :param resource_name: **参数解释**： 资源名称。 **约束限制**： 不涉及 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及 
         :type resource_name: str
-        :param event_state: **参数解释**： 事件状态。 **约束限制**： 不涉及。 **取值范围**： 枚举类型。 - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及。 
+        :param event_state: **参数解释**： 事件的发生状态，用于标识事件影响程度。 **约束限制**： 不涉及 **取值范围**： - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及 
         :type event_state: str
-        :param event_level: **参数解释**： 事件级别。 **约束限制**： 不涉及。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及。 
+        :param event_level: **参数解释**： 事件的严重级别，用于标识事件的严重程度。 **约束限制**： 不涉及 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及 
         :type event_level: str
-        :param event_user: **参数解释**： 事件用户。 **约束限制**： 不涉及。 **取值范围**： 支持字母 数字_ -/空格 ，长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        :param event_user: **参数解释**： 触发事件的用户。 **约束限制**： 不涉及 **取值范围**： 长度为0~64个字符，只能由字母、数字、空格及特殊字符_ . - / @组成。 **默认取值**： 不涉及 
         :type event_user: str
-        :param event_type: **参数解释**： 事件类型。 **约束限制**： EVENT.SYS为系统事件，用户自己不能上报系统事件，只能传EVENT.CUSTOM。 **取值范围**： 枚举类型，EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及。 
+        :param event_type: **参数解释**： 事件类型，系统事件通常由各云服务系统上报，为避免与系统上报的事件重复，建议用户选择自定义事件类型进行上报 **约束限制**： 不涉及 **取值范围**： - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及 
         :type event_type: str
-        :param sub_event_type: **参数解释**： 事件子类。 **约束限制**： 不涉及。 **取值范围**： 枚举类型 - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及。 
+        :param sub_event_type: **参数解释**： 事件子类。 **约束限制**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 **取值范围**： - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及 
         :type sub_event_type: str
         :param dimensions: **参数解释**： 事件的维度，根据维度描述资源信息。 用于指定资源、资源分组的事件告警场景中，支持按维度配置告警规则。 **约束限制**： 目前最大支持4个维度。 
         :type dimensions: list[:class:`huaweicloudsdkces.v1.MetricsDimension`]
@@ -106,7 +106,7 @@ class EventItemDetail:
     def content(self):
         r"""Gets the content of this EventItemDetail.
 
-        **参数解释**： 事件内容 **约束限制**： 不涉及。 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 事件内容。 **约束限制**： 不涉及 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及 
 
         :return: The content of this EventItemDetail.
         :rtype: str
@@ -117,7 +117,7 @@ class EventItemDetail:
     def content(self, content):
         r"""Sets the content of this EventItemDetail.
 
-        **参数解释**： 事件内容 **约束限制**： 不涉及。 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 事件内容。 **约束限制**： 不涉及 **取值范围**： 长度为[0,4096]个字符。 **默认取值**： 不涉及 
 
         :param content: The content of this EventItemDetail.
         :type content: str
@@ -128,7 +128,7 @@ class EventItemDetail:
     def group_id(self):
         r"""Gets the group_id of this EventItemDetail.
 
-        **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 分组ID查询方法： 1.登录管理控制台。 2.单击“云监控服务”。 3.单击页面左侧的“资源分组”。 在名称/ID列获取具体资源分组ID。 **约束限制**： 不涉及。 **取值范围**： 长度只能为24个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 通过[[查询资源分组列表](https://support.huaweicloud.com/api-ces/ListResourceGroups.html)](tag:hc)[[查询资源分组列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListResourceGroups.html)](tag:hk)[[查询资源分组列表](https://support.huaweicloud.com/eu/api-ces/ListResourceGroups.html)](tag:hws_eu)[[查询资源分组列表](ListResourceGroups.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取资源分组ID。 **约束限制**： 不涉及 **取值范围**： 以rg开头，后跟字母、数字（大写或小写），长度只能为24个字符。 **默认取值**： 不涉及 
 
         :return: The group_id of this EventItemDetail.
         :rtype: str
@@ -139,7 +139,7 @@ class EventItemDetail:
     def group_id(self, group_id):
         r"""Sets the group_id of this EventItemDetail.
 
-        **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 分组ID查询方法： 1.登录管理控制台。 2.单击“云监控服务”。 3.单击页面左侧的“资源分组”。 在名称/ID列获取具体资源分组ID。 **约束限制**： 不涉及。 **取值范围**： 长度只能为24个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 所属分组。 资源分组对应的ID，必须是已存在的分组ID。 通过[[查询资源分组列表](https://support.huaweicloud.com/api-ces/ListResourceGroups.html)](tag:hc)[[查询资源分组列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListResourceGroups.html)](tag:hk)[[查询资源分组列表](https://support.huaweicloud.com/eu/api-ces/ListResourceGroups.html)](tag:hws_eu)[[查询资源分组列表](ListResourceGroups.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取资源分组ID。 **约束限制**： 不涉及 **取值范围**： 以rg开头，后跟字母、数字（大写或小写），长度只能为24个字符。 **默认取值**： 不涉及 
 
         :param group_id: The group_id of this EventItemDetail.
         :type group_id: str
@@ -150,7 +150,7 @@ class EventItemDetail:
     def resource_id(self):
         r"""Gets the resource_id of this EventItemDetail.
 
-        **参数解释**： 资源ID。 资源ID的查询方法： 1.登录管理控制台。 2.单击“计算 > 弹性云服务器”。 在资源概览页可获取具体资源ID。 **约束限制**： 不涉及。 **取值范围**： 支持字母、数字、下划线（_）、中划线（-）和冒号（:），最大长度128个字符。例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及。 
+        **参数解释**： 触发该事件的资源ID。 可以使用已有资源ID或自定义资源ID。 **约束限制**： 不涉及 **取值范围**： 支持字母、数字、下划线（\\_）、中划线（-）和冒号（:），最大长度128个字符。 例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及 
 
         :return: The resource_id of this EventItemDetail.
         :rtype: str
@@ -161,7 +161,7 @@ class EventItemDetail:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this EventItemDetail.
 
-        **参数解释**： 资源ID。 资源ID的查询方法： 1.登录管理控制台。 2.单击“计算 > 弹性云服务器”。 在资源概览页可获取具体资源ID。 **约束限制**： 不涉及。 **取值范围**： 支持字母、数字、下划线（_）、中划线（-）和冒号（:），最大长度128个字符。例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及。 
+        **参数解释**： 触发该事件的资源ID。 可以使用已有资源ID或自定义资源ID。 **约束限制**： 不涉及 **取值范围**： 支持字母、数字、下划线（\\_）、中划线（-）和冒号（:），最大长度128个字符。 例如，6a69bf28-ee62-49f3-9785-845dacd799ec。 **默认取值**： 不涉及 
 
         :param resource_id: The resource_id of this EventItemDetail.
         :type resource_id: str
@@ -172,7 +172,7 @@ class EventItemDetail:
     def resource_name(self):
         r"""Gets the resource_name of this EventItemDetail.
 
-        **参数解释**： 资源名称。 **约束限制**： 不涉及。 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 资源名称。 **约束限制**： 不涉及 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及 
 
         :return: The resource_name of this EventItemDetail.
         :rtype: str
@@ -183,7 +183,7 @@ class EventItemDetail:
     def resource_name(self, resource_name):
         r"""Sets the resource_name of this EventItemDetail.
 
-        **参数解释**： 资源名称。 **约束限制**： 不涉及。 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 资源名称。 **约束限制**： 不涉及 **取值范围**： 支持字母 中文 数字@_ -. ，最大长度128个字符。 **默认取值**： 不涉及 
 
         :param resource_name: The resource_name of this EventItemDetail.
         :type resource_name: str
@@ -194,7 +194,7 @@ class EventItemDetail:
     def event_state(self):
         r"""Gets the event_state of this EventItemDetail.
 
-        **参数解释**： 事件状态。 **约束限制**： 不涉及。 **取值范围**： 枚举类型。 - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及。 
+        **参数解释**： 事件的发生状态，用于标识事件影响程度。 **约束限制**： 不涉及 **取值范围**： - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及 
 
         :return: The event_state of this EventItemDetail.
         :rtype: str
@@ -205,7 +205,7 @@ class EventItemDetail:
     def event_state(self, event_state):
         r"""Sets the event_state of this EventItemDetail.
 
-        **参数解释**： 事件状态。 **约束限制**： 不涉及。 **取值范围**： 枚举类型。 - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及。 
+        **参数解释**： 事件的发生状态，用于标识事件影响程度。 **约束限制**： 不涉及 **取值范围**： - normal：正常发生 - warning：异常 - incident：严重 **默认取值**： 不涉及 
 
         :param event_state: The event_state of this EventItemDetail.
         :type event_state: str
@@ -216,7 +216,7 @@ class EventItemDetail:
     def event_level(self):
         r"""Gets the event_level of this EventItemDetail.
 
-        **参数解释**： 事件级别。 **约束限制**： 不涉及。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及。 
+        **参数解释**： 事件的严重级别，用于标识事件的严重程度。 **约束限制**： 不涉及 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及 
 
         :return: The event_level of this EventItemDetail.
         :rtype: str
@@ -227,7 +227,7 @@ class EventItemDetail:
     def event_level(self, event_level):
         r"""Sets the event_level of this EventItemDetail.
 
-        **参数解释**： 事件级别。 **约束限制**： 不涉及。 **取值范围**： 枚举类型：Critical, Major, Minor, Info。 - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及。 
+        **参数解释**： 事件的严重级别，用于标识事件的严重程度。 **约束限制**： 不涉及 **取值范围**： - Critical: 紧急 - Major: 重要 - Minor: 次要 - Info: 提示 **默认取值**： 不涉及 
 
         :param event_level: The event_level of this EventItemDetail.
         :type event_level: str
@@ -238,7 +238,7 @@ class EventItemDetail:
     def event_user(self):
         r"""Gets the event_user of this EventItemDetail.
 
-        **参数解释**： 事件用户。 **约束限制**： 不涉及。 **取值范围**： 支持字母 数字_ -/空格 ，长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 触发事件的用户。 **约束限制**： 不涉及 **取值范围**： 长度为0~64个字符，只能由字母、数字、空格及特殊字符_ . - / @组成。 **默认取值**： 不涉及 
 
         :return: The event_user of this EventItemDetail.
         :rtype: str
@@ -249,7 +249,7 @@ class EventItemDetail:
     def event_user(self, event_user):
         r"""Sets the event_user of this EventItemDetail.
 
-        **参数解释**： 事件用户。 **约束限制**： 不涉及。 **取值范围**： 支持字母 数字_ -/空格 ，长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 触发事件的用户。 **约束限制**： 不涉及 **取值范围**： 长度为0~64个字符，只能由字母、数字、空格及特殊字符_ . - / @组成。 **默认取值**： 不涉及 
 
         :param event_user: The event_user of this EventItemDetail.
         :type event_user: str
@@ -260,7 +260,7 @@ class EventItemDetail:
     def event_type(self):
         r"""Gets the event_type of this EventItemDetail.
 
-        **参数解释**： 事件类型。 **约束限制**： EVENT.SYS为系统事件，用户自己不能上报系统事件，只能传EVENT.CUSTOM。 **取值范围**： 枚举类型，EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及。 
+        **参数解释**： 事件类型，系统事件通常由各云服务系统上报，为避免与系统上报的事件重复，建议用户选择自定义事件类型进行上报 **约束限制**： 不涉及 **取值范围**： - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及 
 
         :return: The event_type of this EventItemDetail.
         :rtype: str
@@ -271,7 +271,7 @@ class EventItemDetail:
     def event_type(self, event_type):
         r"""Sets the event_type of this EventItemDetail.
 
-        **参数解释**： 事件类型。 **约束限制**： EVENT.SYS为系统事件，用户自己不能上报系统事件，只能传EVENT.CUSTOM。 **取值范围**： 枚举类型，EVENT.SYS或EVENT.CUSTOM。 - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及。 
+        **参数解释**： 事件类型，系统事件通常由各云服务系统上报，为避免与系统上报的事件重复，建议用户选择自定义事件类型进行上报 **约束限制**： 不涉及 **取值范围**： - EVENT.SYS：系统事件 - EVENT.CUSTOM：自定义事件 **默认取值**： 不涉及 
 
         :param event_type: The event_type of this EventItemDetail.
         :type event_type: str
@@ -282,7 +282,7 @@ class EventItemDetail:
     def sub_event_type(self):
         r"""Gets the sub_event_type of this EventItemDetail.
 
-        **参数解释**： 事件子类。 **约束限制**： 不涉及。 **取值范围**： 枚举类型 - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及。 
+        **参数解释**： 事件子类。 **约束限制**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 **取值范围**： - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及 
 
         :return: The sub_event_type of this EventItemDetail.
         :rtype: str
@@ -293,7 +293,7 @@ class EventItemDetail:
     def sub_event_type(self, sub_event_type):
         r"""Sets the sub_event_type of this EventItemDetail.
 
-        **参数解释**： 事件子类。 **约束限制**： 不涉及。 **取值范围**： 枚举类型 - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及。 
+        **参数解释**： 事件子类。 **约束限制**： 当事件类型为系统事件时，参数值为SUB_EVENT.OPS或SUB_EVENT.PLAN。 当事件类型为自定义事件时，参数值为SUB_EVENT.CUSTOM。 **取值范围**： - SUB_EVENT.OPS: 运维事件 - SUB_EVENT.PLAN: 计划事件 - SUB_EVENT.CUSTOM: 自定义事件 **默认取值**： 不涉及 
 
         :param sub_event_type: The sub_event_type of this EventItemDetail.
         :type sub_event_type: str

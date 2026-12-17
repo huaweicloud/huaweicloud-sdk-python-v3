@@ -19,6 +19,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
         'template_id': 'str',
         'template_name': 'str',
         'template_type': 'TemplateType',
+        'template_level': 'TemplateLevel',
         'create_time': 'datetime',
         'template_description': 'str',
         'policies': 'list[AlarmTemplatePolicies]'
@@ -28,25 +29,28 @@ class ShowAlarmTemplateResponse(SdkResponse):
         'template_id': 'template_id',
         'template_name': 'template_name',
         'template_type': 'template_type',
+        'template_level': 'template_level',
         'create_time': 'create_time',
         'template_description': 'template_description',
         'policies': 'policies'
     }
 
-    def __init__(self, template_id=None, template_name=None, template_type=None, create_time=None, template_description=None, policies=None):
+    def __init__(self, template_id=None, template_name=None, template_type=None, template_level=None, create_time=None, template_description=None, policies=None):
         r"""ShowAlarmTemplateResponse
 
         The model defined in huaweicloud sdk
 
-        :param template_id: **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        :param template_id: **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
         :type template_id: str
-        :param template_name: **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        :param template_name: **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
         :type template_name: str
         :param template_type: 
         :type template_type: :class:`huaweicloudsdkces.v2.TemplateType`
-        :param create_time: **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        :param template_level: 
+        :type template_level: :class:`huaweicloudsdkces.v2.TemplateLevel`
+        :param create_time: **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
         :type create_time: datetime
-        :param template_description: **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        :param template_description: **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
         :type template_description: str
         :param policies: 告警模板策略列表
         :type policies: list[:class:`huaweicloudsdkces.v2.AlarmTemplatePolicies`]
@@ -57,6 +61,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
         self._template_id = None
         self._template_name = None
         self._template_type = None
+        self._template_level = None
         self._create_time = None
         self._template_description = None
         self._policies = None
@@ -68,6 +73,8 @@ class ShowAlarmTemplateResponse(SdkResponse):
             self.template_name = template_name
         if template_type is not None:
             self.template_type = template_type
+        if template_level is not None:
+            self.template_level = template_level
         if create_time is not None:
             self.create_time = create_time
         if template_description is not None:
@@ -79,7 +86,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_id(self):
         r"""Gets the template_id of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
 
         :return: The template_id of this ShowAlarmTemplateResponse.
         :rtype: str
@@ -90,7 +97,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_id(self, template_id):
         r"""Sets the template_id of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
 
         :param template_id: The template_id of this ShowAlarmTemplateResponse.
         :type template_id: str
@@ -101,7 +108,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_name(self):
         r"""Gets the template_name of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
 
         :return: The template_name of this ShowAlarmTemplateResponse.
         :rtype: str
@@ -112,7 +119,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_name(self, template_name):
         r"""Sets the template_name of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
 
         :param template_name: The template_name of this ShowAlarmTemplateResponse.
         :type template_name: str
@@ -138,10 +145,28 @@ class ShowAlarmTemplateResponse(SdkResponse):
         self._template_type = template_type
 
     @property
+    def template_level(self):
+        r"""Gets the template_level of this ShowAlarmTemplateResponse.
+
+        :return: The template_level of this ShowAlarmTemplateResponse.
+        :rtype: :class:`huaweicloudsdkces.v2.TemplateLevel`
+        """
+        return self._template_level
+
+    @template_level.setter
+    def template_level(self, template_level):
+        r"""Sets the template_level of this ShowAlarmTemplateResponse.
+
+        :param template_level: The template_level of this ShowAlarmTemplateResponse.
+        :type template_level: :class:`huaweicloudsdkces.v2.TemplateLevel`
+        """
+        self._template_level = template_level
+
+    @property
     def create_time(self):
         r"""Gets the create_time of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
 
         :return: The create_time of this ShowAlarmTemplateResponse.
         :rtype: datetime
@@ -152,7 +177,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def create_time(self, create_time):
         r"""Sets the create_time of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
 
         :param create_time: The create_time of this ShowAlarmTemplateResponse.
         :type create_time: datetime
@@ -163,7 +188,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_description(self):
         r"""Gets the template_description of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
 
         :return: The template_description of this ShowAlarmTemplateResponse.
         :rtype: str
@@ -174,7 +199,7 @@ class ShowAlarmTemplateResponse(SdkResponse):
     def template_description(self, template_description):
         r"""Sets the template_description of this ShowAlarmTemplateResponse.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
 
         :param template_description: The template_description of this ShowAlarmTemplateResponse.
         :type template_description: str

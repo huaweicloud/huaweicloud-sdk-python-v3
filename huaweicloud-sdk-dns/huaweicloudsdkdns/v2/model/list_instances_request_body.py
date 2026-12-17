@@ -29,9 +29,9 @@ class ListInstancesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param dim_name: **参数解释：** DNS批量查询接口支持查询的维度。 **约束限制：** 不涉及。 **取值范围：** - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用 **默认取值：** 不涉及。
+        :param dim_name: **参数解释：** DNS批量查询接口支持查询的维度。 该字段为字符串数组，每个元素为一个维度名称，用于按维度筛选监控实例。支持的维度取值： - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用  **约束限制：** 不涉及。
         :type dim_name: list[str]
-        :param ids: DNS上报的资源ID列表。
+        :param ids: **参数解释：** DNS上报的资源ID列表。二维数组，外层数组每个元素为一个资源ID组合，内层子数组的元素顺序与dim_name中的维度顺序一一对应。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 当dim_name为组合维度（如dns_public_zone_id与dns_public_recordset_id）时，每个内层子数组需按dim_name的维度顺序提供对应数量的ID。
         :type ids: list[list[str]]
         """
         
@@ -48,7 +48,7 @@ class ListInstancesRequestBody:
     def dim_name(self):
         r"""Gets the dim_name of this ListInstancesRequestBody.
 
-        **参数解释：** DNS批量查询接口支持查询的维度。 **约束限制：** 不涉及。 **取值范围：** - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用 **默认取值：** 不涉及。
+        **参数解释：** DNS批量查询接口支持查询的维度。 该字段为字符串数组，每个元素为一个维度名称，用于按维度筛选监控实例。支持的维度取值： - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用  **约束限制：** 不涉及。
 
         :return: The dim_name of this ListInstancesRequestBody.
         :rtype: list[str]
@@ -59,7 +59,7 @@ class ListInstancesRequestBody:
     def dim_name(self, dim_name):
         r"""Sets the dim_name of this ListInstancesRequestBody.
 
-        **参数解释：** DNS批量查询接口支持查询的维度。 **约束限制：** 不涉及。 **取值范围：** - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用 **默认取值：** 不涉及。
+        **参数解释：** DNS批量查询接口支持查询的维度。 该字段为字符串数组，每个元素为一个维度名称，用于按维度筛选监控实例。支持的维度取值： - dns_public_zone_id：公网域名ID - dns_public_recordset_id：公网记录集ID，需与dns_public_zone_id组合使用 - dns_private_zone_id：内网域名ID - vpc_id：VPC ID，需与dns_private_zone_id组合使用  **约束限制：** 不涉及。
 
         :param dim_name: The dim_name of this ListInstancesRequestBody.
         :type dim_name: list[str]
@@ -70,7 +70,7 @@ class ListInstancesRequestBody:
     def ids(self):
         r"""Gets the ids of this ListInstancesRequestBody.
 
-        DNS上报的资源ID列表。
+        **参数解释：** DNS上报的资源ID列表。二维数组，外层数组每个元素为一个资源ID组合，内层子数组的元素顺序与dim_name中的维度顺序一一对应。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 当dim_name为组合维度（如dns_public_zone_id与dns_public_recordset_id）时，每个内层子数组需按dim_name的维度顺序提供对应数量的ID。
 
         :return: The ids of this ListInstancesRequestBody.
         :rtype: list[list[str]]
@@ -81,7 +81,7 @@ class ListInstancesRequestBody:
     def ids(self, ids):
         r"""Sets the ids of this ListInstancesRequestBody.
 
-        DNS上报的资源ID列表。
+        **参数解释：** DNS上报的资源ID列表。二维数组，外层数组每个元素为一个资源ID组合，内层子数组的元素顺序与dim_name中的维度顺序一一对应。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 当dim_name为组合维度（如dns_public_zone_id与dns_public_recordset_id）时，每个内层子数组需按dim_name的维度顺序提供对应数量的ID。
 
         :param ids: The ids of this ListInstancesRequestBody.
         :type ids: list[list[str]]

@@ -15,7 +15,7 @@ class DeleteInferDeploymentPodRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
+        'service_id': 'str',
         'deployment_name': 'str',
         'instance_name': 'str',
         'name': 'str',
@@ -23,21 +23,21 @@ class DeleteInferDeploymentPodRequest:
     }
 
     attribute_map = {
-        'id': 'id',
+        'service_id': 'service_id',
         'deployment_name': 'deployment_name',
         'instance_name': 'instance_name',
         'name': 'name',
         'force': 'force'
     }
 
-    def __init__(self, id=None, deployment_name=None, instance_name=None, name=None, force=None):
+    def __init__(self, service_id=None, deployment_name=None, instance_name=None, name=None, force=None):
         r"""DeleteInferDeploymentPodRequest
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-        :type id: str
-        :param deployment_name: **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param service_id: **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        :type service_id: str
+        :param deployment_name: **参数解释：** \&quot;infer-\&quot;+部署id，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type deployment_name: str
         :param instance_name: **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
         :type instance_name: str
@@ -49,14 +49,14 @@ class DeleteInferDeploymentPodRequest:
         
         
 
-        self._id = None
+        self._service_id = None
         self._deployment_name = None
         self._instance_name = None
         self._name = None
         self._force = None
         self.discriminator = None
 
-        self.id = id
+        self.service_id = service_id
         self.deployment_name = deployment_name
         self.instance_name = instance_name
         self.name = name
@@ -64,32 +64,32 @@ class DeleteInferDeploymentPodRequest:
             self.force = force
 
     @property
-    def id(self):
-        r"""Gets the id of this DeleteInferDeploymentPodRequest.
+    def service_id(self):
+        r"""Gets the service_id of this DeleteInferDeploymentPodRequest.
 
-        **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
 
-        :return: The id of this DeleteInferDeploymentPodRequest.
+        :return: The service_id of this DeleteInferDeploymentPodRequest.
         :rtype: str
         """
-        return self._id
+        return self._service_id
 
-    @id.setter
-    def id(self, id):
-        r"""Sets the id of this DeleteInferDeploymentPodRequest.
+    @service_id.setter
+    def service_id(self, service_id):
+        r"""Sets the service_id of this DeleteInferDeploymentPodRequest.
 
-        **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
 
-        :param id: The id of this DeleteInferDeploymentPodRequest.
-        :type id: str
+        :param service_id: The service_id of this DeleteInferDeploymentPodRequest.
+        :type service_id: str
         """
-        self._id = id
+        self._service_id = service_id
 
     @property
     def deployment_name(self):
         r"""Gets the deployment_name of this DeleteInferDeploymentPodRequest.
 
-        **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** \"infer-\"+部署id，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The deployment_name of this DeleteInferDeploymentPodRequest.
         :rtype: str
@@ -100,7 +100,7 @@ class DeleteInferDeploymentPodRequest:
     def deployment_name(self, deployment_name):
         r"""Sets the deployment_name of this DeleteInferDeploymentPodRequest.
 
-        **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** \"infer-\"+部署id，在创建部署时即可在返回体中获取，也可通过查询服务部署列表获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param deployment_name: The deployment_name of this DeleteInferDeploymentPodRequest.
         :type deployment_name: str

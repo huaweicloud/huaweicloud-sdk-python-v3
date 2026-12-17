@@ -34,7 +34,7 @@ class BatchSetRecordSetsStatusResponse(SdkResponse):
 
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.Link`
-        :param recordsets: **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        :param recordsets: **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -76,7 +76,7 @@ class BatchSetRecordSetsStatusResponse(SdkResponse):
     def recordsets(self):
         r"""Gets the recordsets of this BatchSetRecordSetsStatusResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
 
         :return: The recordsets of this BatchSetRecordSetsStatusResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]
@@ -87,7 +87,7 @@ class BatchSetRecordSetsStatusResponse(SdkResponse):
     def recordsets(self, recordsets):
         r"""Sets the recordsets of this BatchSetRecordSetsStatusResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
 
         :param recordsets: The recordsets of this BatchSetRecordSetsStatusResponse.
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]

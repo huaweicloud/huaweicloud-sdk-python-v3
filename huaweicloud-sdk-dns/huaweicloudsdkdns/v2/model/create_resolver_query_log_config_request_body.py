@@ -31,9 +31,9 @@ class CreateResolverQueryLogConfigRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param lts_group_id: 日志组ID。
+        :param lts_group_id: **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type lts_group_id: str
-        :param lts_topic_id: 日志流ID。
+        :param lts_topic_id: **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type lts_topic_id: str
         :param vpc: 
         :type vpc: :class:`huaweicloudsdkdns.v2.Vpc`
@@ -54,7 +54,7 @@ class CreateResolverQueryLogConfigRequestBody:
     def lts_group_id(self):
         r"""Gets the lts_group_id of this CreateResolverQueryLogConfigRequestBody.
 
-        日志组ID。
+        **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The lts_group_id of this CreateResolverQueryLogConfigRequestBody.
         :rtype: str
@@ -65,7 +65,7 @@ class CreateResolverQueryLogConfigRequestBody:
     def lts_group_id(self, lts_group_id):
         r"""Sets the lts_group_id of this CreateResolverQueryLogConfigRequestBody.
 
-        日志组ID。
+        **参数解释：** 日志组ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param lts_group_id: The lts_group_id of this CreateResolverQueryLogConfigRequestBody.
         :type lts_group_id: str
@@ -76,7 +76,7 @@ class CreateResolverQueryLogConfigRequestBody:
     def lts_topic_id(self):
         r"""Gets the lts_topic_id of this CreateResolverQueryLogConfigRequestBody.
 
-        日志流ID。
+        **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The lts_topic_id of this CreateResolverQueryLogConfigRequestBody.
         :rtype: str
@@ -87,7 +87,7 @@ class CreateResolverQueryLogConfigRequestBody:
     def lts_topic_id(self, lts_topic_id):
         r"""Sets the lts_topic_id of this CreateResolverQueryLogConfigRequestBody.
 
-        日志流ID。
+        **参数解释：** 日志流ID。 获取方式：通过云日志服务管理控制台或API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param lts_topic_id: The lts_topic_id of this CreateResolverQueryLogConfigRequestBody.
         :type lts_topic_id: str

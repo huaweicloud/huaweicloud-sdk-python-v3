@@ -33,9 +33,9 @@ class DeleteTagRequest:
 
         :param resource_type: **参数解释：** 资源的类型。 **约束限制：** 不涉及。 **取值范围：** - DNS-public_zone：公网域名 - DNS-private_zone：内网域名 - DNS-public_recordset：公网记录集 - DNS-private_recordset：内网记录集 - DNS-ptr_record：反向解析  **默认取值：** 不涉及。
         :type resource_type: str
-        :param resource_id: 资源ID。
+        :param resource_id: **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type resource_id: str
-        :param key: 标签key。  标签key不能为空或者空字符串。
+        :param key: **参数解释：** 标签键。 **约束限制：** - 不能为空。 - 对于同一资源键的取值唯一。 - 首尾不能含有空格，不能以_sys_开头。  **取值范围：** - 长度不超过128个字符。 - 取值可以包含任意语种字母、数字、空格，以及_ . : &#x3D; + - @特殊字符。  **默认取值：** 不涉及。
         :type key: str
         """
         
@@ -76,7 +76,7 @@ class DeleteTagRequest:
     def resource_id(self):
         r"""Gets the resource_id of this DeleteTagRequest.
 
-        资源ID。
+        **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The resource_id of this DeleteTagRequest.
         :rtype: str
@@ -87,7 +87,7 @@ class DeleteTagRequest:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this DeleteTagRequest.
 
-        资源ID。
+        **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param resource_id: The resource_id of this DeleteTagRequest.
         :type resource_id: str
@@ -98,7 +98,7 @@ class DeleteTagRequest:
     def key(self):
         r"""Gets the key of this DeleteTagRequest.
 
-        标签key。  标签key不能为空或者空字符串。
+        **参数解释：** 标签键。 **约束限制：** - 不能为空。 - 对于同一资源键的取值唯一。 - 首尾不能含有空格，不能以_sys_开头。  **取值范围：** - 长度不超过128个字符。 - 取值可以包含任意语种字母、数字、空格，以及_ . : = + - @特殊字符。  **默认取值：** 不涉及。
 
         :return: The key of this DeleteTagRequest.
         :rtype: str
@@ -109,7 +109,7 @@ class DeleteTagRequest:
     def key(self, key):
         r"""Sets the key of this DeleteTagRequest.
 
-        标签key。  标签key不能为空或者空字符串。
+        **参数解释：** 标签键。 **约束限制：** - 不能为空。 - 对于同一资源键的取值唯一。 - 首尾不能含有空格，不能以_sys_开头。  **取值范围：** - 长度不超过128个字符。 - 取值可以包含任意语种字母、数字、空格，以及_ . : = + - @特殊字符。  **默认取值：** 不涉及。
 
         :param key: The key of this DeleteTagRequest.
         :type key: str

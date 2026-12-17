@@ -28,7 +28,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param alarm_policy_ids: 成功启停的告警规则策略ID列表
+        :param alarm_policy_ids: **参数解释**： 成功启停的告警规则策略ID列表。 
         :type alarm_policy_ids: list[str]
         """
         
@@ -44,7 +44,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse(SdkResponse):
     def alarm_policy_ids(self):
         r"""Gets the alarm_policy_ids of this BatchUpdateOneClickAlarmPoliciesEnabledStateResponse.
 
-        成功启停的告警规则策略ID列表
+        **参数解释**： 成功启停的告警规则策略ID列表。 
 
         :return: The alarm_policy_ids of this BatchUpdateOneClickAlarmPoliciesEnabledStateResponse.
         :rtype: list[str]
@@ -55,7 +55,7 @@ class BatchUpdateOneClickAlarmPoliciesEnabledStateResponse(SdkResponse):
     def alarm_policy_ids(self, alarm_policy_ids):
         r"""Sets the alarm_policy_ids of this BatchUpdateOneClickAlarmPoliciesEnabledStateResponse.
 
-        成功启停的告警规则策略ID列表
+        **参数解释**： 成功启停的告警规则策略ID列表。 
 
         :param alarm_policy_ids: The alarm_policy_ids of this BatchUpdateOneClickAlarmPoliciesEnabledStateResponse.
         :type alarm_policy_ids: list[str]

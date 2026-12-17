@@ -18,6 +18,7 @@ class ListWorkloadsRequest:
         'pool_name': 'str',
         'hostip': 'list[str]',
         'type': 'str',
+        'user_name': 'str',
         'status': 'str',
         'sort': 'str',
         'ascend': 'bool',
@@ -29,6 +30,7 @@ class ListWorkloadsRequest:
         'pool_name': 'pool_name',
         'hostip': 'hostip',
         'type': 'type',
+        'user_name': 'userName',
         'status': 'status',
         'sort': 'sort',
         'ascend': 'ascend',
@@ -36,7 +38,7 @@ class ListWorkloadsRequest:
         'limit': 'limit'
     }
 
-    def __init__(self, pool_name=None, hostip=None, type=None, status=None, sort=None, ascend=None, offset=None, limit=None):
+    def __init__(self, pool_name=None, hostip=None, type=None, user_name=None, status=None, sort=None, ascend=None, offset=None, limit=None):
         r"""ListWorkloadsRequest
 
         The model defined in huaweicloud sdk
@@ -47,6 +49,8 @@ class ListWorkloadsRequest:
         :type hostip: list[str]
         :param type: **参数解释**：根据作业类型查询资源池作业列表。 **约束限制**：不涉及。 **取值范围**：可选值如下： - train：训练作业 - infer：推理服务 - notebook：Notebook作业 - x-infer：新版推理作业 **默认取值**：不涉及。
         :type type: str
+        :param user_name: **参数解释**：根据用户创建者查询资源池作业列表。支持多个用户名，传递多个用户名参数或用逗号分隔. **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :type user_name: str
         :param status: **参数解释**：根据作业状态查询资源池作业列表。 **约束限制**：不涉及。 **取值范围**：可选值如下： - Queue：排队中的作业。 - Pending：等待中的作业。 - Abnormal：异常的作业。 - Terminating：中止中的作业。 - Creating：创建中的作业。 - Running：运行中的作业。 - Completed：已完成的作业。 - Terminated：已终止的作业。 - Failed：运行失败的作业。 **默认取值**：不涉及。
         :type status: str
         :param sort: **参数解释**：查询资源池作业列表的排序条件。 **约束限制**：不涉及。 **取值范围**：可选值如下： - create_time：根据作业创建时间排序。 **默认取值**：不涉及。
@@ -55,7 +59,7 @@ class ListWorkloadsRequest:
         :type ascend: bool
         :param offset: **参数解释**：分页查询的偏移量。 **约束限制**：不涉及。 **取值范围**：0-2147483647。 **默认取值**：0。
         :type offset: str
-        :param limit: **参数解释**：分页单次查询返回的资源数量。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
+        :param limit: **参数解释**：单页查询最大数量，值为空或者0时默认为500，最大值为500。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
         :type limit: int
         """
         
@@ -64,6 +68,7 @@ class ListWorkloadsRequest:
         self._pool_name = None
         self._hostip = None
         self._type = None
+        self._user_name = None
         self._status = None
         self._sort = None
         self._ascend = None
@@ -76,6 +81,8 @@ class ListWorkloadsRequest:
             self.hostip = hostip
         if type is not None:
             self.type = type
+        if user_name is not None:
+            self.user_name = user_name
         if status is not None:
             self.status = status
         if sort is not None:
@@ -152,6 +159,28 @@ class ListWorkloadsRequest:
         :type type: str
         """
         self._type = type
+
+    @property
+    def user_name(self):
+        r"""Gets the user_name of this ListWorkloadsRequest.
+
+        **参数解释**：根据用户创建者查询资源池作业列表。支持多个用户名，传递多个用户名参数或用逗号分隔. **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :return: The user_name of this ListWorkloadsRequest.
+        :rtype: str
+        """
+        return self._user_name
+
+    @user_name.setter
+    def user_name(self, user_name):
+        r"""Sets the user_name of this ListWorkloadsRequest.
+
+        **参数解释**：根据用户创建者查询资源池作业列表。支持多个用户名，传递多个用户名参数或用逗号分隔. **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :param user_name: The user_name of this ListWorkloadsRequest.
+        :type user_name: str
+        """
+        self._user_name = user_name
 
     @property
     def status(self):
@@ -245,7 +274,7 @@ class ListWorkloadsRequest:
     def limit(self):
         r"""Gets the limit of this ListWorkloadsRequest.
 
-        **参数解释**：分页单次查询返回的资源数量。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
+        **参数解释**：单页查询最大数量，值为空或者0时默认为500，最大值为500。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
 
         :return: The limit of this ListWorkloadsRequest.
         :rtype: int
@@ -256,7 +285,7 @@ class ListWorkloadsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListWorkloadsRequest.
 
-        **参数解释**：分页单次查询返回的资源数量。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
+        **参数解释**：单页查询最大数量，值为空或者0时默认为500，最大值为500。 **约束限制**：不涉及。 **取值范围**：0 - 500。 **默认取值**：500。
 
         :param limit: The limit of this ListWorkloadsRequest.
         :type limit: int

@@ -31,11 +31,11 @@ class ListAlarmTemplateAssociationAlarmsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param offset: **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，[0,10000] **默认取值**： 0 
+        :param offset: **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，0到10000。 **默认取值**： 0 
         :type offset: int
-        :param limit: **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，[1,100] **默认取值**： 100 
+        :param limit: **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，1到100。 **默认取值**： 100 
         :type limit: int
-        :param template_id: **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        :param template_id: **参数解释**： 告警模板ID，通过[[查询告警模板列表](https://support.huaweicloud.com/api-ces/ListAlarmTemplates.html)](tag:hc)[[查询告警模板列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmTemplates.html)](tag:hk)[[查询告警模板列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmTemplates.html)](tag:hws_eu)[[查询告警模板列表](ListAlarmTemplates.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警模板ID。  **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。           **默认取值**： 不涉及。 
         :type template_id: str
         """
         
@@ -56,7 +56,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def offset(self):
         r"""Gets the offset of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，[0,10000] **默认取值**： 0 
+        **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，0到10000。 **默认取值**： 0 
 
         :return: The offset of this ListAlarmTemplateAssociationAlarmsRequest.
         :rtype: int
@@ -67,7 +67,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，[0,10000] **默认取值**： 0 
+        **参数解释**： 分页偏移量 **约束限制**： 不涉及 **取值范围**： 整数，0到10000。 **默认取值**： 0 
 
         :param offset: The offset of this ListAlarmTemplateAssociationAlarmsRequest.
         :type offset: int
@@ -78,7 +78,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def limit(self):
         r"""Gets the limit of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，[1,100] **默认取值**： 100 
+        **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，1到100。 **默认取值**： 100 
 
         :return: The limit of this ListAlarmTemplateAssociationAlarmsRequest.
         :rtype: int
@@ -89,7 +89,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，[1,100] **默认取值**： 100 
+        **参数解释**： 分页大小 **约束限制**： 不涉及 **取值范围**： 整数，1到100。 **默认取值**： 100 
 
         :param limit: The limit of this ListAlarmTemplateAssociationAlarmsRequest.
         :type limit: int
@@ -100,7 +100,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def template_id(self):
         r"""Gets the template_id of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板ID，通过[[查询告警模板列表](https://support.huaweicloud.com/api-ces/ListAlarmTemplates.html)](tag:hc)[[查询告警模板列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmTemplates.html)](tag:hk)[[查询告警模板列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmTemplates.html)](tag:hws_eu)[[查询告警模板列表](ListAlarmTemplates.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警模板ID。  **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。           **默认取值**： 不涉及。 
 
         :return: The template_id of this ListAlarmTemplateAssociationAlarmsRequest.
         :rtype: str
@@ -111,7 +111,7 @@ class ListAlarmTemplateAssociationAlarmsRequest:
     def template_id(self, template_id):
         r"""Sets the template_id of this ListAlarmTemplateAssociationAlarmsRequest.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板ID，通过[[查询告警模板列表](https://support.huaweicloud.com/api-ces/ListAlarmTemplates.html)](tag:hc)[[查询告警模板列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmTemplates.html)](tag:hk)[[查询告警模板列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmTemplates.html)](tag:hws_eu)[[查询告警模板列表](ListAlarmTemplates.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警模板ID。  **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。           **默认取值**： 不涉及。 
 
         :param template_id: The template_id of this ListAlarmTemplateAssociationAlarmsRequest.
         :type template_id: str

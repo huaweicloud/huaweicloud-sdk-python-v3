@@ -30,7 +30,7 @@ class ListEndpointsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param endpoints: 查询终端节点列表响应。
+        :param endpoints: **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
         :type endpoints: list[:class:`huaweicloudsdkdns.v2.EndpointResp`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListEndpointsResponse(SdkResponse):
     def endpoints(self):
         r"""Gets the endpoints of this ListEndpointsResponse.
 
-        查询终端节点列表响应。
+        **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
 
         :return: The endpoints of this ListEndpointsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.EndpointResp`]
@@ -62,7 +62,7 @@ class ListEndpointsResponse(SdkResponse):
     def endpoints(self, endpoints):
         r"""Sets the endpoints of this ListEndpointsResponse.
 
-        查询终端节点列表响应。
+        **参数解释：** 查询终端节点列表响应。 该字段为数组，每个元素包含终端节点ID、名称、方向、状态及关联VPC等信息。
 
         :param endpoints: The endpoints of this ListEndpointsResponse.
         :type endpoints: list[:class:`huaweicloudsdkdns.v2.EndpointResp`]

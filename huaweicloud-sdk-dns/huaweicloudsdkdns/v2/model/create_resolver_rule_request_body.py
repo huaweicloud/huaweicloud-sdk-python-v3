@@ -33,13 +33,13 @@ class CreateResolverRuleRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        :param name: **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         :type name: str
-        :param domain_name: 域名。
+        :param domain_name: **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type domain_name: str
-        :param endpoint_id: 当前规则所属的终端节点ID。
+        :param endpoint_id: **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type endpoint_id: str
-        :param ipaddresses: 规则的目标IP地址。
+        :param ipaddresses: **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpInfo`]
         """
         
@@ -60,7 +60,7 @@ class CreateResolverRuleRequestBody:
     def name(self):
         r"""Gets the name of this CreateResolverRuleRequestBody.
 
-        规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :return: The name of this CreateResolverRuleRequestBody.
         :rtype: str
@@ -71,7 +71,7 @@ class CreateResolverRuleRequestBody:
     def name(self, name):
         r"""Sets the name of this CreateResolverRuleRequestBody.
 
-        规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :param name: The name of this CreateResolverRuleRequestBody.
         :type name: str
@@ -82,7 +82,7 @@ class CreateResolverRuleRequestBody:
     def domain_name(self):
         r"""Gets the domain_name of this CreateResolverRuleRequestBody.
 
-        域名。
+        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The domain_name of this CreateResolverRuleRequestBody.
         :rtype: str
@@ -93,7 +93,7 @@ class CreateResolverRuleRequestBody:
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this CreateResolverRuleRequestBody.
 
-        域名。
+        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param domain_name: The domain_name of this CreateResolverRuleRequestBody.
         :type domain_name: str
@@ -104,7 +104,7 @@ class CreateResolverRuleRequestBody:
     def endpoint_id(self):
         r"""Gets the endpoint_id of this CreateResolverRuleRequestBody.
 
-        当前规则所属的终端节点ID。
+        **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The endpoint_id of this CreateResolverRuleRequestBody.
         :rtype: str
@@ -115,7 +115,7 @@ class CreateResolverRuleRequestBody:
     def endpoint_id(self, endpoint_id):
         r"""Sets the endpoint_id of this CreateResolverRuleRequestBody.
 
-        当前规则所属的终端节点ID。
+        **参数解释：** 当前规则所属的终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param endpoint_id: The endpoint_id of this CreateResolverRuleRequestBody.
         :type endpoint_id: str
@@ -126,7 +126,7 @@ class CreateResolverRuleRequestBody:
     def ipaddresses(self):
         r"""Gets the ipaddresses of this CreateResolverRuleRequestBody.
 
-        规则的目标IP地址。
+        **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
 
         :return: The ipaddresses of this CreateResolverRuleRequestBody.
         :rtype: list[:class:`huaweicloudsdkdns.v2.IpInfo`]
@@ -137,7 +137,7 @@ class CreateResolverRuleRequestBody:
     def ipaddresses(self, ipaddresses):
         r"""Sets the ipaddresses of this CreateResolverRuleRequestBody.
 
-        规则的目标IP地址。
+        **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
 
         :param ipaddresses: The ipaddresses of this CreateResolverRuleRequestBody.
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpInfo`]

@@ -15,28 +15,35 @@ class ShowWorkloadStatisticsRequest:
     sensitive_list = []
 
     openapi_types = {
-        'pool_name': 'str'
+        'pool_name': 'str',
+        'hostip': 'list[str]'
     }
 
     attribute_map = {
-        'pool_name': 'pool_name'
+        'pool_name': 'pool_name',
+        'hostip': 'hostip'
     }
 
-    def __init__(self, pool_name=None):
+    def __init__(self, pool_name=None, hostip=None):
         r"""ShowWorkloadStatisticsRequest
 
         The model defined in huaweicloud sdk
 
         :param pool_name: **参数解释**：作业所属的资源池。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
         :type pool_name: str
+        :param hostip: **参数解释**：节点IP地址，用于过滤在该节点上运行的workload。支持多个IP，传递多个参数或用逗号分隔. **约束限制**：指定此参数时，不支持分页（limit/offset会被忽略）。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :type hostip: list[str]
         """
         
         
 
         self._pool_name = None
+        self._hostip = None
         self.discriminator = None
 
         self.pool_name = pool_name
+        if hostip is not None:
+            self.hostip = hostip
 
     @property
     def pool_name(self):
@@ -59,6 +66,28 @@ class ShowWorkloadStatisticsRequest:
         :type pool_name: str
         """
         self._pool_name = pool_name
+
+    @property
+    def hostip(self):
+        r"""Gets the hostip of this ShowWorkloadStatisticsRequest.
+
+        **参数解释**：节点IP地址，用于过滤在该节点上运行的workload。支持多个IP，传递多个参数或用逗号分隔. **约束限制**：指定此参数时，不支持分页（limit/offset会被忽略）。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :return: The hostip of this ShowWorkloadStatisticsRequest.
+        :rtype: list[str]
+        """
+        return self._hostip
+
+    @hostip.setter
+    def hostip(self, hostip):
+        r"""Sets the hostip of this ShowWorkloadStatisticsRequest.
+
+        **参数解释**：节点IP地址，用于过滤在该节点上运行的workload。支持多个IP，传递多个参数或用逗号分隔. **约束限制**：指定此参数时，不支持分页（limit/offset会被忽略）。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :param hostip: The hostip of this ShowWorkloadStatisticsRequest.
+        :type hostip: list[str]
+        """
+        self._hostip = hostip
 
     def to_dict(self):
         result = {}

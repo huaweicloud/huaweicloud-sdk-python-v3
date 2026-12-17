@@ -32,11 +32,11 @@ class ShowRetrievalVerificationResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param id: 找回请求ID。
+        :param id: **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
         :type id: str
-        :param status: 找回状态。  取值范围：  PENDING：处理中 CREATED：已找回
+        :param status: **参数解释：** 域名找回验证状态。 **取值范围：** - PENDING：处理中 - CREATED：已找回
         :type status: str
-        :param updated_at: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param updated_at: **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         """
         
@@ -58,7 +58,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def id(self):
         r"""Gets the id of this ShowRetrievalVerificationResponse.
 
-        找回请求ID。
+        **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
 
         :return: The id of this ShowRetrievalVerificationResponse.
         :rtype: str
@@ -69,7 +69,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def id(self, id):
         r"""Sets the id of this ShowRetrievalVerificationResponse.
 
-        找回请求ID。
+        **参数解释：** 域名找回请求ID。 **取值范围：** 不涉及。
 
         :param id: The id of this ShowRetrievalVerificationResponse.
         :type id: str
@@ -80,7 +80,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def status(self):
         r"""Gets the status of this ShowRetrievalVerificationResponse.
 
-        找回状态。  取值范围：  PENDING：处理中 CREATED：已找回
+        **参数解释：** 域名找回验证状态。 **取值范围：** - PENDING：处理中 - CREATED：已找回
 
         :return: The status of this ShowRetrievalVerificationResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def status(self, status):
         r"""Sets the status of this ShowRetrievalVerificationResponse.
 
-        找回状态。  取值范围：  PENDING：处理中 CREATED：已找回
+        **参数解释：** 域名找回验证状态。 **取值范围：** - PENDING：处理中 - CREATED：已找回
 
         :param status: The status of this ShowRetrievalVerificationResponse.
         :type status: str
@@ -102,7 +102,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this ShowRetrievalVerificationResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this ShowRetrievalVerificationResponse.
         :rtype: str
@@ -113,7 +113,7 @@ class ShowRetrievalVerificationResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this ShowRetrievalVerificationResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 域名找回请求的最近一次更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this ShowRetrievalVerificationResponse.
         :type updated_at: str

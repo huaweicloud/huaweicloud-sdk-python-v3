@@ -18,16 +18,18 @@ class ListAuraSqlSessionsResponse(SdkResponse):
     openapi_types = {
         'next_marker': 'str',
         'total': 'int',
-        'sessions': 'list[SqlSessionInfo]'
+        'sessions': 'list[SqlSessionInfo]',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
         'next_marker': 'next_marker',
         'total': 'total',
-        'sessions': 'sessions'
+        'sessions': 'sessions',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, next_marker=None, total=None, sessions=None):
+    def __init__(self, next_marker=None, total=None, sessions=None, x_request_id=None):
         r"""ListAuraSqlSessionsResponse
 
         The model defined in huaweicloud sdk
@@ -38,6 +40,8 @@ class ListAuraSqlSessionsResponse(SdkResponse):
         :type total: int
         :param sessions: **参数解释**：Session列表。
         :type sessions: list[:class:`huaweicloudsdkaidatalake.v2.SqlSessionInfo`]
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
@@ -45,6 +49,7 @@ class ListAuraSqlSessionsResponse(SdkResponse):
         self._next_marker = None
         self._total = None
         self._sessions = None
+        self._x_request_id = None
         self.discriminator = None
 
         if next_marker is not None:
@@ -53,6 +58,8 @@ class ListAuraSqlSessionsResponse(SdkResponse):
             self.total = total
         if sessions is not None:
             self.sessions = sessions
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def next_marker(self):
@@ -119,6 +126,24 @@ class ListAuraSqlSessionsResponse(SdkResponse):
         :type sessions: list[:class:`huaweicloudsdkaidatalake.v2.SqlSessionInfo`]
         """
         self._sessions = sessions
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ListAuraSqlSessionsResponse.
+
+        :return: The x_request_id of this ListAuraSqlSessionsResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ListAuraSqlSessionsResponse.
+
+        :param x_request_id: The x_request_id of this ListAuraSqlSessionsResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

@@ -22,7 +22,7 @@ class CreateV2AgencyResponse(SdkResponse):
 
     attribute_map = {
         'agency_name': 'agency_name',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, agency_name=None, x_request_id=None):

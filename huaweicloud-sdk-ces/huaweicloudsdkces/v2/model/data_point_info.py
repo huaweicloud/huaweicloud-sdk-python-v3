@@ -29,7 +29,7 @@ class DataPointInfo:
 
         The model defined in huaweicloud sdk
 
-        :param time: **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在 1 到 64 之间。 
+        :param time: **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在1到64 之间。 
         :type time: str
         :param value: **参数解释**： 计算出该条告警记录的资源监控数据在该时间点的监控数值，如：7.019 **取值范围**： 整数，最小值为-1.7976931348623157e+108，最大值为1.7976931348623157e+108 
         :type value: float
@@ -50,7 +50,7 @@ class DataPointInfo:
     def time(self):
         r"""Gets the time of this DataPointInfo.
 
-        **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在 1 到 64 之间。 
+        **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在1到64 之间。 
 
         :return: The time of this DataPointInfo.
         :rtype: str
@@ -61,7 +61,7 @@ class DataPointInfo:
     def time(self, time):
         r"""Sets the time of this DataPointInfo.
 
-        **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在 1 到 64 之间。 
+        **参数解释**： 计算出该条告警记录的资源监控数据上报的UTC时间。 **取值范围**： 字符串长度在1到64 之间。 
 
         :param time: The time of this DataPointInfo.
         :type time: str

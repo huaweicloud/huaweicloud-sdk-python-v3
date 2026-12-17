@@ -27,7 +27,7 @@ class BatchDeleteDashboardsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param dashboard_ids: **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50] 
+        :param dashboard_ids: **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。 
         :type dashboard_ids: list[str]
         """
         
@@ -36,14 +36,13 @@ class BatchDeleteDashboardsRequestBody:
         self._dashboard_ids = None
         self.discriminator = None
 
-        if dashboard_ids is not None:
-            self.dashboard_ids = dashboard_ids
+        self.dashboard_ids = dashboard_ids
 
     @property
     def dashboard_ids(self):
         r"""Gets the dashboard_ids of this BatchDeleteDashboardsRequestBody.
 
-        **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50] 
+        **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。 
 
         :return: The dashboard_ids of this BatchDeleteDashboardsRequestBody.
         :rtype: list[str]
@@ -54,7 +53,7 @@ class BatchDeleteDashboardsRequestBody:
     def dashboard_ids(self, dashboard_ids):
         r"""Sets the dashboard_ids of this BatchDeleteDashboardsRequestBody.
 
-        **参数解释** 监控看板id列表 **约束限制** 包含的监控看板id对象个数为[1,50] 
+        **参数解释**： 监控看板ID列表。 **约束限制**： 包含的监控看板ID对象个数为1到50。 
 
         :param dashboard_ids: The dashboard_ids of this BatchDeleteDashboardsRequestBody.
         :type dashboard_ids: list[str]

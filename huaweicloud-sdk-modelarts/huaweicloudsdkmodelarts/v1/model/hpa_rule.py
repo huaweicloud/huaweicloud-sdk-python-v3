@@ -22,7 +22,9 @@ class HpaRule:
         'schedule': 'str',
         'target_replicas': 'int',
         'disable': 'str',
-        'status': 'str'
+        'status': 'str',
+        'metric_type': 'str',
+        'metric_value': 'int'
     }
 
     attribute_map = {
@@ -33,10 +35,12 @@ class HpaRule:
         'schedule': 'schedule',
         'target_replicas': 'target_replicas',
         'disable': 'disable',
-        'status': 'status'
+        'status': 'status',
+        'metric_type': 'metric_type',
+        'metric_value': 'metric_value'
     }
 
-    def __init__(self, id=None, hpa_id=None, name=None, type=None, schedule=None, target_replicas=None, disable=None, status=None):
+    def __init__(self, id=None, hpa_id=None, name=None, type=None, schedule=None, target_replicas=None, disable=None, status=None, metric_type=None, metric_value=None):
         r"""HpaRule
 
         The model defined in huaweicloud sdk
@@ -57,6 +61,10 @@ class HpaRule:
         :type disable: str
         :param status: **参数解释：** 自动扩缩容规则状态。 **取值范围：** - CREATING：创建中 - CONFIG_SUCCESS：配置成功 - EXECUTE_SUCCESS：执行成功 - DELETED：已删除 - FAILED: 执行失败
         :type status: str
+        :param metric_type: **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+        :type metric_type: str
+        :param metric_value: **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+        :type metric_value: int
         """
         
         
@@ -69,6 +77,8 @@ class HpaRule:
         self._target_replicas = None
         self._disable = None
         self._status = None
+        self._metric_type = None
+        self._metric_value = None
         self.discriminator = None
 
         if id is not None:
@@ -86,6 +96,10 @@ class HpaRule:
             self.disable = disable
         if status is not None:
             self.status = status
+        if metric_type is not None:
+            self.metric_type = metric_type
+        if metric_value is not None:
+            self.metric_value = metric_value
 
     @property
     def id(self):
@@ -262,6 +276,50 @@ class HpaRule:
         :type status: str
         """
         self._status = status
+
+    @property
+    def metric_type(self):
+        r"""Gets the metric_type of this HpaRule.
+
+        **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+
+        :return: The metric_type of this HpaRule.
+        :rtype: str
+        """
+        return self._metric_type
+
+    @metric_type.setter
+    def metric_type(self, metric_type):
+        r"""Sets the metric_type of this HpaRule.
+
+        **参数解释：** 指标类型，支持CPU，内存，NPU等 **取值范围：** CPU/MEMORY/GPU/GPU_MEMORY/NPU/QPS
+
+        :param metric_type: The metric_type of this HpaRule.
+        :type metric_type: str
+        """
+        self._metric_type = metric_type
+
+    @property
+    def metric_value(self):
+        r"""Gets the metric_value of this HpaRule.
+
+        **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+
+        :return: The metric_value of this HpaRule.
+        :rtype: int
+        """
+        return self._metric_value
+
+    @metric_value.setter
+    def metric_value(self, metric_value):
+        r"""Sets the metric_value of this HpaRule.
+
+        **参数解释：** 指标扩缩容期望值 **取值范围：** 1-100整数
+
+        :param metric_value: The metric_value of this HpaRule.
+        :type metric_value: int
+        """
+        self._metric_value = metric_value
 
     def to_dict(self):
         result = {}

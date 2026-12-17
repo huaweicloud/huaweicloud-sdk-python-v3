@@ -57,7 +57,7 @@ class ListInferApiKeysRequest:
         :type limit: int
         :param offset: **参数解释：** 分页列表查询的偏移量。 **约束限制：** offset必须是limit的整数倍。 **取值范围：** 不涉及。 **默认取值：** 0。
         :type offset: int
-        :param workspace_id: **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param workspace_id: **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \&quot;0\&quot;。
         :type workspace_id: str
         :param with_user_scope: **参数解释：** 是否查询鉴权范围为USER类型的API KEY，当同时指定service_id时可查询该服务所有可访问的API KEY。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** false。
         :type with_user_scope: bool
@@ -253,7 +253,7 @@ class ListInferApiKeysRequest:
     def workspace_id(self):
         r"""Gets the workspace_id of this ListInferApiKeysRequest.
 
-        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \"0\"。
 
         :return: The workspace_id of this ListInferApiKeysRequest.
         :rtype: str
@@ -264,7 +264,7 @@ class ListInferApiKeysRequest:
     def workspace_id(self, workspace_id):
         r"""Sets the workspace_id of this ListInferApiKeysRequest.
 
-        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \"0\"。
 
         :param workspace_id: The workspace_id of this ListInferApiKeysRequest.
         :type workspace_id: str

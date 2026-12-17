@@ -18,16 +18,18 @@ class ListAuraStatementRecordsResponse(SdkResponse):
     openapi_types = {
         'current_count': 'int',
         'next_marker': 'str',
-        'records': 'list[StatementRecord]'
+        'records': 'list[StatementRecord]',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
         'current_count': 'current_count',
         'next_marker': 'next_marker',
-        'records': 'records'
+        'records': 'records',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, current_count=None, next_marker=None, records=None):
+    def __init__(self, current_count=None, next_marker=None, records=None, x_request_id=None):
         r"""ListAuraStatementRecordsResponse
 
         The model defined in huaweicloud sdk
@@ -38,6 +40,8 @@ class ListAuraStatementRecordsResponse(SdkResponse):
         :type next_marker: str
         :param records: **参数解释**：sql历史记录。
         :type records: list[:class:`huaweicloudsdkaidatalake.v2.StatementRecord`]
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
@@ -45,6 +49,7 @@ class ListAuraStatementRecordsResponse(SdkResponse):
         self._current_count = None
         self._next_marker = None
         self._records = None
+        self._x_request_id = None
         self.discriminator = None
 
         if current_count is not None:
@@ -53,6 +58,8 @@ class ListAuraStatementRecordsResponse(SdkResponse):
             self.next_marker = next_marker
         if records is not None:
             self.records = records
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def current_count(self):
@@ -119,6 +126,24 @@ class ListAuraStatementRecordsResponse(SdkResponse):
         :type records: list[:class:`huaweicloudsdkaidatalake.v2.StatementRecord`]
         """
         self._records = records
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ListAuraStatementRecordsResponse.
+
+        :return: The x_request_id of this ListAuraStatementRecordsResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ListAuraStatementRecordsResponse.
+
+        :param x_request_id: The x_request_id of this ListAuraStatementRecordsResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

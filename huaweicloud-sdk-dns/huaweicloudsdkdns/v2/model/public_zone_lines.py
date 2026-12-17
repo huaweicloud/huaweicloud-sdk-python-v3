@@ -35,7 +35,7 @@ class PublicZoneLines:
         :type line: str
         :param line_name: **参数解释：** 线路名称。 **取值范围：** 不涉及。
         :type line_name: str
-        :param create_time: **参数解释：** 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param create_time: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type create_time: str
         """
         
@@ -101,7 +101,7 @@ class PublicZoneLines:
     def create_time(self):
         r"""Gets the create_time of this PublicZoneLines.
 
-        **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The create_time of this PublicZoneLines.
         :rtype: str
@@ -112,7 +112,7 @@ class PublicZoneLines:
     def create_time(self, create_time):
         r"""Sets the create_time of this PublicZoneLines.
 
-        **参数解释：** 创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param create_time: The create_time of this PublicZoneLines.
         :type create_time: str

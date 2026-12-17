@@ -32,7 +32,7 @@ class ShowDomainDetectionResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param domain_name: 待诊断记录集的名称。
+        :param domain_name: **参数解释：** 待诊断记录集的名称。 **取值范围：** 不涉及。
         :type domain_name: str
         :param type: **参数解释：** 待诊断记录集的类型。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。
         :type type: str
@@ -58,7 +58,7 @@ class ShowDomainDetectionResponse(SdkResponse):
     def domain_name(self):
         r"""Gets the domain_name of this ShowDomainDetectionResponse.
 
-        待诊断记录集的名称。
+        **参数解释：** 待诊断记录集的名称。 **取值范围：** 不涉及。
 
         :return: The domain_name of this ShowDomainDetectionResponse.
         :rtype: str
@@ -69,7 +69,7 @@ class ShowDomainDetectionResponse(SdkResponse):
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this ShowDomainDetectionResponse.
 
-        待诊断记录集的名称。
+        **参数解释：** 待诊断记录集的名称。 **取值范围：** 不涉及。
 
         :param domain_name: The domain_name of this ShowDomainDetectionResponse.
         :type domain_name: str

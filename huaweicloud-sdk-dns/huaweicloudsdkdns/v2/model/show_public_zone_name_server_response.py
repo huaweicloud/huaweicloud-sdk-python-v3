@@ -28,7 +28,7 @@ class ShowPublicZoneNameServerResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param nameservers: **参数解释：** 查询公网域名的名称服务器响应。 **取值范围：** 不涉及。
+        :param nameservers: **参数解释：** 查询公网域名的名称服务器响应。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
         :type nameservers: list[:class:`huaweicloudsdkdns.v2.Nameserver`]
         """
         
@@ -44,7 +44,7 @@ class ShowPublicZoneNameServerResponse(SdkResponse):
     def nameservers(self):
         r"""Gets the nameservers of this ShowPublicZoneNameServerResponse.
 
-        **参数解释：** 查询公网域名的名称服务器响应。 **取值范围：** 不涉及。
+        **参数解释：** 查询公网域名的名称服务器响应。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
 
         :return: The nameservers of this ShowPublicZoneNameServerResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.Nameserver`]
@@ -55,7 +55,7 @@ class ShowPublicZoneNameServerResponse(SdkResponse):
     def nameservers(self, nameservers):
         r"""Sets the nameservers of this ShowPublicZoneNameServerResponse.
 
-        **参数解释：** 查询公网域名的名称服务器响应。 **取值范围：** 不涉及。
+        **参数解释：** 查询公网域名的名称服务器响应。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
 
         :param nameservers: The nameservers of this ShowPublicZoneNameServerResponse.
         :type nameservers: list[:class:`huaweicloudsdkdns.v2.Nameserver`]

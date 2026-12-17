@@ -61,7 +61,7 @@ class ServiceCreateRequest:
 
         :param name: **参数解释：** 服务名，用户在[创建服务](CreateInferService.xml)时自定义的名称。 **约束限制：** 服务在删除之前名字不能重复。 **取值范围：** 支持1-64位字符，可包含字母、中文、数字、中划线、下划线。 **默认取值：** 不涉及。
         :type name: str
-        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
+        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
         :type version: str
         :param description: **参数解释：** 服务备注。 **约束限制：** 不涉及。 **取值范围：** 长度不可以超过512，不能包含大于号，小于号。 **默认取值：** 默认为空。
         :type description: str
@@ -81,7 +81,7 @@ class ServiceCreateRequest:
         :type log_configs: list[:class:`huaweicloudsdkmodelarts.v1.LtsConfigurationV2`]
         :param tags: **参数解释：** 服务标签。 **约束限制：** 上限20个。
         :type tags: list[:class:`huaweicloudsdkmodelarts.v1.ServiceCreateRequestTags`]
-        :param workspace_id: **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** 不涉及。
+        :param workspace_id: **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** \&quot;0\&quot;。
         :type workspace_id: str
         :param schedule: **参数解释：** 定时停止配置。 **约束限制：** 最多支持一个定时任务。
         :type schedule: list[:class:`huaweicloudsdkmodelarts.v1.ScheduleConfig`]
@@ -137,7 +137,8 @@ class ServiceCreateRequest:
             self.workspace_id = workspace_id
         if schedule is not None:
             self.schedule = schedule
-        self.custom_metrics_path = custom_metrics_path
+        if custom_metrics_path is not None:
+            self.custom_metrics_path = custom_metrics_path
         if deploy_timeout_minutes is not None:
             self.deploy_timeout_minutes = deploy_timeout_minutes
         if task_type is not None:
@@ -171,7 +172,7 @@ class ServiceCreateRequest:
     def version(self):
         r"""Gets the version of this ServiceCreateRequest.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
 
         :return: The version of this ServiceCreateRequest.
         :rtype: str
@@ -182,7 +183,7 @@ class ServiceCreateRequest:
     def version(self, version):
         r"""Sets the version of this ServiceCreateRequest.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 前端可不传默认设置为1.0.0。
 
         :param version: The version of this ServiceCreateRequest.
         :type version: str
@@ -383,7 +384,7 @@ class ServiceCreateRequest:
     def workspace_id(self):
         r"""Gets the workspace_id of this ServiceCreateRequest.
 
-        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** \"0\"。
 
         :return: The workspace_id of this ServiceCreateRequest.
         :rtype: str
@@ -394,7 +395,7 @@ class ServiceCreateRequest:
     def workspace_id(self, workspace_id):
         r"""Sets the workspace_id of this ServiceCreateRequest.
 
-        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **约束限制：** 不涉及。 **取值范围：** - 0：默认空间ID。 - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml)。 **默认取值：** \"0\"。
 
         :param workspace_id: The workspace_id of this ServiceCreateRequest.
         :type workspace_id: str

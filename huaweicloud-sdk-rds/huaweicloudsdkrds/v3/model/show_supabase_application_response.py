@@ -18,6 +18,7 @@ class ShowSupabaseApplicationResponse(SdkResponse):
     openapi_types = {
         'id': 'str',
         'name': 'str',
+        'mode': 'str',
         'status': 'str',
         'enable_ssl': 'bool',
         'cert_id': 'str',
@@ -30,6 +31,7 @@ class ShowSupabaseApplicationResponse(SdkResponse):
     attribute_map = {
         'id': 'id',
         'name': 'name',
+        'mode': 'mode',
         'status': 'status',
         'enable_ssl': 'enable_ssl',
         'cert_id': 'cert_id',
@@ -39,7 +41,7 @@ class ShowSupabaseApplicationResponse(SdkResponse):
         'updated_time': 'updated_time'
     }
 
-    def __init__(self, id=None, name=None, status=None, enable_ssl=None, cert_id=None, security_group_id=None, storage_component=None, managed_instance=None, updated_time=None):
+    def __init__(self, id=None, name=None, mode=None, status=None, enable_ssl=None, cert_id=None, security_group_id=None, storage_component=None, managed_instance=None, updated_time=None):
         r"""ShowSupabaseApplicationResponse
 
         The model defined in huaweicloud sdk
@@ -48,6 +50,8 @@ class ShowSupabaseApplicationResponse(SdkResponse):
         :type id: str
         :param name: 
         :type name: str
+        :param mode: 部署模式。Single为单机，Ha为主备。
+        :type mode: str
         :param status: 运行状态。
         :type status: str
         :param enable_ssl: 
@@ -68,6 +72,7 @@ class ShowSupabaseApplicationResponse(SdkResponse):
 
         self._id = None
         self._name = None
+        self._mode = None
         self._status = None
         self._enable_ssl = None
         self._cert_id = None
@@ -81,6 +86,8 @@ class ShowSupabaseApplicationResponse(SdkResponse):
             self.id = id
         if name is not None:
             self.name = name
+        if mode is not None:
+            self.mode = mode
         if status is not None:
             self.status = status
         if enable_ssl is not None:
@@ -131,6 +138,28 @@ class ShowSupabaseApplicationResponse(SdkResponse):
         :type name: str
         """
         self._name = name
+
+    @property
+    def mode(self):
+        r"""Gets the mode of this ShowSupabaseApplicationResponse.
+
+        部署模式。Single为单机，Ha为主备。
+
+        :return: The mode of this ShowSupabaseApplicationResponse.
+        :rtype: str
+        """
+        return self._mode
+
+    @mode.setter
+    def mode(self, mode):
+        r"""Sets the mode of this ShowSupabaseApplicationResponse.
+
+        部署模式。Single为单机，Ha为主备。
+
+        :param mode: The mode of this ShowSupabaseApplicationResponse.
+        :type mode: str
+        """
+        self._mode = mode
 
     @property
     def status(self):

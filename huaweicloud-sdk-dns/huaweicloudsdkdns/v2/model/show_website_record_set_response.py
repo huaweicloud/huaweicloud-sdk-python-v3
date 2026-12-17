@@ -34,7 +34,7 @@ class ShowWebsiteRecordSetResponse(SdkResponse):
 
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
-        :param recordsets: **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        :param recordsets: **参数解释：** 记录集列表信息。该字段为数组，每个元素包含记录集名称等。
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.ListRecordSets`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -76,7 +76,7 @@ class ShowWebsiteRecordSetResponse(SdkResponse):
     def recordsets(self):
         r"""Gets the recordsets of this ShowWebsiteRecordSetResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。该字段为数组，每个元素包含记录集名称等。
 
         :return: The recordsets of this ShowWebsiteRecordSetResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ListRecordSets`]
@@ -87,7 +87,7 @@ class ShowWebsiteRecordSetResponse(SdkResponse):
     def recordsets(self, recordsets):
         r"""Sets the recordsets of this ShowWebsiteRecordSetResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。该字段为数组，每个元素包含记录集名称等。
 
         :param recordsets: The recordsets of this ShowWebsiteRecordSetResponse.
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.ListRecordSets`]

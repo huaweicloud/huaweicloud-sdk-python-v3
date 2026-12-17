@@ -15,7 +15,7 @@ class DisassociaterouterRequestBody:
     sensitive_list = []
 
     openapi_types = {
-        'router': 'Router'
+        'router': 'RouterReq'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class DisassociaterouterRequestBody:
         The model defined in huaweicloud sdk
 
         :param router: 
-        :type router: :class:`huaweicloudsdkdns.v2.Router`
+        :type router: :class:`huaweicloudsdkdns.v2.RouterReq`
         """
         
         
@@ -43,7 +43,7 @@ class DisassociaterouterRequestBody:
         r"""Gets the router of this DisassociaterouterRequestBody.
 
         :return: The router of this DisassociaterouterRequestBody.
-        :rtype: :class:`huaweicloudsdkdns.v2.Router`
+        :rtype: :class:`huaweicloudsdkdns.v2.RouterReq`
         """
         return self._router
 
@@ -52,7 +52,7 @@ class DisassociaterouterRequestBody:
         r"""Sets the router of this DisassociaterouterRequestBody.
 
         :param router: The router of this DisassociaterouterRequestBody.
-        :type router: :class:`huaweicloudsdkdns.v2.Router`
+        :type router: :class:`huaweicloudsdkdns.v2.RouterReq`
         """
         self._router = router
 

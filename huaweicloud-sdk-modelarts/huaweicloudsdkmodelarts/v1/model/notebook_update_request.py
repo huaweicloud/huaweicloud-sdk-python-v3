@@ -26,7 +26,8 @@ class NotebookUpdateRequest:
         'affinity': 'AffinityType',
         'dew_secret_name': 'str',
         'data_volumes': 'list[VolumeMountRequest]',
-        'public_network_config': 'PublicNetworkConfig'
+        'public_network_config': 'PublicNetworkConfig',
+        'volume': 'VolumeUpdateRequest'
     }
 
     attribute_map = {
@@ -41,10 +42,11 @@ class NotebookUpdateRequest:
         'affinity': 'affinity',
         'dew_secret_name': 'dew_secret_name',
         'data_volumes': 'data_volumes',
-        'public_network_config': 'public_network_config'
+        'public_network_config': 'public_network_config',
+        'volume': 'volume'
     }
 
-    def __init__(self, description=None, endpoints=None, flavor=None, custom_spec=None, image_id=None, name=None, storage_new_size=None, hooks=None, affinity=None, dew_secret_name=None, data_volumes=None, public_network_config=None):
+    def __init__(self, description=None, endpoints=None, flavor=None, custom_spec=None, image_id=None, name=None, storage_new_size=None, hooks=None, affinity=None, dew_secret_name=None, data_volumes=None, public_network_config=None, volume=None):
         r"""NotebookUpdateRequest
 
         The model defined in huaweicloud sdk
@@ -73,6 +75,8 @@ class NotebookUpdateRequest:
         :type data_volumes: list[:class:`huaweicloudsdkmodelarts.v1.VolumeMountRequest`]
         :param public_network_config: 
         :type public_network_config: :class:`huaweicloudsdkmodelarts.v1.PublicNetworkConfig`
+        :param volume: 
+        :type volume: :class:`huaweicloudsdkmodelarts.v1.VolumeUpdateRequest`
         """
         
         
@@ -89,6 +93,7 @@ class NotebookUpdateRequest:
         self._dew_secret_name = None
         self._data_volumes = None
         self._public_network_config = None
+        self._volume = None
         self.discriminator = None
 
         if description is not None:
@@ -115,6 +120,8 @@ class NotebookUpdateRequest:
             self.data_volumes = data_volumes
         if public_network_config is not None:
             self.public_network_config = public_network_config
+        if volume is not None:
+            self.volume = volume
 
     @property
     def description(self):
@@ -363,6 +370,24 @@ class NotebookUpdateRequest:
         :type public_network_config: :class:`huaweicloudsdkmodelarts.v1.PublicNetworkConfig`
         """
         self._public_network_config = public_network_config
+
+    @property
+    def volume(self):
+        r"""Gets the volume of this NotebookUpdateRequest.
+
+        :return: The volume of this NotebookUpdateRequest.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.VolumeUpdateRequest`
+        """
+        return self._volume
+
+    @volume.setter
+    def volume(self, volume):
+        r"""Sets the volume of this NotebookUpdateRequest.
+
+        :param volume: The volume of this NotebookUpdateRequest.
+        :type volume: :class:`huaweicloudsdkmodelarts.v1.VolumeUpdateRequest`
+        """
+        self._volume = volume
 
     def to_dict(self):
         result = {}

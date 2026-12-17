@@ -27,7 +27,7 @@ class QuotasResp:
 
         The model defined in huaweicloud sdk
 
-        :param resources: **参数解释**： 资源配额列表。 
+        :param resources: **参数解释**： 资源配额列表，包含配额类型、已使用配额数、单位、配额总数、最小值和最大值等信息。 
         :type resources: list[:class:`huaweicloudsdkces.v1.ResourceQuotasResp`]
         """
         
@@ -42,7 +42,7 @@ class QuotasResp:
     def resources(self):
         r"""Gets the resources of this QuotasResp.
 
-        **参数解释**： 资源配额列表。 
+        **参数解释**： 资源配额列表，包含配额类型、已使用配额数、单位、配额总数、最小值和最大值等信息。 
 
         :return: The resources of this QuotasResp.
         :rtype: list[:class:`huaweicloudsdkces.v1.ResourceQuotasResp`]
@@ -53,7 +53,7 @@ class QuotasResp:
     def resources(self, resources):
         r"""Sets the resources of this QuotasResp.
 
-        **参数解释**： 资源配额列表。 
+        **参数解释**： 资源配额列表，包含配额类型、已使用配额数、单位、配额总数、最小值和最大值等信息。 
 
         :param resources: The resources of this QuotasResp.
         :type resources: list[:class:`huaweicloudsdkces.v1.ResourceQuotasResp`]

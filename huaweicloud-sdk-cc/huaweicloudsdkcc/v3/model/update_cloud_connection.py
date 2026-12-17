@@ -16,15 +16,17 @@ class UpdateCloudConnection:
 
     openapi_types = {
         'name': 'str',
-        'description': 'str'
+        'description': 'str',
+        'sync_tag': 'list[str]'
     }
 
     attribute_map = {
         'name': 'name',
-        'description': 'description'
+        'description': 'description',
+        'sync_tag': 'sync_tag'
     }
 
-    def __init__(self, name=None, description=None):
+    def __init__(self, name=None, description=None, sync_tag=None):
         r"""UpdateCloudConnection
 
         The model defined in huaweicloud sdk
@@ -33,18 +35,23 @@ class UpdateCloudConnection:
         :type name: str
         :param description: 实例描述。不支持 &lt;&gt;。
         :type description: str
+        :param sync_tag: - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+        :type sync_tag: list[str]
         """
         
         
 
         self._name = None
         self._description = None
+        self._sync_tag = None
         self.discriminator = None
 
         if name is not None:
             self.name = name
         if description is not None:
             self.description = description
+        if sync_tag is not None:
+            self.sync_tag = sync_tag
 
     @property
     def name(self):
@@ -89,6 +96,28 @@ class UpdateCloudConnection:
         :type description: str
         """
         self._description = description
+
+    @property
+    def sync_tag(self):
+        r"""Gets the sync_tag of this UpdateCloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :return: The sync_tag of this UpdateCloudConnection.
+        :rtype: list[str]
+        """
+        return self._sync_tag
+
+    @sync_tag.setter
+    def sync_tag(self, sync_tag):
+        r"""Sets the sync_tag of this UpdateCloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :param sync_tag: The sync_tag of this UpdateCloudConnection.
+        :type sync_tag: list[str]
+        """
+        self._sync_tag = sync_tag
 
     def to_dict(self):
         result = {}

@@ -32,7 +32,7 @@ class ListAlarmRulesResponse(SdkResponse):
 
         :param alarms: **参数解释**： 告警规则列表。 **取值范围**： 最多包含100个告警规则信息。 
         :type alarms: list[:class:`huaweicloudsdkces.v2.ListAlarmRespBodyAlarms`]
-        :param count: **参数解释**： 告警规则总数。 **取值范围**： [0,10000] 
+        :param count: **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。 
         :type count: int
         """
         
@@ -73,7 +73,7 @@ class ListAlarmRulesResponse(SdkResponse):
     def count(self):
         r"""Gets the count of this ListAlarmRulesResponse.
 
-        **参数解释**： 告警规则总数。 **取值范围**： [0,10000] 
+        **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。 
 
         :return: The count of this ListAlarmRulesResponse.
         :rtype: int
@@ -84,7 +84,7 @@ class ListAlarmRulesResponse(SdkResponse):
     def count(self, count):
         r"""Sets the count of this ListAlarmRulesResponse.
 
-        **参数解释**： 告警规则总数。 **取值范围**： [0,10000] 
+        **参数解释**： 告警规则总数。 **取值范围**： 0到10000直接的整数。 
 
         :param count: The count of this ListAlarmRulesResponse.
         :type count: int

@@ -18,7 +18,7 @@ class UpdatePtrReq:
         'ptrdname': 'str',
         'description': 'str',
         'ttl': 'int',
-        'tags': 'list[Tag]'
+        'tags': 'list[TagReq]'
     }
 
     attribute_map = {
@@ -33,14 +33,14 @@ class UpdatePtrReq:
 
         The model defined in huaweicloud sdk
 
-        :param ptrdname: 反向解析记录对应的域名。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ptrdname: str
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
         :type ttl: int
-        :param tags: 资源标签。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         
         
@@ -63,7 +63,7 @@ class UpdatePtrReq:
     def ptrdname(self):
         r"""Gets the ptrdname of this UpdatePtrReq.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ptrdname of this UpdatePtrReq.
         :rtype: str
@@ -74,7 +74,7 @@ class UpdatePtrReq:
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this UpdatePtrReq.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ptrdname: The ptrdname of this UpdatePtrReq.
         :type ptrdname: str
@@ -85,7 +85,7 @@ class UpdatePtrReq:
     def description(self):
         r"""Gets the description of this UpdatePtrReq.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The description of this UpdatePtrReq.
         :rtype: str
@@ -96,7 +96,7 @@ class UpdatePtrReq:
     def description(self, description):
         r"""Sets the description of this UpdatePtrReq.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param description: The description of this UpdatePtrReq.
         :type description: str
@@ -107,7 +107,7 @@ class UpdatePtrReq:
     def ttl(self):
         r"""Gets the ttl of this UpdatePtrReq.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :return: The ttl of this UpdatePtrReq.
         :rtype: int
@@ -118,7 +118,7 @@ class UpdatePtrReq:
     def ttl(self, ttl):
         r"""Sets the ttl of this UpdatePtrReq.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :param ttl: The ttl of this UpdatePtrReq.
         :type ttl: int
@@ -129,10 +129,10 @@ class UpdatePtrReq:
     def tags(self):
         r"""Gets the tags of this UpdatePtrReq.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :return: The tags of this UpdatePtrReq.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -140,10 +140,10 @@ class UpdatePtrReq:
     def tags(self, tags):
         r"""Sets the tags of this UpdatePtrReq.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :param tags: The tags of this UpdatePtrReq.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 

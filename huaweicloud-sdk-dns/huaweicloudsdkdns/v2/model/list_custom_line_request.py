@@ -39,19 +39,19 @@ class ListCustomLineRequest:
 
         The model defined in huaweicloud sdk
 
-        :param line_id: 解析线路ID。
+        :param line_id: **参数解释：** 解析线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type line_id: str
-        :param name: 解析线路名称。
+        :param name: **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
-        :param limit: 分页查询时配置每页返回的资源个数。 当查询详细信息时：取值范围：0~100取值一般为10，20，50默认为100。 当查询概要信息时：取值范围：0~3000默认为3000。
+        :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 当查询详细信息时（show_detail为true），取值范围为0~100，取值一般为10、20、50；当查询概要信息时（show_detail为false），取值范围为0~3000。 **取值范围：** 0~100（查询详细信息时）；0~3000（查询概要信息时）。 **默认取值：** 100（查询详细信息时）；3000（查询概要信息时）。
         :type limit: int
-        :param offset: 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
         :type offset: int
-        :param show_detail: 是否查询详细信息。  取值范围：  true：是，查询详细信息。 false：否，不查询详细信息。 默认为true。
+        :param show_detail: **参数解释：** 是否查询详细信息。 **约束限制：** 不涉及。 **取值范围：** - true：是，查询详细信息。 - false：否，查询概要信息。  **默认取值：** true
         :type show_detail: bool
         :param status: **参数解释：** 资源状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败  **默认取值：** 不涉及。
         :type status: str
-        :param ip: IP地址范围。
+        :param ip: **参数解释：** IP地址范围。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ip: str
         """
         
@@ -85,7 +85,7 @@ class ListCustomLineRequest:
     def line_id(self):
         r"""Gets the line_id of this ListCustomLineRequest.
 
-        解析线路ID。
+        **参数解释：** 解析线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The line_id of this ListCustomLineRequest.
         :rtype: str
@@ -96,7 +96,7 @@ class ListCustomLineRequest:
     def line_id(self, line_id):
         r"""Sets the line_id of this ListCustomLineRequest.
 
-        解析线路ID。
+        **参数解释：** 解析线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param line_id: The line_id of this ListCustomLineRequest.
         :type line_id: str
@@ -107,7 +107,7 @@ class ListCustomLineRequest:
     def name(self):
         r"""Gets the name of this ListCustomLineRequest.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The name of this ListCustomLineRequest.
         :rtype: str
@@ -118,7 +118,7 @@ class ListCustomLineRequest:
     def name(self, name):
         r"""Sets the name of this ListCustomLineRequest.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param name: The name of this ListCustomLineRequest.
         :type name: str
@@ -129,7 +129,7 @@ class ListCustomLineRequest:
     def limit(self):
         r"""Gets the limit of this ListCustomLineRequest.
 
-        分页查询时配置每页返回的资源个数。 当查询详细信息时：取值范围：0~100取值一般为10，20，50默认为100。 当查询概要信息时：取值范围：0~3000默认为3000。
+        **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 当查询详细信息时（show_detail为true），取值范围为0~100，取值一般为10、20、50；当查询概要信息时（show_detail为false），取值范围为0~3000。 **取值范围：** 0~100（查询详细信息时）；0~3000（查询概要信息时）。 **默认取值：** 100（查询详细信息时）；3000（查询概要信息时）。
 
         :return: The limit of this ListCustomLineRequest.
         :rtype: int
@@ -140,7 +140,7 @@ class ListCustomLineRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListCustomLineRequest.
 
-        分页查询时配置每页返回的资源个数。 当查询详细信息时：取值范围：0~100取值一般为10，20，50默认为100。 当查询概要信息时：取值范围：0~3000默认为3000。
+        **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 当查询详细信息时（show_detail为true），取值范围为0~100，取值一般为10、20、50；当查询概要信息时（show_detail为false），取值范围为0~3000。 **取值范围：** 0~100（查询详细信息时）；0~3000（查询概要信息时）。 **默认取值：** 100（查询详细信息时）；3000（查询概要信息时）。
 
         :param limit: The limit of this ListCustomLineRequest.
         :type limit: int
@@ -151,7 +151,7 @@ class ListCustomLineRequest:
     def offset(self):
         r"""Gets the offset of this ListCustomLineRequest.
 
-        分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :return: The offset of this ListCustomLineRequest.
         :rtype: int
@@ -162,7 +162,7 @@ class ListCustomLineRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListCustomLineRequest.
 
-        分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :param offset: The offset of this ListCustomLineRequest.
         :type offset: int
@@ -173,7 +173,7 @@ class ListCustomLineRequest:
     def show_detail(self):
         r"""Gets the show_detail of this ListCustomLineRequest.
 
-        是否查询详细信息。  取值范围：  true：是，查询详细信息。 false：否，不查询详细信息。 默认为true。
+        **参数解释：** 是否查询详细信息。 **约束限制：** 不涉及。 **取值范围：** - true：是，查询详细信息。 - false：否，查询概要信息。  **默认取值：** true
 
         :return: The show_detail of this ListCustomLineRequest.
         :rtype: bool
@@ -184,7 +184,7 @@ class ListCustomLineRequest:
     def show_detail(self, show_detail):
         r"""Sets the show_detail of this ListCustomLineRequest.
 
-        是否查询详细信息。  取值范围：  true：是，查询详细信息。 false：否，不查询详细信息。 默认为true。
+        **参数解释：** 是否查询详细信息。 **约束限制：** 不涉及。 **取值范围：** - true：是，查询详细信息。 - false：否，查询概要信息。  **默认取值：** true
 
         :param show_detail: The show_detail of this ListCustomLineRequest.
         :type show_detail: bool
@@ -217,7 +217,7 @@ class ListCustomLineRequest:
     def ip(self):
         r"""Gets the ip of this ListCustomLineRequest.
 
-        IP地址范围。
+        **参数解释：** IP地址范围。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ip of this ListCustomLineRequest.
         :rtype: str
@@ -228,7 +228,7 @@ class ListCustomLineRequest:
     def ip(self, ip):
         r"""Sets the ip of this ListCustomLineRequest.
 
-        IP地址范围。
+        **参数解释：** IP地址范围。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ip: The ip of this ListCustomLineRequest.
         :type ip: str

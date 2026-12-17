@@ -30,7 +30,7 @@ class ListSystemLinesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param lines: **参数解释：** 线路列表。 **取值范围：** 不涉及。
+        :param lines: **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、父线路ID及名称。
         :type lines: list[:class:`huaweicloudsdkdns.v2.SystemLine`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListSystemLinesResponse(SdkResponse):
     def lines(self):
         r"""Gets the lines of this ListSystemLinesResponse.
 
-        **参数解释：** 线路列表。 **取值范围：** 不涉及。
+        **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、父线路ID及名称。
 
         :return: The lines of this ListSystemLinesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.SystemLine`]
@@ -62,7 +62,7 @@ class ListSystemLinesResponse(SdkResponse):
     def lines(self, lines):
         r"""Sets the lines of this ListSystemLinesResponse.
 
-        **参数解释：** 线路列表。 **取值范围：** 不涉及。
+        **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、父线路ID及名称。
 
         :param lines: The lines of this ListSystemLinesResponse.
         :type lines: list[:class:`huaweicloudsdkdns.v2.SystemLine`]

@@ -31,11 +31,11 @@ class ShowDomainDetectionRequest:
 
         The model defined in huaweicloud sdk
 
-        :param zone_id: **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_id: **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_id: str
-        :param type: **参数解释：** 待诊断记录集的类型。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。
+        :param type: **参数解释：** 待诊断记录集的类型。 **约束限制：** 不涉及。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。  **默认取值：** 不涉及。
         :type type: str
-        :param domain_name: 待诊断记录集的名称。
+        :param domain_name: **参数解释：** 待诊断记录集的名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type domain_name: str
         """
         
@@ -55,7 +55,7 @@ class ShowDomainDetectionRequest:
     def zone_id(self):
         r"""Gets the zone_id of this ShowDomainDetectionRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_id of this ShowDomainDetectionRequest.
         :rtype: str
@@ -66,7 +66,7 @@ class ShowDomainDetectionRequest:
     def zone_id(self, zone_id):
         r"""Sets the zone_id of this ShowDomainDetectionRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_id: The zone_id of this ShowDomainDetectionRequest.
         :type zone_id: str
@@ -77,7 +77,7 @@ class ShowDomainDetectionRequest:
     def type(self):
         r"""Gets the type of this ShowDomainDetectionRequest.
 
-        **参数解释：** 待诊断记录集的类型。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。
+        **参数解释：** 待诊断记录集的类型。 **约束限制：** 不涉及。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。  **默认取值：** 不涉及。
 
         :return: The type of this ShowDomainDetectionRequest.
         :rtype: str
@@ -88,7 +88,7 @@ class ShowDomainDetectionRequest:
     def type(self, type):
         r"""Sets the type of this ShowDomainDetectionRequest.
 
-        **参数解释：** 待诊断记录集的类型。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。
+        **参数解释：** 待诊断记录集的类型。 **约束限制：** 不涉及。 **取值范围：** - MX：指定域名对应的邮件服务器。 - CNAME：将域名解析到另一域名，或者多个域名映射到同一域名上。 - TXT：用于对域名进行标识和说明。  **默认取值：** 不涉及。
 
         :param type: The type of this ShowDomainDetectionRequest.
         :type type: str
@@ -99,7 +99,7 @@ class ShowDomainDetectionRequest:
     def domain_name(self):
         r"""Gets the domain_name of this ShowDomainDetectionRequest.
 
-        待诊断记录集的名称。
+        **参数解释：** 待诊断记录集的名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The domain_name of this ShowDomainDetectionRequest.
         :rtype: str
@@ -110,7 +110,7 @@ class ShowDomainDetectionRequest:
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this ShowDomainDetectionRequest.
 
-        待诊断记录集的名称。
+        **参数解释：** 待诊断记录集的名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param domain_name: The domain_name of this ShowDomainDetectionRequest.
         :type domain_name: str

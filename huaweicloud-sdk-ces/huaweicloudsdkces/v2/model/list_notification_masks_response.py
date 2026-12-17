@@ -32,7 +32,7 @@ class ListNotificationMasksResponse(SdkResponse):
 
         :param notification_masks: **参数解释**： 通知屏蔽列表 
         :type notification_masks: list[:class:`huaweicloudsdkces.v2.ListNotificationMaskRespNotificationMasks`]
-        :param count: **参数解释**： 通知屏蔽列表总数 **取值范围**： [0,99999] 
+        :param count: **参数解释**： 通知屏蔽列表总数。 **取值范围**： 取0到99999之间的整数。 
         :type count: int
         """
         
@@ -73,7 +73,7 @@ class ListNotificationMasksResponse(SdkResponse):
     def count(self):
         r"""Gets the count of this ListNotificationMasksResponse.
 
-        **参数解释**： 通知屏蔽列表总数 **取值范围**： [0,99999] 
+        **参数解释**： 通知屏蔽列表总数。 **取值范围**： 取0到99999之间的整数。 
 
         :return: The count of this ListNotificationMasksResponse.
         :rtype: int
@@ -84,7 +84,7 @@ class ListNotificationMasksResponse(SdkResponse):
     def count(self, count):
         r"""Sets the count of this ListNotificationMasksResponse.
 
-        **参数解释**： 通知屏蔽列表总数 **取值范围**： [0,99999] 
+        **参数解释**： 通知屏蔽列表总数。 **取值范围**： 取0到99999之间的整数。 
 
         :param count: The count of this ListNotificationMasksResponse.
         :type count: int

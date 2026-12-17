@@ -27,7 +27,7 @@ class CreateRetrievalRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param zone_name: 公网域名。
+        :param zone_name: **参数解释：** 待找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_name: str
         """
         
@@ -43,7 +43,7 @@ class CreateRetrievalRequestBody:
     def zone_name(self):
         r"""Gets the zone_name of this CreateRetrievalRequestBody.
 
-        公网域名。
+        **参数解释：** 待找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_name of this CreateRetrievalRequestBody.
         :rtype: str
@@ -54,7 +54,7 @@ class CreateRetrievalRequestBody:
     def zone_name(self, zone_name):
         r"""Sets the zone_name of this CreateRetrievalRequestBody.
 
-        公网域名。
+        **参数解释：** 待找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_name: The zone_name of this CreateRetrievalRequestBody.
         :type zone_name: str

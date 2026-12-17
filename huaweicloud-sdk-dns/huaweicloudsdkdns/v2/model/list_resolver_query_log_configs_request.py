@@ -33,9 +33,9 @@ class ListResolverQueryLogConfigsRequest:
 
         :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500。 **默认取值：** 500
         :type limit: int
-        :param marker: **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param marker: **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type marker: str
-        :param vpc_id: VPC ID。
+        :param vpc_id: **参数解释：** VPC ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type vpc_id: str
         """
         
@@ -79,7 +79,7 @@ class ListResolverQueryLogConfigsRequest:
     def marker(self):
         r"""Gets the marker of this ListResolverQueryLogConfigsRequest.
 
-        **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The marker of this ListResolverQueryLogConfigsRequest.
         :rtype: str
@@ -90,7 +90,7 @@ class ListResolverQueryLogConfigsRequest:
     def marker(self, marker):
         r"""Sets the marker of this ListResolverQueryLogConfigsRequest.
 
-        **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param marker: The marker of this ListResolverQueryLogConfigsRequest.
         :type marker: str
@@ -101,7 +101,7 @@ class ListResolverQueryLogConfigsRequest:
     def vpc_id(self):
         r"""Gets the vpc_id of this ListResolverQueryLogConfigsRequest.
 
-        VPC ID。
+        **参数解释：** VPC ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The vpc_id of this ListResolverQueryLogConfigsRequest.
         :rtype: str
@@ -112,7 +112,7 @@ class ListResolverQueryLogConfigsRequest:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this ListResolverQueryLogConfigsRequest.
 
-        VPC ID。
+        **参数解释：** VPC ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param vpc_id: The vpc_id of this ListResolverQueryLogConfigsRequest.
         :type vpc_id: str

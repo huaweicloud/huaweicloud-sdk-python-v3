@@ -19,7 +19,7 @@ class CreatePtrRequestBody:
         'ptrdnames': 'list[str]',
         'description': 'str',
         'ttl': 'int',
-        'tags': 'list[Tag]',
+        'tags': 'list[TagReq]',
         'enterprise_project_id': 'str'
     }
 
@@ -39,15 +39,15 @@ class CreatePtrRequestBody:
 
         :param publicip: 
         :type publicip: :class:`huaweicloudsdkdns.v2.PublicIpReq`
-        :param ptrdnames: 反向解析记录对应的域名列表，最大个数不超过10个。
+        :param ptrdnames: **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
         :type ptrdnames: list[str]
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
         :type ttl: int
-        :param tags: 资源标签。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
-        :param enterprise_project_id: 反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
+        :param enterprise_project_id: **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\&quot;-\&quot;连字符的UUID格式，或者是字符串\&quot;0\&quot;。\&quot;0\&quot;表示默认企业项目。 **默认取值：** 0
         :type enterprise_project_id: str
         """
         
@@ -95,7 +95,7 @@ class CreatePtrRequestBody:
     def ptrdnames(self):
         r"""Gets the ptrdnames of this CreatePtrRequestBody.
 
-        反向解析记录对应的域名列表，最大个数不超过10个。
+        **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
 
         :return: The ptrdnames of this CreatePtrRequestBody.
         :rtype: list[str]
@@ -106,7 +106,7 @@ class CreatePtrRequestBody:
     def ptrdnames(self, ptrdnames):
         r"""Sets the ptrdnames of this CreatePtrRequestBody.
 
-        反向解析记录对应的域名列表，最大个数不超过10个。
+        **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
 
         :param ptrdnames: The ptrdnames of this CreatePtrRequestBody.
         :type ptrdnames: list[str]
@@ -117,7 +117,7 @@ class CreatePtrRequestBody:
     def description(self):
         r"""Gets the description of this CreatePtrRequestBody.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The description of this CreatePtrRequestBody.
         :rtype: str
@@ -128,7 +128,7 @@ class CreatePtrRequestBody:
     def description(self, description):
         r"""Sets the description of this CreatePtrRequestBody.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param description: The description of this CreatePtrRequestBody.
         :type description: str
@@ -139,7 +139,7 @@ class CreatePtrRequestBody:
     def ttl(self):
         r"""Gets the ttl of this CreatePtrRequestBody.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :return: The ttl of this CreatePtrRequestBody.
         :rtype: int
@@ -150,7 +150,7 @@ class CreatePtrRequestBody:
     def ttl(self, ttl):
         r"""Sets the ttl of this CreatePtrRequestBody.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :param ttl: The ttl of this CreatePtrRequestBody.
         :type ttl: int
@@ -161,10 +161,10 @@ class CreatePtrRequestBody:
     def tags(self):
         r"""Gets the tags of this CreatePtrRequestBody.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :return: The tags of this CreatePtrRequestBody.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -172,10 +172,10 @@ class CreatePtrRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this CreatePtrRequestBody.
 
-        资源标签。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 不涉及。
 
         :param tags: The tags of this CreatePtrRequestBody.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 
@@ -183,7 +183,7 @@ class CreatePtrRequestBody:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreatePtrRequestBody.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
 
         :return: The enterprise_project_id of this CreatePtrRequestBody.
         :rtype: str
@@ -194,7 +194,7 @@ class CreatePtrRequestBody:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreatePtrRequestBody.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。默认值为0。
+        **参数解释：** 反向解析关联的企业项目ID。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带\"-\"连字符的UUID格式，或者是字符串\"0\"。\"0\"表示默认企业项目。 **默认取值：** 0
 
         :param enterprise_project_id: The enterprise_project_id of this CreatePtrRequestBody.
         :type enterprise_project_id: str

@@ -27,7 +27,7 @@ class ShowDnssecConfigRequest:
 
         The model defined in huaweicloud sdk
 
-        :param zone_id: 公网域名的ID。
+        :param zone_id: **参数解释：** 公网域名的ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowDnssecConfigRequest:
     def zone_id(self):
         r"""Gets the zone_id of this ShowDnssecConfigRequest.
 
-        公网域名的ID。
+        **参数解释：** 公网域名的ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_id of this ShowDnssecConfigRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowDnssecConfigRequest:
     def zone_id(self, zone_id):
         r"""Sets the zone_id of this ShowDnssecConfigRequest.
 
-        公网域名的ID。
+        **参数解释：** 公网域名的ID。 获取方式：通过查询公网域名列表（ListPublicZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_id: The zone_id of this ShowDnssecConfigRequest.
         :type zone_id: str

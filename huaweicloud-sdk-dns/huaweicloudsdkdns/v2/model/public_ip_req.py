@@ -29,9 +29,9 @@ class PublicIpReq:
 
         The model defined in huaweicloud sdk
 
-        :param region: 弹性公网IP（EIP）所属的区域。
+        :param region: **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type region: str
-        :param id: 弹性公网IP（EIP）的ID。
+        :param id: **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         """
         
@@ -50,7 +50,7 @@ class PublicIpReq:
     def region(self):
         r"""Gets the region of this PublicIpReq.
 
-        弹性公网IP（EIP）所属的区域。
+        **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The region of this PublicIpReq.
         :rtype: str
@@ -61,7 +61,7 @@ class PublicIpReq:
     def region(self, region):
         r"""Sets the region of this PublicIpReq.
 
-        弹性公网IP（EIP）所属的区域。
+        **参数解释：** 弹性公网IP（EIP）所属的区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param region: The region of this PublicIpReq.
         :type region: str
@@ -72,7 +72,7 @@ class PublicIpReq:
     def id(self):
         r"""Gets the id of this PublicIpReq.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this PublicIpReq.
         :rtype: str
@@ -83,7 +83,7 @@ class PublicIpReq:
     def id(self, id):
         r"""Sets the id of this PublicIpReq.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this PublicIpReq.
         :type id: str

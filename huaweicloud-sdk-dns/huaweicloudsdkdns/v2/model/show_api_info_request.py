@@ -27,7 +27,7 @@ class ShowApiInfoRequest:
 
         The model defined in huaweicloud sdk
 
-        :param version: **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** v2。 **默认取值：** 不涉及。
+        :param version: **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** - v2：当前API版本号。  **默认取值：** 不涉及。
         :type version: str
         """
         
@@ -42,7 +42,7 @@ class ShowApiInfoRequest:
     def version(self):
         r"""Gets the version of this ShowApiInfoRequest.
 
-        **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** v2。 **默认取值：** 不涉及。
+        **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** - v2：当前API版本号。  **默认取值：** 不涉及。
 
         :return: The version of this ShowApiInfoRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowApiInfoRequest:
     def version(self, version):
         r"""Sets the version of this ShowApiInfoRequest.
 
-        **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** v2。 **默认取值：** 不涉及。
+        **参数解释：** 待查询版本号。 **约束限制：** 不涉及。 **取值范围：** - v2：当前API版本号。  **默认取值：** 不涉及。
 
         :param version: The version of this ShowApiInfoRequest.
         :type version: str

@@ -27,7 +27,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param recordsets: 批量创建记录集列表。
+        :param recordsets: **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.BatchCreatePublicRecordsetsTaskItem`]
         """
         
@@ -42,7 +42,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody:
     def recordsets(self):
         r"""Gets the recordsets of this BatchCreatePublicRecordsetsTaskRequestBody.
 
-        批量创建记录集列表。
+        **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
 
         :return: The recordsets of this BatchCreatePublicRecordsetsTaskRequestBody.
         :rtype: list[:class:`huaweicloudsdkdns.v2.BatchCreatePublicRecordsetsTaskItem`]
@@ -53,7 +53,7 @@ class BatchCreatePublicRecordsetsTaskRequestBody:
     def recordsets(self, recordsets):
         r"""Sets the recordsets of this BatchCreatePublicRecordsetsTaskRequestBody.
 
-        批量创建记录集列表。
+        **参数解释：** 批量创建记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：** 不涉及。
 
         :param recordsets: The recordsets of this BatchCreatePublicRecordsetsTaskRequestBody.
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.BatchCreatePublicRecordsetsTaskItem`]

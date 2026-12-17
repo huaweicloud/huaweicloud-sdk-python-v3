@@ -19,17 +19,19 @@ class ListEventsResponse(SdkResponse):
         'api_version': 'str',
         'kind': 'str',
         'metadata': 'EventListMeta',
-        'items': 'list[EventModel]'
+        'items': 'list[EventModel]',
+        'total': 'int'
     }
 
     attribute_map = {
         'api_version': 'apiVersion',
         'kind': 'kind',
         'metadata': 'metadata',
-        'items': 'items'
+        'items': 'items',
+        'total': 'total'
     }
 
-    def __init__(self, api_version=None, kind=None, metadata=None, items=None):
+    def __init__(self, api_version=None, kind=None, metadata=None, items=None, total=None):
         r"""ListEventsResponse
 
         The model defined in huaweicloud sdk
@@ -42,6 +44,8 @@ class ListEventsResponse(SdkResponse):
         :type metadata: :class:`huaweicloudsdkmodelarts.v1.EventListMeta`
         :param items: **参数描述**：事件列表。
         :type items: list[:class:`huaweicloudsdkmodelarts.v1.EventModel`]
+        :param total: **参数解释**：总事件条数。 **取值范围**：不涉及。
+        :type total: int
         """
         
         super().__init__()
@@ -50,6 +54,7 @@ class ListEventsResponse(SdkResponse):
         self._kind = None
         self._metadata = None
         self._items = None
+        self._total = None
         self.discriminator = None
 
         if api_version is not None:
@@ -60,6 +65,8 @@ class ListEventsResponse(SdkResponse):
             self.metadata = metadata
         if items is not None:
             self.items = items
+        if total is not None:
+            self.total = total
 
     @property
     def api_version(self):
@@ -144,6 +151,28 @@ class ListEventsResponse(SdkResponse):
         :type items: list[:class:`huaweicloudsdkmodelarts.v1.EventModel`]
         """
         self._items = items
+
+    @property
+    def total(self):
+        r"""Gets the total of this ListEventsResponse.
+
+        **参数解释**：总事件条数。 **取值范围**：不涉及。
+
+        :return: The total of this ListEventsResponse.
+        :rtype: int
+        """
+        return self._total
+
+    @total.setter
+    def total(self, total):
+        r"""Sets the total of this ListEventsResponse.
+
+        **参数解释**：总事件条数。 **取值范围**：不涉及。
+
+        :param total: The total of this ListEventsResponse.
+        :type total: int
+        """
+        self._total = total
 
     def to_dict(self):
         import warnings

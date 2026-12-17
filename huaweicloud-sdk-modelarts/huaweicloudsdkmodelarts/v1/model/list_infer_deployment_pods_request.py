@@ -15,8 +15,8 @@ class ListInferDeploymentPodsRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
-        'deployment_name': 'str',
+        'service_id': 'str',
+        'deployment_id': 'str',
         'name': 'str',
         'status': 'list[str]',
         'limit': 'int',
@@ -25,12 +25,13 @@ class ListInferDeploymentPodsRequest:
         'pod_id': 'str',
         'pod_node_ip': 'str',
         'pod_node_name': 'str',
-        'pod_role_name': 'str'
+        'pod_role_name': 'str',
+        'pod_ip': 'str'
     }
 
     attribute_map = {
-        'id': 'id',
-        'deployment_name': 'deployment_name',
+        'service_id': 'service_id',
+        'deployment_id': 'deployment_id',
         'name': 'name',
         'status': 'status',
         'limit': 'limit',
@@ -39,18 +40,19 @@ class ListInferDeploymentPodsRequest:
         'pod_id': 'pod_id',
         'pod_node_ip': 'pod_node_ip',
         'pod_node_name': 'pod_node_name',
-        'pod_role_name': 'pod_role_name'
+        'pod_role_name': 'pod_role_name',
+        'pod_ip': 'pod_ip'
     }
 
-    def __init__(self, id=None, deployment_name=None, name=None, status=None, limit=None, offset=None, pod_name=None, pod_id=None, pod_node_ip=None, pod_node_name=None, pod_role_name=None):
+    def __init__(self, service_id=None, deployment_id=None, name=None, status=None, limit=None, offset=None, pod_name=None, pod_id=None, pod_node_ip=None, pod_node_name=None, pod_role_name=None, pod_ip=None):
         r"""ListInferDeploymentPodsRequest
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
-        :type id: str
-        :param deployment_name: **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-        :type deployment_name: str
+        :param service_id: **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
+        :type service_id: str
+        :param deployment_id: **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :type deployment_id: str
         :param name: **参数解释：** 服务实例名字，可以为all，为all时去查询所有的服务实例。 **约束限制：** 不涉及。 **取值范围：** 服务实例名字。 **默认取值：** 不涉及。
         :type name: str
         :param status: **参数解释：** pod状态，一次支持多种状态筛选，多种状态以\&quot;,\&quot;连接，不能存在空格。默认不过滤。取值范围有7种RUNNING（运行中）、PENDING（未就绪）、SUCCEEDED（成功）、FAILED（失败）、ABNORMAL（异常）、UNKNOWN（未知）、DELETED（已删除）。 **约束限制：** 不涉及。
@@ -69,12 +71,14 @@ class ListInferDeploymentPodsRequest:
         :type pod_node_name: str
         :param pod_role_name: **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
         :type pod_role_name: str
+        :param pod_ip: **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+        :type pod_ip: str
         """
         
         
 
-        self._id = None
-        self._deployment_name = None
+        self._service_id = None
+        self._deployment_id = None
         self._name = None
         self._status = None
         self._limit = None
@@ -84,10 +88,11 @@ class ListInferDeploymentPodsRequest:
         self._pod_node_ip = None
         self._pod_node_name = None
         self._pod_role_name = None
+        self._pod_ip = None
         self.discriminator = None
 
-        self.id = id
-        self.deployment_name = deployment_name
+        self.service_id = service_id
+        self.deployment_id = deployment_id
         self.name = name
         if status is not None:
             self.status = status
@@ -105,50 +110,52 @@ class ListInferDeploymentPodsRequest:
             self.pod_node_name = pod_node_name
         if pod_role_name is not None:
             self.pod_role_name = pod_role_name
+        if pod_ip is not None:
+            self.pod_ip = pod_ip
 
     @property
-    def id(self):
-        r"""Gets the id of this ListInferDeploymentPodsRequest.
+    def service_id(self):
+        r"""Gets the service_id of this ListInferDeploymentPodsRequest.
 
         **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
 
-        :return: The id of this ListInferDeploymentPodsRequest.
+        :return: The service_id of this ListInferDeploymentPodsRequest.
         :rtype: str
         """
-        return self._id
+        return self._service_id
 
-    @id.setter
-    def id(self, id):
-        r"""Sets the id of this ListInferDeploymentPodsRequest.
+    @service_id.setter
+    def service_id(self, service_id):
+        r"""Sets the service_id of this ListInferDeploymentPodsRequest.
 
         **参数解释：** 服务ID，在[创建服务](CreateInferService.xml)时即可在返回体中获取，也可通过[查询服务列表](ListInferServices.xml)获取当前用户拥有的服务，其中service_id字段即为服务ID。 **约束限制：** 不涉及。 **取值范围：** 服务ID。 **默认取值：** 不涉及。
 
-        :param id: The id of this ListInferDeploymentPodsRequest.
-        :type id: str
+        :param service_id: The service_id of this ListInferDeploymentPodsRequest.
+        :type service_id: str
         """
-        self._id = id
+        self._service_id = service_id
 
     @property
-    def deployment_name(self):
-        r"""Gets the deployment_name of this ListInferDeploymentPodsRequest.
+    def deployment_id(self):
+        r"""Gets the deployment_id of this ListInferDeploymentPodsRequest.
 
-        **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
-        :return: The deployment_name of this ListInferDeploymentPodsRequest.
+        :return: The deployment_id of this ListInferDeploymentPodsRequest.
         :rtype: str
         """
-        return self._deployment_name
+        return self._deployment_id
 
-    @deployment_name.setter
-    def deployment_name(self, deployment_name):
-        r"""Sets the deployment_name of this ListInferDeploymentPodsRequest.
+    @deployment_id.setter
+    def deployment_id(self, deployment_id):
+        r"""Sets the deployment_id of this ListInferDeploymentPodsRequest.
 
-        **参数解释：** 部署名称，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其name字段即为部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 部署id，在创建部署时即可在返回体中获取，也可通过[查询服务部署列表](ListInferDeployments.xml)获取当前用户拥有的部署，其id字段即为部署id。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
-        :param deployment_name: The deployment_name of this ListInferDeploymentPodsRequest.
-        :type deployment_name: str
+        :param deployment_id: The deployment_id of this ListInferDeploymentPodsRequest.
+        :type deployment_id: str
         """
-        self._deployment_name = deployment_name
+        self._deployment_id = deployment_id
 
     @property
     def name(self):
@@ -347,6 +354,28 @@ class ListInferDeploymentPodsRequest:
         :type pod_role_name: str
         """
         self._pod_role_name = pod_role_name
+
+    @property
+    def pod_ip(self):
+        r"""Gets the pod_ip of this ListInferDeploymentPodsRequest.
+
+        **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+
+        :return: The pod_ip of this ListInferDeploymentPodsRequest.
+        :rtype: str
+        """
+        return self._pod_ip
+
+    @pod_ip.setter
+    def pod_ip(self, pod_ip):
+        r"""Sets the pod_ip of this ListInferDeploymentPodsRequest.
+
+        **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+
+        :param pod_ip: The pod_ip of this ListInferDeploymentPodsRequest.
+        :type pod_ip: str
+        """
+        self._pod_ip = pod_ip
 
     def to_dict(self):
         result = {}

@@ -19,13 +19,15 @@ class ListAlarmsRespAlarms:
         'name': 'str',
         'description': 'str',
         'namespace': 'str',
-        'policies': 'list[OneClickAlarmPolicy]',
+        'policies': 'list[OneClickAlarmPolicyResp]',
         'resources': 'list[ResourcesInListResp]',
-        'type': 'AlarmType',
+        'type': 'AlarmTypeResp',
         'enabled': 'bool',
+        'ignore_insufficient_data': 'bool',
+        'no_data_processing_mode': 'NoDataProcessingMode',
         'notification_enabled': 'bool',
-        'alarm_notifications': 'list[Notification]',
-        'ok_notifications': 'list[Notification]',
+        'alarm_notifications': 'list[NotificationResp]',
+        'ok_notifications': 'list[NotificationResp]',
         'notification_begin_time': 'str',
         'notification_end_time': 'str',
         'effective_timezone': 'str',
@@ -42,6 +44,8 @@ class ListAlarmsRespAlarms:
         'resources': 'resources',
         'type': 'type',
         'enabled': 'enabled',
+        'ignore_insufficient_data': 'ignore_insufficient_data',
+        'no_data_processing_mode': 'no_data_processing_mode',
         'notification_enabled': 'notification_enabled',
         'alarm_notifications': 'alarm_notifications',
         'ok_notifications': 'ok_notifications',
@@ -52,42 +56,46 @@ class ListAlarmsRespAlarms:
         'notification_policy_ids': 'notification_policy_ids'
     }
 
-    def __init__(self, alarm_id=None, name=None, description=None, namespace=None, policies=None, resources=None, type=None, enabled=None, notification_enabled=None, alarm_notifications=None, ok_notifications=None, notification_begin_time=None, notification_end_time=None, effective_timezone=None, notification_manner=None, notification_policy_ids=None):
+    def __init__(self, alarm_id=None, name=None, description=None, namespace=None, policies=None, resources=None, type=None, enabled=None, ignore_insufficient_data=None, no_data_processing_mode=None, notification_enabled=None, alarm_notifications=None, ok_notifications=None, notification_begin_time=None, notification_end_time=None, effective_timezone=None, notification_manner=None, notification_policy_ids=None):
         r"""ListAlarmsRespAlarms
 
         The model defined in huaweicloud sdk
 
-        :param alarm_id: **参数解释**： 告警规则id。     **约束限制**： 不涉及。 **取值范围**： 以al开头，后跟22个数字或字母。           **默认取值**： 不涉及。 
+        :param alarm_id: **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
         :type alarm_id: str
-        :param name: **参数解释**： 告警名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。           **默认取值**： 不涉及。 
+        :param name: **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 
         :type name: str
-        :param description: **参数解释**： 告警描述。     **约束限制**： 不涉及。 **取值范围**： 长度为[0,256]个字符。        **默认取值**： 不涉及。 
+        :param description: **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。 
         :type description: str
-        :param namespace: **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        :param namespace: **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 
         :type namespace: str
-        :param policies: 告警策略
-        :type policies: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicy`]
-        :param resources: 资源列表，关联资源需要使用查询告警规则资源接口获取
+        :param policies: **参数解释**： 告警策略。 
+        :type policies: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicyResp`]
+        :param resources: **参数解释**： 资源列表，关联资源需要使用查询告警规则资源接口获取。 
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourcesInListResp`]
         :param type: 
-        :type type: :class:`huaweicloudsdkces.v2.AlarmType`
-        :param enabled: **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        :type type: :class:`huaweicloudsdkces.v2.AlarmTypeResp`
+        :param enabled: **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
         :type enabled: bool
-        :param notification_enabled: **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        :param ignore_insufficient_data: **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。 
+        :type ignore_insufficient_data: bool
+        :param no_data_processing_mode: 
+        :type no_data_processing_mode: :class:`huaweicloudsdkces.v2.NoDataProcessingMode`
+        :param notification_enabled: **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
         :type notification_enabled: bool
-        :param alarm_notifications: **参数解释**： 触发告警时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
-        :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
-        :param ok_notifications: **参数解释**： 告警恢复时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
-        :type ok_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
-        :param notification_begin_time: **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        :param alarm_notifications: **参数解释**： 触发告警时，联系组/主题订阅的信息。 
+        :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
+        :param ok_notifications: **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
+        :type ok_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
+        :param notification_begin_time: **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         :type notification_begin_time: str
-        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
         :type notification_end_time: str
-        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **取值范围**： 长度为1到16个字符。 
         :type effective_timezone: str
-        :param notification_manner: NOTIFICATION_GROUP(通知组)/TOPIC_SUBSCRIPTION(主题订阅)/NOTIFICATION_POLICY(通知策略)
+        :param notification_manner: **参数解释**： 告警的通知方式。 **取值范围**： - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 - NOTIFICATION_POLICY：通知策略 
         :type notification_manner: str
-        :param notification_policy_ids: **参数解释** 关联的通知策略ID列表 **约束限制** 包含的通知策略ID个数为0至20 
+        :param notification_policy_ids: **参数解释**： 关联的通知策略ID列表。 **约束限制**： 包含的通知策略ID个数为0到20。 
         :type notification_policy_ids: list[str]
         """
         
@@ -101,6 +109,8 @@ class ListAlarmsRespAlarms:
         self._resources = None
         self._type = None
         self._enabled = None
+        self._ignore_insufficient_data = None
+        self._no_data_processing_mode = None
         self._notification_enabled = None
         self._alarm_notifications = None
         self._ok_notifications = None
@@ -127,6 +137,10 @@ class ListAlarmsRespAlarms:
             self.type = type
         if enabled is not None:
             self.enabled = enabled
+        if ignore_insufficient_data is not None:
+            self.ignore_insufficient_data = ignore_insufficient_data
+        if no_data_processing_mode is not None:
+            self.no_data_processing_mode = no_data_processing_mode
         if notification_enabled is not None:
             self.notification_enabled = notification_enabled
         if alarm_notifications is not None:
@@ -148,7 +162,7 @@ class ListAlarmsRespAlarms:
     def alarm_id(self):
         r"""Gets the alarm_id of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警规则id。     **约束限制**： 不涉及。 **取值范围**： 以al开头，后跟22个数字或字母。           **默认取值**： 不涉及。 
+        **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
 
         :return: The alarm_id of this ListAlarmsRespAlarms.
         :rtype: str
@@ -159,7 +173,7 @@ class ListAlarmsRespAlarms:
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警规则id。     **约束限制**： 不涉及。 **取值范围**： 以al开头，后跟22个数字或字母。           **默认取值**： 不涉及。 
+        **参数解释**： 告警规则id。如 al260110T163723S8DUtBVrM **取值范围**： 以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
 
         :param alarm_id: The alarm_id of this ListAlarmsRespAlarms.
         :type alarm_id: str
@@ -170,7 +184,7 @@ class ListAlarmsRespAlarms:
     def name(self):
         r"""Gets the name of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 
 
         :return: The name of this ListAlarmsRespAlarms.
         :rtype: str
@@ -181,7 +195,7 @@ class ListAlarmsRespAlarms:
     def name(self, name):
         r"""Sets the name of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度[1，128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警规则名称。     **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 
 
         :param name: The name of this ListAlarmsRespAlarms.
         :type name: str
@@ -192,7 +206,7 @@ class ListAlarmsRespAlarms:
     def description(self):
         r"""Gets the description of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警描述。     **约束限制**： 不涉及。 **取值范围**： 长度为[0,256]个字符。        **默认取值**： 不涉及。 
+        **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。 
 
         :return: The description of this ListAlarmsRespAlarms.
         :rtype: str
@@ -203,7 +217,7 @@ class ListAlarmsRespAlarms:
     def description(self, description):
         r"""Sets the description of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警描述。     **约束限制**： 不涉及。 **取值范围**： 长度为[0,256]个字符。        **默认取值**： 不涉及。 
+        **参数解释**： 告警规则描述信息。     **取值范围**： 长度为0到256个字符。 
 
         :param description: The description of this ListAlarmsRespAlarms.
         :type description: str
@@ -214,7 +228,7 @@ class ListAlarmsRespAlarms:
     def namespace(self):
         r"""Gets the namespace of this ListAlarmsRespAlarms.
 
-        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 
 
         :return: The namespace of this ListAlarmsRespAlarms.
         :rtype: str
@@ -225,7 +239,7 @@ class ListAlarmsRespAlarms:
     def namespace(self, namespace):
         r"""Sets the namespace of this ListAlarmsRespAlarms.
 
-        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 
 
         :param namespace: The namespace of this ListAlarmsRespAlarms.
         :type namespace: str
@@ -236,10 +250,10 @@ class ListAlarmsRespAlarms:
     def policies(self):
         r"""Gets the policies of this ListAlarmsRespAlarms.
 
-        告警策略
+        **参数解释**： 告警策略。 
 
         :return: The policies of this ListAlarmsRespAlarms.
-        :rtype: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicy`]
+        :rtype: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicyResp`]
         """
         return self._policies
 
@@ -247,10 +261,10 @@ class ListAlarmsRespAlarms:
     def policies(self, policies):
         r"""Sets the policies of this ListAlarmsRespAlarms.
 
-        告警策略
+        **参数解释**： 告警策略。 
 
         :param policies: The policies of this ListAlarmsRespAlarms.
-        :type policies: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicy`]
+        :type policies: list[:class:`huaweicloudsdkces.v2.OneClickAlarmPolicyResp`]
         """
         self._policies = policies
 
@@ -258,7 +272,7 @@ class ListAlarmsRespAlarms:
     def resources(self):
         r"""Gets the resources of this ListAlarmsRespAlarms.
 
-        资源列表，关联资源需要使用查询告警规则资源接口获取
+        **参数解释**： 资源列表，关联资源需要使用查询告警规则资源接口获取。 
 
         :return: The resources of this ListAlarmsRespAlarms.
         :rtype: list[:class:`huaweicloudsdkces.v2.ResourcesInListResp`]
@@ -269,7 +283,7 @@ class ListAlarmsRespAlarms:
     def resources(self, resources):
         r"""Sets the resources of this ListAlarmsRespAlarms.
 
-        资源列表，关联资源需要使用查询告警规则资源接口获取
+        **参数解释**： 资源列表，关联资源需要使用查询告警规则资源接口获取。 
 
         :param resources: The resources of this ListAlarmsRespAlarms.
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourcesInListResp`]
@@ -281,7 +295,7 @@ class ListAlarmsRespAlarms:
         r"""Gets the type of this ListAlarmsRespAlarms.
 
         :return: The type of this ListAlarmsRespAlarms.
-        :rtype: :class:`huaweicloudsdkces.v2.AlarmType`
+        :rtype: :class:`huaweicloudsdkces.v2.AlarmTypeResp`
         """
         return self._type
 
@@ -290,7 +304,7 @@ class ListAlarmsRespAlarms:
         r"""Sets the type of this ListAlarmsRespAlarms.
 
         :param type: The type of this ListAlarmsRespAlarms.
-        :type type: :class:`huaweicloudsdkces.v2.AlarmType`
+        :type type: :class:`huaweicloudsdkces.v2.AlarmTypeResp`
         """
         self._type = type
 
@@ -298,7 +312,7 @@ class ListAlarmsRespAlarms:
     def enabled(self):
         r"""Gets the enabled of this ListAlarmsRespAlarms.
 
-        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
 
         :return: The enabled of this ListAlarmsRespAlarms.
         :rtype: bool
@@ -309,7 +323,7 @@ class ListAlarmsRespAlarms:
     def enabled(self, enabled):
         r"""Sets the enabled of this ListAlarmsRespAlarms.
 
-        **参数解释**： 是否开启告警规则。     **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警规则。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
 
         :param enabled: The enabled of this ListAlarmsRespAlarms.
         :type enabled: bool
@@ -317,10 +331,50 @@ class ListAlarmsRespAlarms:
         self._enabled = enabled
 
     @property
+    def ignore_insufficient_data(self):
+        r"""Gets the ignore_insufficient_data of this ListAlarmsRespAlarms.
+
+        **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。 
+
+        :return: The ignore_insufficient_data of this ListAlarmsRespAlarms.
+        :rtype: bool
+        """
+        return self._ignore_insufficient_data
+
+    @ignore_insufficient_data.setter
+    def ignore_insufficient_data(self, ignore_insufficient_data):
+        r"""Sets the ignore_insufficient_data of this ListAlarmsRespAlarms.
+
+        **参数解释**： 指标无数据上报时无数据处理方法，是否忽略数据不足状态的告警（废弃字段，请使用新参数no_data_processing_mode）。 **取值范围**： - true：忽略，不产生无数据告警。 - false：不忽略，产生无数据告警。 
+
+        :param ignore_insufficient_data: The ignore_insufficient_data of this ListAlarmsRespAlarms.
+        :type ignore_insufficient_data: bool
+        """
+        self._ignore_insufficient_data = ignore_insufficient_data
+
+    @property
+    def no_data_processing_mode(self):
+        r"""Gets the no_data_processing_mode of this ListAlarmsRespAlarms.
+
+        :return: The no_data_processing_mode of this ListAlarmsRespAlarms.
+        :rtype: :class:`huaweicloudsdkces.v2.NoDataProcessingMode`
+        """
+        return self._no_data_processing_mode
+
+    @no_data_processing_mode.setter
+    def no_data_processing_mode(self, no_data_processing_mode):
+        r"""Sets the no_data_processing_mode of this ListAlarmsRespAlarms.
+
+        :param no_data_processing_mode: The no_data_processing_mode of this ListAlarmsRespAlarms.
+        :type no_data_processing_mode: :class:`huaweicloudsdkces.v2.NoDataProcessingMode`
+        """
+        self._no_data_processing_mode = no_data_processing_mode
+
+    @property
     def notification_enabled(self):
         r"""Gets the notification_enabled of this ListAlarmsRespAlarms.
 
-        **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
 
         :return: The notification_enabled of this ListAlarmsRespAlarms.
         :rtype: bool
@@ -331,7 +385,7 @@ class ListAlarmsRespAlarms:
     def notification_enabled(self, notification_enabled):
         r"""Sets the notification_enabled of this ListAlarmsRespAlarms.
 
-        **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警通知。     **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
 
         :param notification_enabled: The notification_enabled of this ListAlarmsRespAlarms.
         :type notification_enabled: bool
@@ -342,10 +396,10 @@ class ListAlarmsRespAlarms:
     def alarm_notifications(self):
         r"""Gets the alarm_notifications of this ListAlarmsRespAlarms.
 
-        **参数解释**： 触发告警时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
+        **参数解释**： 触发告警时，联系组/主题订阅的信息。 
 
         :return: The alarm_notifications of this ListAlarmsRespAlarms.
-        :rtype: list[:class:`huaweicloudsdkces.v2.Notification`]
+        :rtype: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
         """
         return self._alarm_notifications
 
@@ -353,10 +407,10 @@ class ListAlarmsRespAlarms:
     def alarm_notifications(self, alarm_notifications):
         r"""Sets the alarm_notifications of this ListAlarmsRespAlarms.
 
-        **参数解释**： 触发告警时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
+        **参数解释**： 触发告警时，联系组/主题订阅的信息。 
 
         :param alarm_notifications: The alarm_notifications of this ListAlarmsRespAlarms.
-        :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
+        :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
         """
         self._alarm_notifications = alarm_notifications
 
@@ -364,10 +418,10 @@ class ListAlarmsRespAlarms:
     def ok_notifications(self):
         r"""Gets the ok_notifications of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
 
         :return: The ok_notifications of this ListAlarmsRespAlarms.
-        :rtype: list[:class:`huaweicloudsdkces.v2.Notification`]
+        :rtype: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
         """
         return self._ok_notifications
 
@@ -375,10 +429,10 @@ class ListAlarmsRespAlarms:
     def ok_notifications(self, ok_notifications):
         r"""Sets the ok_notifications of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。 **约束限制**： 包含的通知对象信息的数量最多为10个，最少为0个。 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。 
 
         :param ok_notifications: The ok_notifications of this ListAlarmsRespAlarms.
-        :type ok_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
+        :type ok_notifications: list[:class:`huaweicloudsdkces.v2.NotificationResp`]
         """
         self._ok_notifications = ok_notifications
 
@@ -386,7 +440,7 @@ class ListAlarmsRespAlarms:
     def notification_begin_time(self):
         r"""Gets the notification_begin_time of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :return: The notification_begin_time of this ListAlarmsRespAlarms.
         :rtype: str
@@ -397,7 +451,7 @@ class ListAlarmsRespAlarms:
     def notification_begin_time(self, notification_begin_time):
         r"""Sets the notification_begin_time of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :param notification_begin_time: The notification_begin_time of this ListAlarmsRespAlarms.
         :type notification_begin_time: str
@@ -408,7 +462,7 @@ class ListAlarmsRespAlarms:
     def notification_end_time(self):
         r"""Gets the notification_end_time of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :return: The notification_end_time of this ListAlarmsRespAlarms.
         :rtype: str
@@ -419,7 +473,7 @@ class ListAlarmsRespAlarms:
     def notification_end_time(self, notification_end_time):
         r"""Sets the notification_end_time of this ListAlarmsRespAlarms.
 
-        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知关闭时间。如 08:00   **取值范围**： 只能包含数字、“:”，长度为1到64个字符。 
 
         :param notification_end_time: The notification_end_time of this ListAlarmsRespAlarms.
         :type notification_end_time: str
@@ -430,7 +484,7 @@ class ListAlarmsRespAlarms:
     def effective_timezone(self):
         r"""Gets the effective_timezone of this ListAlarmsRespAlarms.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。 
 
         :return: The effective_timezone of this ListAlarmsRespAlarms.
         :rtype: str
@@ -441,7 +495,7 @@ class ListAlarmsRespAlarms:
     def effective_timezone(self, effective_timezone):
         r"""Sets the effective_timezone of this ListAlarmsRespAlarms.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **取值范围**： 长度为1到16个字符。 
 
         :param effective_timezone: The effective_timezone of this ListAlarmsRespAlarms.
         :type effective_timezone: str
@@ -452,7 +506,7 @@ class ListAlarmsRespAlarms:
     def notification_manner(self):
         r"""Gets the notification_manner of this ListAlarmsRespAlarms.
 
-        NOTIFICATION_GROUP(通知组)/TOPIC_SUBSCRIPTION(主题订阅)/NOTIFICATION_POLICY(通知策略)
+        **参数解释**： 告警的通知方式。 **取值范围**： - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 - NOTIFICATION_POLICY：通知策略 
 
         :return: The notification_manner of this ListAlarmsRespAlarms.
         :rtype: str
@@ -463,7 +517,7 @@ class ListAlarmsRespAlarms:
     def notification_manner(self, notification_manner):
         r"""Sets the notification_manner of this ListAlarmsRespAlarms.
 
-        NOTIFICATION_GROUP(通知组)/TOPIC_SUBSCRIPTION(主题订阅)/NOTIFICATION_POLICY(通知策略)
+        **参数解释**： 告警的通知方式。 **取值范围**： - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 - NOTIFICATION_POLICY：通知策略 
 
         :param notification_manner: The notification_manner of this ListAlarmsRespAlarms.
         :type notification_manner: str
@@ -474,7 +528,7 @@ class ListAlarmsRespAlarms:
     def notification_policy_ids(self):
         r"""Gets the notification_policy_ids of this ListAlarmsRespAlarms.
 
-        **参数解释** 关联的通知策略ID列表 **约束限制** 包含的通知策略ID个数为0至20 
+        **参数解释**： 关联的通知策略ID列表。 **约束限制**： 包含的通知策略ID个数为0到20。 
 
         :return: The notification_policy_ids of this ListAlarmsRespAlarms.
         :rtype: list[str]
@@ -485,7 +539,7 @@ class ListAlarmsRespAlarms:
     def notification_policy_ids(self, notification_policy_ids):
         r"""Sets the notification_policy_ids of this ListAlarmsRespAlarms.
 
-        **参数解释** 关联的通知策略ID列表 **约束限制** 包含的通知策略ID个数为0至20 
+        **参数解释**： 关联的通知策略ID列表。 **约束限制**： 包含的通知策略ID个数为0到20。 
 
         :param notification_policy_ids: The notification_policy_ids of this ListAlarmsRespAlarms.
         :type notification_policy_ids: list[str]

@@ -37,17 +37,17 @@ class CreateResourceGroupRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param group_name: **参数解释** 资源分组的名称 **约束限制** 不涉及 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符 **默认取值** 不涉及 
+        :param group_name: **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1~128个字符。 
         :type group_name: str
-        :param resources: **参数解释** 手动创建时的资源详情。 **约束限制** 不超过1000个资源。 
+        :param resources: **参数解释**： 手动创建时的资源详情。 **约束限制**： 不超过1000个资源。 
         :type resources: list[:class:`huaweicloudsdkces.v1.CreateResourceGroup`]
-        :param type: **参数解释** 资源分组添加资源方式 **约束限制** 不涉及 **取值范围** 取值只能为EPS（同步企业项目），TAG（标签动态匹配），不传为手动添加。 **默认取值** 不涉及 
+        :param type: **参数解释**： 资源分组添加资源方式，非必填，不传为手动添加。 **约束限制**： type为EPS时relation_ids必传，type为TAG时tags必传。 **取值范围**： 取值只能为EPS（同步企业项目），TAG（标签动态匹配）。 **默认取值**： 不涉及 
         :type type: str
-        :param relation_ids: **参数解释** 该资源分组内包含的资源来源的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目ID。 
+        :param relation_ids: **参数解释**： 该资源分组内包含的资源来源的企业项目ID。 **约束限制**： type为EPS时必传，不超过50个企业项目ID。 
         :type relation_ids: list[str]
-        :param tags: **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。 
+        :param tags: **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： 不超过50个标签。 &gt; type为TAG时必传。若不传可以正常创建资源分组，但资源分组不会自动按标签同步资源。 
         :type tags: list[:class:`huaweicloudsdkces.v1.ResourceGroupTagRelation`]
-        :param enterprise_project_id: **参数解释** 资源分组归属企业项目ID **约束限制** 不涉及 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值** 不涉及 
+        :param enterprise_project_id: **参数解释**： 资源分组归属企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值**： 不涉及 
         :type enterprise_project_id: str
         """
         
@@ -77,7 +77,7 @@ class CreateResourceGroupRequestBody:
     def group_name(self):
         r"""Gets the group_name of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组的名称 **约束限制** 不涉及 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1~128个字符。 
 
         :return: The group_name of this CreateResourceGroupRequestBody.
         :rtype: str
@@ -88,7 +88,7 @@ class CreateResourceGroupRequestBody:
     def group_name(self, group_name):
         r"""Sets the group_name of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组的名称 **约束限制** 不涉及 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1~128个字符。 
 
         :param group_name: The group_name of this CreateResourceGroupRequestBody.
         :type group_name: str
@@ -99,7 +99,7 @@ class CreateResourceGroupRequestBody:
     def resources(self):
         r"""Gets the resources of this CreateResourceGroupRequestBody.
 
-        **参数解释** 手动创建时的资源详情。 **约束限制** 不超过1000个资源。 
+        **参数解释**： 手动创建时的资源详情。 **约束限制**： 不超过1000个资源。 
 
         :return: The resources of this CreateResourceGroupRequestBody.
         :rtype: list[:class:`huaweicloudsdkces.v1.CreateResourceGroup`]
@@ -110,7 +110,7 @@ class CreateResourceGroupRequestBody:
     def resources(self, resources):
         r"""Sets the resources of this CreateResourceGroupRequestBody.
 
-        **参数解释** 手动创建时的资源详情。 **约束限制** 不超过1000个资源。 
+        **参数解释**： 手动创建时的资源详情。 **约束限制**： 不超过1000个资源。 
 
         :param resources: The resources of this CreateResourceGroupRequestBody.
         :type resources: list[:class:`huaweicloudsdkces.v1.CreateResourceGroup`]
@@ -121,7 +121,7 @@ class CreateResourceGroupRequestBody:
     def type(self):
         r"""Gets the type of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组添加资源方式 **约束限制** 不涉及 **取值范围** 取值只能为EPS（同步企业项目），TAG（标签动态匹配），不传为手动添加。 **默认取值** 不涉及 
+        **参数解释**： 资源分组添加资源方式，非必填，不传为手动添加。 **约束限制**： type为EPS时relation_ids必传，type为TAG时tags必传。 **取值范围**： 取值只能为EPS（同步企业项目），TAG（标签动态匹配）。 **默认取值**： 不涉及 
 
         :return: The type of this CreateResourceGroupRequestBody.
         :rtype: str
@@ -132,7 +132,7 @@ class CreateResourceGroupRequestBody:
     def type(self, type):
         r"""Sets the type of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组添加资源方式 **约束限制** 不涉及 **取值范围** 取值只能为EPS（同步企业项目），TAG（标签动态匹配），不传为手动添加。 **默认取值** 不涉及 
+        **参数解释**： 资源分组添加资源方式，非必填，不传为手动添加。 **约束限制**： type为EPS时relation_ids必传，type为TAG时tags必传。 **取值范围**： 取值只能为EPS（同步企业项目），TAG（标签动态匹配）。 **默认取值**： 不涉及 
 
         :param type: The type of this CreateResourceGroupRequestBody.
         :type type: str
@@ -143,7 +143,7 @@ class CreateResourceGroupRequestBody:
     def relation_ids(self):
         r"""Gets the relation_ids of this CreateResourceGroupRequestBody.
 
-        **参数解释** 该资源分组内包含的资源来源的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目ID。 
+        **参数解释**： 该资源分组内包含的资源来源的企业项目ID。 **约束限制**： type为EPS时必传，不超过50个企业项目ID。 
 
         :return: The relation_ids of this CreateResourceGroupRequestBody.
         :rtype: list[str]
@@ -154,7 +154,7 @@ class CreateResourceGroupRequestBody:
     def relation_ids(self, relation_ids):
         r"""Sets the relation_ids of this CreateResourceGroupRequestBody.
 
-        **参数解释** 该资源分组内包含的资源来源的企业项目ID。 **约束限制** type为EPS时必传，不超过50个企业项目ID。 
+        **参数解释**： 该资源分组内包含的资源来源的企业项目ID。 **约束限制**： type为EPS时必传，不超过50个企业项目ID。 
 
         :param relation_ids: The relation_ids of this CreateResourceGroupRequestBody.
         :type relation_ids: list[str]
@@ -165,7 +165,7 @@ class CreateResourceGroupRequestBody:
     def tags(self):
         r"""Gets the tags of this CreateResourceGroupRequestBody.
 
-        **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。 
+        **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： 不超过50个标签。 > type为TAG时必传。若不传可以正常创建资源分组，但资源分组不会自动按标签同步资源。 
 
         :return: The tags of this CreateResourceGroupRequestBody.
         :rtype: list[:class:`huaweicloudsdkces.v1.ResourceGroupTagRelation`]
@@ -176,7 +176,7 @@ class CreateResourceGroupRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this CreateResourceGroupRequestBody.
 
-        **参数解释** 标签动态匹配时的关联标签。 **约束限制** type为TAG时必传，不超过50个标签。 
+        **参数解释**： 标签动态匹配时的关联标签。 **约束限制**： 不超过50个标签。 > type为TAG时必传。若不传可以正常创建资源分组，但资源分组不会自动按标签同步资源。 
 
         :param tags: The tags of this CreateResourceGroupRequestBody.
         :type tags: list[:class:`huaweicloudsdkces.v1.ResourceGroupTagRelation`]
@@ -187,7 +187,7 @@ class CreateResourceGroupRequestBody:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组归属企业项目ID **约束限制** 不涉及 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值** 不涉及 
+        **参数解释**： 资源分组归属企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值**： 不涉及 
 
         :return: The enterprise_project_id of this CreateResourceGroupRequestBody.
         :rtype: str
@@ -198,7 +198,7 @@ class CreateResourceGroupRequestBody:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreateResourceGroupRequestBody.
 
-        **参数解释** 资源分组归属企业项目ID **约束限制** 不涉及 **取值范围** 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值** 不涉及 
+        **参数解释**： 资源分组归属企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及 **取值范围**： 由数字、字母和-组成，或者为0（默认企业项目ID）。 **默认取值**： 不涉及 
 
         :param enterprise_project_id: The enterprise_project_id of this CreateResourceGroupRequestBody.
         :type enterprise_project_id: str

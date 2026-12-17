@@ -79,15 +79,15 @@ class QueryRecordSetWithLineAndTagsResp:
         :type type: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
         :type ttl: int
-        :param records: **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        :param records: **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
         :type records: list[str]
-        :param created_at: **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param created_at: **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
-        :param updated_at: **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param updated_at: **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         :param status: **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
         :type status: str
-        :param default: **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        :param default: **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
         :type default: bool
         :param project_id: **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
         :type project_id: str
@@ -330,7 +330,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def records(self):
         r"""Gets the records of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
 
         :return: The records of this QueryRecordSetWithLineAndTagsResp.
         :rtype: list[str]
@@ -341,7 +341,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def records(self, records):
         r"""Sets the records of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
 
         :param records: The records of this QueryRecordSetWithLineAndTagsResp.
         :type records: list[str]
@@ -352,7 +352,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def created_at(self):
         r"""Gets the created_at of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this QueryRecordSetWithLineAndTagsResp.
         :rtype: str
@@ -363,7 +363,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def created_at(self, created_at):
         r"""Sets the created_at of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this QueryRecordSetWithLineAndTagsResp.
         :type created_at: str
@@ -374,7 +374,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def updated_at(self):
         r"""Gets the updated_at of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this QueryRecordSetWithLineAndTagsResp.
         :rtype: str
@@ -385,7 +385,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this QueryRecordSetWithLineAndTagsResp.
         :type updated_at: str
@@ -418,7 +418,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def default(self):
         r"""Gets the default of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
 
         :return: The default of this QueryRecordSetWithLineAndTagsResp.
         :rtype: bool
@@ -429,7 +429,7 @@ class QueryRecordSetWithLineAndTagsResp:
     def default(self, default):
         r"""Sets the default of this QueryRecordSetWithLineAndTagsResp.
 
-        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
 
         :param default: The default of this QueryRecordSetWithLineAndTagsResp.
         :type default: bool

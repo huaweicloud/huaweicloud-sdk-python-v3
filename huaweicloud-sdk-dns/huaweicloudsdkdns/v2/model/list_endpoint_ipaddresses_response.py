@@ -28,7 +28,7 @@ class ListEndpointIpaddressesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param ipaddresses: 列表数据结构。
+        :param ipaddresses: **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpaddressesData`]
         """
         
@@ -44,7 +44,7 @@ class ListEndpointIpaddressesResponse(SdkResponse):
     def ipaddresses(self):
         r"""Gets the ipaddresses of this ListEndpointIpaddressesResponse.
 
-        列表数据结构。
+        **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
 
         :return: The ipaddresses of this ListEndpointIpaddressesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.IpaddressesData`]
@@ -55,7 +55,7 @@ class ListEndpointIpaddressesResponse(SdkResponse):
     def ipaddresses(self, ipaddresses):
         r"""Sets the ipaddresses of this ListEndpointIpaddressesResponse.
 
-        列表数据结构。
+        **参数解释：** 列表数据结构。 该字段为数组，每个元素包含IP地址、子网ID、状态等信息。
 
         :param ipaddresses: The ipaddresses of this ListEndpointIpaddressesResponse.
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpaddressesData`]

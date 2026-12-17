@@ -50,7 +50,7 @@ class ShowInferServiceClusterResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param workspace_id: **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        :param workspace_id: **参数解释：** 工作空间ID。未创建工作空间时默认值为\&quot;0\&quot;，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
         :type workspace_id: str
         :param logic_cluster_id: **参数解释：** 资源池cceID。 **取值范围：** 不涉及。
         :type logic_cluster_id: str
@@ -121,7 +121,7 @@ class ShowInferServiceClusterResponse(SdkResponse):
     def workspace_id(self):
         r"""Gets the workspace_id of this ShowInferServiceClusterResponse.
 
-        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
 
         :return: The workspace_id of this ShowInferServiceClusterResponse.
         :rtype: str
@@ -132,7 +132,7 @@ class ShowInferServiceClusterResponse(SdkResponse):
     def workspace_id(self, workspace_id):
         r"""Sets the workspace_id of this ShowInferServiceClusterResponse.
 
-        **参数解释：** 工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
+        **参数解释：** 工作空间ID。未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **取值范围：** 不涉及。
 
         :param workspace_id: The workspace_id of this ShowInferServiceClusterResponse.
         :type workspace_id: str

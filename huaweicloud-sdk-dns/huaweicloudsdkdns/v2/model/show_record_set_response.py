@@ -70,21 +70,21 @@ class ShowRecordSetResponse(SdkResponse):
         :type type: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 1~2147483647。
         :type ttl: int
-        :param records: **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        :param records: **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
         :type records: list[str]
-        :param create_at: **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param create_at: **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type create_at: str
-        :param update_at: **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param update_at: **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type update_at: str
         :param status: **参数解释：** 记录集状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败
         :type status: str
-        :param default: **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        :param default: **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
         :type default: bool
         :param project_id: **参数解释：** 该记录集所属的项目ID。 **取值范围：** 不涉及。
         :type project_id: str
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
-        :param bundle: **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+        :param bundle: **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
         :type bundle: str
         """
         
@@ -296,7 +296,7 @@ class ShowRecordSetResponse(SdkResponse):
     def records(self):
         r"""Gets the records of this ShowRecordSetResponse.
 
-        **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
 
         :return: The records of this ShowRecordSetResponse.
         :rtype: list[str]
@@ -307,7 +307,7 @@ class ShowRecordSetResponse(SdkResponse):
     def records(self, records):
         r"""Sets the records of this ShowRecordSetResponse.
 
-        **参数解释：** 域名解析后的值。 **取值范围：** 不涉及。
+        **参数解释：** 域名解析后的值。 该字段为字符串数组，每个元素为一条解析记录值。
 
         :param records: The records of this ShowRecordSetResponse.
         :type records: list[str]
@@ -318,7 +318,7 @@ class ShowRecordSetResponse(SdkResponse):
     def create_at(self):
         r"""Gets the create_at of this ShowRecordSetResponse.
 
-        **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The create_at of this ShowRecordSetResponse.
         :rtype: str
@@ -329,7 +329,7 @@ class ShowRecordSetResponse(SdkResponse):
     def create_at(self, create_at):
         r"""Sets the create_at of this ShowRecordSetResponse.
 
-        **参数解释：** 记录集的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param create_at: The create_at of this ShowRecordSetResponse.
         :type create_at: str
@@ -340,7 +340,7 @@ class ShowRecordSetResponse(SdkResponse):
     def update_at(self):
         r"""Gets the update_at of this ShowRecordSetResponse.
 
-        **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The update_at of this ShowRecordSetResponse.
         :rtype: str
@@ -351,7 +351,7 @@ class ShowRecordSetResponse(SdkResponse):
     def update_at(self, update_at):
         r"""Sets the update_at of this ShowRecordSetResponse.
 
-        **参数解释：** 记录集的最近一次修改时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的最近一次修改时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param update_at: The update_at of this ShowRecordSetResponse.
         :type update_at: str
@@ -384,7 +384,7 @@ class ShowRecordSetResponse(SdkResponse):
     def default(self):
         r"""Gets the default of this ShowRecordSetResponse.
 
-        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
 
         :return: The default of this ShowRecordSetResponse.
         :rtype: bool
@@ -395,7 +395,7 @@ class ShowRecordSetResponse(SdkResponse):
     def default(self, default):
         r"""Sets the default of this ShowRecordSetResponse.
 
-        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** 不涉及。
+        **参数解释：** 标识是否由系统默认生成，系统默认生成的记录集不能删除。 **取值范围：** - true：由系统默认生成，不能删除。 - false：非系统默认生成，可以删除。
 
         :param default: The default of this ShowRecordSetResponse.
         :type default: bool
@@ -446,7 +446,7 @@ class ShowRecordSetResponse(SdkResponse):
     def bundle(self):
         r"""Gets the bundle of this ShowRecordSetResponse.
 
-        **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
 
         :return: The bundle of this ShowRecordSetResponse.
         :rtype: str
@@ -457,7 +457,7 @@ class ShowRecordSetResponse(SdkResponse):
     def bundle(self, bundle):
         r"""Sets the bundle of this ShowRecordSetResponse.
 
-        **参数解释：** 规格，默认规格，保留字段。 **取值范围：** 不涉及。
+        **参数解释：** 记录集的规格，当前为默认规格，该字段为保留字段。 **取值范围：** 不涉及。
 
         :param bundle: The bundle of this ShowRecordSetResponse.
         :type bundle: str

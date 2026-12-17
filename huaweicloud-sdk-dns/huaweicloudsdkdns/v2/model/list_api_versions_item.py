@@ -33,9 +33,9 @@ class ListApiVersionsItem:
 
         :param status: **参数解释：** 版本状态。 **取值范围：** - CURRENT：表示该版本为主推版本。 - SUPPORTED：表示为老版本，但是现在还在继续支持。 - DEPRECATED：表示为废弃版本，存在后续删除的可能。
         :type status: str
-        :param id: **参数解释：** 版本号。 **取值范围：** v2。
+        :param id: **参数解释：** 版本号。 **取值范围：** - v2：当前API版本号。
         :type id: str
-        :param links: **参数解释：** 指向当前版本的URL。 **取值范围：** 不涉及。
+        :param links: **参数解释：** 指向当前版本的URL。 该字段为数组，每个元素包含链接地址及链接关系。
         :type links: list[:class:`huaweicloudsdkdns.v2.LinksItem`]
         """
         
@@ -79,7 +79,7 @@ class ListApiVersionsItem:
     def id(self):
         r"""Gets the id of this ListApiVersionsItem.
 
-        **参数解释：** 版本号。 **取值范围：** v2。
+        **参数解释：** 版本号。 **取值范围：** - v2：当前API版本号。
 
         :return: The id of this ListApiVersionsItem.
         :rtype: str
@@ -90,7 +90,7 @@ class ListApiVersionsItem:
     def id(self, id):
         r"""Sets the id of this ListApiVersionsItem.
 
-        **参数解释：** 版本号。 **取值范围：** v2。
+        **参数解释：** 版本号。 **取值范围：** - v2：当前API版本号。
 
         :param id: The id of this ListApiVersionsItem.
         :type id: str
@@ -101,7 +101,7 @@ class ListApiVersionsItem:
     def links(self):
         r"""Gets the links of this ListApiVersionsItem.
 
-        **参数解释：** 指向当前版本的URL。 **取值范围：** 不涉及。
+        **参数解释：** 指向当前版本的URL。 该字段为数组，每个元素包含链接地址及链接关系。
 
         :return: The links of this ListApiVersionsItem.
         :rtype: list[:class:`huaweicloudsdkdns.v2.LinksItem`]
@@ -112,7 +112,7 @@ class ListApiVersionsItem:
     def links(self, links):
         r"""Sets the links of this ListApiVersionsItem.
 
-        **参数解释：** 指向当前版本的URL。 **取值范围：** 不涉及。
+        **参数解释：** 指向当前版本的URL。 该字段为数组，每个元素包含链接地址及链接关系。
 
         :param links: The links of this ListApiVersionsItem.
         :type links: list[:class:`huaweicloudsdkdns.v2.LinksItem`]

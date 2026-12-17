@@ -49,29 +49,29 @@ class OneResourceGroupResp:
 
         The model defined in huaweicloud sdk
 
-        :param group_name: **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+        :param group_name: **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
         :type group_name: str
-        :param group_id: **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+        :param group_id: **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
         :type group_id: str
-        :param create_time: **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        :param create_time: **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
         :type create_time: datetime
-        :param update_time: **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        :param update_time: **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
         :type update_time: datetime
-        :param enterprise_project_id: **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+        :param enterprise_project_id: **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
         :type enterprise_project_id: str
-        :param type: **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+        :param type: **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
         :type type: str
-        :param status: **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        :param status: **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         :type status: str
-        :param event_status: **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        :param event_status: **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
         :type event_status: str
         :param resource_statistics: 
         :type resource_statistics: :class:`huaweicloudsdkces.v2.OneResourceGroupRespResourceStatistics`
-        :param related_ep_ids: **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+        :param related_ep_ids: **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
         :type related_ep_ids: list[str]
-        :param association_alarm_templates: **参数解释** 关联的告警模板列表。
+        :param association_alarm_templates: **参数解释**： 关联的告警模板列表。
         :type association_alarm_templates: list[:class:`huaweicloudsdkces.v2.AssociationAlarmTemplate`]
-        :param resource_level: **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+        :param resource_level: **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
         :type resource_level: str
         """
         
@@ -114,7 +114,7 @@ class OneResourceGroupResp:
     def group_name(self):
         r"""Gets the group_name of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+        **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
 
         :return: The group_name of this OneResourceGroupResp.
         :rtype: str
@@ -125,7 +125,7 @@ class OneResourceGroupResp:
     def group_name(self, group_name):
         r"""Sets the group_name of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的名称。 **取值范围** 只能为字母、数字、汉字、-或_，长度为[1,128]个字符。
+        **参数解释**： 资源分组的名称。 **取值范围**： 只能为字母、数字、汉字、-或_，长度为1到128个字符。
 
         :param group_name: The group_name of this OneResourceGroupResp.
         :type group_name: str
@@ -136,7 +136,7 @@ class OneResourceGroupResp:
     def group_id(self):
         r"""Gets the group_id of this OneResourceGroupResp.
 
-        **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+        **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
 
         :return: The group_id of this OneResourceGroupResp.
         :rtype: str
@@ -147,7 +147,7 @@ class OneResourceGroupResp:
     def group_id(self, group_id):
         r"""Sets the group_id of this OneResourceGroupResp.
 
-        **参数解释** 资源分组ID。 **取值范围** 以rg开头，后跟22位由字母或数字组成的字符串。
+        **参数解释**： 资源分组ID。 **取值范围**： 以rg开头，后跟22位由字母或数字组成的字符串。
 
         :param group_id: The group_id of this OneResourceGroupResp.
         :type group_id: str
@@ -158,7 +158,7 @@ class OneResourceGroupResp:
     def create_time(self):
         r"""Gets the create_time of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
 
         :return: The create_time of this OneResourceGroupResp.
         :rtype: datetime
@@ -169,7 +169,7 @@ class OneResourceGroupResp:
     def create_time(self, create_time):
         r"""Sets the create_time of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的创建时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        **参数解释**： 资源分组的创建时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
 
         :param create_time: The create_time of this OneResourceGroupResp.
         :type create_time: datetime
@@ -180,7 +180,7 @@ class OneResourceGroupResp:
     def update_time(self):
         r"""Gets the update_time of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
 
         :return: The update_time of this OneResourceGroupResp.
         :rtype: datetime
@@ -191,7 +191,7 @@ class OneResourceGroupResp:
     def update_time(self, update_time):
         r"""Sets the update_time of this OneResourceGroupResp.
 
-        **参数解释** 资源分组的修改时间，UNIX时间戳，单位毫秒；如：1603819753000。
+        **参数解释**： 资源分组的修改时间。ISO 8601格式，例如：2006-01-02T15:04:05.000Z。 **取值范围**： 长度固定为24。
 
         :param update_time: The update_time of this OneResourceGroupResp.
         :type update_time: datetime
@@ -202,7 +202,7 @@ class OneResourceGroupResp:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this OneResourceGroupResp.
 
-        **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+        **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
 
         :return: The enterprise_project_id of this OneResourceGroupResp.
         :rtype: str
@@ -213,7 +213,7 @@ class OneResourceGroupResp:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this OneResourceGroupResp.
 
-        **参数解释** 资源分组归属企业项目ID。 **取值范围** 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
+        **参数解释**： 资源分组归属企业项目ID。 **取值范围**： 只能包含小写字母、数字或-，长度为36个字符。或者为0，代表默认企业项目ID。
 
         :param enterprise_project_id: The enterprise_project_id of this OneResourceGroupResp.
         :type enterprise_project_id: str
@@ -224,7 +224,7 @@ class OneResourceGroupResp:
     def type(self):
         r"""Gets the type of this OneResourceGroupResp.
 
-        **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+        **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
 
         :return: The type of this OneResourceGroupResp.
         :rtype: str
@@ -235,7 +235,7 @@ class OneResourceGroupResp:
     def type(self, type):
         r"""Sets the type of this OneResourceGroupResp.
 
-        **参数解释** 资源分组添加资源方式。 **取值范围** - EPS: 表示匹配企业项目 - TAG: 表示匹配标签 - Manual: 表示手动添加 - COMB: 表示组合匹配 - NAME: 表示匹配实例名称
+        **参数解释**： 资源分组添加资源方式。 **取值范围**： - EPS：表示匹配企业项目 - TAG：表示匹配标签 - Manual：表示手动添加 - COMB：表示组合匹配 - NAME：表示匹配实例名称
 
         :param type: The type of this OneResourceGroupResp.
         :type type: str
@@ -246,7 +246,7 @@ class OneResourceGroupResp:
     def status(self):
         r"""Gets the status of this OneResourceGroupResp.
 
-        **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
 
         :return: The status of this OneResourceGroupResp.
         :rtype: str
@@ -257,7 +257,7 @@ class OneResourceGroupResp:
     def status(self, status):
         r"""Sets the status of this OneResourceGroupResp.
 
-        **参数解释** 资源分组指标告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        **参数解释**： 资源分组指标告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
 
         :param status: The status of this OneResourceGroupResp.
         :type status: str
@@ -268,7 +268,7 @@ class OneResourceGroupResp:
     def event_status(self):
         r"""Gets the event_status of this OneResourceGroupResp.
 
-        **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
 
         :return: The event_status of this OneResourceGroupResp.
         :rtype: str
@@ -279,7 +279,7 @@ class OneResourceGroupResp:
     def event_status(self, event_status):
         r"""Sets the event_status of this OneResourceGroupResp.
 
-        **参数解释** 资源分组事件告警状态。 **取值范围** - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
+        **参数解释**： 资源分组事件告警状态。 **取值范围**： - health: 表示无告警 - unhealthy: 表示告警中 - no_alarm_rule: 表示未设置告警规则
 
         :param event_status: The event_status of this OneResourceGroupResp.
         :type event_status: str
@@ -308,7 +308,7 @@ class OneResourceGroupResp:
     def related_ep_ids(self):
         r"""Gets the related_ep_ids of this OneResourceGroupResp.
 
-        **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+        **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
 
         :return: The related_ep_ids of this OneResourceGroupResp.
         :rtype: list[str]
@@ -319,7 +319,7 @@ class OneResourceGroupResp:
     def related_ep_ids(self, related_ep_ids):
         r"""Sets the related_ep_ids of this OneResourceGroupResp.
 
-        **参数解释** 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
+        **参数解释**： 当资源匹配规则为匹配企业项目时，指定的企业项目列表。
 
         :param related_ep_ids: The related_ep_ids of this OneResourceGroupResp.
         :type related_ep_ids: list[str]
@@ -330,7 +330,7 @@ class OneResourceGroupResp:
     def association_alarm_templates(self):
         r"""Gets the association_alarm_templates of this OneResourceGroupResp.
 
-        **参数解释** 关联的告警模板列表。
+        **参数解释**： 关联的告警模板列表。
 
         :return: The association_alarm_templates of this OneResourceGroupResp.
         :rtype: list[:class:`huaweicloudsdkces.v2.AssociationAlarmTemplate`]
@@ -341,7 +341,7 @@ class OneResourceGroupResp:
     def association_alarm_templates(self, association_alarm_templates):
         r"""Sets the association_alarm_templates of this OneResourceGroupResp.
 
-        **参数解释** 关联的告警模板列表。
+        **参数解释**： 关联的告警模板列表。
 
         :param association_alarm_templates: The association_alarm_templates of this OneResourceGroupResp.
         :type association_alarm_templates: list[:class:`huaweicloudsdkces.v2.AssociationAlarmTemplate`]
@@ -352,7 +352,7 @@ class OneResourceGroupResp:
     def resource_level(self):
         r"""Gets the resource_level of this OneResourceGroupResp.
 
-        **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+        **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
 
         :return: The resource_level of this OneResourceGroupResp.
         :rtype: str
@@ -363,7 +363,7 @@ class OneResourceGroupResp:
     def resource_level(self, resource_level):
         r"""Sets the resource_level of this OneResourceGroupResp.
 
-        **参数解释** 资源层级，资源生效范围。 **取值范围** - product: 云产品 - dimension: 子维度
+        **参数解释**： 资源层级，资源生效范围。 **取值范围**： - product: 云产品 - dimension: 子维度
 
         :param resource_level: The resource_level of this OneResourceGroupResp.
         :type resource_level: str

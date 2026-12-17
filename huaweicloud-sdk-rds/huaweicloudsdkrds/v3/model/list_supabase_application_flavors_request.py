@@ -47,7 +47,7 @@ class ListSupabaseApplicationFlavorsRequest:
         :type az_code: str
         :param is_free: 
         :type is_free: bool
-        :param mode: 
+        :param mode: 部署模式。Single为单机，Ha为主备。
         :type mode: str
         """
         
@@ -168,6 +168,8 @@ class ListSupabaseApplicationFlavorsRequest:
     def mode(self):
         r"""Gets the mode of this ListSupabaseApplicationFlavorsRequest.
 
+        部署模式。Single为单机，Ha为主备。
+
         :return: The mode of this ListSupabaseApplicationFlavorsRequest.
         :rtype: str
         """
@@ -176,6 +178,8 @@ class ListSupabaseApplicationFlavorsRequest:
     @mode.setter
     def mode(self, mode):
         r"""Sets the mode of this ListSupabaseApplicationFlavorsRequest.
+
+        部署模式。Single为单机，Ha为主备。
 
         :param mode: The mode of this ListSupabaseApplicationFlavorsRequest.
         :type mode: str

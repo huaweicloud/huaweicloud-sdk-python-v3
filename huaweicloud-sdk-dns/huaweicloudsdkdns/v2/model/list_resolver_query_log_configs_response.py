@@ -30,7 +30,7 @@ class ListResolverQueryLogConfigsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param resolver_query_log_configs: 解析器访问日志列表。
+        :param resolver_query_log_configs: **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
         :type resolver_query_log_configs: list[:class:`huaweicloudsdkdns.v2.ResolverQueryLogConfig`]
         :param page_info: 
         :type page_info: :class:`huaweicloudsdkdns.v2.PageInfo`
@@ -51,7 +51,7 @@ class ListResolverQueryLogConfigsResponse(SdkResponse):
     def resolver_query_log_configs(self):
         r"""Gets the resolver_query_log_configs of this ListResolverQueryLogConfigsResponse.
 
-        解析器访问日志列表。
+        **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
 
         :return: The resolver_query_log_configs of this ListResolverQueryLogConfigsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ResolverQueryLogConfig`]
@@ -62,7 +62,7 @@ class ListResolverQueryLogConfigsResponse(SdkResponse):
     def resolver_query_log_configs(self, resolver_query_log_configs):
         r"""Sets the resolver_query_log_configs of this ListResolverQueryLogConfigsResponse.
 
-        解析器访问日志列表。
+        **参数解释：** 解析器访问日志列表。 该字段为数组，每个元素包含日志配置ID、LTS日志组ID及日志主题ID等。
 
         :param resolver_query_log_configs: The resolver_query_log_configs of this ListResolverQueryLogConfigsResponse.
         :type resolver_query_log_configs: list[:class:`huaweicloudsdkdns.v2.ResolverQueryLogConfig`]

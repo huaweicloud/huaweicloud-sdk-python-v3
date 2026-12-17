@@ -44,7 +44,7 @@ class ShowV2WorkspaceResponse(SdkResponse):
         'cross_tenant_access': 'cross_tenant_access',
         'target_domain_id': 'target_domain_id',
         'target_project_id': 'target_project_id',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, id=None, name=None, description=None, create_time=None, create_domain_name=None, create_user_name=None, metastore_id=None, enterprise_project_id=None, tags=None, cross_tenant_access=None, target_domain_id=None, target_project_id=None, x_request_id=None):

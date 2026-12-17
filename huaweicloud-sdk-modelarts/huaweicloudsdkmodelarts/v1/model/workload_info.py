@@ -17,6 +17,7 @@ class WorkloadInfo:
     openapi_types = {
         'allocated': 'WorkloadStatisticsInfo',
         'queue': 'WorkloadStatisticsInfo',
+        'running_resource': 'RunningResource',
         'timestamp': 'str',
         'window': 'str'
     }
@@ -24,11 +25,12 @@ class WorkloadInfo:
     attribute_map = {
         'allocated': 'allocated',
         'queue': 'queue',
+        'running_resource': 'runningResource',
         'timestamp': 'timestamp',
         'window': 'window'
     }
 
-    def __init__(self, allocated=None, queue=None, timestamp=None, window=None):
+    def __init__(self, allocated=None, queue=None, running_resource=None, timestamp=None, window=None):
         r"""WorkloadInfo
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class WorkloadInfo:
         :type allocated: :class:`huaweicloudsdkmodelarts.v1.WorkloadStatisticsInfo`
         :param queue: 
         :type queue: :class:`huaweicloudsdkmodelarts.v1.WorkloadStatisticsInfo`
+        :param running_resource: 
+        :type running_resource: :class:`huaweicloudsdkmodelarts.v1.RunningResource`
         :param timestamp: UTC时间，格式yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;。
         :type timestamp: str
         :param window: 统计间隔，1s表示1秒，1m表示一分钟，1h为一小时。
@@ -47,6 +51,7 @@ class WorkloadInfo:
 
         self._allocated = None
         self._queue = None
+        self._running_resource = None
         self._timestamp = None
         self._window = None
         self.discriminator = None
@@ -55,6 +60,8 @@ class WorkloadInfo:
             self.allocated = allocated
         if queue is not None:
             self.queue = queue
+        if running_resource is not None:
+            self.running_resource = running_resource
         if timestamp is not None:
             self.timestamp = timestamp
         if window is not None:
@@ -95,6 +102,24 @@ class WorkloadInfo:
         :type queue: :class:`huaweicloudsdkmodelarts.v1.WorkloadStatisticsInfo`
         """
         self._queue = queue
+
+    @property
+    def running_resource(self):
+        r"""Gets the running_resource of this WorkloadInfo.
+
+        :return: The running_resource of this WorkloadInfo.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.RunningResource`
+        """
+        return self._running_resource
+
+    @running_resource.setter
+    def running_resource(self, running_resource):
+        r"""Sets the running_resource of this WorkloadInfo.
+
+        :param running_resource: The running_resource of this WorkloadInfo.
+        :type running_resource: :class:`huaweicloudsdkmodelarts.v1.RunningResource`
+        """
+        self._running_resource = running_resource
 
     @property
     def timestamp(self):

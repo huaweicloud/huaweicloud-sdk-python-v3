@@ -31,11 +31,11 @@ class PublicIpRes:
 
         The model defined in huaweicloud sdk
 
-        :param region: 弹性公网IP（EIP）所属的区域。
+        :param region: **参数解释：** 弹性公网IP（EIP）所属的区域。 **取值范围：** 不涉及。
         :type region: str
-        :param id: 弹性公网IP（EIP）的ID。
+        :param id: **参数解释：** 弹性公网IP（EIP）的ID。 **取值范围：** 不涉及。
         :type id: str
-        :param address: 弹性公网IP（EIP）。
+        :param address: **参数解释：** 弹性公网IP（EIP）的IP地址。 **取值范围：** 不涉及。
         :type address: str
         """
         
@@ -57,7 +57,7 @@ class PublicIpRes:
     def region(self):
         r"""Gets the region of this PublicIpRes.
 
-        弹性公网IP（EIP）所属的区域。
+        **参数解释：** 弹性公网IP（EIP）所属的区域。 **取值范围：** 不涉及。
 
         :return: The region of this PublicIpRes.
         :rtype: str
@@ -68,7 +68,7 @@ class PublicIpRes:
     def region(self, region):
         r"""Sets the region of this PublicIpRes.
 
-        弹性公网IP（EIP）所属的区域。
+        **参数解释：** 弹性公网IP（EIP）所属的区域。 **取值范围：** 不涉及。
 
         :param region: The region of this PublicIpRes.
         :type region: str
@@ -79,7 +79,7 @@ class PublicIpRes:
     def id(self):
         r"""Gets the id of this PublicIpRes.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 **取值范围：** 不涉及。
 
         :return: The id of this PublicIpRes.
         :rtype: str
@@ -90,7 +90,7 @@ class PublicIpRes:
     def id(self, id):
         r"""Sets the id of this PublicIpRes.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 **取值范围：** 不涉及。
 
         :param id: The id of this PublicIpRes.
         :type id: str
@@ -101,7 +101,7 @@ class PublicIpRes:
     def address(self):
         r"""Gets the address of this PublicIpRes.
 
-        弹性公网IP（EIP）。
+        **参数解释：** 弹性公网IP（EIP）的IP地址。 **取值范围：** 不涉及。
 
         :return: The address of this PublicIpRes.
         :rtype: str
@@ -112,7 +112,7 @@ class PublicIpRes:
     def address(self, address):
         r"""Sets the address of this PublicIpRes.
 
-        弹性公网IP（EIP）。
+        **参数解释：** 弹性公网IP（EIP）的IP地址。 **取值范围：** 不涉及。
 
         :param address: The address of this PublicIpRes.
         :type address: str

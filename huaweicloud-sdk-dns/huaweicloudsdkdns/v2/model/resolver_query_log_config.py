@@ -33,13 +33,13 @@ class ResolverQueryLogConfig:
 
         The model defined in huaweicloud sdk
 
-        :param id: 解析器访问日志的ID，UUID形式的一个资源标识。
+        :param id: **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
         :type id: str
-        :param lts_group_id: 日志组ID。
+        :param lts_group_id: **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
         :type lts_group_id: str
-        :param lts_topic_id: 日志流ID。
+        :param lts_topic_id: **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
         :type lts_topic_id: str
-        :param vpc_ids: 关联的VPC ID列表。
+        :param vpc_ids: **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
         :type vpc_ids: list[str]
         """
         
@@ -64,7 +64,7 @@ class ResolverQueryLogConfig:
     def id(self):
         r"""Gets the id of this ResolverQueryLogConfig.
 
-        解析器访问日志的ID，UUID形式的一个资源标识。
+        **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
 
         :return: The id of this ResolverQueryLogConfig.
         :rtype: str
@@ -75,7 +75,7 @@ class ResolverQueryLogConfig:
     def id(self, id):
         r"""Sets the id of this ResolverQueryLogConfig.
 
-        解析器访问日志的ID，UUID形式的一个资源标识。
+        **参数解释：** 解析器访问日志的ID，用于唯一标识解析器访问日志配置，可用于后续的查询、更新或删除操作。 **取值范围：** 不涉及。
 
         :param id: The id of this ResolverQueryLogConfig.
         :type id: str
@@ -86,7 +86,7 @@ class ResolverQueryLogConfig:
     def lts_group_id(self):
         r"""Gets the lts_group_id of this ResolverQueryLogConfig.
 
-        日志组ID。
+        **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
 
         :return: The lts_group_id of this ResolverQueryLogConfig.
         :rtype: str
@@ -97,7 +97,7 @@ class ResolverQueryLogConfig:
     def lts_group_id(self, lts_group_id):
         r"""Sets the lts_group_id of this ResolverQueryLogConfig.
 
-        日志组ID。
+        **参数解释：** 日志组ID。用于在日志服务LTS中标识日志组，解析器访问日志存储在该日志组下。 **取值范围：** 不涉及。
 
         :param lts_group_id: The lts_group_id of this ResolverQueryLogConfig.
         :type lts_group_id: str
@@ -108,7 +108,7 @@ class ResolverQueryLogConfig:
     def lts_topic_id(self):
         r"""Gets the lts_topic_id of this ResolverQueryLogConfig.
 
-        日志流ID。
+        **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
 
         :return: The lts_topic_id of this ResolverQueryLogConfig.
         :rtype: str
@@ -119,7 +119,7 @@ class ResolverQueryLogConfig:
     def lts_topic_id(self, lts_topic_id):
         r"""Sets the lts_topic_id of this ResolverQueryLogConfig.
 
-        日志流ID。
+        **参数解释：** 日志流ID。用于在日志服务LTS中标识日志流，解析器访问日志存储在该日志流下。 **取值范围：** 不涉及。
 
         :param lts_topic_id: The lts_topic_id of this ResolverQueryLogConfig.
         :type lts_topic_id: str
@@ -130,7 +130,7 @@ class ResolverQueryLogConfig:
     def vpc_ids(self):
         r"""Gets the vpc_ids of this ResolverQueryLogConfig.
 
-        关联的VPC ID列表。
+        **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
 
         :return: The vpc_ids of this ResolverQueryLogConfig.
         :rtype: list[str]
@@ -141,7 +141,7 @@ class ResolverQueryLogConfig:
     def vpc_ids(self, vpc_ids):
         r"""Sets the vpc_ids of this ResolverQueryLogConfig.
 
-        关联的VPC ID列表。
+        **参数解释：** 关联的VPC ID列表，返回已关联到此解析器访问日志配置的所有VPC ID。 该字段为字符串数组，每个元素为一个VPC ID。
 
         :param vpc_ids: The vpc_ids of this ResolverQueryLogConfig.
         :type vpc_ids: list[str]

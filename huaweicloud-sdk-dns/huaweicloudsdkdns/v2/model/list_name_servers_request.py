@@ -29,9 +29,9 @@ class ListNameServersRequest:
 
         The model defined in huaweicloud sdk
 
-        :param type: 待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
+        :param type: **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
         :type type: str
-        :param region: 待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+        :param region: **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type region: str
         """
         
@@ -50,7 +50,7 @@ class ListNameServersRequest:
     def type(self):
         r"""Gets the type of this ListNameServersRequest.
 
-        待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
+        **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
 
         :return: The type of this ListNameServersRequest.
         :rtype: str
@@ -61,7 +61,7 @@ class ListNameServersRequest:
     def type(self, type):
         r"""Sets the type of this ListNameServersRequest.
 
-        待查询名称服务器的类型。 取值范围: public, private。 如果为空，表示查询所有类型的名称服务器。 如果为public，表示查询公网的名称服务器。 如果为private，表示查询内网的名称服务器。 搜索模式精确搜索。 默认值为空。
+        **参数解释：** 待查询名称服务器的类型。 搜索模式精确搜索。 为空时表示查询所有类型的名称服务器。 **约束限制：** 不涉及。 **取值范围：** - public：查询公网的名称服务器。 - private：查询内网的名称服务器。  **默认取值：** 不涉及。
 
         :param type: The type of this ListNameServersRequest.
         :type type: str
@@ -72,7 +72,7 @@ class ListNameServersRequest:
     def region(self):
         r"""Gets the region of this ListNameServersRequest.
 
-        待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+        **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The region of this ListNameServersRequest.
         :rtype: str
@@ -83,7 +83,7 @@ class ListNameServersRequest:
     def region(self, region):
         r"""Sets the region of this ListNameServersRequest.
 
-        待查询的region ID。 当查询公网的名称服务器时，此处不填。 搜索模式精确搜索。 默认值为空。
+        **参数解释：** 待查询的region ID。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 搜索模式精确搜索。 **约束限制：** 当查询公网的名称服务器时，此处不填。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param region: The region of this ListNameServersRequest.
         :type region: str

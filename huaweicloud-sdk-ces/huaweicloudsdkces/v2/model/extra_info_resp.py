@@ -33,13 +33,13 @@ class ExtraInfoResp:
 
         The model defined in huaweicloud sdk
 
-        :param origin_metric_name: **参数解释** 指标名称 **取值范围** 长度为[1,4096]个字符 
+        :param origin_metric_name: **参数解释**： 指标名称。 **取值范围**： 长度为1到4096个字符。 
         :type origin_metric_name: str
-        :param metric_prefix: **参数解释** 指标名称前缀 **取值范围** 长度为[1,4096]个字符 
+        :param metric_prefix: **参数解释**： 指标名称前缀。 **取值范围**： 长度为1到4096个字符。 
         :type metric_prefix: str
-        :param metric_type: **参数解释** 指标类型 **取值范围** 长度为[1,32]个字符 
+        :param metric_type: **参数解释**： 指标类型。 **取值范围**： 长度为1到32个字符。 
         :type metric_type: str
-        :param custom_proc_name: **参数解释** 自定义进程名称 **取值范围** 长度为[1,250]个字符 
+        :param custom_proc_name: **参数解释**： 自定义进程名称。 **取值范围**： 长度为1到250个字符。 
         :type custom_proc_name: str
         """
         
@@ -64,7 +64,7 @@ class ExtraInfoResp:
     def origin_metric_name(self):
         r"""Gets the origin_metric_name of this ExtraInfoResp.
 
-        **参数解释** 指标名称 **取值范围** 长度为[1,4096]个字符 
+        **参数解释**： 指标名称。 **取值范围**： 长度为1到4096个字符。 
 
         :return: The origin_metric_name of this ExtraInfoResp.
         :rtype: str
@@ -75,7 +75,7 @@ class ExtraInfoResp:
     def origin_metric_name(self, origin_metric_name):
         r"""Sets the origin_metric_name of this ExtraInfoResp.
 
-        **参数解释** 指标名称 **取值范围** 长度为[1,4096]个字符 
+        **参数解释**： 指标名称。 **取值范围**： 长度为1到4096个字符。 
 
         :param origin_metric_name: The origin_metric_name of this ExtraInfoResp.
         :type origin_metric_name: str
@@ -86,7 +86,7 @@ class ExtraInfoResp:
     def metric_prefix(self):
         r"""Gets the metric_prefix of this ExtraInfoResp.
 
-        **参数解释** 指标名称前缀 **取值范围** 长度为[1,4096]个字符 
+        **参数解释**： 指标名称前缀。 **取值范围**： 长度为1到4096个字符。 
 
         :return: The metric_prefix of this ExtraInfoResp.
         :rtype: str
@@ -97,7 +97,7 @@ class ExtraInfoResp:
     def metric_prefix(self, metric_prefix):
         r"""Sets the metric_prefix of this ExtraInfoResp.
 
-        **参数解释** 指标名称前缀 **取值范围** 长度为[1,4096]个字符 
+        **参数解释**： 指标名称前缀。 **取值范围**： 长度为1到4096个字符。 
 
         :param metric_prefix: The metric_prefix of this ExtraInfoResp.
         :type metric_prefix: str
@@ -108,7 +108,7 @@ class ExtraInfoResp:
     def metric_type(self):
         r"""Gets the metric_type of this ExtraInfoResp.
 
-        **参数解释** 指标类型 **取值范围** 长度为[1,32]个字符 
+        **参数解释**： 指标类型。 **取值范围**： 长度为1到32个字符。 
 
         :return: The metric_type of this ExtraInfoResp.
         :rtype: str
@@ -119,7 +119,7 @@ class ExtraInfoResp:
     def metric_type(self, metric_type):
         r"""Sets the metric_type of this ExtraInfoResp.
 
-        **参数解释** 指标类型 **取值范围** 长度为[1,32]个字符 
+        **参数解释**： 指标类型。 **取值范围**： 长度为1到32个字符。 
 
         :param metric_type: The metric_type of this ExtraInfoResp.
         :type metric_type: str
@@ -130,7 +130,7 @@ class ExtraInfoResp:
     def custom_proc_name(self):
         r"""Gets the custom_proc_name of this ExtraInfoResp.
 
-        **参数解释** 自定义进程名称 **取值范围** 长度为[1,250]个字符 
+        **参数解释**： 自定义进程名称。 **取值范围**： 长度为1到250个字符。 
 
         :return: The custom_proc_name of this ExtraInfoResp.
         :rtype: str
@@ -141,7 +141,7 @@ class ExtraInfoResp:
     def custom_proc_name(self, custom_proc_name):
         r"""Sets the custom_proc_name of this ExtraInfoResp.
 
-        **参数解释** 自定义进程名称 **取值范围** 长度为[1,250]个字符 
+        **参数解释**： 自定义进程名称。 **取值范围**： 长度为1到250个字符。 
 
         :param custom_proc_name: The custom_proc_name of this ExtraInfoResp.
         :type custom_proc_name: str

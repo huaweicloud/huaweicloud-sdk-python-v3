@@ -30,7 +30,7 @@ class BatchDeleteZonesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param zones: **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        :param zones: **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
         :type zones: list[:class:`huaweicloudsdkdns.v2.ZoneData`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class BatchDeleteZonesResponse(SdkResponse):
     def zones(self):
         r"""Gets the zones of this BatchDeleteZonesResponse.
 
-        **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
 
         :return: The zones of this BatchDeleteZonesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ZoneData`]
@@ -62,7 +62,7 @@ class BatchDeleteZonesResponse(SdkResponse):
     def zones(self, zones):
         r"""Sets the zones of this BatchDeleteZonesResponse.
 
-        **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
 
         :param zones: The zones of this BatchDeleteZonesResponse.
         :type zones: list[:class:`huaweicloudsdkdns.v2.ZoneData`]

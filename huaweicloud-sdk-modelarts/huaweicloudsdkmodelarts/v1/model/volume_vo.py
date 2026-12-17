@@ -17,16 +17,18 @@ class VolumeVO:
     openapi_types = {
         'volume_type': 'str',
         'size': 'str',
-        'count': 'int'
+        'count': 'int',
+        'volume_id': 'str'
     }
 
     attribute_map = {
         'volume_type': 'volumeType',
         'size': 'size',
-        'count': 'count'
+        'count': 'count',
+        'volume_id': 'volumeId'
     }
 
-    def __init__(self, volume_type=None, size=None, count=None):
+    def __init__(self, volume_type=None, size=None, count=None, volume_id=None):
         r"""VolumeVO
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class VolumeVO:
         :type size: str
         :param count: **参数解释**：磁盘个数。不指定默认值为1。 **取值范围**：不涉及。
         :type count: int
+        :param volume_id: **参数解释**：已挂载磁盘实例id。
+        :type volume_id: str
         """
         
         
@@ -44,12 +48,15 @@ class VolumeVO:
         self._volume_type = None
         self._size = None
         self._count = None
+        self._volume_id = None
         self.discriminator = None
 
         self.volume_type = volume_type
         self.size = size
         if count is not None:
             self.count = count
+        if volume_id is not None:
+            self.volume_id = volume_id
 
     @property
     def volume_type(self):
@@ -116,6 +123,28 @@ class VolumeVO:
         :type count: int
         """
         self._count = count
+
+    @property
+    def volume_id(self):
+        r"""Gets the volume_id of this VolumeVO.
+
+        **参数解释**：已挂载磁盘实例id。
+
+        :return: The volume_id of this VolumeVO.
+        :rtype: str
+        """
+        return self._volume_id
+
+    @volume_id.setter
+    def volume_id(self, volume_id):
+        r"""Sets the volume_id of this VolumeVO.
+
+        **参数解释**：已挂载磁盘实例id。
+
+        :param volume_id: The volume_id of this VolumeVO.
+        :type volume_id: str
+        """
+        self._volume_id = volume_id
 
     def to_dict(self):
         result = {}

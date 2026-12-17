@@ -57,13 +57,13 @@ class InvocationInfo:
         :type invocation_id: str
         :param instance_id: **参数解释**: 主机id **取值范围**: 1到64个字符的字符串，且只包含字母、数字和连字符 
         :type instance_id: str
-        :param instance_name: **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128] 
+        :param instance_name: **参数解释**: 主机名称，例如\&quot;test-agent\&quot; **取值范围**: 字符串长度范围为[1,128] 
         :type instance_name: str
         :param instance_type: **参数解释**: 主机类型，仅支持ECS弹性云服务器和BMS裸金属服务器 **取值范围**: - ECS: 弹性云服务器 - BMS：裸金属服务器 
         :type instance_type: str
-        :param intranet_ips: **参数解释**: 内网ip列表 
+        :param intranet_ips: **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
         :type intranet_ips: list[str]
-        :param elastic_ips: **参数解释**: 弹性公网ip列表 
+        :param elastic_ips: **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
         :type elastic_ips: list[str]
         :param invocation_type: **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 
         :type invocation_type: str
@@ -71,13 +71,13 @@ class InvocationInfo:
         :type invocation_status: str
         :param invocation_target: **参数解释**: 任务对象, 支持telescope监控 **取值范围**: - telescope: 主机监控插件telescope 
         :type invocation_target: str
-        :param create_time: **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        :param create_time: **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
         :type create_time: int
-        :param update_time: **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        :param update_time: **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
         :type update_time: int
-        :param current_version: **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64] 
+        :param current_version: **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64] 
         :type current_version: str
-        :param target_version: **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64] 
+        :param target_version: **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64] 
         :type target_version: str
         :param result_msg: **参数解释**: 任务执行结果信息 **取值范围**: 字符串长度范围为[1,5000] 
         :type result_msg: str
@@ -178,7 +178,7 @@ class InvocationInfo:
     def instance_name(self):
         r"""Gets the instance_name of this InvocationInfo.
 
-        **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128] 
+        **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128] 
 
         :return: The instance_name of this InvocationInfo.
         :rtype: str
@@ -189,7 +189,7 @@ class InvocationInfo:
     def instance_name(self, instance_name):
         r"""Sets the instance_name of this InvocationInfo.
 
-        **参数解释**: 主机名称 **取值范围**: 字符串长度范围为[1,128] 
+        **参数解释**: 主机名称，例如\"test-agent\" **取值范围**: 字符串长度范围为[1,128] 
 
         :param instance_name: The instance_name of this InvocationInfo.
         :type instance_name: str
@@ -222,7 +222,7 @@ class InvocationInfo:
     def intranet_ips(self):
         r"""Gets the intranet_ips of this InvocationInfo.
 
-        **参数解释**: 内网ip列表 
+        **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
 
         :return: The intranet_ips of this InvocationInfo.
         :rtype: list[str]
@@ -233,7 +233,7 @@ class InvocationInfo:
     def intranet_ips(self, intranet_ips):
         r"""Sets the intranet_ips of this InvocationInfo.
 
-        **参数解释**: 内网ip列表 
+        **参数解释**: 内网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
 
         :param intranet_ips: The intranet_ips of this InvocationInfo.
         :type intranet_ips: list[str]
@@ -244,7 +244,7 @@ class InvocationInfo:
     def elastic_ips(self):
         r"""Gets the elastic_ips of this InvocationInfo.
 
-        **参数解释**: 弹性公网ip列表 
+        **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
 
         :return: The elastic_ips of this InvocationInfo.
         :rtype: list[str]
@@ -255,7 +255,7 @@ class InvocationInfo:
     def elastic_ips(self, elastic_ips):
         r"""Sets the elastic_ips of this InvocationInfo.
 
-        **参数解释**: 弹性公网ip列表 
+        **参数解释**: 弹性公网ip列表 **约束限制**: 不涉及 **取值范围**: 数组长度范围为[0,10]，每个元素为仅由数字(0-9)和小数点(.)组成的字符串，字符串长度为[1,15] **默认取值**: 不涉及 
 
         :param elastic_ips: The elastic_ips of this InvocationInfo.
         :type elastic_ips: list[str]
@@ -332,7 +332,7 @@ class InvocationInfo:
     def create_time(self):
         r"""Gets the create_time of this InvocationInfo.
 
-        **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
 
         :return: The create_time of this InvocationInfo.
         :rtype: int
@@ -343,7 +343,7 @@ class InvocationInfo:
     def create_time(self, create_time):
         r"""Sets the create_time of this InvocationInfo.
 
-        **参数解释**: 任务创建时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        **参数解释**: 任务创建时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
 
         :param create_time: The create_time of this InvocationInfo.
         :type create_time: int
@@ -354,7 +354,7 @@ class InvocationInfo:
     def update_time(self):
         r"""Gets the update_time of this InvocationInfo.
 
-        **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
 
         :return: The update_time of this InvocationInfo.
         :rtype: int
@@ -365,7 +365,7 @@ class InvocationInfo:
     def update_time(self, update_time):
         r"""Sets the update_time of this InvocationInfo.
 
-        **参数解释**: 任务更新时间 **取值范围**: 数字范围为[1111111111111,9999999999999] 
+        **参数解释**: 任务更新时间，UNIX时间戳，单位毫秒 **取值范围**: 数字范围为[1111111111111,9999999999999] 
 
         :param update_time: The update_time of this InvocationInfo.
         :type update_time: int
@@ -376,7 +376,7 @@ class InvocationInfo:
     def current_version(self):
         r"""Gets the current_version of this InvocationInfo.
 
-        **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64] 
+        **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64] 
 
         :return: The current_version of this InvocationInfo.
         :rtype: str
@@ -387,7 +387,7 @@ class InvocationInfo:
     def current_version(self, current_version):
         r"""Sets the current_version of this InvocationInfo.
 
-        **参数解释**: 当前版本 **取值范围**: 字符串长度范围为[1,64] 
+        **参数解释**: 当前版本，例如：2.7.4 **取值范围**: 字符串长度范围为[1,64] 
 
         :param current_version: The current_version of this InvocationInfo.
         :type current_version: str
@@ -398,7 +398,7 @@ class InvocationInfo:
     def target_version(self):
         r"""Gets the target_version of this InvocationInfo.
 
-        **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64] 
+        **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64] 
 
         :return: The target_version of this InvocationInfo.
         :rtype: str
@@ -409,7 +409,7 @@ class InvocationInfo:
     def target_version(self, target_version):
         r"""Sets the target_version of this InvocationInfo.
 
-        **参数解释**: 目标版本 **取值范围**: 字符串长度范围为[1,64] 
+        **参数解释**: 目标版本，例如：2.7.6 **取值范围**: 字符串长度范围为[1,64] 
 
         :param target_version: The target_version of this InvocationInfo.
         :type target_version: str

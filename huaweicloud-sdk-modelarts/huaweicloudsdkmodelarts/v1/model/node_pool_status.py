@@ -15,29 +15,36 @@ class NodePoolStatus:
     sensitive_list = []
 
     openapi_types = {
-        'resources': 'NodePoolStatusResources'
+        'resources': 'NodePoolStatusResources',
+        'node_fragmentation': 'NodeFragmentation'
     }
 
     attribute_map = {
-        'resources': 'resources'
+        'resources': 'resources',
+        'node_fragmentation': 'nodeFragmentation'
     }
 
-    def __init__(self, resources=None):
+    def __init__(self, resources=None, node_fragmentation=None):
         r"""NodePoolStatus
 
         The model defined in huaweicloud sdk
 
         :param resources: 
         :type resources: :class:`huaweicloudsdkmodelarts.v1.NodePoolStatusResources`
+        :param node_fragmentation: 
+        :type node_fragmentation: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
         """
         
         
 
         self._resources = None
+        self._node_fragmentation = None
         self.discriminator = None
 
         if resources is not None:
             self.resources = resources
+        if node_fragmentation is not None:
+            self.node_fragmentation = node_fragmentation
 
     @property
     def resources(self):
@@ -56,6 +63,24 @@ class NodePoolStatus:
         :type resources: :class:`huaweicloudsdkmodelarts.v1.NodePoolStatusResources`
         """
         self._resources = resources
+
+    @property
+    def node_fragmentation(self):
+        r"""Gets the node_fragmentation of this NodePoolStatus.
+
+        :return: The node_fragmentation of this NodePoolStatus.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
+        """
+        return self._node_fragmentation
+
+    @node_fragmentation.setter
+    def node_fragmentation(self, node_fragmentation):
+        r"""Sets the node_fragmentation of this NodePoolStatus.
+
+        :param node_fragmentation: The node_fragmentation of this NodePoolStatus.
+        :type node_fragmentation: :class:`huaweicloudsdkmodelarts.v1.NodeFragmentation`
+        """
+        self._node_fragmentation = node_fragmentation
 
     def to_dict(self):
         result = {}

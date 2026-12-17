@@ -30,7 +30,9 @@ class ListAlarmHistoriesRequest:
         'offset': 'int',
         'limit': 'int',
         'order_by': 'str',
-        'mask_status': 'str'
+        'mask_status': 'str',
+        'dim_names': 'str',
+        'metric_name': 'str'
     }
 
     attribute_map = {
@@ -49,46 +51,52 @@ class ListAlarmHistoriesRequest:
         'offset': 'offset',
         'limit': 'limit',
         'order_by': 'order_by',
-        'mask_status': 'mask_status'
+        'mask_status': 'mask_status',
+        'dim_names': 'dim_names',
+        'metric_name': 'metric_name'
     }
 
-    def __init__(self, alarm_id=None, record_id=None, name=None, status=None, level=None, namespace=None, resource_id=None, _from=None, to=None, alarm_type=None, create_time_from=None, create_time_to=None, offset=None, limit=None, order_by=None, mask_status=None):
+    def __init__(self, alarm_id=None, record_id=None, name=None, status=None, level=None, namespace=None, resource_id=None, _from=None, to=None, alarm_type=None, create_time_from=None, create_time_to=None, offset=None, limit=None, order_by=None, mask_status=None, dim_names=None, metric_name=None):
         r"""ListAlarmHistoriesRequest
 
         The model defined in huaweicloud sdk
 
-        :param alarm_id: **参数解释**： 告警ID列表。告警ID：以al开头，后跟22位由字母或数字组成的字符串。 **约束限制**： 列表最大长度为50。 
+        :param alarm_id: **参数解释**： 告警规则ID列表。通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 列表最大长度为50。 
         :type alarm_id: list[str]
-        :param record_id: **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
+        :param record_id: **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。通过[[查询告警记录列表](https://support.huaweicloud.com/api-ces/ListAlarmHistories.html)](tag:hc)[[查询告警记录列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmHistories.html)](tag:hk)[[查询告警记录列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmHistories.html)](tag:hws_eu)[[查询告警记录列表](ListAlarmHistories.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警记录流水号。 **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
         :type record_id: str
-        :param name: **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 最大128字符长度。 **默认取值**： 不涉及。 
+        :param name: **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 **默认取值**： 不涉及。 
         :type name: str
-        :param status: **参数解释**： 告警规则状态列表。 **取值范围**： 告警规则状态：枚举值。 - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为[0,3] 
+        :param status: **参数解释**： 告警规则状态列表。 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为0到3个。 
         :type status: list[str]
-        :param level: **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
+        :param level: **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
         :type level: int
-        :param namespace: **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        :param namespace: **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 **默认取值**： 不涉及。 
         :type namespace: str
-        :param resource_id: **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为[0,2048]个字符。 **默认取值**： 不涉及。 
+        :param resource_id: **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为0到2048个字符。 **默认取值**： 不涉及。 
         :type resource_id: str
-        :param _from: **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        :param _from: **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
         :type _from: str
-        :param to: **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        :param to: **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
         :type to: str
-        :param alarm_type: **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值 - event: 查询事件类型告警 - metric: 查询指标类型告警。 **默认取值**： 不涉及。 
+        :param alarm_type: **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： - event：查询事件类型告警。 - metric：查询指标类型告警。 **默认取值**： 不涉及。 
         :type alarm_type: str
-        :param create_time_from: **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        :param create_time_from: **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
         :type create_time_from: str
-        :param create_time_to: **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        :param create_time_to: **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
         :type create_time_to: str
-        :param offset: **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000 **默认取值**： 0 
+        :param offset: **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000。 **默认取值**： 0 
         :type offset: int
-        :param limit: **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
+        :param limit: **参数解释**： 分页大小。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
         :type limit: int
-        :param order_by: **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
+        :param order_by: **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
         :type order_by: str
-        :param mask_status: **参数解释**： 告警规则屏蔽状态 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED 活跃告警 - MASKED 屏蔽告警 **默认取值**： 不涉及 
+        :param mask_status: **参数解释**： 告警规则屏蔽状态。 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED：活跃告警 - MASKED：屏蔽告警 **默认取值**： 不涉及 
         :type mask_status: str
+        :param dim_names: **参数解释**： 指标维度名称，举例：单维度场景：instance_id；多维度场景：instance_id,disk  **约束限制**： 不涉及 **取值范围**： 长度为0到1000个字符。 **默认取值**： 不涉及 
+        :type dim_names: str
+        :param metric_name: **参数解释**： 指标名称。 **约束限制**： 不涉及。 **取值范围**： 长度为1到256个字符。 **默认取值**： 不涉及。 
+        :type metric_name: str
         """
         
         
@@ -109,6 +117,8 @@ class ListAlarmHistoriesRequest:
         self._limit = None
         self._order_by = None
         self._mask_status = None
+        self._dim_names = None
+        self._metric_name = None
         self.discriminator = None
 
         if alarm_id is not None:
@@ -143,12 +153,16 @@ class ListAlarmHistoriesRequest:
             self.order_by = order_by
         if mask_status is not None:
             self.mask_status = mask_status
+        if dim_names is not None:
+            self.dim_names = dim_names
+        if metric_name is not None:
+            self.metric_name = metric_name
 
     @property
     def alarm_id(self):
         r"""Gets the alarm_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警ID列表。告警ID：以al开头，后跟22位由字母或数字组成的字符串。 **约束限制**： 列表最大长度为50。 
+        **参数解释**： 告警规则ID列表。通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 列表最大长度为50。 
 
         :return: The alarm_id of this ListAlarmHistoriesRequest.
         :rtype: list[str]
@@ -159,7 +173,7 @@ class ListAlarmHistoriesRequest:
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警ID列表。告警ID：以al开头，后跟22位由字母或数字组成的字符串。 **约束限制**： 列表最大长度为50。 
+        **参数解释**： 告警规则ID列表。通过[[查询告警规则列表（推荐）](https://support.huaweicloud.com/api-ces/ListAlarmRules.html)](tag:hc)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmRules.html)](tag:hk)[[查询告警规则列表（推荐）](https://support.huaweicloud.com/eu/api-ces/ListAlarmRules.html)](tag:hws_eu)[[查询告警规则列表（推荐）](ListAlarmRules.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警规则ID。 **约束限制**： 列表最大长度为50。 
 
         :param alarm_id: The alarm_id of this ListAlarmHistoriesRequest.
         :type alarm_id: list[str]
@@ -170,7 +184,7 @@ class ListAlarmHistoriesRequest:
     def record_id(self):
         r"""Gets the record_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
+        **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。通过[[查询告警记录列表](https://support.huaweicloud.com/api-ces/ListAlarmHistories.html)](tag:hc)[[查询告警记录列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmHistories.html)](tag:hk)[[查询告警记录列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmHistories.html)](tag:hws_eu)[[查询告警记录列表](ListAlarmHistories.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警记录流水号。 **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
 
         :return: The record_id of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -181,7 +195,7 @@ class ListAlarmHistoriesRequest:
     def record_id(self, record_id):
         r"""Sets the record_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999 更改为 ah251222T092004SAD2yARym **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
+        **参数解释**： 告警流水号。优化告警流水号生成规则，由之前的 ah1655717086704DEnBrJ999更改为ah260110T172316SmCFRcx7X。通过[[查询告警记录列表](https://support.huaweicloud.com/api-ces/ListAlarmHistories.html)](tag:hc)[[查询告警记录列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ListAlarmHistories.html)](tag:hk)[[查询告警记录列表](https://support.huaweicloud.com/eu/api-ces/ListAlarmHistories.html)](tag:hws_eu)[[查询告警记录列表](ListAlarmHistories.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)接口获取告警记录流水号。 **约束限制**： 不涉及。 **取值范围**： 以ah开头，后跟22位由字母或数字组成的字符串，字符串长度为24。 **默认取值**： 不涉及。 
 
         :param record_id: The record_id of this ListAlarmHistoriesRequest.
         :type record_id: str
@@ -192,7 +206,7 @@ class ListAlarmHistoriesRequest:
     def name(self):
         r"""Gets the name of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 最大128字符长度。 **默认取值**： 不涉及。 
+        **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 **默认取值**： 不涉及。 
 
         :return: The name of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -203,7 +217,7 @@ class ListAlarmHistoriesRequest:
     def name(self, name):
         r"""Sets the name of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 最大128字符长度。 **默认取值**： 不涉及。 
+        **参数解释**： 告警规则名称。 **约束限制**： 不涉及。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，长度1到128个字符。 **默认取值**： 不涉及。 
 
         :param name: The name of this ListAlarmHistoriesRequest.
         :type name: str
@@ -214,7 +228,7 @@ class ListAlarmHistoriesRequest:
     def status(self):
         r"""Gets the status of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则状态列表。 **取值范围**： 告警规则状态：枚举值。 - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为[0,3] 
+        **参数解释**： 告警规则状态列表。 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为0到3个。 
 
         :return: The status of this ListAlarmHistoriesRequest.
         :rtype: list[str]
@@ -225,7 +239,7 @@ class ListAlarmHistoriesRequest:
     def status(self, status):
         r"""Sets the status of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则状态列表。 **取值范围**： 告警规则状态：枚举值。 - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为[0,3] 
+        **参数解释**： 告警规则状态列表。 **取值范围**： - ok：已解决 - alarm：告警中 - invalid：已失效 - insufficient_data: 数据不足 - ok_manual: 已解决（手动） **约束限制**： 包含的告警规则状态对象数量为0到3个。 
 
         :param status: The status of this ListAlarmHistoriesRequest.
         :type status: list[str]
@@ -236,7 +250,7 @@ class ListAlarmHistoriesRequest:
     def level(self):
         r"""Gets the level of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
+        **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
 
         :return: The level of this ListAlarmHistoriesRequest.
         :rtype: int
@@ -247,7 +261,7 @@ class ListAlarmHistoriesRequest:
     def level(self, level):
         r"""Sets the level of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
+        **参数解释**： 告警级别。 **约束限制**： 不涉及。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 **默认取值**： 不涉及。 
 
         :param level: The level of this ListAlarmHistoriesRequest.
         :type level: int
@@ -258,7 +272,7 @@ class ListAlarmHistoriesRequest:
     def namespace(self):
         r"""Gets the namespace of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 **默认取值**： 不涉及。 
 
         :return: The namespace of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -269,7 +283,7 @@ class ListAlarmHistoriesRequest:
     def namespace(self, namespace):
         r"""Sets the namespace of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在 3 到 32个字符之间。 **默认取值**： 不涉及。 
+        **参数解释**： 查询服务的命名空间，各服务命名空间请参阅[[支持监控的服务列表](https://support.huaweicloud.com/api-ces/ces_03_0059.html)](tag:hc)[[支持监控的服务列表](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0059.html)](tag:hk)[[支持监控的服务列表](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0059.html)](tag:hws_eu)[[支持监控的服务列表](ces_03_0059.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。 **约束限制**： 不涉及。 **取值范围**： 格式为service.item，如SYS.ECS（弹性云服务器）；service和item必须是字符串，必须以字母开头，只能包含0-9/a-z/A-Z/_。字符串的长度必须在3到32个字符之间。 **默认取值**： 不涉及。 
 
         :param namespace: The namespace of this ListAlarmHistoriesRequest.
         :type namespace: str
@@ -280,7 +294,7 @@ class ListAlarmHistoriesRequest:
     def resource_id(self):
         r"""Gets the resource_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为[0,2048]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为0到2048个字符。 **默认取值**： 不涉及。 
 
         :return: The resource_id of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -291,7 +305,7 @@ class ListAlarmHistoriesRequest:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为[0,2048]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 告警资源ID。 **约束限制**： 不涉及。 **取值范围**： 多维度情况按字母升序排列并使用逗号分隔。长度为0到2048个字符。 **默认取值**： 不涉及。 
 
         :param resource_id: The resource_id of this ListAlarmHistoriesRequest.
         :type resource_id: str
@@ -302,7 +316,7 @@ class ListAlarmHistoriesRequest:
     def _from(self):
         r"""Gets the _from of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :return: The _from of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -313,7 +327,7 @@ class ListAlarmHistoriesRequest:
     def _from(self, _from):
         r"""Sets the _from of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的起始更新时间，例如：2022-02-10T10:05:46+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :param _from: The _from of this ListAlarmHistoriesRequest.
         :type _from: str
@@ -324,7 +338,7 @@ class ListAlarmHistoriesRequest:
     def to(self):
         r"""Gets the to of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :return: The to of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -335,7 +349,7 @@ class ListAlarmHistoriesRequest:
     def to(self, to):
         r"""Sets the to of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的截止更新时间，例如：2022-02-10T10:05:47+08:00。当传入的from和to不符合日期格式时，默认是查询最近一周的数据。from和to是根据end_time过滤，而不是begin_time。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :param to: The to of this ListAlarmHistoriesRequest.
         :type to: str
@@ -346,7 +360,7 @@ class ListAlarmHistoriesRequest:
     def alarm_type(self):
         r"""Gets the alarm_type of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值 - event: 查询事件类型告警 - metric: 查询指标类型告警。 **默认取值**： 不涉及。 
+        **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： - event：查询事件类型告警。 - metric：查询指标类型告警。 **默认取值**： 不涉及。 
 
         :return: The alarm_type of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -357,7 +371,7 @@ class ListAlarmHistoriesRequest:
     def alarm_type(self, alarm_type):
         r"""Sets the alarm_type of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： 枚举值 - event: 查询事件类型告警 - metric: 查询指标类型告警。 **默认取值**： 不涉及。 
+        **参数解释**： 告警类型。 **约束限制**： 不涉及。 **取值范围**： - event：查询事件类型告警。 - metric：查询指标类型告警。 **默认取值**： 不涉及。 
 
         :param alarm_type: The alarm_type of this ListAlarmHistoriesRequest.
         :type alarm_type: str
@@ -368,7 +382,7 @@ class ListAlarmHistoriesRequest:
     def create_time_from(self):
         r"""Gets the create_time_from of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :return: The create_time_from of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -379,7 +393,7 @@ class ListAlarmHistoriesRequest:
     def create_time_from(self, create_time_from):
         r"""Sets the create_time_from of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的起始创建时间，例如：2022-02-10T10:05:46+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :param create_time_from: The create_time_from of this ListAlarmHistoriesRequest.
         :type create_time_from: str
@@ -390,7 +404,7 @@ class ListAlarmHistoriesRequest:
     def create_time_to(self):
         r"""Gets the create_time_to of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :return: The create_time_to of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -401,7 +415,7 @@ class ListAlarmHistoriesRequest:
     def create_time_to(self, create_time_to):
         r"""Sets the create_time_to of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为[0,64]个字符。 **默认取值**： 不涉及。 
+        **参数解释**： 查询告警记录的截止创建时间，例如：2022-02-10T10:05:47+08:00。 **约束限制**： 不涉及。 **取值范围**： 长度为0到64个字符。 **默认取值**： 不涉及。 
 
         :param create_time_to: The create_time_to of this ListAlarmHistoriesRequest.
         :type create_time_to: str
@@ -412,7 +426,7 @@ class ListAlarmHistoriesRequest:
     def offset(self):
         r"""Gets the offset of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000 **默认取值**： 0 
+        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000。 **默认取值**： 0 
 
         :return: The offset of this ListAlarmHistoriesRequest.
         :rtype: int
@@ -423,7 +437,7 @@ class ListAlarmHistoriesRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000 **默认取值**： 0 
+        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为0，最大值为1000000000。 **默认取值**： 0 
 
         :param offset: The offset of this ListAlarmHistoriesRequest.
         :type offset: int
@@ -434,7 +448,7 @@ class ListAlarmHistoriesRequest:
     def limit(self):
         r"""Gets the limit of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
+        **参数解释**： 分页大小。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
 
         :return: The limit of this ListAlarmHistoriesRequest.
         :rtype: int
@@ -445,7 +459,7 @@ class ListAlarmHistoriesRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 分页偏移量。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
+        **参数解释**： 分页大小。 **约束限制**： 不涉及。 **取值范围**： 整数，最小值为1，最大值为100 **默认取值**： 100 
 
         :param limit: The limit of this ListAlarmHistoriesRequest.
         :type limit: int
@@ -456,7 +470,7 @@ class ListAlarmHistoriesRequest:
     def order_by(self):
         r"""Gets the order_by of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
+        **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
 
         :return: The order_by of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -467,7 +481,7 @@ class ListAlarmHistoriesRequest:
     def order_by(self, order_by):
         r"""Sets the order_by of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： 枚举值。 - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
+        **参数解释**： 按关键字排序。 **约束限制**： 不涉及。 **取值范围**： - first_alarm_time: 告警产生时间 - update_time: 更新时间 - alarm_level: 告警级别 - record_id: 表记录主键 **默认取值**： update_time 
 
         :param order_by: The order_by of this ListAlarmHistoriesRequest.
         :type order_by: str
@@ -478,7 +492,7 @@ class ListAlarmHistoriesRequest:
     def mask_status(self):
         r"""Gets the mask_status of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则屏蔽状态 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED 活跃告警 - MASKED 屏蔽告警 **默认取值**： 不涉及 
+        **参数解释**： 告警规则屏蔽状态。 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED：活跃告警 - MASKED：屏蔽告警 **默认取值**： 不涉及 
 
         :return: The mask_status of this ListAlarmHistoriesRequest.
         :rtype: str
@@ -489,12 +503,56 @@ class ListAlarmHistoriesRequest:
     def mask_status(self, mask_status):
         r"""Sets the mask_status of this ListAlarmHistoriesRequest.
 
-        **参数解释**： 告警规则屏蔽状态 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED 活跃告警 - MASKED 屏蔽告警 **默认取值**： 不涉及 
+        **参数解释**： 告警规则屏蔽状态。 **约束限制**： 不涉及。 **取值范围**： - UN_MASKED：活跃告警 - MASKED：屏蔽告警 **默认取值**： 不涉及 
 
         :param mask_status: The mask_status of this ListAlarmHistoriesRequest.
         :type mask_status: str
         """
         self._mask_status = mask_status
+
+    @property
+    def dim_names(self):
+        r"""Gets the dim_names of this ListAlarmHistoriesRequest.
+
+        **参数解释**： 指标维度名称，举例：单维度场景：instance_id；多维度场景：instance_id,disk  **约束限制**： 不涉及 **取值范围**： 长度为0到1000个字符。 **默认取值**： 不涉及 
+
+        :return: The dim_names of this ListAlarmHistoriesRequest.
+        :rtype: str
+        """
+        return self._dim_names
+
+    @dim_names.setter
+    def dim_names(self, dim_names):
+        r"""Sets the dim_names of this ListAlarmHistoriesRequest.
+
+        **参数解释**： 指标维度名称，举例：单维度场景：instance_id；多维度场景：instance_id,disk  **约束限制**： 不涉及 **取值范围**： 长度为0到1000个字符。 **默认取值**： 不涉及 
+
+        :param dim_names: The dim_names of this ListAlarmHistoriesRequest.
+        :type dim_names: str
+        """
+        self._dim_names = dim_names
+
+    @property
+    def metric_name(self):
+        r"""Gets the metric_name of this ListAlarmHistoriesRequest.
+
+        **参数解释**： 指标名称。 **约束限制**： 不涉及。 **取值范围**： 长度为1到256个字符。 **默认取值**： 不涉及。 
+
+        :return: The metric_name of this ListAlarmHistoriesRequest.
+        :rtype: str
+        """
+        return self._metric_name
+
+    @metric_name.setter
+    def metric_name(self, metric_name):
+        r"""Sets the metric_name of this ListAlarmHistoriesRequest.
+
+        **参数解释**： 指标名称。 **约束限制**： 不涉及。 **取值范围**： 长度为1到256个字符。 **默认取值**： 不涉及。 
+
+        :param metric_name: The metric_name of this ListAlarmHistoriesRequest.
+        :type metric_name: str
+        """
+        self._metric_name = metric_name
 
     def to_dict(self):
         result = {}

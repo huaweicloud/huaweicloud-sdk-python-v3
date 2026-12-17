@@ -43,23 +43,23 @@ class EndpointResp:
 
         The model defined in huaweicloud sdk
 
-        :param id: 终端节点的ID，UUID形式的一个资源标识。
+        :param id: **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
         :type id: str
-        :param name: 终端节点的名称。
+        :param name: **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
         :type name: str
-        :param direction: 终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        :param direction: **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
         :type direction: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
         :type status: str
-        :param vpc_id: 终端节点所属的VPC ID。
+        :param vpc_id: **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
         :type vpc_id: str
-        :param ipaddress_count: 该终端节点下的IP地址数量。
+        :param ipaddress_count: **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
         :type ipaddress_count: int
-        :param resolver_rule_count: 该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+        :param resolver_rule_count: **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
         :type resolver_rule_count: int
-        :param create_time: 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param create_time: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type create_time: str
-        :param update_time: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param update_time: **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type update_time: str
         """
         
@@ -99,7 +99,7 @@ class EndpointResp:
     def id(self):
         r"""Gets the id of this EndpointResp.
 
-        终端节点的ID，UUID形式的一个资源标识。
+        **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
 
         :return: The id of this EndpointResp.
         :rtype: str
@@ -110,7 +110,7 @@ class EndpointResp:
     def id(self, id):
         r"""Sets the id of this EndpointResp.
 
-        终端节点的ID，UUID形式的一个资源标识。
+        **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
 
         :param id: The id of this EndpointResp.
         :type id: str
@@ -121,7 +121,7 @@ class EndpointResp:
     def name(self):
         r"""Gets the name of this EndpointResp.
 
-        终端节点的名称。
+        **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
 
         :return: The name of this EndpointResp.
         :rtype: str
@@ -132,7 +132,7 @@ class EndpointResp:
     def name(self, name):
         r"""Sets the name of this EndpointResp.
 
-        终端节点的名称。
+        **参数解释：** 终端节点的名称。 **取值范围：** 不涉及。
 
         :param name: The name of this EndpointResp.
         :type name: str
@@ -143,7 +143,7 @@ class EndpointResp:
     def direction(self):
         r"""Gets the direction of this EndpointResp.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
 
         :return: The direction of this EndpointResp.
         :rtype: str
@@ -154,7 +154,7 @@ class EndpointResp:
     def direction(self, direction):
         r"""Sets the direction of this EndpointResp.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。
 
         :param direction: The direction of this EndpointResp.
         :type direction: str
@@ -187,7 +187,7 @@ class EndpointResp:
     def vpc_id(self):
         r"""Gets the vpc_id of this EndpointResp.
 
-        终端节点所属的VPC ID。
+        **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
 
         :return: The vpc_id of this EndpointResp.
         :rtype: str
@@ -198,7 +198,7 @@ class EndpointResp:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this EndpointResp.
 
-        终端节点所属的VPC ID。
+        **参数解释：** 终端节点所属的VPC ID。 **取值范围：** 不涉及。
 
         :param vpc_id: The vpc_id of this EndpointResp.
         :type vpc_id: str
@@ -209,7 +209,7 @@ class EndpointResp:
     def ipaddress_count(self):
         r"""Gets the ipaddress_count of this EndpointResp.
 
-        该终端节点下的IP地址数量。
+        **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
 
         :return: The ipaddress_count of this EndpointResp.
         :rtype: int
@@ -220,7 +220,7 @@ class EndpointResp:
     def ipaddress_count(self, ipaddress_count):
         r"""Sets the ipaddress_count of this EndpointResp.
 
-        该终端节点下的IP地址数量。
+        **参数解释：** 该终端节点下的IP地址数量。 **取值范围：** 不涉及。
 
         :param ipaddress_count: The ipaddress_count of this EndpointResp.
         :type ipaddress_count: int
@@ -231,7 +231,7 @@ class EndpointResp:
     def resolver_rule_count(self):
         r"""Gets the resolver_rule_count of this EndpointResp.
 
-        该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+        **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
 
         :return: The resolver_rule_count of this EndpointResp.
         :rtype: int
@@ -242,7 +242,7 @@ class EndpointResp:
     def resolver_rule_count(self, resolver_rule_count):
         r"""Sets the resolver_rule_count of this EndpointResp.
 
-        该终端节点下的转发规则数量。 仅创建出站终端节点时返回该参数。
+        **参数解释：** 该终端节点下的转发规则数量。 **取值范围：** 不涉及。
 
         :param resolver_rule_count: The resolver_rule_count of this EndpointResp.
         :type resolver_rule_count: int
@@ -253,7 +253,7 @@ class EndpointResp:
     def create_time(self):
         r"""Gets the create_time of this EndpointResp.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The create_time of this EndpointResp.
         :rtype: str
@@ -264,7 +264,7 @@ class EndpointResp:
     def create_time(self, create_time):
         r"""Sets the create_time of this EndpointResp.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param create_time: The create_time of this EndpointResp.
         :type create_time: str
@@ -275,7 +275,7 @@ class EndpointResp:
     def update_time(self):
         r"""Gets the update_time of this EndpointResp.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The update_time of this EndpointResp.
         :rtype: str
@@ -286,7 +286,7 @@ class EndpointResp:
     def update_time(self, update_time):
         r"""Sets the update_time of this EndpointResp.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param update_time: The update_time of this EndpointResp.
         :type update_time: str

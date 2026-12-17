@@ -17,6 +17,7 @@ class AIApplicationListItem:
     openapi_types = {
         'id': 'str',
         'name': 'str',
+        'mode': 'str',
         'status': 'str',
         'managed_instance_id': 'str'
     }
@@ -24,11 +25,12 @@ class AIApplicationListItem:
     attribute_map = {
         'id': 'id',
         'name': 'name',
+        'mode': 'mode',
         'status': 'status',
         'managed_instance_id': 'managed_instance_id'
     }
 
-    def __init__(self, id=None, name=None, status=None, managed_instance_id=None):
+    def __init__(self, id=None, name=None, mode=None, status=None, managed_instance_id=None):
         r"""AIApplicationListItem
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class AIApplicationListItem:
         :type id: str
         :param name: 
         :type name: str
+        :param mode: 部署模式。Single为单机，Ha为主备。
+        :type mode: str
         :param status: 
         :type status: str
         :param managed_instance_id: 关联的PG实例ID。
@@ -47,6 +51,7 @@ class AIApplicationListItem:
 
         self._id = None
         self._name = None
+        self._mode = None
         self._status = None
         self._managed_instance_id = None
         self.discriminator = None
@@ -55,6 +60,8 @@ class AIApplicationListItem:
             self.id = id
         if name is not None:
             self.name = name
+        if mode is not None:
+            self.mode = mode
         if status is not None:
             self.status = status
         if managed_instance_id is not None:
@@ -95,6 +102,28 @@ class AIApplicationListItem:
         :type name: str
         """
         self._name = name
+
+    @property
+    def mode(self):
+        r"""Gets the mode of this AIApplicationListItem.
+
+        部署模式。Single为单机，Ha为主备。
+
+        :return: The mode of this AIApplicationListItem.
+        :rtype: str
+        """
+        return self._mode
+
+    @mode.setter
+    def mode(self, mode):
+        r"""Sets the mode of this AIApplicationListItem.
+
+        部署模式。Single为单机，Ha为主备。
+
+        :param mode: The mode of this AIApplicationListItem.
+        :type mode: str
+        """
+        self._mode = mode
 
     @property
     def status(self):

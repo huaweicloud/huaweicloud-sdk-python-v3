@@ -41,7 +41,7 @@ class BatchCreateInvocationRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param instance_ids: **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100] 
+        :param instance_ids: **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100] 
         :type instance_ids: list[str]
         :param invocation_type: **参数解释**: 任务类型 **取值范围**: - INSTALL：安装 - UPDATE：升级 - ROLLBACK：回滚 - RETRY：重试 - SET_REMOTE_INSTALLER：设置远程安装主机 - REMOTE_INSTALL：执行远程安装 
         :type invocation_type: str
@@ -91,7 +91,7 @@ class BatchCreateInvocationRequestBody:
     def instance_ids(self):
         r"""Gets the instance_ids of this BatchCreateInvocationRequestBody.
 
-        **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100] 
+        **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100] 
 
         :return: The instance_ids of this BatchCreateInvocationRequestBody.
         :rtype: list[str]
@@ -102,7 +102,7 @@ class BatchCreateInvocationRequestBody:
     def instance_ids(self, instance_ids):
         r"""Sets the instance_ids of this BatchCreateInvocationRequestBody.
 
-        **参数解释**: 主机id列表（INSTALL和UPDATE时必须） **取值范围**: 数组长度范围为[1,100] 
+        **参数解释**: 主机id列表（INSTALL和UPDATE时如果不传，则进行全量安装/升级。） **取值范围**: 数组长度范围为[0,100] 
 
         :param instance_ids: The instance_ids of this BatchCreateInvocationRequestBody.
         :type instance_ids: list[str]

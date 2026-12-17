@@ -19,9 +19,12 @@ class InferDeploymentVersionItemResp:
         'version': 'str',
         'version_status': 'str',
         'description': 'str',
-        'create_at': 'datetime',
-        'update_at': 'datetime',
-        'deploy_type': 'str'
+        'create_at': 'int',
+        'update_at': 'int',
+        'deploy_type': 'str',
+        'status': 'str',
+        'async_scheduling': 'bool',
+        'scheduler_order': 'str'
     }
 
     attribute_map = {
@@ -31,10 +34,13 @@ class InferDeploymentVersionItemResp:
         'description': 'description',
         'create_at': 'create_at',
         'update_at': 'update_at',
-        'deploy_type': 'deploy_type'
+        'deploy_type': 'deploy_type',
+        'status': 'status',
+        'async_scheduling': 'async_scheduling',
+        'scheduler_order': 'scheduler_order'
     }
 
-    def __init__(self, infer_name=None, version=None, version_status=None, description=None, create_at=None, update_at=None, deploy_type=None):
+    def __init__(self, infer_name=None, version=None, version_status=None, description=None, create_at=None, update_at=None, deploy_type=None, status=None, async_scheduling=None, scheduler_order=None):
         r"""InferDeploymentVersionItemResp
 
         The model defined in huaweicloud sdk
@@ -48,11 +54,17 @@ class InferDeploymentVersionItemResp:
         :param description: **参数解释：** 版本描述 **取值范围：** 不涉及。
         :type description: str
         :param create_at: **参数解释：** 创建时间 **取值范围：** 不涉及。
-        :type create_at: datetime
+        :type create_at: int
         :param update_at: **参数解释：** 更新时间 **取值范围：** 不涉及。
-        :type update_at: datetime
+        :type update_at: int
         :param deploy_type: **参数解释：** 部署类型。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
         :type deploy_type: str
+        :param status: **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+        :type status: str
+        :param async_scheduling: **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+        :type async_scheduling: bool
+        :param scheduler_order: **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+        :type scheduler_order: str
         """
         
         
@@ -64,6 +76,9 @@ class InferDeploymentVersionItemResp:
         self._create_at = None
         self._update_at = None
         self._deploy_type = None
+        self._status = None
+        self._async_scheduling = None
+        self._scheduler_order = None
         self.discriminator = None
 
         if infer_name is not None:
@@ -80,6 +95,12 @@ class InferDeploymentVersionItemResp:
             self.update_at = update_at
         if deploy_type is not None:
             self.deploy_type = deploy_type
+        if status is not None:
+            self.status = status
+        if async_scheduling is not None:
+            self.async_scheduling = async_scheduling
+        if scheduler_order is not None:
+            self.scheduler_order = scheduler_order
 
     @property
     def infer_name(self):
@@ -176,7 +197,7 @@ class InferDeploymentVersionItemResp:
         **参数解释：** 创建时间 **取值范围：** 不涉及。
 
         :return: The create_at of this InferDeploymentVersionItemResp.
-        :rtype: datetime
+        :rtype: int
         """
         return self._create_at
 
@@ -187,7 +208,7 @@ class InferDeploymentVersionItemResp:
         **参数解释：** 创建时间 **取值范围：** 不涉及。
 
         :param create_at: The create_at of this InferDeploymentVersionItemResp.
-        :type create_at: datetime
+        :type create_at: int
         """
         self._create_at = create_at
 
@@ -198,7 +219,7 @@ class InferDeploymentVersionItemResp:
         **参数解释：** 更新时间 **取值范围：** 不涉及。
 
         :return: The update_at of this InferDeploymentVersionItemResp.
-        :rtype: datetime
+        :rtype: int
         """
         return self._update_at
 
@@ -209,7 +230,7 @@ class InferDeploymentVersionItemResp:
         **参数解释：** 更新时间 **取值范围：** 不涉及。
 
         :param update_at: The update_at of this InferDeploymentVersionItemResp.
-        :type update_at: datetime
+        :type update_at: int
         """
         self._update_at = update_at
 
@@ -234,6 +255,72 @@ class InferDeploymentVersionItemResp:
         :type deploy_type: str
         """
         self._deploy_type = deploy_type
+
+    @property
+    def status(self):
+        r"""Gets the status of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+
+        :return: The status of this InferDeploymentVersionItemResp.
+        :rtype: str
+        """
+        return self._status
+
+    @status.setter
+    def status(self, status):
+        r"""Sets the status of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 此部署版本号下部署的状态。 **取值范围：** 不涉及。
+
+        :param status: The status of this InferDeploymentVersionItemResp.
+        :type status: str
+        """
+        self._status = status
+
+    @property
+    def async_scheduling(self):
+        r"""Gets the async_scheduling of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :return: The async_scheduling of this InferDeploymentVersionItemResp.
+        :rtype: bool
+        """
+        return self._async_scheduling
+
+    @async_scheduling.setter
+    def async_scheduling(self, async_scheduling):
+        r"""Sets the async_scheduling of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :param async_scheduling: The async_scheduling of this InferDeploymentVersionItemResp.
+        :type async_scheduling: bool
+        """
+        self._async_scheduling = async_scheduling
+
+    @property
+    def scheduler_order(self):
+        r"""Gets the scheduler_order of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :return: The scheduler_order of this InferDeploymentVersionItemResp.
+        :rtype: str
+        """
+        return self._scheduler_order
+
+    @scheduler_order.setter
+    def scheduler_order(self, scheduler_order):
+        r"""Sets the scheduler_order of this InferDeploymentVersionItemResp.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :param scheduler_order: The scheduler_order of this InferDeploymentVersionItemResp.
+        :type scheduler_order: str
+        """
+        self._scheduler_order = scheduler_order
 
     def to_dict(self):
         result = {}

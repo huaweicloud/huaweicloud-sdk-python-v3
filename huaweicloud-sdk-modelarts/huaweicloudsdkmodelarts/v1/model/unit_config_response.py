@@ -101,7 +101,7 @@ class UnitConfigResponse:
         :type dumps: list[:class:`huaweicloudsdkmodelarts.v1.DumpResponse`]
         :param count: **参数解释：** 配置实例个数。 **取值范围：** 不涉及。
         :type count: int
-        :param cpu_affinity: **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        :param cpu_affinity: **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
         :type cpu_affinity: bool
         :param group_count: **参数解释：** 单元副本数，当部署类型deploy_type为SINGLE或工作负载类型workload_type为DEPLOYMENT时，该参数无效。 **取值范围：** [1, 100] 或者为空。 **默认取值：** 默认值为1。
         :type group_count: int
@@ -458,7 +458,7 @@ class UnitConfigResponse:
     def cpu_affinity(self):
         r"""Gets the cpu_affinity of this UnitConfigResponse.
 
-        **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
 
         :return: The cpu_affinity of this UnitConfigResponse.
         :rtype: bool
@@ -469,7 +469,7 @@ class UnitConfigResponse:
     def cpu_affinity(self, cpu_affinity):
         r"""Sets the cpu_affinity of this UnitConfigResponse.
 
-        **参数解释：** 表示是否启用绑核加速。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。
+        **参数解释：** 表示是否启用绑核加速。 **约束限制：** 启用绑核加速仅支持A2/A3系列专属池，且卡数为8的倍数。 **取值范围：** - true：启用绑核加速。 - false：不启用绑核加速。 **默认取值：** false。
 
         :param cpu_affinity: The cpu_affinity of this UnitConfigResponse.
         :type cpu_affinity: bool

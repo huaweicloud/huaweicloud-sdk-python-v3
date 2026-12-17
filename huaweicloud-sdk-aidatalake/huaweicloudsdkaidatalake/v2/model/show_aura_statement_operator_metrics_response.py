@@ -16,29 +16,36 @@ class ShowAuraStatementOperatorMetricsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
-        'body': 'list[AuraStatementOperatorMetrics]'
+        'body': 'list[AuraStatementOperatorMetrics]',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
-        'body': 'body'
+        'body': 'body',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, body=None):
+    def __init__(self, body=None, x_request_id=None):
         r"""ShowAuraStatementOperatorMetricsResponse
 
         The model defined in huaweicloud sdk
 
         :param body: 
         :type body: list[:class:`huaweicloudsdkaidatalake.v2.AuraStatementOperatorMetrics`]
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
 
         self._body = None
+        self._x_request_id = None
         self.discriminator = None
 
         if body is not None:
             self.body = body
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def body(self):
@@ -57,6 +64,24 @@ class ShowAuraStatementOperatorMetricsResponse(SdkResponse):
         :type body: list[:class:`huaweicloudsdkaidatalake.v2.AuraStatementOperatorMetrics`]
         """
         self._body = body
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ShowAuraStatementOperatorMetricsResponse.
+
+        :return: The x_request_id of this ShowAuraStatementOperatorMetricsResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ShowAuraStatementOperatorMetricsResponse.
+
+        :param x_request_id: The x_request_id of this ShowAuraStatementOperatorMetricsResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

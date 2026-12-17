@@ -16,21 +16,25 @@ class BatchDeleteRecordSetsResponse(SdkResponse):
     sensitive_list = []
 
     openapi_types = {
+        'links': 'Link',
         'recordsets': 'list[RecordsetData]',
         'metadata': 'Metadata'
     }
 
     attribute_map = {
+        'links': 'links',
         'recordsets': 'recordsets',
         'metadata': 'metadata'
     }
 
-    def __init__(self, recordsets=None, metadata=None):
+    def __init__(self, links=None, recordsets=None, metadata=None):
         r"""BatchDeleteRecordSetsResponse
 
         The model defined in huaweicloud sdk
 
-        :param recordsets: **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        :param links: 
+        :type links: :class:`huaweicloudsdkdns.v2.Link`
+        :param recordsets: **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -38,20 +42,41 @@ class BatchDeleteRecordSetsResponse(SdkResponse):
         
         super().__init__()
 
+        self._links = None
         self._recordsets = None
         self._metadata = None
         self.discriminator = None
 
+        if links is not None:
+            self.links = links
         if recordsets is not None:
             self.recordsets = recordsets
         if metadata is not None:
             self.metadata = metadata
 
     @property
+    def links(self):
+        r"""Gets the links of this BatchDeleteRecordSetsResponse.
+
+        :return: The links of this BatchDeleteRecordSetsResponse.
+        :rtype: :class:`huaweicloudsdkdns.v2.Link`
+        """
+        return self._links
+
+    @links.setter
+    def links(self, links):
+        r"""Sets the links of this BatchDeleteRecordSetsResponse.
+
+        :param links: The links of this BatchDeleteRecordSetsResponse.
+        :type links: :class:`huaweicloudsdkdns.v2.Link`
+        """
+        self._links = links
+
+    @property
     def recordsets(self):
         r"""Gets the recordsets of this BatchDeleteRecordSetsResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
 
         :return: The recordsets of this BatchDeleteRecordSetsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]
@@ -62,7 +87,7 @@ class BatchDeleteRecordSetsResponse(SdkResponse):
     def recordsets(self, recordsets):
         r"""Sets the recordsets of this BatchDeleteRecordSetsResponse.
 
-        **参数解释：** 记录集列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 记录集列表信息。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。
 
         :param recordsets: The recordsets of this BatchDeleteRecordSetsResponse.
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.RecordsetData`]

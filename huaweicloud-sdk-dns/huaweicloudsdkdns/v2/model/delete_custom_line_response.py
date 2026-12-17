@@ -40,19 +40,19 @@ class DeleteCustomLineResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param line_id: 解析线路ID。
+        :param line_id: **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
         :type line_id: str
-        :param name: 解析线路名称。
+        :param name: **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
         :type name: str
-        :param ip_segments: IP地址段。
+        :param ip_segments: **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
         :type ip_segments: list[str]
-        :param created_at: 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param created_at: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
-        :param updated_at: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param updated_at: **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ERROR：失败
         :type status: str
-        :param description: 自定义线路的描述信息。
+        :param description: **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
         :type description: str
         """
         
@@ -86,7 +86,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def line_id(self):
         r"""Gets the line_id of this DeleteCustomLineResponse.
 
-        解析线路ID。
+        **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
 
         :return: The line_id of this DeleteCustomLineResponse.
         :rtype: str
@@ -97,7 +97,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def line_id(self, line_id):
         r"""Sets the line_id of this DeleteCustomLineResponse.
 
-        解析线路ID。
+        **参数解释：** 解析线路ID。 **取值范围：** 不涉及。
 
         :param line_id: The line_id of this DeleteCustomLineResponse.
         :type line_id: str
@@ -108,7 +108,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def name(self):
         r"""Gets the name of this DeleteCustomLineResponse.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
 
         :return: The name of this DeleteCustomLineResponse.
         :rtype: str
@@ -119,7 +119,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def name(self, name):
         r"""Sets the name of this DeleteCustomLineResponse.
 
-        解析线路名称。
+        **参数解释：** 解析线路名称。 **取值范围：** 不涉及。
 
         :param name: The name of this DeleteCustomLineResponse.
         :type name: str
@@ -130,7 +130,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def ip_segments(self):
         r"""Gets the ip_segments of this DeleteCustomLineResponse.
 
-        IP地址段。
+        **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
 
         :return: The ip_segments of this DeleteCustomLineResponse.
         :rtype: list[str]
@@ -141,7 +141,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def ip_segments(self, ip_segments):
         r"""Sets the ip_segments of this DeleteCustomLineResponse.
 
-        IP地址段。
+        **参数解释：** IP地址段。 该字段为字符串数组，每个元素为一个IP地址段，用于自定义线路的IP解析范围。
 
         :param ip_segments: The ip_segments of this DeleteCustomLineResponse.
         :type ip_segments: list[str]
@@ -152,7 +152,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this DeleteCustomLineResponse.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this DeleteCustomLineResponse.
         :rtype: str
@@ -163,7 +163,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this DeleteCustomLineResponse.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this DeleteCustomLineResponse.
         :type created_at: str
@@ -174,7 +174,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this DeleteCustomLineResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this DeleteCustomLineResponse.
         :rtype: str
@@ -185,7 +185,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this DeleteCustomLineResponse.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this DeleteCustomLineResponse.
         :type updated_at: str
@@ -218,7 +218,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def description(self):
         r"""Gets the description of this DeleteCustomLineResponse.
 
-        自定义线路的描述信息。
+        **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
 
         :return: The description of this DeleteCustomLineResponse.
         :rtype: str
@@ -229,7 +229,7 @@ class DeleteCustomLineResponse(SdkResponse):
     def description(self, description):
         r"""Sets the description of this DeleteCustomLineResponse.
 
-        自定义线路的描述信息。
+        **参数解释：** 自定义线路的描述信息。 **取值范围：** 不涉及。
 
         :param description: The description of this DeleteCustomLineResponse.
         :type description: str

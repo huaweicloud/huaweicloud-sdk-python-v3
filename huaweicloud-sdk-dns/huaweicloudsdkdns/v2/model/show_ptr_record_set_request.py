@@ -29,9 +29,9 @@ class ShowPtrRecordSetRequest:
 
         The model defined in huaweicloud sdk
 
-        :param region: 租户的区域信息。 
+        :param region: **参数解释：** 租户的区域信息。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type region: str
-        :param floatingip_id: 弹性公网IP（EIP）的ID。
+        :param floatingip_id: **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type floatingip_id: str
         """
         
@@ -48,7 +48,7 @@ class ShowPtrRecordSetRequest:
     def region(self):
         r"""Gets the region of this ShowPtrRecordSetRequest.
 
-        租户的区域信息。 
+        **参数解释：** 租户的区域信息。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The region of this ShowPtrRecordSetRequest.
         :rtype: str
@@ -59,7 +59,7 @@ class ShowPtrRecordSetRequest:
     def region(self, region):
         r"""Sets the region of this ShowPtrRecordSetRequest.
 
-        租户的区域信息。 
+        **参数解释：** 租户的区域信息。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param region: The region of this ShowPtrRecordSetRequest.
         :type region: str
@@ -70,7 +70,7 @@ class ShowPtrRecordSetRequest:
     def floatingip_id(self):
         r"""Gets the floatingip_id of this ShowPtrRecordSetRequest.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The floatingip_id of this ShowPtrRecordSetRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class ShowPtrRecordSetRequest:
     def floatingip_id(self, floatingip_id):
         r"""Sets the floatingip_id of this ShowPtrRecordSetRequest.
 
-        弹性公网IP（EIP）的ID。
+        **参数解释：** 弹性公网IP（EIP）的ID。 获取方式：通过查询弹性公网IP列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param floatingip_id: The floatingip_id of this ShowPtrRecordSetRequest.
         :type floatingip_id: str

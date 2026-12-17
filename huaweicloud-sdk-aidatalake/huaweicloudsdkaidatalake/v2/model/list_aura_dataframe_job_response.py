@@ -17,15 +17,17 @@ class ListAuraDataframeJobResponse(SdkResponse):
 
     openapi_types = {
         'job_list': 'list[ShowDataframeJobResp]',
-        'total': 'int'
+        'total': 'int',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
         'job_list': 'job_list',
-        'total': 'total'
+        'total': 'total',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, job_list=None, total=None):
+    def __init__(self, job_list=None, total=None, x_request_id=None):
         r"""ListAuraDataframeJobResponse
 
         The model defined in huaweicloud sdk
@@ -34,18 +36,23 @@ class ListAuraDataframeJobResponse(SdkResponse):
         :type job_list: list[:class:`huaweicloudsdkaidatalake.v2.ShowDataframeJobResp`]
         :param total: **参数解释**：作业总数。 **约束限制**：不涉及。 **取值范围**：不涉及 **默认取值**：不涉及。
         :type total: int
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
 
         self._job_list = None
         self._total = None
+        self._x_request_id = None
         self.discriminator = None
 
         if job_list is not None:
             self.job_list = job_list
         if total is not None:
             self.total = total
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def job_list(self):
@@ -90,6 +97,24 @@ class ListAuraDataframeJobResponse(SdkResponse):
         :type total: int
         """
         self._total = total
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ListAuraDataframeJobResponse.
+
+        :return: The x_request_id of this ListAuraDataframeJobResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ListAuraDataframeJobResponse.
+
+        :param x_request_id: The x_request_id of this ListAuraDataframeJobResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

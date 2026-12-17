@@ -33,13 +33,13 @@ class MetricInfoList:
 
         The model defined in huaweicloud sdk
 
-        :param dimensions: **参数解释** 指标维度 
+        :param dimensions: **参数解释**： 指标维度 
         :type dimensions: list[:class:`huaweicloudsdkces.v1.MetricsDimensionResp`]
-        :param metric_name: **参数解释** 指标名称 **取值范围** 不涉及 
+        :param metric_name: **参数解释**： 指标名称 **取值范围**： 不涉及 
         :type metric_name: str
-        :param namespace: **参数解释** 服务命名空间 **取值范围** 不涉及 
+        :param namespace: **参数解释**： 服务命名空间 **取值范围**： 不涉及 
         :type namespace: str
-        :param unit: **参数解释** 指标单位 **取值范围** 不涉及 
+        :param unit: **参数解释**： 指标单位 **取值范围**： 不涉及 
         :type unit: str
         """
         
@@ -60,7 +60,7 @@ class MetricInfoList:
     def dimensions(self):
         r"""Gets the dimensions of this MetricInfoList.
 
-        **参数解释** 指标维度 
+        **参数解释**： 指标维度 
 
         :return: The dimensions of this MetricInfoList.
         :rtype: list[:class:`huaweicloudsdkces.v1.MetricsDimensionResp`]
@@ -71,7 +71,7 @@ class MetricInfoList:
     def dimensions(self, dimensions):
         r"""Sets the dimensions of this MetricInfoList.
 
-        **参数解释** 指标维度 
+        **参数解释**： 指标维度 
 
         :param dimensions: The dimensions of this MetricInfoList.
         :type dimensions: list[:class:`huaweicloudsdkces.v1.MetricsDimensionResp`]
@@ -82,7 +82,7 @@ class MetricInfoList:
     def metric_name(self):
         r"""Gets the metric_name of this MetricInfoList.
 
-        **参数解释** 指标名称 **取值范围** 不涉及 
+        **参数解释**： 指标名称 **取值范围**： 不涉及 
 
         :return: The metric_name of this MetricInfoList.
         :rtype: str
@@ -93,7 +93,7 @@ class MetricInfoList:
     def metric_name(self, metric_name):
         r"""Sets the metric_name of this MetricInfoList.
 
-        **参数解释** 指标名称 **取值范围** 不涉及 
+        **参数解释**： 指标名称 **取值范围**： 不涉及 
 
         :param metric_name: The metric_name of this MetricInfoList.
         :type metric_name: str
@@ -104,7 +104,7 @@ class MetricInfoList:
     def namespace(self):
         r"""Gets the namespace of this MetricInfoList.
 
-        **参数解释** 服务命名空间 **取值范围** 不涉及 
+        **参数解释**： 服务命名空间 **取值范围**： 不涉及 
 
         :return: The namespace of this MetricInfoList.
         :rtype: str
@@ -115,7 +115,7 @@ class MetricInfoList:
     def namespace(self, namespace):
         r"""Sets the namespace of this MetricInfoList.
 
-        **参数解释** 服务命名空间 **取值范围** 不涉及 
+        **参数解释**： 服务命名空间 **取值范围**： 不涉及 
 
         :param namespace: The namespace of this MetricInfoList.
         :type namespace: str
@@ -126,7 +126,7 @@ class MetricInfoList:
     def unit(self):
         r"""Gets the unit of this MetricInfoList.
 
-        **参数解释** 指标单位 **取值范围** 不涉及 
+        **参数解释**： 指标单位 **取值范围**： 不涉及 
 
         :return: The unit of this MetricInfoList.
         :rtype: str
@@ -137,7 +137,7 @@ class MetricInfoList:
     def unit(self, unit):
         r"""Sets the unit of this MetricInfoList.
 
-        **参数解释** 指标单位 **取值范围** 不涉及 
+        **参数解释**： 指标单位 **取值范围**： 不涉及 
 
         :param unit: The unit of this MetricInfoList.
         :type unit: str

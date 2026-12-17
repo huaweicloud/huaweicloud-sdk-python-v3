@@ -28,7 +28,7 @@ class BatchEnableAlarmRulesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param alarm_ids: **参数解释**： 成功启停的告警规则ID列表。 
+        :param alarm_ids: **参数解释**： 成功启停的告警规则ID列表。 告警规则ID格式限制：以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
         :type alarm_ids: list[str]
         """
         
@@ -44,7 +44,7 @@ class BatchEnableAlarmRulesResponse(SdkResponse):
     def alarm_ids(self):
         r"""Gets the alarm_ids of this BatchEnableAlarmRulesResponse.
 
-        **参数解释**： 成功启停的告警规则ID列表。 
+        **参数解释**： 成功启停的告警规则ID列表。 告警规则ID格式限制：以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
 
         :return: The alarm_ids of this BatchEnableAlarmRulesResponse.
         :rtype: list[str]
@@ -55,7 +55,7 @@ class BatchEnableAlarmRulesResponse(SdkResponse):
     def alarm_ids(self, alarm_ids):
         r"""Sets the alarm_ids of this BatchEnableAlarmRulesResponse.
 
-        **参数解释**： 成功启停的告警规则ID列表。 
+        **参数解释**： 成功启停的告警规则ID列表。 告警规则ID格式限制：以al开头，只能由大写字母、小写字母、数字组成，长度为24个字符。 
 
         :param alarm_ids: The alarm_ids of this BatchEnableAlarmRulesResponse.
         :type alarm_ids: list[str]

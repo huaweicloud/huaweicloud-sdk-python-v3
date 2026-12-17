@@ -1,3 +1,1427 @@
+# 3.1.227 2026-12-17
+
+### HuaweiCloud SDK AAD
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListInstance**
+    - 响应参数变更
+      - `+ items.overseas_type`
+
+### HuaweiCloud SDK AAD
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 支持以下接口：
+    - `UpdateInstanceName`
+    - `UpdateFrequencyControlRule`
+    - `DeleteFrequencyControlRule`
+    - `ShowAdvancedAlarmConfig`
+    - `CreateAdvancedAlarmConfig`
+    - `UpdateAdvancedAlarmConfig`
+    - `BatchDeleteAdvancedAlarmConfig`
+    - `CreateCnadAdvancedAlarmConfig`
+    - `UpdateCnadAdvancedAlarmConfig`
+    - `BatchDeleteCnadAdvancedAlarmConfig`
+    - `CreateInstance`
+    - `AddFrequencyControlRule`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListSourceIp**
+    - 请求参数变更
+      - `+ overseas_type`
+  - **ListFrequencyControlRule**
+    - 请求参数变更
+      - `+ overseas_type`
+      - `* domain_name: required -> optional`
+    - 响应参数变更
+      - `- items.producer`
+      - `- items.url`
+      - `- items.mode`
+      - `* items.limit_num: string -> int32`
+      - `* items.limit_period: string -> int32`
+      - `* items.lock_time: string -> int32`
+      - `* items.conditions: list<Condition> -> list<FrequencyControlCondition>`
+      - `+ items.action.detail.response.content_type: enum value [application/json,text/html,text/xml]`
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **CreateCoreSpaceCustomizedStrategy**
+    - 响应参数变更
+      - `+ updated_at`
+      - `+ name`
+      - `+ created_at`
+      - `+ id`
+      - `+ type`
+      - `+ steps`
+      - `+ origin_type`
+      - `- body`
+  - **UpdateCoreSpaceCustomizedStrategy**
+    - 响应参数变更
+      - `+ updated_at`
+      - `+ name`
+      - `+ created_at`
+      - `+ id`
+      - `+ type`
+      - `+ steps`
+      - `+ origin_type`
+      - `- body`
+  - **ShowCoreSpaceJob**
+    - 响应参数变更
+      - `+ ext`
+      - `+ error_msg`
+      - `+ job_name`
+      - `+ updated_at`
+      - `+ created_at`
+      - `+ error_code`
+      - `+ id`
+      - `+ space_id`
+      - `+ status`
+      - `- body`
+  - **ListCoreSpaceMemories**
+    - 响应参数变更
+      - `+ total`
+      - `+ offset`
+      - `+ limit`
+      - `+ items`
+      - `- body`
+  - **SearchCoreSpaceMemories**
+    - 响应参数变更
+      - `+ total`
+      - `+ query`
+      - `+ results`
+      - `- body`
+  - **ShowCoreBrowserProfile**
+    - 响应参数变更
+      - `+ last_saved_browser_session_id`
+      - `+ last_saved_browser_id`
+      - `+ last_saved_browser_name`
+      - `+ name`
+      - `+ last_saved_browser_session_name`
+      - `+ last_saved_at`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ tags`
+      - `- body`
+  - **ShowCoreSpace**
+    - 响应参数变更
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **UpdateCoreSpace**
+    - 响应参数变更
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **ShowCoreRuntime**
+    - 响应参数变更
+      - `* workload_identity_urn: uuid -> string`
+  - **UpdateCoreRuntime**
+    - 响应参数变更
+      - `* workload_identity_urn: uuid -> string`
+  - **CreateCoreSpace**
+    - 响应参数变更
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **ListCoreRuntimes**
+    - 响应参数变更
+      - `* items.workload_identity_urn: uuid -> string`
+  - **CreateCoreRuntime**
+    - 响应参数变更
+      - `* workload_identity_urn: uuid -> string`
+
+### HuaweiCloud SDK CC
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListCentralNetworkQuotas**
+    - 响应参数变更
+      - `+ page_info`
+  - **ListSiteNetworkQuotas**
+    - 响应参数变更
+      - `+ page_info`
+  - **ListCloudConnectionCapabilities**
+    - 响应参数变更
+      - `+ page_info`
+      - `+ capabilities.support_list`
+      - `- capabilities.support_sites`
+  - **ListCentralNetworkCapabilities**
+    - 响应参数变更
+      - `+ capabilities.capability: enum value [central-network.is-support-hide-policy]`
+  - **ListCloudConnections**
+    - 响应参数变更
+      - `+ cloud_connections.sync_tag`
+      - `+ cloud_connections.used_scene: enum value [er]`
+  - **CreateCloudConnection**
+    - 请求参数变更
+      - `+ cloud_connection.used_scene`
+      - `+ cloud_connection.tags`
+      - `+ cloud_connection.sync_tag`
+    - 响应参数变更
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **ShowCloudConnection**
+    - 响应参数变更
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **UpdateCloudConnection**
+    - 请求参数变更
+      - `+ cloud_connection.sync_tag`
+    - 响应参数变更
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **ListCloudConnectionsByTags**
+    - 响应参数变更
+      - `+ cloud_connections.sync_tag`
+      - `+ cloud_connections.used_scene: enum value [er]`
+  - **ListRegionBandwidthPackageSpecifications**
+    - 响应参数变更
+      - `+ region_specifications.spec_codes.min_bandwidth`
+      - `- region_specifications.spec_codes.mim_bandwidth`
+  - **ListAreaBandwidthPackageSpecifications**
+    - 响应参数变更
+      - `+ area_specifications.spec_codes.min_bandwidth`
+      - `- area_specifications.spec_codes.mim_bandwidth`
+  - **ShowCentralNetwork**
+    - 响应参数变更
+      - `+ central_network.er_instances.state`
+  - **UpdateCentralNetwork**
+    - 响应参数变更
+      - `+ central_network.er_instances.state`
+  - **DeleteCentralNetwork**
+    - 响应参数变更
+      - `+ central_network.er_instances.state`
+  - **ListCentralNetworksByTags**
+    - 响应参数变更
+      - `+ central_networks.er_instances.state`
+  - **ListCentralNetworks**
+    - 响应参数变更
+      - `+ central_networks.er_instances.state`
+  - **CreateCentralNetwork**
+    - 响应参数变更
+      - `+ central_network.er_instances.state`
+
+### HuaweiCloud SDK CES
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持接口`ListAllVersion`、`ShowSpecificVersion`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowResourceGroup**
+    - 响应参数变更
+      - `+ type`
+      - `+ resource_level`
+      - `+ relation_ids`
+      - `+ notification_enabled`
+      - `+ tags`
+      - `+ comb_relation`
+      - `+ product_names`
+      - `+ product_resources`
+      - `+ providers`
+      - `+ notification_manner`
+      - `+ resources.name`
+      - `+ resources.product_name`
+      - `+ resources.resource_level`
+      - `* resources.dimensions: list<MetricsDimension> -> list<MetricsDimensionResp>`
+  - **ShowAlarm**
+    - 响应参数变更
+      - `+ metric_alarms.condition.hierarchical_value`
+  - **ListAlarms**
+    - 响应参数变更
+      - `+ metric_alarms.condition.hierarchical_value`
+
+### HuaweiCloud SDK CES
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 支持以下接口：
+    - `ListSimpleTopNDims`
+    - `ListI18ns`
+    - `ListServiceEventMeta`
+    - `ListSystemMetricMeta`
+    - `ShowMetricDisplayConfig`
+    - `ListNotificationPolicyConfig`
+    - `UpdateNotificationPolicyConfig`
+    - `UpdateResourceGroupTemplateRelations`
+    - `ListTemplateResourceGroupRelations`
+    - `UpdateTemplateResourceGroupRelations`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **DeleteAlarmRuleResources**
+    - 请求参数变更
+      - `* resources: list<list<Dimension>> -> list<list<DeleteAlarmResourceDimension>>`
+  - **AddAlarmRuleResources**
+    - 请求参数变更
+      - `* resources: list<list<Dimension>> -> list<list<DeleteAlarmResourceDimension>>`
+  - **BatchDeleteAlarmTemplates**
+    - 响应参数变更
+      - `* template_ids: list<TemplateID> -> list<TemplateIDResp>`
+  - **BatchDeleteResourceGroups**
+    - 响应参数变更
+      - `* group_ids: list<ResourceGroupID> -> list<ResourceGroupIDResp>`
+  - **UpdateNotificationMask**
+    - 请求参数变更
+      - `- relation_type: enum value [ALARM_RULE]`
+      - `* resources.dimensions: list<ResourceDimension> -> list<object>`
+      - `* resources: list<Resource> -> list<object>`
+  - **ListAlarmHistories**
+    - 请求参数变更
+      - `+ dim_names`
+      - `+ metric_name`
+    - 响应参数变更
+      - `+ alarm_histories.condition.selected_unit`
+  - **ListAlarmTemplates**
+    - 请求参数变更
+      - `- product_name`
+  - **ShowAlarmTemplate**
+    - 响应参数变更
+      - `+ template_level`
+      - `* policies.hierarchical_value: object<HierarchicalValue> -> object<HierarchicalValueResp>`
+  - **ListResourceGroupsServicesResources**
+    - 响应参数变更
+      - `+ resources.extend_relation_id`
+      - `+ resources.product_name`
+      - `+ resources.resource_level`
+  - **ListNotificationMasks**
+    - 请求参数变更
+      - `+ alarm_ids`
+      - `+ relation_type: enum value [EVENT.SYS]`
+  - **ListAlarmRules**
+    - 请求参数变更
+      - `+ rule_type`
+      - `+ resource_group_id`
+    - 响应参数变更
+      - `+ alarms.rule_type`
+      - `+ alarms.ignore_insufficient_data`
+      - `+ alarms.no_data_processing_mode`
+      - `+ alarms.composite_operator`
+      - `+ alarms.masked_resources`
+  - **CreateAlarmRules**
+    - 请求参数变更
+      - `+ rule_type`
+      - `+ ignore_insufficient_data`
+      - `+ no_data_processing_mode`
+  - **CreateResourceGroup**
+    - 请求参数变更
+      - `+ notification_detail`
+  - **ShowResourceGroup**
+    - 响应参数变更
+      - `* tags: list<ResourceGroupTagRelation> -> list<ResourceGroupTagRelationResp>`
+      - `* instances.instance_names: list<ResourceNameItem> -> list<ResourceNameItemResp>`
+      - `* instances: list<Instance> -> list<InstanceResp>`
+      - `* comb_relation.conditions.instance_name: object<CombResourceName> -> object<CombResourceNameResp>`
+      - `* comb_relation.conditions: list<Condition> -> list<ConditionResp>`
+      - `* comb_relation: object<CombRelation> -> object<CombRelationResp>`
+  - **CreateOneClickAlarm**
+    - 请求参数变更
+      - `+ one_click_update_alarms.policies.alarm_policy_id`
+      - `* one_click_update_alarms.policies: list<Policy> -> list<PolicyInOneClickAlarm>`
+  - **ListOneClickAlarmRules**
+    - 响应参数变更
+      - `+ alarms.ignore_insufficient_data`
+      - `+ alarms.no_data_processing_mode`
+      - `* alarms.ok_notifications: list<Notification> -> list<NotificationResp>`
+      - `* alarms.policies.hierarchical_value: object<HierarchicalValue> -> object<HierarchicalValueResp>`
+      - `* alarms.policies: list<OneClickAlarmPolicy> -> list<OneClickAlarmPolicyResp>`
+      - `* alarms.alarm_notifications.notification_list: list<SMNUrn> -> list<SMNUrnResp>`
+      - `* alarms.alarm_notifications: list<Notification> -> list<NotificationResp>`
+
+### HuaweiCloud SDK CloudTable
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - 移除接口`CreateCloudTableCluster`
+
+### HuaweiCloud SDK ModelArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持以下接口：
+    - `ShowResourceFlavor`
+    - `ShowPoolNetworkTopology`
+    - `RetryEnablePoolScope`
+    - `BatchResizeEvaluatePoolNodes`
+    - `ShowPlugin`
+    - `DeletePlugin`
+    - `PatchPlugin`
+    - `ShowInferServiceExecution`
+    - `ShowJob`
+    - `BatchDeleteInferDeploymentPod`
+    - `UpdatePoolTags`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowOsConfig**
+    - 响应参数变更
+      - `+ poolScopePlugins`
+      - `+ nodeOSVersionSupport`
+      - `+ autoRecoveryDefaults`
+      - `+ networkSubnetTypes`
+      - `+ maxPoolFlavors`
+      - `+ licenseScopeType`
+      - `+ liteClusterSupportCceVersions`
+      - `+ clusterFlavorSpecs`
+      - `+ volumeTypes`
+  - **ShowDynamicStorage**
+    - 响应参数变更
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **DetachDynamicStorage**
+    - 响应参数变更
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **CreateInferIntranetConnection**
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+  - **ModifyInferIntranetConnections**
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+  - **ShowWorkloadStatistics**
+    - 请求参数变更
+      - `+ hostip`
+  - **AcceptScheduledEvent**
+    - 响应参数变更
+      - `+ nodes.privateIp`
+  - **ListEvents**
+    - 响应参数变更
+      - `+ total`
+  - **ShowDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **UpdateDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **DeleteDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **StartDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **StopDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **ReinstallDevServerOS**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **ChangeDevServerOS**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **RebootDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **AttachDynamicStorage**
+    - 请求参数变更
+      - `+ read_only`
+      - `+ mount_options`
+      - `- category: enum value [EFS]`
+    - 响应参数变更
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **ListDynamicStorages**
+    - 响应参数变更
+      - `+ mount_options`
+      - `+ read_only`
+      - `+ data.mount_options`
+      - `+ data.read_only`
+      - `- data.category: enum value [OBS,EFS]`
+  - **BindInferApiKey**
+    - 响应参数变更
+      - `* create_time: string -> integer`
+  - **DeleteInferApiKey**
+    - 响应参数变更
+      - `* create_time: string -> integer`
+  - **UnbindInferApiKey**
+    - 响应参数变更
+      - `* create_time: string -> integer`
+  - **ListInferIntranetConnectionApplications**
+    - 响应参数变更
+      - `* data.create_at: string -> int64`
+      - `* data.update_at: string -> int64`
+  - **ListInferIntranetConnectionReviews**
+    - 响应参数变更
+      - `* data.create_at: string -> int64`
+      - `* data.update_at: string -> int64`
+  - **ListInferDeploymentVersions**
+    - 响应参数变更
+      - `+ data.status`
+      - `+ data.async_scheduling`
+      - `+ data.scheduler_order`
+      - `* data.create_at: date-time -> int64`
+      - `* data.update_at: date-time -> int64`
+  - **ListInferDeploymentPods**
+    - 请求参数变更
+      - `+ pod_ip`
+    - 响应参数变更
+      - `+ data.pod_ip`
+  - **ShowInferDeploymentHpa**
+    - 响应参数变更
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **UpdateInferDeploymentHpa**
+    - 响应参数变更
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **CreateInferDeploymentHpa**
+    - 响应参数变更
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **DeleteInferDeploymentHpa**
+    - 响应参数变更
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **ShowAssetByCodeAndVersion**
+    - 响应参数变更
+      - `* support_actions: object -> list<string>`
+  - **ShowPool**
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **DeletePool**
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **PatchPool**
+    - 请求参数变更
+      - `+ metadata.annotations.os.modelarts/fee.install.mode`
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **ListScheduledEvents**
+    - 响应参数变更
+      - `+ events.nodes.privateIp`
+  - **ShowPoolNode**
+    - 响应参数变更
+      - `+ spec.rootVolume.volumeId`
+      - `+ spec.extendParams.hyperinstanceGroup`
+      - `+ status.privateIpV6`
+      - `+ status.remainingResources`
+      - `+ status.abnormalReason`
+      - `+ status.workloadCount`
+      - `+ status.workloadCountByBatch`
+      - `+ status.workloadCountBySpod`
+      - `+ status.fragmentCards`
+      - `+ status.fragmentCardsByBatch`
+      - `+ status.fragmentCardsBySpod`
+      - `+ status.plugins`
+      - `+ status.driver`
+      - `+ status.os`
+      - `+ status.taints`
+      - `+ status.rootVolume`
+      - `+ status.dataVolumes`
+      - `+ status.unschedulable`
+      - `+ status.faults`
+      - `+ status.resources.huawei.com/ascend-1980`
+      - `+ status.resources.card`
+  - **ListDevServers**
+    - 响应参数变更
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **CreateDevServer**
+    - 响应参数变更
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **SyncDevServers**
+    - 响应参数变更
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ChangeHyperinstanceOS**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **GetHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **DeleteHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **StartHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **StopHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListAllDevServers**
+    - 响应参数变更
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ScaleUpHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ScaleDownHyperinstance**
+    - 响应参数变更
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **BatchDevServersAction**
+    - 响应参数变更
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ListHyperinstanceServers**
+    - 响应参数变更
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ListFlavors**
+    - 响应参数变更
+      - `+ data.arch: enum value [AARCH64,X86_64]`
+      - `- data.arch: enum value [x86_64,aarch64]`
+  - **ShowSwitchableFlavors**
+    - 响应参数变更
+      - `+ data.arch: enum value [AARCH64,X86_64]`
+      - `- data.arch: enum value [x86_64,aarch64]`
+  - **StartNotebook**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **StopNotebook**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **ShowInferServiceCluster**
+    - 响应参数变更
+      - `+ flavors.arch: enum value [x86_64,aarch64]`
+      - `- flavors.arch: enum value [arm64,X86_64]`
+  - **CreateInferApiKey**
+    - 请求参数变更
+      - `+ workspace_id`
+  - **ListInferApiKeys**
+    - 响应参数变更
+      - `* data.create_time: string -> integer`
+  - **ListInferClusterFlavors**
+    - 响应参数变更
+      - `+ data.arch: enum value [x86_64,aarch64]`
+      - `- data.arch: enum value [arm64,X86_64]`
+  - **BatchBindInferApiKeys**
+    - 请求参数变更
+      - `* key_ids: list<object> -> list<string>`
+    - 响应参数变更
+      - `* success_items.create_time: string -> integer`
+  - **BatchUnbindInferApiKeys**
+    - 响应参数变更
+      - `* success_items.create_time: string -> integer`
+  - **ListAsset**
+    - 响应参数变更
+      - `* data.support_actions: object -> list<string>`
+  - **ListWorkloads**
+    - 请求参数变更
+      - `+ userName`
+    - 响应参数变更
+      - `+ items.resourceRequirementList`
+  - **ListResourceFlavors**
+    - 响应参数变更
+      - `+ metadata`
+      - `+ apiVersion`
+      - `+ kind`
+      - `+ spec`
+      - `+ status`
+      - `+ items.metadata.labels.os.modelarts.flavor/baremetal`
+      - `+ items.metadata.labels.os.modelarts.flavor/localdisk`
+      - `+ items.metadata.labels.os.modelarts/region`
+      - `+ items.metadata.labels.os.modelarts.flavor/XParameterPlane`
+      - `+ items.metadata.annotations.os.modelarts.resourceflavor/volume.configs`
+      - `+ items.spec.dataVolumes`
+      - `+ items.spec.rootVolume`
+      - `+ items.spec.nodeConfigTemplate`
+      - `+ items.spec.creatingSteps`
+      - `+ items.spec.flavorBootType`
+      - `+ items.spec.localDiskDetail`
+      - `+ items.spec.attachableQuantity`
+  - **ListPools**
+    - 响应参数变更
+      - `+ items.status.nodeFragmentation`
+      - `+ items.status.nodePoolFragmentation`
+  - **CreatePool**
+    - 请求参数变更
+      - `+ metadata.annotations.os.modelarts/fee.install.mode`
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **ShowNetwork**
+    - 响应参数变更
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **DeleteNetwork**
+    - 响应参数变更
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **PatchNetwork**
+    - 请求参数变更
+      - `+ metadata.labels`
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+    - 响应参数变更
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **ListPoolNodes**
+    - 响应参数变更
+      - `+ items.spec.rootVolume.volumeId`
+      - `+ items.spec.extendParams.hyperinstanceGroup`
+      - `+ items.status.privateIpV6`
+      - `+ items.status.remainingResources`
+      - `+ items.status.abnormalReason`
+      - `+ items.status.workloadCount`
+      - `+ items.status.workloadCountByBatch`
+      - `+ items.status.workloadCountBySpod`
+      - `+ items.status.fragmentCards`
+      - `+ items.status.fragmentCardsByBatch`
+      - `+ items.status.fragmentCardsBySpod`
+      - `+ items.status.plugins`
+      - `+ items.status.driver`
+      - `+ items.status.os`
+      - `+ items.status.taints`
+      - `+ items.status.rootVolume`
+      - `+ items.status.dataVolumes`
+      - `+ items.status.unschedulable`
+      - `+ items.status.faults`
+      - `+ items.status.resources.huawei.com/ascend-1980`
+      - `+ items.status.resources.card`
+  - **BatchMigratePoolNodes**
+    - 请求参数变更
+      - `+ resourceSpec.taints.timeAdded`
+      - `* resourceSpec.taints: list<Taints> -> list<Taint>`
+      - `+ resourceSpec.extendParams.hyperinstanceGroup`
+  - **ListNodePoolNodes**
+    - 响应参数变更
+      - `+ items.spec.rootVolume.volumeId`
+      - `+ items.spec.extendParams.hyperinstanceGroup`
+      - `+ items.status.privateIpV6`
+      - `+ items.status.remainingResources`
+      - `+ items.status.abnormalReason`
+      - `+ items.status.workloadCount`
+      - `+ items.status.workloadCountByBatch`
+      - `+ items.status.workloadCountBySpod`
+      - `+ items.status.fragmentCards`
+      - `+ items.status.fragmentCardsByBatch`
+      - `+ items.status.fragmentCardsBySpod`
+      - `+ items.status.plugins`
+      - `+ items.status.driver`
+      - `+ items.status.os`
+      - `+ items.status.taints`
+      - `+ items.status.rootVolume`
+      - `+ items.status.dataVolumes`
+      - `+ items.status.unschedulable`
+      - `+ items.status.faults`
+      - `+ items.status.resources.huawei.com/ascend-1980`
+      - `+ items.status.resources.card`
+  - **ListHyperinstances**
+    - 响应参数变更
+      - `+ data.servers.endpoints.version`
+      - `+ data.servers.endpoints.allowed_access_ips`
+      - `+ data.servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListAllHyperinstances**
+    - 响应参数变更
+      - `+ data.servers.endpoints.version`
+      - `+ data.servers.endpoints.allowed_access_ips`
+      - `+ data.servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListNotebooks**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ data.pod_spec`
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+      - `+ data.volume.mount_options`
+      - `+ data.data_volumes.mount_options`
+      - `+ data.data_volumes.read_only`
+  - **CreateNotebook**
+    - 请求参数变更
+      - `+ volume.mount_options`
+      - `+ volume.category: enum value [EVS]`
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **ListAllNotebooks**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ data.pod_spec`
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+      - `+ data.volume.mount_options`
+      - `+ data.data_volumes.mount_options`
+      - `+ data.data_volumes.read_only`
+  - **ShowNotebook**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **DeleteNotebook**
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **UpdateNotebook**
+    - 请求参数变更
+      - `+ volume`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.category: enum value [EVS]`
+    - 响应参数变更
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **StartInferDeployment**
+    - 响应参数变更
+      - `+ agency_name`
+      - `* mirror_traffic_weight: string -> int32`
+      - `* create_at: string -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **StopInferDeployment**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **CancelInferDeployment**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ListInferDeployments**
+    - 响应参数变更
+      - `+ data.async_scheduling`
+      - `+ data.scheduler_order`
+      - `* data.mirror_traffic_weight: string -> int32`
+  - **CreateInferDeployment**
+    - 请求参数变更
+      - `+ async_scheduling`
+      - `+ agency_name`
+      - `* mirror_traffic_weight: string -> int32`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferDeployment**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferDeployment**
+    - 请求参数变更
+      - `+ async_scheduling`
+      - `+ agency_name`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **DeleteInferDeployment**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferDeploymentVersion**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferDeploymentScale**
+    - 响应参数变更
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowAsset**
+    - 响应参数变更
+      - `* support_actions: object -> list<string>`
+  - **UpdateAsset**
+    - 响应参数变更
+      - `* support_actions: object -> list<string>`
+  - **ShowPoolRuntimeMetrics**
+    - 响应参数变更
+      - `+ items.table.remainingAvailable`
+      - `+ items.table.parentRemainingAvailable`
+      - `+ items.table.allocated.value.card`
+      - `+ items.table.workload.runningResource`
+  - **CreateNetwork**
+    - 请求参数变更
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `- spec.connection`
+      - `* spec: object<NetworkSpec> -> object<NetworkSpecCreation>`
+    - 响应参数变更
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **ListNetworks**
+    - 响应参数变更
+      - `+ items.spec.ipv6enable`
+      - `+ items.spec.extendCidrs`
+      - `+ items.spec.subnets`
+      - `+ items.spec.expressGateway`
+      - `+ items.spec.connection.sfsTurboConnectionList`
+      - `+ items.status.message`
+      - `+ items.status.ipv6enable`
+      - `+ items.status.vpcId`
+      - `+ items.status.extendCidrs`
+      - `+ items.status.subnets`
+      - `+ items.status.expressGateway`
+  - **ShowNodePool**
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **DeleteNodePool**
+    - 响应参数变更
+      - `+ status.nodeFragmentation`
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **PatchNodePool**
+    - 请求参数变更
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+    - 响应参数变更
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **CreateNodePool**
+    - 请求参数变更
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+    - 响应参数变更
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **ListNodePools**
+    - 响应参数变更
+      - `+ items.status.nodeFragmentation`
+      - `+ items.spec.resources.autoRecovery`
+      - `+ items.spec.resources.variant`
+      - `+ items.spec.resources.taints.timeAdded`
+      - `+ items.spec.resources.extendParams.hyperinstanceGroup`
+  - **StopInferService**
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **StartInferService**
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ListInferServices**
+    - 请求参数变更
+      - `+ os_warm_up_task_name`
+      - `+ service_access_type`
+      - `+ task_type`
+      - `+ user_id`
+      - `+ deploy_status`
+    - 响应参数变更
+      - `+ data.deployment_count`
+      - `+ data.resources`
+      - `+ data.resource_details`
+      - `+ data.deployment_status_count`
+  - **CreateInferService**
+    - 请求参数变更
+      - `+ group_configs.async_scheduling`
+      - `+ group_configs.agency_name`
+      - `* group_configs.mirror_traffic_weight: string -> int32`
+      - `+ group_configs.advanced_config.network_isolation_enable`
+      - `+ group_configs.advanced_config.ports`
+      - `+ group_configs.unit_configs.image.os_warm_up_name`
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferService**
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferService**
+    - 请求参数变更
+      - `- tags`
+      - `+ group_configs.async_scheduling`
+      - `+ group_configs.agency_name`
+      - `* group_configs.mirror_traffic_weight: string -> int32`
+      - `+ group_configs.advanced_config.network_isolation_enable`
+      - `+ group_configs.advanced_config.ports`
+      - `+ group_configs.unit_configs.image.os_warm_up_name`
+    - 响应参数变更
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **BatchDeleteInferServices**
+    - 响应参数变更
+      - `* service_responses.create_at: string -> int64`
+      - `* service_responses.update_at: string -> int64`
+      - `+ agency_name`
+      - `+ service_responses.version.instance_groups.agency_name`
+      - `* service_responses.version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* service_responses.version.instance_groups.create_at: string -> int64`
+      - `+ service_responses.version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ service_responses.version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ service_responses.version.instance_groups.advanced_config.ports`
+      - `+ service_responses.version.instance_groups.advanced_config.internal_access`
+      - `* service_responses.version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* service_responses.version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+
+### HuaweiCloud SDK OptVerse
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowModelAsset**
+    - 响应参数变更
+      - `* is_available: string -> boolean`
+      - `* asset_actions: string -> list<string>`
+      - `* update_time: int64 -> date-time`
+      - `* create_time: int64 -> date-time`
+  - **ListChat**
+    - 请求参数变更
+      - `+ sort_dir: enum value [asc,desc]`
+      - `+ agent_type: enum value [optverse,predict,demand]`
+    - 响应参数变更
+      - `+ chats.domain_type`
+  - **ShowChat**
+    - 响应参数变更
+      - `+ domain_type`
+      - `- agent_type: enum value [vrp]`
+  - **PublishChatModel**
+    - 请求参数变更
+      - `- type: enum value [vrp]`
+  - **ListModelAssets**
+    - 请求参数变更
+      - `+ asset_source: enum value [Preset,AIGallery,Import,Publish]`
+      - `+ sort_dir: enum value [asc,desc]`
+    - 响应参数变更
+      - `* assets.is_available: string -> boolean`
+      - `* assets.asset_actions: string -> list<string>`
+      - `* assets.update_time: int64 -> date-time`
+      - `* assets.create_time: int64 -> date-time`
+  - **ListAlgorithms**
+    - 请求参数变更
+      - `+ order: enum value [asc,desc]`
+  - **CreateAlgorithm**
+    - 请求参数变更
+      - `+ command`
+      - `+ picture`
+  - **UpdateAlgorithm**
+    - 请求参数变更
+      - `+ command`
+      - `+ picture`
+  - **ListEvolveTaskMetas**
+    - 请求参数变更
+      - `+ sort_dir: enum value [asc,desc]`
+  - **ShowTaskRunningLog**
+    - 请求参数变更
+      - `- start_byte`
+      - `- end_byte`
+  - **ListModelServices**
+    - 请求参数变更
+      - `+ infer_type: enum value [online,edge]`
+      - `+ platform: enum value [Modelarts,CCE]`
+      - `+ sort_dir: enum value [asc,desc]`
+
+### HuaweiCloud SDK RDS
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 支持接口`BatchUpgradeInstances`
+- _解决问题_
+  - 无
+- _特性变更_
+  - **UpgradeDbVersionNew**
+    - 请求参数变更
+      - `+ target_version`
+  - **ChangeBackupConfig**
+    - 请求参数变更
+      - `+ enable_standby_backup`
+  - **ShowSupabaseApplication**
+    - 响应参数变更
+      - `+ mode`
+  - **ListSupabaseApplicationFlavors**
+    - 请求参数变更
+      - `+ mode: enum value [Ha]`
+  - **ListAiApplications**
+    - 响应参数变更
+      - `+ data.mode`
+  - **CreateSupabaseApplication**
+    - 请求参数变更
+      - `+ eip`
+      - `+ mode: enum value [Ha]`
+      - `+ managed_instance.ha`
+
+### HuaweiCloud SDK SWR
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **CreateSecret**
+    - 请求参数变更
+      - `+ duration_seconds`
+
 # 3.1.226 2026-12-10
 
 ### HuaweiCloud SDK AgentArts

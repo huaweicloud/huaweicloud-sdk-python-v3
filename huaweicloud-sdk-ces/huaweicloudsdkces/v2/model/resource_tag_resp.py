@@ -29,9 +29,9 @@ class ResourceTagResp:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。 
+        :param key: **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。 
         :type key: str
-        :param value: **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。 
+        :param value: **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。 
         :type value: str
         """
         
@@ -50,7 +50,7 @@ class ResourceTagResp:
     def key(self):
         r"""Gets the key of this ResourceTagResp.
 
-        **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。 
+        **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。 
 
         :return: The key of this ResourceTagResp.
         :rtype: str
@@ -61,7 +61,7 @@ class ResourceTagResp:
     def key(self, key):
         r"""Sets the key of this ResourceTagResp.
 
-        **参数解释**： 标签名。 **取值范围**： 长度[1,128]个unicode字符。 
+        **参数解释**： 标签名。 **取值范围**： 长度1到128个unicode字符。 
 
         :param key: The key of this ResourceTagResp.
         :type key: str
@@ -72,7 +72,7 @@ class ResourceTagResp:
     def value(self):
         r"""Gets the value of this ResourceTagResp.
 
-        **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。 
+        **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。 
 
         :return: The value of this ResourceTagResp.
         :rtype: str
@@ -83,7 +83,7 @@ class ResourceTagResp:
     def value(self, value):
         r"""Sets the value of this ResourceTagResp.
 
-        **参数解释**： 标签值。 **取值范围**： 长度为[0,255]个unicode字符。 
+        **参数解释**： 标签值。 **取值范围**： 长度为0到255个unicode字符。 
 
         :param value: The value of this ResourceTagResp.
         :type value: str

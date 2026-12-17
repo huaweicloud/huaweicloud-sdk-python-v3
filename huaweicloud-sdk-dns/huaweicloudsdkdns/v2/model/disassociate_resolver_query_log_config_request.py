@@ -29,7 +29,7 @@ class DisassociateResolverQueryLogConfigRequest:
 
         The model defined in huaweicloud sdk
 
-        :param id: 访问日志ID。
+        :param id: **参数解释：** 访问日志ID，用于指定要操作的解析器访问日志配置，可用于查询配置详情、更新或删除配置、关联或取消关联VPC等操作。 获取方式：通过查询解析器访问日志配置列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         :param body: Body of the DisassociateResolverQueryLogConfigRequest
         :type body: :class:`huaweicloudsdkdns.v2.AssociateResolverQueryLogConfigRequestBody`
@@ -49,7 +49,7 @@ class DisassociateResolverQueryLogConfigRequest:
     def id(self):
         r"""Gets the id of this DisassociateResolverQueryLogConfigRequest.
 
-        访问日志ID。
+        **参数解释：** 访问日志ID，用于指定要操作的解析器访问日志配置，可用于查询配置详情、更新或删除配置、关联或取消关联VPC等操作。 获取方式：通过查询解析器访问日志配置列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this DisassociateResolverQueryLogConfigRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class DisassociateResolverQueryLogConfigRequest:
     def id(self, id):
         r"""Sets the id of this DisassociateResolverQueryLogConfigRequest.
 
-        访问日志ID。
+        **参数解释：** 访问日志ID，用于指定要操作的解析器访问日志配置，可用于查询配置详情、更新或删除配置、关联或取消关联VPC等操作。 获取方式：通过查询解析器访问日志配置列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this DisassociateResolverQueryLogConfigRequest.
         :type id: str

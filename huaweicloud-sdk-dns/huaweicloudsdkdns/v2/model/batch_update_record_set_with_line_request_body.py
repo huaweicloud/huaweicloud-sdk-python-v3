@@ -27,7 +27,7 @@ class BatchUpdateRecordSetWithLineRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param recordsets: **参数解释：** 记录集列表。 **约束限制：**  最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param recordsets: **参数解释：** 记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：**  最多支持50个。
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.BatchUpdateRecordSet`]
         """
         
@@ -42,7 +42,7 @@ class BatchUpdateRecordSetWithLineRequestBody:
     def recordsets(self):
         r"""Gets the recordsets of this BatchUpdateRecordSetWithLineRequestBody.
 
-        **参数解释：** 记录集列表。 **约束限制：**  最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：**  最多支持50个。
 
         :return: The recordsets of this BatchUpdateRecordSetWithLineRequestBody.
         :rtype: list[:class:`huaweicloudsdkdns.v2.BatchUpdateRecordSet`]
@@ -53,7 +53,7 @@ class BatchUpdateRecordSetWithLineRequestBody:
     def recordsets(self, recordsets):
         r"""Sets the recordsets of this BatchUpdateRecordSetWithLineRequestBody.
 
-        **参数解释：** 记录集列表。 **约束限制：**  最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集列表。 该字段为数组，每个元素包含记录集ID、名称、类型、TTL及解析记录值列表等字段。 **约束限制：**  最多支持50个。
 
         :param recordsets: The recordsets of this BatchUpdateRecordSetWithLineRequestBody.
         :type recordsets: list[:class:`huaweicloudsdkdns.v2.BatchUpdateRecordSet`]

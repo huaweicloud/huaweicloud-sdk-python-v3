@@ -35,7 +35,7 @@ class RuleSelector:
 
         :param kind: 匹配类型，目前只支持doublestar
         :type kind: str
-        :param decoration: 选择器匹配类型,当前支持repoMatches
+        :param decoration: 选择器匹配类型。tag_selectors场景支持matches；scope_selectors场景支持repoMatches
         :type decoration: str
         :param pattern: 选择器匹配样式，最大长度512。支持正则表达式，正则表达式规则可填写如 nginx-* ，{repo1，repo2} 等，其中： * ： 匹配不包含 &#39;/&#39; 的任何字段。 **：匹配包含 &#39;/&#39; 的任何字段。 ? ：匹配任何单个非 &#39;/&#39; 的字符。 {选项1,选项2,...}：同时匹配多个选项。
         :type pattern: str
@@ -83,7 +83,7 @@ class RuleSelector:
     def decoration(self):
         r"""Gets the decoration of this RuleSelector.
 
-        选择器匹配类型,当前支持repoMatches
+        选择器匹配类型。tag_selectors场景支持matches；scope_selectors场景支持repoMatches
 
         :return: The decoration of this RuleSelector.
         :rtype: str
@@ -94,7 +94,7 @@ class RuleSelector:
     def decoration(self, decoration):
         r"""Sets the decoration of this RuleSelector.
 
-        选择器匹配类型,当前支持repoMatches
+        选择器匹配类型。tag_selectors场景支持matches；scope_selectors场景支持repoMatches
 
         :param decoration: The decoration of this RuleSelector.
         :type decoration: str

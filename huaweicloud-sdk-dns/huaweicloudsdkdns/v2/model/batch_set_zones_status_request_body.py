@@ -31,7 +31,7 @@ class BatchSetZonesStatusRequestBody:
 
         :param status: **参数解释：** 待设置域名状态。 **约束限制：** 不涉及。 **取值范围：** - DISABLE：暂停解析 - ENABLE：启用解析  **默认取值：** 不涉及。
         :type status: str
-        :param zone_ids: **参数解释：** 待设置域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_ids: **参数解释：** 待设置域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
         :type zone_ids: list[str]
         """
         
@@ -70,7 +70,7 @@ class BatchSetZonesStatusRequestBody:
     def zone_ids(self):
         r"""Gets the zone_ids of this BatchSetZonesStatusRequestBody.
 
-        **参数解释：** 待设置域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 待设置域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
 
         :return: The zone_ids of this BatchSetZonesStatusRequestBody.
         :rtype: list[str]
@@ -81,7 +81,7 @@ class BatchSetZonesStatusRequestBody:
     def zone_ids(self, zone_ids):
         r"""Sets the zone_ids of this BatchSetZonesStatusRequestBody.
 
-        **参数解释：** 待设置域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 待设置域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
 
         :param zone_ids: The zone_ids of this BatchSetZonesStatusRequestBody.
         :type zone_ids: list[str]

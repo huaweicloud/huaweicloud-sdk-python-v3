@@ -27,7 +27,7 @@ class ShowEndpointRequest:
 
         The model defined in huaweicloud sdk
 
-        :param endpoint_id: 终端节点ID。
+        :param endpoint_id: **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type endpoint_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowEndpointRequest:
     def endpoint_id(self):
         r"""Gets the endpoint_id of this ShowEndpointRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The endpoint_id of this ShowEndpointRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowEndpointRequest:
     def endpoint_id(self, endpoint_id):
         r"""Sets the endpoint_id of this ShowEndpointRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param endpoint_id: The endpoint_id of this ShowEndpointRequest.
         :type endpoint_id: str

@@ -35,7 +35,7 @@ class BatchUpdateRecordSet:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param id: **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         :param description: **参数解释：** 记录集的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
         :type description: str
@@ -43,7 +43,7 @@ class BatchUpdateRecordSet:
         :type ttl: int
         :param weight: **参数解释：** 解析记录的权重。 **约束限制：** 在相同域名、类型、线路下的解析记录，规则如下： - 全部设置权重，或全部不设置权重。 - 当不设置权重时，只能创建一个解析记录。 - 当设置权重时，最多能创建20个解析记录。  **取值范围：** 0~1000。 - 当weight&#x3D;null时，表示该解析记录不设置权重。 - 当weight&#x3D;0，表示备用域名解析记录。 - 当weight&gt;0，表示主用域名解析记录。  **默认取值：** null。
         :type weight: int
-        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
         :type records: list[str]
         """
         
@@ -69,7 +69,7 @@ class BatchUpdateRecordSet:
     def id(self):
         r"""Gets the id of this BatchUpdateRecordSet.
 
-        **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this BatchUpdateRecordSet.
         :rtype: str
@@ -80,7 +80,7 @@ class BatchUpdateRecordSet:
     def id(self, id):
         r"""Sets the id of this BatchUpdateRecordSet.
 
-        **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this BatchUpdateRecordSet.
         :type id: str
@@ -157,7 +157,7 @@ class BatchUpdateRecordSet:
     def records(self):
         r"""Gets the records of this BatchUpdateRecordSet.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :return: The records of this BatchUpdateRecordSet.
         :rtype: list[str]
@@ -168,7 +168,7 @@ class BatchUpdateRecordSet:
     def records(self, records):
         r"""Sets the records of this BatchUpdateRecordSet.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :param records: The records of this BatchUpdateRecordSet.
         :type records: list[str]

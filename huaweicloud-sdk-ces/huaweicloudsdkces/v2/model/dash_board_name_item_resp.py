@@ -27,7 +27,7 @@ class DashBoardNameItemResp:
 
         The model defined in huaweicloud sdk
 
-        :param dashboard_name: **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和- 
+        :param dashboard_name: **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。 
         :type dashboard_name: str
         """
         
@@ -43,7 +43,7 @@ class DashBoardNameItemResp:
     def dashboard_name(self):
         r"""Gets the dashboard_name of this DashBoardNameItemResp.
 
-        **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和- 
+        **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。 
 
         :return: The dashboard_name of this DashBoardNameItemResp.
         :rtype: str
@@ -54,7 +54,7 @@ class DashBoardNameItemResp:
     def dashboard_name(self, dashboard_name):
         r"""Sets the dashboard_name of this DashBoardNameItemResp.
 
-        **参数解释** 自定义监控看板名称 **取值范围** 长度为[1,128]个字符，只允许中文、英文、数字0-9、_和- 
+        **参数解释**： 自定义监控看板名称。 **取值范围**： 长度为1到128个字符，只允许中文、英文、数字0-9、_和-。 
 
         :param dashboard_name: The dashboard_name of this DashBoardNameItemResp.
         :type dashboard_name: str

@@ -28,7 +28,7 @@ class ShowResourceTagResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param tags: 指定实例的标签列表。
+        :param tags: **参数解释：** 指定实例的标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
         :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
         """
         
@@ -44,7 +44,7 @@ class ShowResourceTagResponse(SdkResponse):
     def tags(self):
         r"""Gets the tags of this ShowResourceTagResponse.
 
-        指定实例的标签列表。
+        **参数解释：** 指定实例的标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
 
         :return: The tags of this ShowResourceTagResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
@@ -55,7 +55,7 @@ class ShowResourceTagResponse(SdkResponse):
     def tags(self, tags):
         r"""Sets the tags of this ShowResourceTagResponse.
 
-        指定实例的标签列表。
+        **参数解释：** 指定实例的标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。
 
         :param tags: The tags of this ShowResourceTagResponse.
         :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]

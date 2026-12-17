@@ -18,17 +18,17 @@ class SpecificationCodeInfo:
         'spec_code': 'str',
         'billing_mode': 'BillingModeEnum',
         'max_bandwidth': 'int',
-        'mim_bandwidth': 'int'
+        'min_bandwidth': 'int'
     }
 
     attribute_map = {
         'spec_code': 'spec_code',
         'billing_mode': 'billing_mode',
         'max_bandwidth': 'max_bandwidth',
-        'mim_bandwidth': 'mim_bandwidth'
+        'min_bandwidth': 'min_bandwidth'
     }
 
-    def __init__(self, spec_code=None, billing_mode=None, max_bandwidth=None, mim_bandwidth=None):
+    def __init__(self, spec_code=None, billing_mode=None, max_bandwidth=None, min_bandwidth=None):
         r"""SpecificationCodeInfo
 
         The model defined in huaweicloud sdk
@@ -39,8 +39,8 @@ class SpecificationCodeInfo:
         :type billing_mode: :class:`huaweicloudsdkcc.v3.BillingModeEnum`
         :param max_bandwidth: 最大带宽。
         :type max_bandwidth: int
-        :param mim_bandwidth: 最小带宽。
-        :type mim_bandwidth: int
+        :param min_bandwidth: 最小带宽。
+        :type min_bandwidth: int
         """
         
         
@@ -48,15 +48,15 @@ class SpecificationCodeInfo:
         self._spec_code = None
         self._billing_mode = None
         self._max_bandwidth = None
-        self._mim_bandwidth = None
+        self._min_bandwidth = None
         self.discriminator = None
 
         self.spec_code = spec_code
         self.billing_mode = billing_mode
         if max_bandwidth is not None:
             self.max_bandwidth = max_bandwidth
-        if mim_bandwidth is not None:
-            self.mim_bandwidth = mim_bandwidth
+        if min_bandwidth is not None:
+            self.min_bandwidth = min_bandwidth
 
     @property
     def spec_code(self):
@@ -121,26 +121,26 @@ class SpecificationCodeInfo:
         self._max_bandwidth = max_bandwidth
 
     @property
-    def mim_bandwidth(self):
-        r"""Gets the mim_bandwidth of this SpecificationCodeInfo.
+    def min_bandwidth(self):
+        r"""Gets the min_bandwidth of this SpecificationCodeInfo.
 
         最小带宽。
 
-        :return: The mim_bandwidth of this SpecificationCodeInfo.
+        :return: The min_bandwidth of this SpecificationCodeInfo.
         :rtype: int
         """
-        return self._mim_bandwidth
+        return self._min_bandwidth
 
-    @mim_bandwidth.setter
-    def mim_bandwidth(self, mim_bandwidth):
-        r"""Sets the mim_bandwidth of this SpecificationCodeInfo.
+    @min_bandwidth.setter
+    def min_bandwidth(self, min_bandwidth):
+        r"""Sets the min_bandwidth of this SpecificationCodeInfo.
 
         最小带宽。
 
-        :param mim_bandwidth: The mim_bandwidth of this SpecificationCodeInfo.
-        :type mim_bandwidth: int
+        :param min_bandwidth: The min_bandwidth of this SpecificationCodeInfo.
+        :type min_bandwidth: int
         """
-        self._mim_bandwidth = mim_bandwidth
+        self._min_bandwidth = min_bandwidth
 
     def to_dict(self):
         result = {}

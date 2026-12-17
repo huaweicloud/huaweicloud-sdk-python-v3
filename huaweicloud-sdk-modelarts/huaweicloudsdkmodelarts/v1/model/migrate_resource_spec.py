@@ -22,7 +22,7 @@ class MigrateResourceSpec:
         'data_volumes': 'list[DataVolumeItem]',
         'volume_group_configs': 'list[VolumeGroupConfig]',
         'labels': 'dict(str, str)',
-        'taints': 'list[Taints]',
+        'taints': 'list[Taint]',
         'tags': 'list[UserTags]',
         'network': 'NodeNetwork',
         'extend_params': 'ResourceExtendParams'
@@ -62,7 +62,7 @@ class MigrateResourceSpec:
         :param labels: **参数解释**：k8s标签，格式为key/value键值对，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
         :type labels: dict(str, str)
         :param taints: **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
-        :type taints: list[:class:`huaweicloudsdkmodelarts.v1.Taints`]
+        :type taints: list[:class:`huaweicloudsdkmodelarts.v1.Taint`]
         :param tags: **参数解释**：资源标签。新建节点池时有效。 **约束限制**：不涉及。
         :type tags: list[:class:`huaweicloudsdkmodelarts.v1.UserTags`]
         :param network: 
@@ -261,7 +261,7 @@ class MigrateResourceSpec:
         **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
 
         :return: The taints of this MigrateResourceSpec.
-        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.Taints`]
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.Taint`]
         """
         return self._taints
 
@@ -272,7 +272,7 @@ class MigrateResourceSpec:
         **参数解释**：支持给创建出来的节点加taints来设置反亲和性，非特权池不能指定。新建节点池时有效。 **约束限制**：不涉及。
 
         :param taints: The taints of this MigrateResourceSpec.
-        :type taints: list[:class:`huaweicloudsdkmodelarts.v1.Taints`]
+        :type taints: list[:class:`huaweicloudsdkmodelarts.v1.Taint`]
         """
         self._taints = taints
 

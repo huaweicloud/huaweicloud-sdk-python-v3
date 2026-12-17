@@ -31,7 +31,7 @@ class ModelServiceTaskInputs:
 
         :param model_data: **参数解释**： 创建沙箱任务输入数据文件路径。支持求解助手类型的模型服务任务时使用，优先级高于model_request。 **约束限制**： 不涉及 **取值范围**： 长度为[0-2048]个字符。 **默认取值**： 不涉及 
         :type model_data: str
-        :param model_request: **参数解释**： 创建沙箱任务输入请求体。 **约束限制**： 不涉及 **取值范围**： 长度为[0-12582912]个字符，上限12MB。 **默认取值**： 不涉及 
+        :param model_request: **参数解释**： 创建沙箱任务请求体的 JSON 序列化字符串。 **约束限制**： 不涉及 **取值范围**： 长度为[0-8388608]个字符，上限8MB。 **默认取值**： 不涉及 
         :type model_request: str
         """
         
@@ -72,7 +72,7 @@ class ModelServiceTaskInputs:
     def model_request(self):
         r"""Gets the model_request of this ModelServiceTaskInputs.
 
-        **参数解释**： 创建沙箱任务输入请求体。 **约束限制**： 不涉及 **取值范围**： 长度为[0-12582912]个字符，上限12MB。 **默认取值**： 不涉及 
+        **参数解释**： 创建沙箱任务请求体的 JSON 序列化字符串。 **约束限制**： 不涉及 **取值范围**： 长度为[0-8388608]个字符，上限8MB。 **默认取值**： 不涉及 
 
         :return: The model_request of this ModelServiceTaskInputs.
         :rtype: str
@@ -83,7 +83,7 @@ class ModelServiceTaskInputs:
     def model_request(self, model_request):
         r"""Sets the model_request of this ModelServiceTaskInputs.
 
-        **参数解释**： 创建沙箱任务输入请求体。 **约束限制**： 不涉及 **取值范围**： 长度为[0-12582912]个字符，上限12MB。 **默认取值**： 不涉及 
+        **参数解释**： 创建沙箱任务请求体的 JSON 序列化字符串。 **约束限制**： 不涉及 **取值范围**： 长度为[0-8388608]个字符，上限8MB。 **默认取值**： 不涉及 
 
         :param model_request: The model_request of this ModelServiceTaskInputs.
         :type model_request: str

@@ -29,9 +29,9 @@ class ShowRecordSetRequest:
 
         The model defined in huaweicloud sdk
 
-        :param zone_id: **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_id: **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_id: str
-        :param recordset_id: **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param recordset_id: **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ListRecordSetsByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type recordset_id: str
         """
         
@@ -48,7 +48,7 @@ class ShowRecordSetRequest:
     def zone_id(self):
         r"""Gets the zone_id of this ShowRecordSetRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_id of this ShowRecordSetRequest.
         :rtype: str
@@ -59,7 +59,7 @@ class ShowRecordSetRequest:
     def zone_id(self, zone_id):
         r"""Sets the zone_id of this ShowRecordSetRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_id: The zone_id of this ShowRecordSetRequest.
         :type zone_id: str
@@ -70,7 +70,7 @@ class ShowRecordSetRequest:
     def recordset_id(self):
         r"""Gets the recordset_id of this ShowRecordSetRequest.
 
-        **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ListRecordSetsByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The recordset_id of this ShowRecordSetRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class ShowRecordSetRequest:
     def recordset_id(self, recordset_id):
         r"""Sets the recordset_id of this ShowRecordSetRequest.
 
-        **参数解释：** 记录集ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID。 获取方式：通过查询域名下的记录集列表（ListRecordSetsByZone）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param recordset_id: The recordset_id of this ShowRecordSetRequest.
         :type recordset_id: str

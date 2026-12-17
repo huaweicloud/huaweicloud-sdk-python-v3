@@ -33,7 +33,7 @@ class CreateTagRequest:
 
         :param resource_type: **参数解释：** 资源的类型。 **约束限制：** 不涉及。 **取值范围：** - DNS-public_zone：公网域名 - DNS-private_zone：内网域名 - DNS-public_recordset：公网记录集 - DNS-private_recordset：内网记录集 - DNS-ptr_record：反向解析  **默认取值：** 不涉及。
         :type resource_type: str
-        :param resource_id: 资源ID。
+        :param resource_id: **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type resource_id: str
         :param body: Body of the CreateTagRequest
         :type body: :class:`huaweicloudsdkdns.v2.CreateTagReq`
@@ -77,7 +77,7 @@ class CreateTagRequest:
     def resource_id(self):
         r"""Gets the resource_id of this CreateTagRequest.
 
-        资源ID。
+        **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The resource_id of this CreateTagRequest.
         :rtype: str
@@ -88,7 +88,7 @@ class CreateTagRequest:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this CreateTagRequest.
 
-        资源ID。
+        **参数解释：** 资源ID。 获取方式：通过查询对应资源类型的列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param resource_id: The resource_id of this CreateTagRequest.
         :type resource_id: str

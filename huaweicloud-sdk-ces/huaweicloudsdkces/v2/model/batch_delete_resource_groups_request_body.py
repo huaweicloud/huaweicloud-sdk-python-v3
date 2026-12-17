@@ -27,7 +27,7 @@ class BatchDeleteResourceGroupsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param group_ids: 需要批量删除的资源分组ID列表
+        :param group_ids: **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。 
         :type group_ids: list[str]
         """
         
@@ -42,7 +42,7 @@ class BatchDeleteResourceGroupsRequestBody:
     def group_ids(self):
         r"""Gets the group_ids of this BatchDeleteResourceGroupsRequestBody.
 
-        需要批量删除的资源分组ID列表
+        **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。 
 
         :return: The group_ids of this BatchDeleteResourceGroupsRequestBody.
         :rtype: list[str]
@@ -53,7 +53,7 @@ class BatchDeleteResourceGroupsRequestBody:
     def group_ids(self, group_ids):
         r"""Sets the group_ids of this BatchDeleteResourceGroupsRequestBody.
 
-        需要批量删除的资源分组ID列表
+        **参数解释**： 需要批量删除的资源分组ID列表。 **约束限制**： 列表长度为1到100。 
 
         :param group_ids: The group_ids of this BatchDeleteResourceGroupsRequestBody.
         :type group_ids: list[str]

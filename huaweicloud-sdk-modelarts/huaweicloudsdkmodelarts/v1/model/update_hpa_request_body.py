@@ -35,7 +35,7 @@ class UpdateHpaRequestBody:
         :type id: str
         :param hpa_rules: **参数解释：** 自动扩缩容规则。 **约束限制：** 不涉及。
         :type hpa_rules: list[:class:`huaweicloudsdkmodelarts.v1.HpaRules`]
-        :param workspace_id: **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
+        :param workspace_id: **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** \&quot;0\&quot;。
         :type workspace_id: str
         """
         
@@ -100,7 +100,7 @@ class UpdateHpaRequestBody:
     def workspace_id(self):
         r"""Gets the workspace_id of this UpdateHpaRequestBody.
 
-        **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** \"0\"。
 
         :return: The workspace_id of this UpdateHpaRequestBody.
         :rtype: str
@@ -111,7 +111,7 @@ class UpdateHpaRequestBody:
     def workspace_id(self, workspace_id):
         r"""Sets the workspace_id of this UpdateHpaRequestBody.
 
-        **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 工作空间ID。 **取值范围：** - 0：默认空间ID - 由数字和小写字母组成的32位字符：其他空间ID，可参考[工作空间创建](CreateWorkspace.xml) **约束限制：** 不涉及。 **默认取值：** \"0\"。
 
         :param workspace_id: The workspace_id of this UpdateHpaRequestBody.
         :type workspace_id: str

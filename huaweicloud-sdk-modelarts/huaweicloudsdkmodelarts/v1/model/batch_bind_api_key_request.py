@@ -15,7 +15,7 @@ class BatchBindApiKeyRequest:
     sensitive_list = []
 
     openapi_types = {
-        'key_ids': 'list[BatchBindApiKeyRequestKeyIds]'
+        'key_ids': 'list[str]'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class BatchBindApiKeyRequest:
         The model defined in huaweicloud sdk
 
         :param key_ids: **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
-        :type key_ids: list[:class:`huaweicloudsdkmodelarts.v1.BatchBindApiKeyRequestKeyIds`]
+        :type key_ids: list[str]
         """
         
         
@@ -45,7 +45,7 @@ class BatchBindApiKeyRequest:
         **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
 
         :return: The key_ids of this BatchBindApiKeyRequest.
-        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.BatchBindApiKeyRequestKeyIds`]
+        :rtype: list[str]
         """
         return self._key_ids
 
@@ -56,7 +56,7 @@ class BatchBindApiKeyRequest:
         **参数解释：** 请求批量绑定的api-key的id数组。 **约束限制：** 请求批量绑定api-key的id个数不超过10个。
 
         :param key_ids: The key_ids of this BatchBindApiKeyRequest.
-        :type key_ids: list[:class:`huaweicloudsdkmodelarts.v1.BatchBindApiKeyRequestKeyIds`]
+        :type key_ids: list[str]
         """
         self._key_ids = key_ids
 

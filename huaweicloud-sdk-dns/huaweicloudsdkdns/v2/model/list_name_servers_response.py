@@ -28,7 +28,7 @@ class ListNameServersResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param nameservers: name server列表对象。
+        :param nameservers: **参数解释：** 名称服务器列表对象。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
         :type nameservers: list[:class:`huaweicloudsdkdns.v2.NameServersResp`]
         """
         
@@ -44,7 +44,7 @@ class ListNameServersResponse(SdkResponse):
     def nameservers(self):
         r"""Gets the nameservers of this ListNameServersResponse.
 
-        name server列表对象。
+        **参数解释：** 名称服务器列表对象。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
 
         :return: The nameservers of this ListNameServersResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.NameServersResp`]
@@ -55,7 +55,7 @@ class ListNameServersResponse(SdkResponse):
     def nameservers(self, nameservers):
         r"""Sets the nameservers of this ListNameServersResponse.
 
-        name server列表对象。
+        **参数解释：** 名称服务器列表对象。 该字段为数组，每个元素包含DNS名称服务器的优先级和地址等信息，用于解析该域名的DNS请求。
 
         :param nameservers: The nameservers of this ListNameServersResponse.
         :type nameservers: list[:class:`huaweicloudsdkdns.v2.NameServersResp`]

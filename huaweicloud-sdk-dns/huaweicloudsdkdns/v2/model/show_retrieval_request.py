@@ -27,7 +27,7 @@ class ShowRetrievalRequest:
 
         The model defined in huaweicloud sdk
 
-        :param name: 公网域名。
+        :param name: **参数解释：** 待查询找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
         """
         
@@ -42,7 +42,7 @@ class ShowRetrievalRequest:
     def name(self):
         r"""Gets the name of this ShowRetrievalRequest.
 
-        公网域名。
+        **参数解释：** 待查询找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The name of this ShowRetrievalRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowRetrievalRequest:
     def name(self, name):
         r"""Sets the name of this ShowRetrievalRequest.
 
-        公网域名。
+        **参数解释：** 待查询找回的公网域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param name: The name of this ShowRetrievalRequest.
         :type name: str

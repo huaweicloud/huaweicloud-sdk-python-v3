@@ -28,7 +28,7 @@ class ListOneClickAlarmRulesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param alarms: 告警规则列表
+        :param alarms: **参数解释**： 告警规则列表。 
         :type alarms: list[:class:`huaweicloudsdkces.v2.ListAlarmsRespAlarms`]
         """
         
@@ -44,7 +44,7 @@ class ListOneClickAlarmRulesResponse(SdkResponse):
     def alarms(self):
         r"""Gets the alarms of this ListOneClickAlarmRulesResponse.
 
-        告警规则列表
+        **参数解释**： 告警规则列表。 
 
         :return: The alarms of this ListOneClickAlarmRulesResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.ListAlarmsRespAlarms`]
@@ -55,7 +55,7 @@ class ListOneClickAlarmRulesResponse(SdkResponse):
     def alarms(self, alarms):
         r"""Sets the alarms of this ListOneClickAlarmRulesResponse.
 
-        告警规则列表
+        **参数解释**： 告警规则列表。 
 
         :param alarms: The alarms of this ListOneClickAlarmRulesResponse.
         :type alarms: list[:class:`huaweicloudsdkces.v2.ListAlarmsRespAlarms`]

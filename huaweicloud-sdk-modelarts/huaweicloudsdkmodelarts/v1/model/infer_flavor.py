@@ -55,7 +55,7 @@ class InferFlavor:
 
         The model defined in huaweicloud sdk
 
-        :param arch: **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+        :param arch: **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
         :type arch: str
         :param ascend: 
         :type ascend: :class:`huaweicloudsdkmodelarts.v1.AscendResource`
@@ -141,7 +141,7 @@ class InferFlavor:
     def arch(self):
         r"""Gets the arch of this InferFlavor.
 
-        **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+        **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
 
         :return: The arch of this InferFlavor.
         :rtype: str
@@ -152,7 +152,7 @@ class InferFlavor:
     def arch(self, arch):
         r"""Sets the arch of this InferFlavor.
 
-        **参数解释：** 架构类型。 **取值范围：** - X86_64 - arm64
+        **参数解释：** 架构类型。 **取值范围：** - x86_64 - aarch64
 
         :param arch: The arch of this InferFlavor.
         :type arch: str

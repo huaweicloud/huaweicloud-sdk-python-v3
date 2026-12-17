@@ -27,6 +27,7 @@ class Workload:
         'status': 'str',
         'user_name': 'str',
         'resource_requirement': 'WorkloadResourceRequirement',
+        'resource_requirement_list': 'list[WorkloadResourceRequirement]',
         'priority': 'str',
         'running_duration': 'int',
         'pending_duration': 'int',
@@ -50,6 +51,7 @@ class Workload:
         'status': 'status',
         'user_name': 'userName',
         'resource_requirement': 'resourceRequirement',
+        'resource_requirement_list': 'resourceRequirementList',
         'priority': 'priority',
         'running_duration': 'runningDuration',
         'pending_duration': 'pendingDuration',
@@ -60,7 +62,7 @@ class Workload:
         'nodes': 'nodes'
     }
 
-    def __init__(self, api_version=None, kind=None, type=None, namespace=None, name=None, job_name=None, uid=None, job_uuid=None, flavor=None, status=None, user_name=None, resource_requirement=None, priority=None, running_duration=None, pending_duration=None, pending_position=None, create_time=None, gvk=None, host_ips=None, nodes=None):
+    def __init__(self, api_version=None, kind=None, type=None, namespace=None, name=None, job_name=None, uid=None, job_uuid=None, flavor=None, status=None, user_name=None, resource_requirement=None, resource_requirement_list=None, priority=None, running_duration=None, pending_duration=None, pending_position=None, create_time=None, gvk=None, host_ips=None, nodes=None):
         r"""Workload
 
         The model defined in huaweicloud sdk
@@ -89,6 +91,8 @@ class Workload:
         :type user_name: str
         :param resource_requirement: 
         :type resource_requirement: :class:`huaweicloudsdkmodelarts.v1.WorkloadResourceRequirement`
+        :param resource_requirement_list: **参数解释**：作业按照资源规格分组的资源请求量。
+        :type resource_requirement_list: list[:class:`huaweicloudsdkmodelarts.v1.WorkloadResourceRequirement`]
         :param priority: **参数解释**：作业的优先级。 **取值范围**：不涉及。
         :type priority: str
         :param running_duration: **参数解释**：作业的运行时长，以秒为单位。 **取值范围**：不涉及。
@@ -121,6 +125,7 @@ class Workload:
         self._status = None
         self._user_name = None
         self._resource_requirement = None
+        self._resource_requirement_list = None
         self._priority = None
         self._running_duration = None
         self._pending_duration = None
@@ -150,6 +155,8 @@ class Workload:
             self.user_name = user_name
         if resource_requirement is not None:
             self.resource_requirement = resource_requirement
+        if resource_requirement_list is not None:
+            self.resource_requirement_list = resource_requirement_list
         if priority is not None:
             self.priority = priority
         if running_duration is not None:
@@ -426,6 +433,28 @@ class Workload:
         :type resource_requirement: :class:`huaweicloudsdkmodelarts.v1.WorkloadResourceRequirement`
         """
         self._resource_requirement = resource_requirement
+
+    @property
+    def resource_requirement_list(self):
+        r"""Gets the resource_requirement_list of this Workload.
+
+        **参数解释**：作业按照资源规格分组的资源请求量。
+
+        :return: The resource_requirement_list of this Workload.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.WorkloadResourceRequirement`]
+        """
+        return self._resource_requirement_list
+
+    @resource_requirement_list.setter
+    def resource_requirement_list(self, resource_requirement_list):
+        r"""Sets the resource_requirement_list of this Workload.
+
+        **参数解释**：作业按照资源规格分组的资源请求量。
+
+        :param resource_requirement_list: The resource_requirement_list of this Workload.
+        :type resource_requirement_list: list[:class:`huaweicloudsdkmodelarts.v1.WorkloadResourceRequirement`]
+        """
+        self._resource_requirement_list = resource_requirement_list
 
     @property
     def priority(self):

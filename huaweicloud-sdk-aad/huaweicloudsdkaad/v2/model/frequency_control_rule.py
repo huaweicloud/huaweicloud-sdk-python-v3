@@ -16,18 +16,15 @@ class FrequencyControlRule:
 
     openapi_types = {
         'id': 'str',
-        'producer': 'int',
         'name': 'str',
-        'url': 'str',
-        'limit_num': 'str',
-        'limit_period': 'str',
-        'lock_time': 'str',
+        'limit_num': 'int',
+        'limit_period': 'int',
+        'lock_time': 'int',
         'tag_type': 'str',
         'tag_index': 'str',
         'tag_condition': 'TagCondition',
         'action': 'ActionInfo',
-        'mode': 'str',
-        'conditions': 'list[Condition]',
+        'conditions': 'list[FrequencyControlCondition]',
         'unlock_num': 'int',
         'domain_aggregation': 'bool',
         'region_aggregation': 'bool',
@@ -37,9 +34,7 @@ class FrequencyControlRule:
 
     attribute_map = {
         'id': 'id',
-        'producer': 'producer',
         'name': 'name',
-        'url': 'url',
         'limit_num': 'limit_num',
         'limit_period': 'limit_period',
         'lock_time': 'lock_time',
@@ -47,7 +42,6 @@ class FrequencyControlRule:
         'tag_index': 'tag_index',
         'tag_condition': 'tag_condition',
         'action': 'action',
-        'mode': 'mode',
         'conditions': 'conditions',
         'unlock_num': 'unlock_num',
         'domain_aggregation': 'domain_aggregation',
@@ -56,55 +50,47 @@ class FrequencyControlRule:
         'grayscale_time': 'grayscale_time'
     }
 
-    def __init__(self, id=None, producer=None, name=None, url=None, limit_num=None, limit_period=None, lock_time=None, tag_type=None, tag_index=None, tag_condition=None, action=None, mode=None, conditions=None, unlock_num=None, domain_aggregation=None, region_aggregation=None, captcha_lock_time=None, grayscale_time=None):
+    def __init__(self, id=None, name=None, limit_num=None, limit_period=None, lock_time=None, tag_type=None, tag_index=None, tag_condition=None, action=None, conditions=None, unlock_num=None, domain_aggregation=None, region_aggregation=None, captcha_lock_time=None, grayscale_time=None):
         r"""FrequencyControlRule
 
         The model defined in huaweicloud sdk
 
         :param id: id
         :type id: str
-        :param producer: 判断是否是智能cc生成的规则
-        :type producer: int
-        :param name: 规则名称
+        :param name: 规则名称。
         :type name: str
-        :param url: 规则应用的url
-        :type url: str
-        :param limit_num: 限速频率，单位为次，范围为1~2147483647
-        :type limit_num: str
-        :param limit_period: 限速周期，单位为秒，范围1~3600
-        :type limit_period: str
-        :param lock_time: 阻断时间，单位为秒，范围为0~65535
-        :type lock_time: str
-        :param tag_type: 限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
+        :param limit_num: 限制频率。
+        :type limit_num: int
+        :param limit_period: 限速周期。
+        :type limit_period: int
+        :param lock_time: 阻断时长。
+        :type lock_time: int
+        :param tag_type: 限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
         :type tag_type: str
-        :param tag_index: 用户标识，当限速模式为用户限速(cookie或header)时
+        :param tag_index: 用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
         :type tag_index: str
         :param tag_condition: 
         :type tag_condition: :class:`huaweicloudsdkaad.v2.TagCondition`
         :param action: 
         :type action: :class:`huaweicloudsdkaad.v2.ActionInfo`
-        :param mode: cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-        :type mode: str
-        :param conditions: cc规则防护规则限速条件
-        :type conditions: list[:class:`huaweicloudsdkaad.v2.Condition`]
-        :param unlock_num: 放行频率，单位为次，范围为0~2147483647
+        :param conditions: 限速条件。
+        :type conditions: list[:class:`huaweicloudsdkaad.v2.FrequencyControlCondition`]
+        :param unlock_num: 放行频率。
         :type unlock_num: int
-        :param domain_aggregation: 域名聚合统计
+        :param domain_aggregation: 域名聚合统计。
         :type domain_aggregation: bool
-        :param region_aggregation: 全局计数
+        :param region_aggregation: 全局计数。
         :type region_aggregation: bool
-        :param captcha_lock_time: 锁定验证时间
+        :param captcha_lock_time: 锁定验证。
         :type captcha_lock_time: int
-        :param grayscale_time: 是否灰度生效
+        :param grayscale_time: 是否灰度生效。 - false：立即生效。
         :type grayscale_time: bool
         """
         
         
 
         self._id = None
-        self._producer = None
         self._name = None
-        self._url = None
         self._limit_num = None
         self._limit_period = None
         self._lock_time = None
@@ -112,7 +98,6 @@ class FrequencyControlRule:
         self._tag_index = None
         self._tag_condition = None
         self._action = None
-        self._mode = None
         self._conditions = None
         self._unlock_num = None
         self._domain_aggregation = None
@@ -123,12 +108,8 @@ class FrequencyControlRule:
 
         if id is not None:
             self.id = id
-        if producer is not None:
-            self.producer = producer
         if name is not None:
             self.name = name
-        if url is not None:
-            self.url = url
         if limit_num is not None:
             self.limit_num = limit_num
         if limit_period is not None:
@@ -143,8 +124,6 @@ class FrequencyControlRule:
             self.tag_condition = tag_condition
         if action is not None:
             self.action = action
-        if mode is not None:
-            self.mode = mode
         if conditions is not None:
             self.conditions = conditions
         if unlock_num is not None:
@@ -181,32 +160,10 @@ class FrequencyControlRule:
         self._id = id
 
     @property
-    def producer(self):
-        r"""Gets the producer of this FrequencyControlRule.
-
-        判断是否是智能cc生成的规则
-
-        :return: The producer of this FrequencyControlRule.
-        :rtype: int
-        """
-        return self._producer
-
-    @producer.setter
-    def producer(self, producer):
-        r"""Sets the producer of this FrequencyControlRule.
-
-        判断是否是智能cc生成的规则
-
-        :param producer: The producer of this FrequencyControlRule.
-        :type producer: int
-        """
-        self._producer = producer
-
-    @property
     def name(self):
         r"""Gets the name of this FrequencyControlRule.
 
-        规则名称
+        规则名称。
 
         :return: The name of this FrequencyControlRule.
         :rtype: str
@@ -217,7 +174,7 @@ class FrequencyControlRule:
     def name(self, name):
         r"""Sets the name of this FrequencyControlRule.
 
-        规则名称
+        规则名称。
 
         :param name: The name of this FrequencyControlRule.
         :type name: str
@@ -225,35 +182,13 @@ class FrequencyControlRule:
         self._name = name
 
     @property
-    def url(self):
-        r"""Gets the url of this FrequencyControlRule.
-
-        规则应用的url
-
-        :return: The url of this FrequencyControlRule.
-        :rtype: str
-        """
-        return self._url
-
-    @url.setter
-    def url(self, url):
-        r"""Sets the url of this FrequencyControlRule.
-
-        规则应用的url
-
-        :param url: The url of this FrequencyControlRule.
-        :type url: str
-        """
-        self._url = url
-
-    @property
     def limit_num(self):
         r"""Gets the limit_num of this FrequencyControlRule.
 
-        限速频率，单位为次，范围为1~2147483647
+        限制频率。
 
         :return: The limit_num of this FrequencyControlRule.
-        :rtype: str
+        :rtype: int
         """
         return self._limit_num
 
@@ -261,10 +196,10 @@ class FrequencyControlRule:
     def limit_num(self, limit_num):
         r"""Sets the limit_num of this FrequencyControlRule.
 
-        限速频率，单位为次，范围为1~2147483647
+        限制频率。
 
         :param limit_num: The limit_num of this FrequencyControlRule.
-        :type limit_num: str
+        :type limit_num: int
         """
         self._limit_num = limit_num
 
@@ -272,10 +207,10 @@ class FrequencyControlRule:
     def limit_period(self):
         r"""Gets the limit_period of this FrequencyControlRule.
 
-        限速周期，单位为秒，范围1~3600
+        限速周期。
 
         :return: The limit_period of this FrequencyControlRule.
-        :rtype: str
+        :rtype: int
         """
         return self._limit_period
 
@@ -283,10 +218,10 @@ class FrequencyControlRule:
     def limit_period(self, limit_period):
         r"""Sets the limit_period of this FrequencyControlRule.
 
-        限速周期，单位为秒，范围1~3600
+        限速周期。
 
         :param limit_period: The limit_period of this FrequencyControlRule.
-        :type limit_period: str
+        :type limit_period: int
         """
         self._limit_period = limit_period
 
@@ -294,10 +229,10 @@ class FrequencyControlRule:
     def lock_time(self):
         r"""Gets the lock_time of this FrequencyControlRule.
 
-        阻断时间，单位为秒，范围为0~65535
+        阻断时长。
 
         :return: The lock_time of this FrequencyControlRule.
-        :rtype: str
+        :rtype: int
         """
         return self._lock_time
 
@@ -305,10 +240,10 @@ class FrequencyControlRule:
     def lock_time(self, lock_time):
         r"""Sets the lock_time of this FrequencyControlRule.
 
-        阻断时间，单位为秒，范围为0~65535
+        阻断时长。
 
         :param lock_time: The lock_time of this FrequencyControlRule.
-        :type lock_time: str
+        :type lock_time: int
         """
         self._lock_time = lock_time
 
@@ -316,7 +251,7 @@ class FrequencyControlRule:
     def tag_type(self):
         r"""Gets the tag_type of this FrequencyControlRule.
 
-        限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
+        限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
 
         :return: The tag_type of this FrequencyControlRule.
         :rtype: str
@@ -327,7 +262,7 @@ class FrequencyControlRule:
     def tag_type(self, tag_type):
         r"""Sets the tag_type of this FrequencyControlRule.
 
-        限速模式：ip、cookie、header、other、policy、domain、url。 源限速：ip：IP限速，根据IP区分单个Web访问者。cookie：用户限速，根据Cookie键值区分单个Web访问者。header：用户限速，根据Header区分单个Web访问者。other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。-目的限速：policy: 策略限速、domain: 域名限速、url: url限速
+        限速模式：源限速、目的限速。 源限速： - ip：IP限速，根据IP区分单个Web访问者。 - cookie：用户限速，根据Cookie键值区分单个Web访问者。 - header：用户限速，根据Header区分单个Web访问者。 - other：根据Referer（自定义请求访问的来源）字段区分单个Web访问者。  目的限速： - policy：策略限速。 - domain：域名限速。 - url：url限速。
 
         :param tag_type: The tag_type of this FrequencyControlRule.
         :type tag_type: str
@@ -338,7 +273,7 @@ class FrequencyControlRule:
     def tag_index(self):
         r"""Gets the tag_index of this FrequencyControlRule.
 
-        用户标识，当限速模式为用户限速(cookie或header)时
+        用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
 
         :return: The tag_index of this FrequencyControlRule.
         :rtype: str
@@ -349,7 +284,7 @@ class FrequencyControlRule:
     def tag_index(self, tag_index):
         r"""Sets the tag_index of this FrequencyControlRule.
 
-        用户标识，当限速模式为用户限速(cookie或header)时
+        用户标识，当限速模式为用户限速（cookie或header）时。 选择cookie时，为cookie字段名。 选择header时，为需要防护的自定义HTTP首部。
 
         :param tag_index: The tag_index of this FrequencyControlRule.
         :type tag_index: str
@@ -393,35 +328,13 @@ class FrequencyControlRule:
         self._action = action
 
     @property
-    def mode(self):
-        r"""Gets the mode of this FrequencyControlRule.
-
-        cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-
-        :return: The mode of this FrequencyControlRule.
-        :rtype: str
-        """
-        return self._mode
-
-    @mode.setter
-    def mode(self, mode):
-        r"""Sets the mode of this FrequencyControlRule.
-
-        cc规则防护模式，0：标准(老版本)，只支持对域名的防护路径做限制。1：高级(新版本)，支持对路径、IP、Cookie、Header、Params字段做限制。修改CC规则时必须传mode
-
-        :param mode: The mode of this FrequencyControlRule.
-        :type mode: str
-        """
-        self._mode = mode
-
-    @property
     def conditions(self):
         r"""Gets the conditions of this FrequencyControlRule.
 
-        cc规则防护规则限速条件
+        限速条件。
 
         :return: The conditions of this FrequencyControlRule.
-        :rtype: list[:class:`huaweicloudsdkaad.v2.Condition`]
+        :rtype: list[:class:`huaweicloudsdkaad.v2.FrequencyControlCondition`]
         """
         return self._conditions
 
@@ -429,10 +342,10 @@ class FrequencyControlRule:
     def conditions(self, conditions):
         r"""Sets the conditions of this FrequencyControlRule.
 
-        cc规则防护规则限速条件
+        限速条件。
 
         :param conditions: The conditions of this FrequencyControlRule.
-        :type conditions: list[:class:`huaweicloudsdkaad.v2.Condition`]
+        :type conditions: list[:class:`huaweicloudsdkaad.v2.FrequencyControlCondition`]
         """
         self._conditions = conditions
 
@@ -440,7 +353,7 @@ class FrequencyControlRule:
     def unlock_num(self):
         r"""Gets the unlock_num of this FrequencyControlRule.
 
-        放行频率，单位为次，范围为0~2147483647
+        放行频率。
 
         :return: The unlock_num of this FrequencyControlRule.
         :rtype: int
@@ -451,7 +364,7 @@ class FrequencyControlRule:
     def unlock_num(self, unlock_num):
         r"""Sets the unlock_num of this FrequencyControlRule.
 
-        放行频率，单位为次，范围为0~2147483647
+        放行频率。
 
         :param unlock_num: The unlock_num of this FrequencyControlRule.
         :type unlock_num: int
@@ -462,7 +375,7 @@ class FrequencyControlRule:
     def domain_aggregation(self):
         r"""Gets the domain_aggregation of this FrequencyControlRule.
 
-        域名聚合统计
+        域名聚合统计。
 
         :return: The domain_aggregation of this FrequencyControlRule.
         :rtype: bool
@@ -473,7 +386,7 @@ class FrequencyControlRule:
     def domain_aggregation(self, domain_aggregation):
         r"""Sets the domain_aggregation of this FrequencyControlRule.
 
-        域名聚合统计
+        域名聚合统计。
 
         :param domain_aggregation: The domain_aggregation of this FrequencyControlRule.
         :type domain_aggregation: bool
@@ -484,7 +397,7 @@ class FrequencyControlRule:
     def region_aggregation(self):
         r"""Gets the region_aggregation of this FrequencyControlRule.
 
-        全局计数
+        全局计数。
 
         :return: The region_aggregation of this FrequencyControlRule.
         :rtype: bool
@@ -495,7 +408,7 @@ class FrequencyControlRule:
     def region_aggregation(self, region_aggregation):
         r"""Sets the region_aggregation of this FrequencyControlRule.
 
-        全局计数
+        全局计数。
 
         :param region_aggregation: The region_aggregation of this FrequencyControlRule.
         :type region_aggregation: bool
@@ -506,7 +419,7 @@ class FrequencyControlRule:
     def captcha_lock_time(self):
         r"""Gets the captcha_lock_time of this FrequencyControlRule.
 
-        锁定验证时间
+        锁定验证。
 
         :return: The captcha_lock_time of this FrequencyControlRule.
         :rtype: int
@@ -517,7 +430,7 @@ class FrequencyControlRule:
     def captcha_lock_time(self, captcha_lock_time):
         r"""Sets the captcha_lock_time of this FrequencyControlRule.
 
-        锁定验证时间
+        锁定验证。
 
         :param captcha_lock_time: The captcha_lock_time of this FrequencyControlRule.
         :type captcha_lock_time: int
@@ -528,7 +441,7 @@ class FrequencyControlRule:
     def grayscale_time(self):
         r"""Gets the grayscale_time of this FrequencyControlRule.
 
-        是否灰度生效
+        是否灰度生效。 - false：立即生效。
 
         :return: The grayscale_time of this FrequencyControlRule.
         :rtype: bool
@@ -539,7 +452,7 @@ class FrequencyControlRule:
     def grayscale_time(self, grayscale_time):
         r"""Sets the grayscale_time of this FrequencyControlRule.
 
-        是否灰度生效
+        是否灰度生效。 - false：立即生效。
 
         :param grayscale_time: The grayscale_time of this FrequencyControlRule.
         :type grayscale_time: bool

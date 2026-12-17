@@ -30,9 +30,9 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param group_id: **参数解释** 资源分组ID。 **取值范围** 以\&quot;rg\&quot;开头，后面跟着22个字母或数字 
+        :param group_id: **参数解释**： 资源分组ID。 **取值范围**： 以\&quot;rg\&quot;开头，后面跟着22个字母或数字 
         :type group_id: str
-        :param template_ids: 关联的告警模板的ID列表
+        :param template_ids: **参数解释**： 关联的告警模板ID列表 
         :type template_ids: list[str]
         """
         
@@ -51,7 +51,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse(SdkResponse):
     def group_id(self):
         r"""Gets the group_id of this UpdateResourceGroupAssociationAlarmTemplateResponse.
 
-        **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字 
+        **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字 
 
         :return: The group_id of this UpdateResourceGroupAssociationAlarmTemplateResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse(SdkResponse):
     def group_id(self, group_id):
         r"""Sets the group_id of this UpdateResourceGroupAssociationAlarmTemplateResponse.
 
-        **参数解释** 资源分组ID。 **取值范围** 以\"rg\"开头，后面跟着22个字母或数字 
+        **参数解释**： 资源分组ID。 **取值范围**： 以\"rg\"开头，后面跟着22个字母或数字 
 
         :param group_id: The group_id of this UpdateResourceGroupAssociationAlarmTemplateResponse.
         :type group_id: str
@@ -73,7 +73,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse(SdkResponse):
     def template_ids(self):
         r"""Gets the template_ids of this UpdateResourceGroupAssociationAlarmTemplateResponse.
 
-        关联的告警模板的ID列表
+        **参数解释**： 关联的告警模板ID列表 
 
         :return: The template_ids of this UpdateResourceGroupAssociationAlarmTemplateResponse.
         :rtype: list[str]
@@ -84,7 +84,7 @@ class UpdateResourceGroupAssociationAlarmTemplateResponse(SdkResponse):
     def template_ids(self, template_ids):
         r"""Sets the template_ids of this UpdateResourceGroupAssociationAlarmTemplateResponse.
 
-        关联的告警模板的ID列表
+        **参数解释**： 关联的告警模板ID列表 
 
         :param template_ids: The template_ids of this UpdateResourceGroupAssociationAlarmTemplateResponse.
         :type template_ids: list[str]

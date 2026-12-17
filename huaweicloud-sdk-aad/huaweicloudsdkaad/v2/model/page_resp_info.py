@@ -29,9 +29,9 @@ class PageRespInfo:
 
         The model defined in huaweicloud sdk
 
-        :param content_type: 页面类型
+        :param content_type: 阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
         :type content_type: str
-        :param content: 页面内容
+        :param content: 阻断页面内容。自定义阻断页面时必填，最长8192字符。
         :type content: str
         """
         
@@ -50,7 +50,7 @@ class PageRespInfo:
     def content_type(self):
         r"""Gets the content_type of this PageRespInfo.
 
-        页面类型
+        阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
 
         :return: The content_type of this PageRespInfo.
         :rtype: str
@@ -61,7 +61,7 @@ class PageRespInfo:
     def content_type(self, content_type):
         r"""Sets the content_type of this PageRespInfo.
 
-        页面类型
+        阻断页面类型。自定义阻断页面时。 - application/json - text/html - text/xml。
 
         :param content_type: The content_type of this PageRespInfo.
         :type content_type: str
@@ -72,7 +72,7 @@ class PageRespInfo:
     def content(self):
         r"""Gets the content of this PageRespInfo.
 
-        页面内容
+        阻断页面内容。自定义阻断页面时必填，最长8192字符。
 
         :return: The content of this PageRespInfo.
         :rtype: str
@@ -83,7 +83,7 @@ class PageRespInfo:
     def content(self, content):
         r"""Sets the content of this PageRespInfo.
 
-        页面内容
+        阻断页面内容。自定义阻断页面时必填，最长8192字符。
 
         :param content: The content of this PageRespInfo.
         :type content: str

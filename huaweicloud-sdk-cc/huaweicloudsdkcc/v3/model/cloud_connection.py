@@ -23,9 +23,10 @@ class CloudConnection:
         'created_at': 'datetime',
         'updated_at': 'datetime',
         'tags': 'list[Tag]',
+        'used_scene': 'str',
+        'sync_tag': 'list[str]',
         'status': 'str',
         'admin_state_up': 'bool',
-        'used_scene': 'str',
         'network_instance_number': 'int',
         'bandwidth_package_number': 'int',
         'inter_region_bandwidth_number': 'int'
@@ -40,15 +41,16 @@ class CloudConnection:
         'created_at': 'created_at',
         'updated_at': 'updated_at',
         'tags': 'tags',
+        'used_scene': 'used_scene',
+        'sync_tag': 'sync_tag',
         'status': 'status',
         'admin_state_up': 'admin_state_up',
-        'used_scene': 'used_scene',
         'network_instance_number': 'network_instance_number',
         'bandwidth_package_number': 'bandwidth_package_number',
         'inter_region_bandwidth_number': 'inter_region_bandwidth_number'
     }
 
-    def __init__(self, id=None, name=None, description=None, domain_id=None, enterprise_project_id=None, created_at=None, updated_at=None, tags=None, status=None, admin_state_up=None, used_scene=None, network_instance_number=None, bandwidth_package_number=None, inter_region_bandwidth_number=None):
+    def __init__(self, id=None, name=None, description=None, domain_id=None, enterprise_project_id=None, created_at=None, updated_at=None, tags=None, used_scene=None, sync_tag=None, status=None, admin_state_up=None, network_instance_number=None, bandwidth_package_number=None, inter_region_bandwidth_number=None):
         r"""CloudConnection
 
         The model defined in huaweicloud sdk
@@ -69,12 +71,14 @@ class CloudConnection:
         :type updated_at: datetime
         :param tags: 实例标签。
         :type tags: list[:class:`huaweicloudsdkcc.v3.Tag`]
+        :param used_scene: - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+        :type used_scene: str
+        :param sync_tag: - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+        :type sync_tag: list[str]
         :param status: 云连接实例的状态。ACTIVE：表示状态可用。
         :type status: str
         :param admin_state_up: 云连接实例的管理状态。
         :type admin_state_up: bool
-        :param used_scene: 云连接使用场景。 - VPC：虚拟私有云。
-        :type used_scene: str
         :param network_instance_number: 云连接实例关联网络实例的个数。
         :type network_instance_number: int
         :param bandwidth_package_number: 云连接实例关联带宽包的个数。
@@ -93,9 +97,10 @@ class CloudConnection:
         self._created_at = None
         self._updated_at = None
         self._tags = None
+        self._used_scene = None
+        self._sync_tag = None
         self._status = None
         self._admin_state_up = None
-        self._used_scene = None
         self._network_instance_number = None
         self._bandwidth_package_number = None
         self._inter_region_bandwidth_number = None
@@ -112,12 +117,14 @@ class CloudConnection:
         self.updated_at = updated_at
         if tags is not None:
             self.tags = tags
+        if used_scene is not None:
+            self.used_scene = used_scene
+        if sync_tag is not None:
+            self.sync_tag = sync_tag
         if status is not None:
             self.status = status
         if admin_state_up is not None:
             self.admin_state_up = admin_state_up
-        if used_scene is not None:
-            self.used_scene = used_scene
         if network_instance_number is not None:
             self.network_instance_number = network_instance_number
         if bandwidth_package_number is not None:
@@ -302,6 +309,50 @@ class CloudConnection:
         self._tags = tags
 
     @property
+    def used_scene(self):
+        r"""Gets the used_scene of this CloudConnection.
+
+        - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+
+        :return: The used_scene of this CloudConnection.
+        :rtype: str
+        """
+        return self._used_scene
+
+    @used_scene.setter
+    def used_scene(self, used_scene):
+        r"""Sets the used_scene of this CloudConnection.
+
+        - 参数解释：云连接实例的使用场景，用于标识云连接实例主要服务的业务类型。 - 约束限制：不涉及。 - 取值范围：   - vpc: 虚拟私有云，用于连接VPC网络，实现跨区域VPC互联   - er: 企业路由器 - 默认取值：vpc。
+
+        :param used_scene: The used_scene of this CloudConnection.
+        :type used_scene: str
+        """
+        self._used_scene = used_scene
+
+    @property
+    def sync_tag(self):
+        r"""Gets the sync_tag of this CloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :return: The sync_tag of this CloudConnection.
+        :rtype: list[str]
+        """
+        return self._sync_tag
+
+    @sync_tag.setter
+    def sync_tag(self, sync_tag):
+        r"""Sets the sync_tag of this CloudConnection.
+
+        - 参数解释：云连接实例的同步标签，用于标识需要同步的资源类型。 - 约束限制：不涉及。 - 取值范围：   - gcb: 同步全域互联带宽 - 默认取值：无。
+
+        :param sync_tag: The sync_tag of this CloudConnection.
+        :type sync_tag: list[str]
+        """
+        self._sync_tag = sync_tag
+
+    @property
     def status(self):
         r"""Gets the status of this CloudConnection.
 
@@ -344,28 +395,6 @@ class CloudConnection:
         :type admin_state_up: bool
         """
         self._admin_state_up = admin_state_up
-
-    @property
-    def used_scene(self):
-        r"""Gets the used_scene of this CloudConnection.
-
-        云连接使用场景。 - VPC：虚拟私有云。
-
-        :return: The used_scene of this CloudConnection.
-        :rtype: str
-        """
-        return self._used_scene
-
-    @used_scene.setter
-    def used_scene(self, used_scene):
-        r"""Sets the used_scene of this CloudConnection.
-
-        云连接使用场景。 - VPC：虚拟私有云。
-
-        :param used_scene: The used_scene of this CloudConnection.
-        :type used_scene: str
-        """
-        self._used_scene = used_scene
 
     @property
     def network_instance_number(self):

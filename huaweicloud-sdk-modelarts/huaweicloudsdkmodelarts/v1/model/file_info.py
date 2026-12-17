@@ -41,7 +41,7 @@ class FileInfo:
 
         The model defined in huaweicloud sdk
 
-        :param source: **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
+        :param source: **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务（SFS Turbo）。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
         :type source: str
         :param address: **参数解释：** 代码来源地址，格式遵循不同存储系统。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type address: str
@@ -90,7 +90,7 @@ class FileInfo:
     def source(self):
         r"""Gets the source of this FileInfo.
 
-        **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
+        **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务（SFS Turbo）。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
 
         :return: The source of this FileInfo.
         :rtype: str
@@ -101,7 +101,7 @@ class FileInfo:
     def source(self, source):
         r"""Sets the source of this FileInfo.
 
-        **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
+        **参数解释：** 代码来源类别。 **约束限制：** 不涉及。 **取值范围：** 如下参数不区分大小写 - OBS：对象存储服务。 - OBSFS：OBS的文件系统接口。 - EFS：弹性文件服务（SFS Turbo）。 - LOCAL：挂载宿主机本地存储目录。 **默认取值：** 不涉及。
 
         :param source: The source of this FileInfo.
         :type source: str

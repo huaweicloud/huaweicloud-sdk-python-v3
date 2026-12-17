@@ -29,9 +29,9 @@ class Vpc:
 
         The model defined in huaweicloud sdk
 
-        :param vpc_id: 关联VPC的ID。
+        :param vpc_id: **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type vpc_id: str
-        :param vpc_region: 关联VPC所在的region。
+        :param vpc_region: **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type vpc_region: str
         """
         
@@ -49,7 +49,7 @@ class Vpc:
     def vpc_id(self):
         r"""Gets the vpc_id of this Vpc.
 
-        关联VPC的ID。
+        **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The vpc_id of this Vpc.
         :rtype: str
@@ -60,7 +60,7 @@ class Vpc:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this Vpc.
 
-        关联VPC的ID。
+        **参数解释：** 关联VPC的ID，用于指定要关联或解关联的VPC实例。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param vpc_id: The vpc_id of this Vpc.
         :type vpc_id: str
@@ -71,7 +71,7 @@ class Vpc:
     def vpc_region(self):
         r"""Gets the vpc_region of this Vpc.
 
-        关联VPC所在的region。
+        **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The vpc_region of this Vpc.
         :rtype: str
@@ -82,7 +82,7 @@ class Vpc:
     def vpc_region(self, vpc_region):
         r"""Sets the vpc_region of this Vpc.
 
-        关联VPC所在的region。
+        **参数解释：** 关联VPC所在的region，用于指定关联VPC所在的区域，若不填写则默认为当前请求区域。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param vpc_region: The vpc_region of this Vpc.
         :type vpc_region: str

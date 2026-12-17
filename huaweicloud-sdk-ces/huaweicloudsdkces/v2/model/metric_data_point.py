@@ -33,13 +33,13 @@ class MetricDataPoint:
 
         The model defined in huaweicloud sdk
 
-        :param dimensions: **参数解释**： 维度信息 
+        :param dimensions: **参数解释**： 维度信息。 
         :type dimensions: list[:class:`huaweicloudsdkces.v2.MetricDataPointDimensions`]
-        :param timestamp: **参数解释**： 指标采集时间 **取值范围**： 最小值为0 
+        :param timestamp: **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。 
         :type timestamp: int
-        :param value: **参数解释**： 指标值 **取值范围**： 不涉及 
+        :param value: **参数解释**： 指标值。 **取值范围**： 不涉及。 
         :type value: float
-        :param unit: **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。 
+        :param unit: **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。 
         :type unit: str
         """
         
@@ -64,7 +64,7 @@ class MetricDataPoint:
     def dimensions(self):
         r"""Gets the dimensions of this MetricDataPoint.
 
-        **参数解释**： 维度信息 
+        **参数解释**： 维度信息。 
 
         :return: The dimensions of this MetricDataPoint.
         :rtype: list[:class:`huaweicloudsdkces.v2.MetricDataPointDimensions`]
@@ -75,7 +75,7 @@ class MetricDataPoint:
     def dimensions(self, dimensions):
         r"""Sets the dimensions of this MetricDataPoint.
 
-        **参数解释**： 维度信息 
+        **参数解释**： 维度信息。 
 
         :param dimensions: The dimensions of this MetricDataPoint.
         :type dimensions: list[:class:`huaweicloudsdkces.v2.MetricDataPointDimensions`]
@@ -86,7 +86,7 @@ class MetricDataPoint:
     def timestamp(self):
         r"""Gets the timestamp of this MetricDataPoint.
 
-        **参数解释**： 指标采集时间 **取值范围**： 最小值为0 
+        **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。 
 
         :return: The timestamp of this MetricDataPoint.
         :rtype: int
@@ -97,7 +97,7 @@ class MetricDataPoint:
     def timestamp(self, timestamp):
         r"""Sets the timestamp of this MetricDataPoint.
 
-        **参数解释**： 指标采集时间 **取值范围**： 最小值为0 
+        **参数解释**： 指标采集时间。 **取值范围**： 最小值为0。 
 
         :param timestamp: The timestamp of this MetricDataPoint.
         :type timestamp: int
@@ -108,7 +108,7 @@ class MetricDataPoint:
     def value(self):
         r"""Gets the value of this MetricDataPoint.
 
-        **参数解释**： 指标值 **取值范围**： 不涉及 
+        **参数解释**： 指标值。 **取值范围**： 不涉及。 
 
         :return: The value of this MetricDataPoint.
         :rtype: float
@@ -119,7 +119,7 @@ class MetricDataPoint:
     def value(self, value):
         r"""Sets the value of this MetricDataPoint.
 
-        **参数解释**： 指标值 **取值范围**： 不涉及 
+        **参数解释**： 指标值。 **取值范围**： 不涉及。 
 
         :param value: The value of this MetricDataPoint.
         :type value: float
@@ -130,7 +130,7 @@ class MetricDataPoint:
     def unit(self):
         r"""Gets the unit of this MetricDataPoint.
 
-        **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。 
+        **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。 
 
         :return: The unit of this MetricDataPoint.
         :rtype: str
@@ -141,7 +141,7 @@ class MetricDataPoint:
     def unit(self, unit):
         r"""Sets the unit of this MetricDataPoint.
 
-        **参数解释**： 数据的单位。    **取值范围**： 长度为[0,32]个字符。 
+        **参数解释**： 数据的单位。    **取值范围**： 长度为0到32个字符。 
 
         :param unit: The unit of this MetricDataPoint.
         :type unit: str

@@ -33,13 +33,13 @@ class BatchEnableAlarmPoliciesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param alarm_policy_ids: **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100 
+        :param alarm_policy_ids: **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。 
         :type alarm_policy_ids: list[str]
-        :param enabled: **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true 
+        :param enabled: **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true 
         :type enabled: bool
-        :param retain_when_all_disabled: **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false 
+        :param retain_when_all_disabled: **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false 
         :type retain_when_all_disabled: bool
-        :param action_type: **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及 
+        :param action_type: **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及 
         :type action_type: str
         """
         
@@ -62,7 +62,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def alarm_policy_ids(self):
         r"""Gets the alarm_policy_ids of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100 
+        **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。 
 
         :return: The alarm_policy_ids of this BatchEnableAlarmPoliciesRequestBody.
         :rtype: list[str]
@@ -73,7 +73,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def alarm_policy_ids(self, alarm_policy_ids):
         r"""Sets the alarm_policy_ids of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 需要批量启停的告警规则策略的ID列表 **约束限制** 包含的告警规则策略ID个数为1到100 
+        **参数解释**： 需要批量启停的告警规则策略的ID列表。 **约束限制**： 包含的告警规则策略ID个数为1到100。 
 
         :param alarm_policy_ids: The alarm_policy_ids of this BatchEnableAlarmPoliciesRequestBody.
         :type alarm_policy_ids: list[str]
@@ -84,7 +84,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def enabled(self):
         r"""Gets the enabled of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true 
+        **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true 
 
         :return: The enabled of this BatchEnableAlarmPoliciesRequestBody.
         :rtype: bool
@@ -95,7 +95,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def enabled(self, enabled):
         r"""Sets the enabled of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 是否启用告警策略 **约束限制** 不涉及 **取值范围** - true:开启 - false:关闭 **默认取值** true 
+        **参数解释**： 是否启用告警策略。 **约束限制**： 不涉及。 **取值范围**： - true：开启 - false：关闭 **默认取值**： true 
 
         :param enabled: The enabled of this BatchEnableAlarmPoliciesRequestBody.
         :type enabled: bool
@@ -106,7 +106,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def retain_when_all_disabled(self):
         r"""Gets the retain_when_all_disabled of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false 
+        **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false 
 
         :return: The retain_when_all_disabled of this BatchEnableAlarmPoliciesRequestBody.
         :rtype: bool
@@ -117,7 +117,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def retain_when_all_disabled(self, retain_when_all_disabled):
         r"""Sets the retain_when_all_disabled of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 一键告警中的规则全部被停用时是否保留规则信息 **约束限制** 不涉及 **取值范围** - true:保留规则信息 - false:不保留规则信息 **默认取值** false 
+        **参数解释**： 一键告警中的规则全部被停用时是否保留规则信息。 **约束限制**： 不涉及。 **取值范围**： - true：保留规则信息。 - false：不保留规则信息。 **默认取值**： false 
 
         :param retain_when_all_disabled: The retain_when_all_disabled of this BatchEnableAlarmPoliciesRequestBody.
         :type retain_when_all_disabled: bool
@@ -128,7 +128,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def action_type(self):
         r"""Gets the action_type of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及 
+        **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及 
 
         :return: The action_type of this BatchEnableAlarmPoliciesRequestBody.
         :rtype: str
@@ -139,7 +139,7 @@ class BatchEnableAlarmPoliciesRequestBody:
     def action_type(self, action_type):
         r"""Sets the action_type of this BatchEnableAlarmPoliciesRequestBody.
 
-        **参数解释** 当传此参数时，将会批量停用一键告警规则 **约束限制** 不涉及 **取值范围** - disable: 表示将会批量停用一键告警规则 **默认取值** 不涉及 
+        **参数解释**： 当传此参数时，将会批量停用一键告警规则。 **约束限制**： 不涉及 **取值范围**： disable：表示将会批量停用一键告警规则。 **默认取值**： 不涉及 
 
         :param action_type: The action_type of this BatchEnableAlarmPoliciesRequestBody.
         :type action_type: str

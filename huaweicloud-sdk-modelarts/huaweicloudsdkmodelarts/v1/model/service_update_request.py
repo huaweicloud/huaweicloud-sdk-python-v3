@@ -25,7 +25,6 @@ class ServiceUpdateRequest:
         'upgrade_config': 'UpgradeConfig',
         'lts_strategy': 'str',
         'log_configs': 'list[LtsConfigurationV2]',
-        'tags': 'str',
         'workspace_id': 'str',
         'schedule': 'list[ScheduleConfig]',
         'custom_metrics_path': 'str',
@@ -43,14 +42,13 @@ class ServiceUpdateRequest:
         'upgrade_config': 'upgrade_config',
         'lts_strategy': 'lts_strategy',
         'log_configs': 'log_configs',
-        'tags': 'tags',
         'workspace_id': 'workspace_id',
         'schedule': 'schedule',
         'custom_metrics_path': 'custom_metrics_path',
         'task_type': 'task_type'
     }
 
-    def __init__(self, id=None, name=None, deploy_timeout_minutes=None, version=None, description=None, group_configs=None, runtime_config=None, upgrade_config=None, lts_strategy=None, log_configs=None, tags=None, workspace_id=None, schedule=None, custom_metrics_path=None, task_type=None):
+    def __init__(self, id=None, name=None, deploy_timeout_minutes=None, version=None, description=None, group_configs=None, runtime_config=None, upgrade_config=None, lts_strategy=None, log_configs=None, workspace_id=None, schedule=None, custom_metrics_path=None, task_type=None):
         r"""ServiceUpdateRequest
 
         The model defined in huaweicloud sdk
@@ -75,8 +73,6 @@ class ServiceUpdateRequest:
         :type lts_strategy: str
         :param log_configs: **参数解释：** 服务日志配置。 **约束限制：** 1.不填保留原有值 2.数量上限为[3](tag:hws,hws_hk,fcs,fcs_super)[2](tag:hcs,hcs_sm)个，且每种类型只可配置一个。
         :type log_configs: list[:class:`huaweicloudsdkmodelarts.v1.LtsConfigurationV2`]
-        :param tags: **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-        :type tags: str
         :param workspace_id: **参数解释：** 工作空间id，默认是“0” **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
         :type workspace_id: str
         :param schedule: **参数解释：** 定时停止配置。 **约束限制：** 1.不填保留原有值。 2.仅当body中另一个参数description为空时，此参数才生效。
@@ -99,7 +95,6 @@ class ServiceUpdateRequest:
         self._upgrade_config = None
         self._lts_strategy = None
         self._log_configs = None
-        self._tags = None
         self._workspace_id = None
         self._schedule = None
         self._custom_metrics_path = None
@@ -126,8 +121,6 @@ class ServiceUpdateRequest:
             self.lts_strategy = lts_strategy
         if log_configs is not None:
             self.log_configs = log_configs
-        if tags is not None:
-            self.tags = tags
         if workspace_id is not None:
             self.workspace_id = workspace_id
         if schedule is not None:
@@ -348,28 +341,6 @@ class ServiceUpdateRequest:
         :type log_configs: list[:class:`huaweicloudsdkmodelarts.v1.LtsConfigurationV2`]
         """
         self._log_configs = log_configs
-
-    @property
-    def tags(self):
-        r"""Gets the tags of this ServiceUpdateRequest.
-
-        **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-
-        :return: The tags of this ServiceUpdateRequest.
-        :rtype: str
-        """
-        return self._tags
-
-    @tags.setter
-    def tags(self, tags):
-        r"""Sets the tags of this ServiceUpdateRequest.
-
-        **参数解释：** 服务标签,上限20个 **约束限制：** 不填保留原有值。 **取值范围：** 不涉及 **默认取值：** 不涉及
-
-        :param tags: The tags of this ServiceUpdateRequest.
-        :type tags: str
-        """
-        self._tags = tags
 
     @property
     def workspace_id(self):

@@ -37,17 +37,17 @@ class ResourceQuotasResp:
 
         The model defined in huaweicloud sdk
 
-        :param type: **参数解释**： 配额类型。 **取值范围**： 枚举值说明：   - alarm：告警规则 
+        :param type: **参数解释**： 配额类型。 **取值范围**：  alarm：告警规则 
         :type type: str
-        :param used: **参数解释**： 已使用配额数。 **取值范围**： 不涉及。 
+        :param used: **参数解释**： 已使用配额数。 **取值范围**： 不涉及 
         :type used: int
         :param unit: **参数解释**： 单位。 **取值范围**： 长度为[0,32]个字符。 
         :type unit: str
-        :param quota: **参数解释**： 配额总数。 **取值范围**： 不涉及。 
+        :param quota: **参数解释**： 配额总数。 **取值范围**： 不涉及 
         :type quota: int
-        :param min: **参数解释**： 最小值。 **取值范围**： 不涉及。 
+        :param min: **参数解释**： 配额允许的最小值。 **取值范围**： 不涉及 
         :type min: int
-        :param max: **参数解释**： 最大值。 **取值范围**： 不涉及。 
+        :param max: **参数解释**： 配额允许的最大值。 **取值范围**： 不涉及 
         :type max: int
         """
         
@@ -74,7 +74,7 @@ class ResourceQuotasResp:
     def type(self):
         r"""Gets the type of this ResourceQuotasResp.
 
-        **参数解释**： 配额类型。 **取值范围**： 枚举值说明：   - alarm：告警规则 
+        **参数解释**： 配额类型。 **取值范围**：  alarm：告警规则 
 
         :return: The type of this ResourceQuotasResp.
         :rtype: str
@@ -85,7 +85,7 @@ class ResourceQuotasResp:
     def type(self, type):
         r"""Sets the type of this ResourceQuotasResp.
 
-        **参数解释**： 配额类型。 **取值范围**： 枚举值说明：   - alarm：告警规则 
+        **参数解释**： 配额类型。 **取值范围**：  alarm：告警规则 
 
         :param type: The type of this ResourceQuotasResp.
         :type type: str
@@ -96,7 +96,7 @@ class ResourceQuotasResp:
     def used(self):
         r"""Gets the used of this ResourceQuotasResp.
 
-        **参数解释**： 已使用配额数。 **取值范围**： 不涉及。 
+        **参数解释**： 已使用配额数。 **取值范围**： 不涉及 
 
         :return: The used of this ResourceQuotasResp.
         :rtype: int
@@ -107,7 +107,7 @@ class ResourceQuotasResp:
     def used(self, used):
         r"""Sets the used of this ResourceQuotasResp.
 
-        **参数解释**： 已使用配额数。 **取值范围**： 不涉及。 
+        **参数解释**： 已使用配额数。 **取值范围**： 不涉及 
 
         :param used: The used of this ResourceQuotasResp.
         :type used: int
@@ -140,7 +140,7 @@ class ResourceQuotasResp:
     def quota(self):
         r"""Gets the quota of this ResourceQuotasResp.
 
-        **参数解释**： 配额总数。 **取值范围**： 不涉及。 
+        **参数解释**： 配额总数。 **取值范围**： 不涉及 
 
         :return: The quota of this ResourceQuotasResp.
         :rtype: int
@@ -151,7 +151,7 @@ class ResourceQuotasResp:
     def quota(self, quota):
         r"""Sets the quota of this ResourceQuotasResp.
 
-        **参数解释**： 配额总数。 **取值范围**： 不涉及。 
+        **参数解释**： 配额总数。 **取值范围**： 不涉及 
 
         :param quota: The quota of this ResourceQuotasResp.
         :type quota: int
@@ -162,7 +162,7 @@ class ResourceQuotasResp:
     def min(self):
         r"""Gets the min of this ResourceQuotasResp.
 
-        **参数解释**： 最小值。 **取值范围**： 不涉及。 
+        **参数解释**： 配额允许的最小值。 **取值范围**： 不涉及 
 
         :return: The min of this ResourceQuotasResp.
         :rtype: int
@@ -173,7 +173,7 @@ class ResourceQuotasResp:
     def min(self, min):
         r"""Sets the min of this ResourceQuotasResp.
 
-        **参数解释**： 最小值。 **取值范围**： 不涉及。 
+        **参数解释**： 配额允许的最小值。 **取值范围**： 不涉及 
 
         :param min: The min of this ResourceQuotasResp.
         :type min: int
@@ -184,7 +184,7 @@ class ResourceQuotasResp:
     def max(self):
         r"""Gets the max of this ResourceQuotasResp.
 
-        **参数解释**： 最大值。 **取值范围**： 不涉及。 
+        **参数解释**： 配额允许的最大值。 **取值范围**： 不涉及 
 
         :return: The max of this ResourceQuotasResp.
         :rtype: int
@@ -195,7 +195,7 @@ class ResourceQuotasResp:
     def max(self, max):
         r"""Sets the max of this ResourceQuotasResp.
 
-        **参数解释**： 最大值。 **取值范围**： 不涉及。 
+        **参数解释**： 配额允许的最大值。 **取值范围**： 不涉及 
 
         :param max: The max of this ResourceQuotasResp.
         :type max: int

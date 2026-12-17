@@ -29,9 +29,9 @@ class UpdateResolverRuleRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        :param name: **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         :type name: str
-        :param ipaddresses: 规则的目标IP地址。
+        :param ipaddresses: **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpInfo`]
         """
         
@@ -50,7 +50,7 @@ class UpdateResolverRuleRequestBody:
     def name(self):
         r"""Gets the name of this UpdateResolverRuleRequestBody.
 
-        规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :return: The name of this UpdateResolverRuleRequestBody.
         :rtype: str
@@ -61,7 +61,7 @@ class UpdateResolverRuleRequestBody:
     def name(self, name):
         r"""Sets the name of this UpdateResolverRuleRequestBody.
 
-        规则名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 规则名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :param name: The name of this UpdateResolverRuleRequestBody.
         :type name: str
@@ -72,7 +72,7 @@ class UpdateResolverRuleRequestBody:
     def ipaddresses(self):
         r"""Gets the ipaddresses of this UpdateResolverRuleRequestBody.
 
-        规则的目标IP地址。
+        **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
 
         :return: The ipaddresses of this UpdateResolverRuleRequestBody.
         :rtype: list[:class:`huaweicloudsdkdns.v2.IpInfo`]
@@ -83,7 +83,7 @@ class UpdateResolverRuleRequestBody:
     def ipaddresses(self, ipaddresses):
         r"""Sets the ipaddresses of this UpdateResolverRuleRequestBody.
 
-        规则的目标IP地址。
+        **参数解释：** 规则的目标IP地址。 该字段为数组，每个元素包含IP地址。 **约束限制：** 不涉及。
 
         :param ipaddresses: The ipaddresses of this UpdateResolverRuleRequestBody.
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpInfo`]

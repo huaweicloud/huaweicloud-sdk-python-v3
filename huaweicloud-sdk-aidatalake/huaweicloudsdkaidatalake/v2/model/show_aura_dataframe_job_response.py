@@ -28,7 +28,8 @@ class ShowAuraDataframeJobResponse(SdkResponse):
         'end_time': 'datetime',
         'execution_result': 'ExecutionResult',
         'error': 'ErrorMessage',
-        'sessions': 'list[DataframeJobSessionResp]'
+        'sessions': 'list[DataframeJobSessionResp]',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
@@ -44,10 +45,11 @@ class ShowAuraDataframeJobResponse(SdkResponse):
         'end_time': 'end_time',
         'execution_result': 'execution_result',
         'error': 'error',
-        'sessions': 'sessions'
+        'sessions': 'sessions',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, id=None, name=None, description=None, status=None, entrypoint=None, duration=None, create_user=None, create_time=None, start_time=None, end_time=None, execution_result=None, error=None, sessions=None):
+    def __init__(self, id=None, name=None, description=None, status=None, entrypoint=None, duration=None, create_user=None, create_time=None, start_time=None, end_time=None, execution_result=None, error=None, sessions=None, x_request_id=None):
         r"""ShowAuraDataframeJobResponse
 
         The model defined in huaweicloud sdk
@@ -78,6 +80,8 @@ class ShowAuraDataframeJobResponse(SdkResponse):
         :type error: :class:`huaweicloudsdkaidatalake.v2.ErrorMessage`
         :param sessions: **参数解释**：作业关联的 session 列表（含该 session 下的 statement 列表与已处理条数）。 **约束限制**：作业无关联 session 时返回空数组。 **取值范围**：不涉及。 **默认取值**：不涉及。
         :type sessions: list[:class:`huaweicloudsdkaidatalake.v2.DataframeJobSessionResp`]
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
@@ -95,6 +99,7 @@ class ShowAuraDataframeJobResponse(SdkResponse):
         self._execution_result = None
         self._error = None
         self._sessions = None
+        self._x_request_id = None
         self.discriminator = None
 
         if id is not None:
@@ -123,6 +128,8 @@ class ShowAuraDataframeJobResponse(SdkResponse):
             self.error = error
         if sessions is not None:
             self.sessions = sessions
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def id(self):
@@ -397,6 +404,24 @@ class ShowAuraDataframeJobResponse(SdkResponse):
         :type sessions: list[:class:`huaweicloudsdkaidatalake.v2.DataframeJobSessionResp`]
         """
         self._sessions = sessions
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ShowAuraDataframeJobResponse.
+
+        :return: The x_request_id of this ShowAuraDataframeJobResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ShowAuraDataframeJobResponse.
+
+        :param x_request_id: The x_request_id of this ShowAuraDataframeJobResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

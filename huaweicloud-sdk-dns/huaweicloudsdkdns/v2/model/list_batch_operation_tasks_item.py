@@ -43,7 +43,7 @@ class ListBatchOperationTasksItem:
         :type type: str
         :param status: **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
         :type status: str
-        :param created_at: **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        :param created_at: **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
         :param success_count: **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
         :type success_count: int
@@ -144,7 +144,7 @@ class ListBatchOperationTasksItem:
     def created_at(self):
         r"""Gets the created_at of this ListBatchOperationTasksItem.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this ListBatchOperationTasksItem.
         :rtype: str
@@ -155,7 +155,7 @@ class ListBatchOperationTasksItem:
     def created_at(self, created_at):
         r"""Sets the created_at of this ListBatchOperationTasksItem.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this ListBatchOperationTasksItem.
         :type created_at: str

@@ -29,9 +29,9 @@ class Event:
 
         The model defined in huaweicloud sdk
 
-        :param event_id: **参数解释**： 事件ID。 **取值范围**： 不涉及。 
+        :param event_id: **参数解释**： 事件ID。 **取值范围**： 不涉及 
         :type event_id: str
-        :param event_name: **参数解释**： 事件名称。 **取值范围**： 不涉及。 
+        :param event_name: **参数解释**： 事件名称。 **取值范围**： 不涉及 
         :type event_name: str
         """
         
@@ -48,7 +48,7 @@ class Event:
     def event_id(self):
         r"""Gets the event_id of this Event.
 
-        **参数解释**： 事件ID。 **取值范围**： 不涉及。 
+        **参数解释**： 事件ID。 **取值范围**： 不涉及 
 
         :return: The event_id of this Event.
         :rtype: str
@@ -59,7 +59,7 @@ class Event:
     def event_id(self, event_id):
         r"""Sets the event_id of this Event.
 
-        **参数解释**： 事件ID。 **取值范围**： 不涉及。 
+        **参数解释**： 事件ID。 **取值范围**： 不涉及 
 
         :param event_id: The event_id of this Event.
         :type event_id: str
@@ -70,7 +70,7 @@ class Event:
     def event_name(self):
         r"""Gets the event_name of this Event.
 
-        **参数解释**： 事件名称。 **取值范围**： 不涉及。 
+        **参数解释**： 事件名称。 **取值范围**： 不涉及 
 
         :return: The event_name of this Event.
         :rtype: str
@@ -81,7 +81,7 @@ class Event:
     def event_name(self, event_name):
         r"""Sets the event_name of this Event.
 
-        **参数解释**： 事件名称。 **取值范围**： 不涉及。 
+        **参数解释**： 事件名称。 **取值范围**： 不涉及 
 
         :param event_name: The event_name of this Event.
         :type event_name: str

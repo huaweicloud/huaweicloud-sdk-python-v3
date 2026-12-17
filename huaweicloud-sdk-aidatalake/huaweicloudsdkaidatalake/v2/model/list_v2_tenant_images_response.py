@@ -24,7 +24,7 @@ class ListV2TenantImagesResponse(SdkResponse):
     attribute_map = {
         'total': 'total',
         'images': 'images',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, total=None, images=None, x_request_id=None):

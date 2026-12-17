@@ -36,7 +36,7 @@ class ListPtrRecordsResponse(SdkResponse):
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
-        :param floatingips: 弹性公网IP的反向解析记录ID列表信息。
+        :param floatingips: **参数解释：** 弹性公网IP的反向解析记录列表，该字段为数组，每个元素包含反向解析记录ID、反向解析记录域名、描述及TTL等字段。
         :type floatingips: list[:class:`huaweicloudsdkdns.v2.ListPtrRecordsFloatingResp`]
         """
         
@@ -94,7 +94,7 @@ class ListPtrRecordsResponse(SdkResponse):
     def floatingips(self):
         r"""Gets the floatingips of this ListPtrRecordsResponse.
 
-        弹性公网IP的反向解析记录ID列表信息。
+        **参数解释：** 弹性公网IP的反向解析记录列表，该字段为数组，每个元素包含反向解析记录ID、反向解析记录域名、描述及TTL等字段。
 
         :return: The floatingips of this ListPtrRecordsResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ListPtrRecordsFloatingResp`]
@@ -105,7 +105,7 @@ class ListPtrRecordsResponse(SdkResponse):
     def floatingips(self, floatingips):
         r"""Sets the floatingips of this ListPtrRecordsResponse.
 
-        弹性公网IP的反向解析记录ID列表信息。
+        **参数解释：** 弹性公网IP的反向解析记录列表，该字段为数组，每个元素包含反向解析记录ID、反向解析记录域名、描述及TTL等字段。
 
         :param floatingips: The floatingips of this ListPtrRecordsResponse.
         :type floatingips: list[:class:`huaweicloudsdkdns.v2.ListPtrRecordsFloatingResp`]

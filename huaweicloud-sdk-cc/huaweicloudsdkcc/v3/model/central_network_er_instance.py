@@ -20,7 +20,8 @@ class CentralNetworkErInstance:
         'project_id': 'str',
         'region_id': 'str',
         'asn': 'int',
-        'site_code': 'str'
+        'site_code': 'str',
+        'state': 'CentralNetworkErInstanceStateEnum'
     }
 
     attribute_map = {
@@ -29,10 +30,11 @@ class CentralNetworkErInstance:
         'project_id': 'project_id',
         'region_id': 'region_id',
         'asn': 'asn',
-        'site_code': 'site_code'
+        'site_code': 'site_code',
+        'state': 'state'
     }
 
-    def __init__(self, id=None, enterprise_router_id=None, project_id=None, region_id=None, asn=None, site_code=None):
+    def __init__(self, id=None, enterprise_router_id=None, project_id=None, region_id=None, asn=None, site_code=None, state=None):
         r"""CentralNetworkErInstance
 
         The model defined in huaweicloud sdk
@@ -49,6 +51,8 @@ class CentralNetworkErInstance:
         :type asn: int
         :param site_code: 站点编码。
         :type site_code: str
+        :param state: 
+        :type state: :class:`huaweicloudsdkcc.v3.CentralNetworkErInstanceStateEnum`
         """
         
         
@@ -59,6 +63,7 @@ class CentralNetworkErInstance:
         self._region_id = None
         self._asn = None
         self._site_code = None
+        self._state = None
         self.discriminator = None
 
         self.id = id
@@ -67,6 +72,7 @@ class CentralNetworkErInstance:
         self.region_id = region_id
         self.asn = asn
         self.site_code = site_code
+        self.state = state
 
     @property
     def id(self):
@@ -199,6 +205,24 @@ class CentralNetworkErInstance:
         :type site_code: str
         """
         self._site_code = site_code
+
+    @property
+    def state(self):
+        r"""Gets the state of this CentralNetworkErInstance.
+
+        :return: The state of this CentralNetworkErInstance.
+        :rtype: :class:`huaweicloudsdkcc.v3.CentralNetworkErInstanceStateEnum`
+        """
+        return self._state
+
+    @state.setter
+    def state(self, state):
+        r"""Sets the state of this CentralNetworkErInstance.
+
+        :param state: The state of this CentralNetworkErInstance.
+        :type state: :class:`huaweicloudsdkcc.v3.CentralNetworkErInstanceStateEnum`
+        """
+        self._state = state
 
     def to_dict(self):
         result = {}

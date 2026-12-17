@@ -31,11 +31,11 @@ class ExtensionInfo:
 
         The model defined in huaweicloud sdk
 
-        :param name: **参数解释**: 插件名称 **取值范围**: 长度为[1,64]个字符 
+        :param name: **参数解释**: 插件名称，例如：\&quot;telescope\&quot; **取值范围**: 长度为[1,64]个字符 
         :type name: str
         :param status: **参数解释**:  插件状态 **取值范围**: - none: 未安装 - running: 运行中 - stopped: 已停止 - fault: 故障（进程异常） - unknown: 故障（连接异常） 
         :type status: str
-        :param version: **参数解释**: 插件版本 **取值范围**: 长度为[1,32]个字符 
+        :param version: **参数解释**: 插件版本，例如：2.7.6 **取值范围**: 长度为[1,32]个字符 
         :type version: str
         """
         
@@ -57,7 +57,7 @@ class ExtensionInfo:
     def name(self):
         r"""Gets the name of this ExtensionInfo.
 
-        **参数解释**: 插件名称 **取值范围**: 长度为[1,64]个字符 
+        **参数解释**: 插件名称，例如：\"telescope\" **取值范围**: 长度为[1,64]个字符 
 
         :return: The name of this ExtensionInfo.
         :rtype: str
@@ -68,7 +68,7 @@ class ExtensionInfo:
     def name(self, name):
         r"""Sets the name of this ExtensionInfo.
 
-        **参数解释**: 插件名称 **取值范围**: 长度为[1,64]个字符 
+        **参数解释**: 插件名称，例如：\"telescope\" **取值范围**: 长度为[1,64]个字符 
 
         :param name: The name of this ExtensionInfo.
         :type name: str
@@ -101,7 +101,7 @@ class ExtensionInfo:
     def version(self):
         r"""Gets the version of this ExtensionInfo.
 
-        **参数解释**: 插件版本 **取值范围**: 长度为[1,32]个字符 
+        **参数解释**: 插件版本，例如：2.7.6 **取值范围**: 长度为[1,32]个字符 
 
         :return: The version of this ExtensionInfo.
         :rtype: str
@@ -112,7 +112,7 @@ class ExtensionInfo:
     def version(self, version):
         r"""Sets the version of this ExtensionInfo.
 
-        **参数解释**: 插件版本 **取值范围**: 长度为[1,32]个字符 
+        **参数解释**: 插件版本，例如：2.7.6 **取值范围**: 长度为[1,32]个字符 
 
         :param version: The version of this ExtensionInfo.
         :type version: str

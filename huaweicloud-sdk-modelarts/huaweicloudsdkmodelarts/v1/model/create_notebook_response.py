@@ -43,7 +43,8 @@ class CreateNotebookResponse(SdkResponse):
         'user_id': 'str',
         'is_need_credentials': 'bool',
         'jupyter_version': 'str',
-        'tags': 'list[TmsTagResponse]'
+        'tags': 'list[TmsTagResponse]',
+        'pod_spec': 'PodSpecResp'
     }
 
     attribute_map = {
@@ -74,10 +75,11 @@ class CreateNotebookResponse(SdkResponse):
         'user_id': 'user_id',
         'is_need_credentials': 'is_need_credentials',
         'jupyter_version': 'jupyter_version',
-        'tags': 'tags'
+        'tags': 'tags',
+        'pod_spec': 'pod_spec'
     }
 
-    def __init__(self, action_progress=None, description=None, endpoints=None, fail_reason=None, flavor=None, custom_spec=None, id=None, image=None, lease=None, name=None, pool=None, status=None, token=None, url=None, volume=None, workspace_id=None, feature=None, billing_items=None, user=None, affinity=None, run_user=None, data_volumes=None, ip=None, user_vpc=None, user_id=None, is_need_credentials=None, jupyter_version=None, tags=None):
+    def __init__(self, action_progress=None, description=None, endpoints=None, fail_reason=None, flavor=None, custom_spec=None, id=None, image=None, lease=None, name=None, pool=None, status=None, token=None, url=None, volume=None, workspace_id=None, feature=None, billing_items=None, user=None, affinity=None, run_user=None, data_volumes=None, ip=None, user_vpc=None, user_id=None, is_need_credentials=None, jupyter_version=None, tags=None, pod_spec=None):
         r"""CreateNotebookResponse
 
         The model defined in huaweicloud sdk
@@ -86,7 +88,7 @@ class CreateNotebookResponse(SdkResponse):
         :type action_progress: list[:class:`huaweicloudsdkmodelarts.v1.JobProgress`]
         :param description: **参数解释**：实例描述。 **取值范围**：不涉及。
         :type description: str
-        :param endpoints: **参数解释**：本地IDE（如PyCharm、VS Code）或SSH客户端，通过SSH远程接入Notebook实例时需要的相关配置。
+        :param endpoints: **参数解释**：创建Jupyter或者Code-Server，本地IDE（如VS Code）或通过SSH远程接入Notebook实例时需要的相关配置
         :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
         :param fail_reason: **参数解释**：实例失败原因。 **取值范围**：不涉及。
         :type fail_reason: str
@@ -114,7 +116,7 @@ class CreateNotebookResponse(SdkResponse):
         :type volume: :class:`huaweicloudsdkmodelarts.v1.VolumeRes`
         :param workspace_id: **参数解释**：工作空间ID。未创建工作空间时默认值为“0”，存在创建并使用的工作空间，以实际取值为准。 **取值范围**：不涉及。
         :type workspace_id: str
-        :param feature: **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        :param feature: **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
         :type feature: str
         :param billing_items: **参数解释**：计费资源类型。枚举类型，取值如下： - STORAGE：存储资源计费。 - COMPUTE：计算资源计费。 - ALL：所有计费类型。
         :type billing_items: list[str]
@@ -138,6 +140,8 @@ class CreateNotebookResponse(SdkResponse):
         :type jupyter_version: str
         :param tags: **参数解释**：实例标签。
         :type tags: list[:class:`huaweicloudsdkmodelarts.v1.TmsTagResponse`]
+        :param pod_spec: 
+        :type pod_spec: :class:`huaweicloudsdkmodelarts.v1.PodSpecResp`
         """
         
         super().__init__()
@@ -170,6 +174,7 @@ class CreateNotebookResponse(SdkResponse):
         self._is_need_credentials = None
         self._jupyter_version = None
         self._tags = None
+        self._pod_spec = None
         self.discriminator = None
 
         if action_progress is not None:
@@ -228,6 +233,8 @@ class CreateNotebookResponse(SdkResponse):
             self.jupyter_version = jupyter_version
         if tags is not None:
             self.tags = tags
+        if pod_spec is not None:
+            self.pod_spec = pod_spec
 
     @property
     def action_progress(self):
@@ -277,7 +284,7 @@ class CreateNotebookResponse(SdkResponse):
     def endpoints(self):
         r"""Gets the endpoints of this CreateNotebookResponse.
 
-        **参数解释**：本地IDE（如PyCharm、VS Code）或SSH客户端，通过SSH远程接入Notebook实例时需要的相关配置。
+        **参数解释**：创建Jupyter或者Code-Server，本地IDE（如VS Code）或通过SSH远程接入Notebook实例时需要的相关配置
 
         :return: The endpoints of this CreateNotebookResponse.
         :rtype: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
@@ -288,7 +295,7 @@ class CreateNotebookResponse(SdkResponse):
     def endpoints(self, endpoints):
         r"""Sets the endpoints of this CreateNotebookResponse.
 
-        **参数解释**：本地IDE（如PyCharm、VS Code）或SSH客户端，通过SSH远程接入Notebook实例时需要的相关配置。
+        **参数解释**：创建Jupyter或者Code-Server，本地IDE（如VS Code）或通过SSH远程接入Notebook实例时需要的相关配置
 
         :param endpoints: The endpoints of this CreateNotebookResponse.
         :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
@@ -565,7 +572,7 @@ class CreateNotebookResponse(SdkResponse):
     def feature(self):
         r"""Gets the feature of this CreateNotebookResponse.
 
-        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
 
         :return: The feature of this CreateNotebookResponse.
         :rtype: str
@@ -576,7 +583,7 @@ class CreateNotebookResponse(SdkResponse):
     def feature(self, feature):
         r"""Sets the feature of this CreateNotebookResponse.
 
-        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - DEFAULT：CodeLab免费规格实例，每个用户最多只能创建一个。 - NOTEBOOK：计费规格实例。
+        **参数解释**：实例类别。 **取值范围**：枚举类型，取值如下： - NOTEBOOK：计费规格实例。
 
         :param feature: The feature of this CreateNotebookResponse.
         :type feature: str
@@ -808,6 +815,24 @@ class CreateNotebookResponse(SdkResponse):
         :type tags: list[:class:`huaweicloudsdkmodelarts.v1.TmsTagResponse`]
         """
         self._tags = tags
+
+    @property
+    def pod_spec(self):
+        r"""Gets the pod_spec of this CreateNotebookResponse.
+
+        :return: The pod_spec of this CreateNotebookResponse.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.PodSpecResp`
+        """
+        return self._pod_spec
+
+    @pod_spec.setter
+    def pod_spec(self, pod_spec):
+        r"""Sets the pod_spec of this CreateNotebookResponse.
+
+        :param pod_spec: The pod_spec of this CreateNotebookResponse.
+        :type pod_spec: :class:`huaweicloudsdkmodelarts.v1.PodSpecResp`
+        """
+        self._pod_spec = pod_spec
 
     def to_dict(self):
         import warnings

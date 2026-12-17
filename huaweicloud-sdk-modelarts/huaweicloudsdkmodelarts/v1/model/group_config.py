@@ -34,12 +34,14 @@ class GroupConfig:
         'running_count': 'int',
         'deploy_type': 'str',
         'mirror_traffic_enable': 'bool',
-        'mirror_traffic_weight': 'str',
+        'mirror_traffic_weight': 'int',
         'version_count': 'int',
         'workload_type': 'str',
         'update_at': 'int',
         'model': 'ModelResource',
-        'advanced_config': 'AdvancedConfig'
+        'advanced_config': 'AdvancedConfig',
+        'async_scheduling': 'bool',
+        'agency_name': 'str'
     }
 
     attribute_map = {
@@ -67,10 +69,12 @@ class GroupConfig:
         'workload_type': 'workload_type',
         'update_at': 'update_at',
         'model': 'model',
-        'advanced_config': 'advanced_config'
+        'advanced_config': 'advanced_config',
+        'async_scheduling': 'async_scheduling',
+        'agency_name': 'agency_name'
     }
 
-    def __init__(self, id=None, name=None, pool_id=None, count=None, system_log_dump_enable=None, unit_configs=None, weight=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, schedule_strategy=None, version=None, version_id=None, description=None, framework=None, running_count=None, deploy_type=None, mirror_traffic_enable=None, mirror_traffic_weight=None, version_count=None, workload_type=None, update_at=None, model=None, advanced_config=None):
+    def __init__(self, id=None, name=None, pool_id=None, count=None, system_log_dump_enable=None, unit_configs=None, weight=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, schedule_strategy=None, version=None, version_id=None, description=None, framework=None, running_count=None, deploy_type=None, mirror_traffic_enable=None, mirror_traffic_weight=None, version_count=None, workload_type=None, update_at=None, model=None, advanced_config=None, async_scheduling=None, agency_name=None):
         r"""GroupConfig
 
         The model defined in huaweicloud sdk
@@ -79,7 +83,7 @@ class GroupConfig:
         :type id: str
         :param name: **参数解释：** 部署名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
-        :param pool_id: **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param pool_id: **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type pool_id: str
         :param count: **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
         :type count: int
@@ -99,7 +103,7 @@ class GroupConfig:
         :type high_avail_switch: bool
         :param schedule_strategy: **参数解释：** 调度策略。 **约束限制：** 不涉及。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
         :type schedule_strategy: str
-        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
         :type version: str
         :param version_id: **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type version_id: str
@@ -114,7 +118,7 @@ class GroupConfig:
         :param mirror_traffic_enable: **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
         :type mirror_traffic_enable: bool
         :param mirror_traffic_weight: **参数解释：** 镜像流量权重。 **取值范围：** 50。
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         :param version_count: **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
         :type version_count: int
         :param workload_type: **参数解释：** 工作负载类型。 **取值范围：** - DEPLOYMENT：DEPLOYMENT类型 - LWS：LWS类型
@@ -125,6 +129,10 @@ class GroupConfig:
         :type model: :class:`huaweicloudsdkmodelarts.v1.ModelResource`
         :param advanced_config: 
         :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :param async_scheduling: **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+        :type async_scheduling: bool
+        :param agency_name: **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :type agency_name: str
         """
         
         
@@ -154,6 +162,8 @@ class GroupConfig:
         self._update_at = None
         self._model = None
         self._advanced_config = None
+        self._async_scheduling = None
+        self._agency_name = None
         self.discriminator = None
 
         if id is not None:
@@ -204,6 +214,10 @@ class GroupConfig:
             self.model = model
         if advanced_config is not None:
             self.advanced_config = advanced_config
+        if async_scheduling is not None:
+            self.async_scheduling = async_scheduling
+        if agency_name is not None:
+            self.agency_name = agency_name
 
     @property
     def id(self):
@@ -253,7 +267,7 @@ class GroupConfig:
     def pool_id(self):
         r"""Gets the pool_id of this GroupConfig.
 
-        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The pool_id of this GroupConfig.
         :rtype: str
@@ -264,7 +278,7 @@ class GroupConfig:
     def pool_id(self, pool_id):
         r"""Sets the pool_id of this GroupConfig.
 
-        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param pool_id: The pool_id of this GroupConfig.
         :type pool_id: str
@@ -473,7 +487,7 @@ class GroupConfig:
     def version(self):
         r"""Gets the version of this GroupConfig.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
 
         :return: The version of this GroupConfig.
         :rtype: str
@@ -484,7 +498,7 @@ class GroupConfig:
     def version(self, version):
         r"""Sets the version of this GroupConfig.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
 
         :param version: The version of this GroupConfig.
         :type version: str
@@ -630,7 +644,7 @@ class GroupConfig:
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :return: The mirror_traffic_weight of this GroupConfig.
-        :rtype: str
+        :rtype: int
         """
         return self._mirror_traffic_weight
 
@@ -641,7 +655,7 @@ class GroupConfig:
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :param mirror_traffic_weight: The mirror_traffic_weight of this GroupConfig.
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         """
         self._mirror_traffic_weight = mirror_traffic_weight
 
@@ -746,6 +760,50 @@ class GroupConfig:
         :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
         """
         self._advanced_config = advanced_config
+
+    @property
+    def async_scheduling(self):
+        r"""Gets the async_scheduling of this GroupConfig.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+
+        :return: The async_scheduling of this GroupConfig.
+        :rtype: bool
+        """
+        return self._async_scheduling
+
+    @async_scheduling.setter
+    def async_scheduling(self, async_scheduling):
+        r"""Sets the async_scheduling of this GroupConfig.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。参数不传默认为false。 **取值范围：** 不涉及。
+
+        :param async_scheduling: The async_scheduling of this GroupConfig.
+        :type async_scheduling: bool
+        """
+        self._async_scheduling = async_scheduling
+
+    @property
+    def agency_name(self):
+        r"""Gets the agency_name of this GroupConfig.
+
+        **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+
+        :return: The agency_name of this GroupConfig.
+        :rtype: str
+        """
+        return self._agency_name
+
+    @agency_name.setter
+    def agency_name(self, agency_name):
+        r"""Sets the agency_name of this GroupConfig.
+
+        **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问（OBS/SWR 临时凭据、STS5 委托等）； 为空则回退至操作人个人委托。 **约束限制：** 字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+
+        :param agency_name: The agency_name of this GroupConfig.
+        :type agency_name: str
+        """
+        self._agency_name = agency_name
 
     def to_dict(self):
         result = {}

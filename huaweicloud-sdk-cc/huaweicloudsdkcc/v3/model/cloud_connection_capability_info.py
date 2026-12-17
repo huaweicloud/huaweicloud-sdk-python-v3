@@ -23,7 +23,7 @@ class CloudConnectionCapabilityInfo:
         'is_support': 'bool',
         'bandwidth': 'CloudConnectionDomainBandwidthValue',
         'support_regions': 'list[str]',
-        'support_sites': 'list[str]',
+        'support_list': 'list[str]',
         'resource_type': 'CloudConnectionCapabilityKeyEnum'
     }
 
@@ -36,11 +36,11 @@ class CloudConnectionCapabilityInfo:
         'is_support': 'is_support',
         'bandwidth': 'bandwidth',
         'support_regions': 'support_regions',
-        'support_sites': 'support_sites',
+        'support_list': 'support_list',
         'resource_type': 'resource_type'
     }
 
-    def __init__(self, id=None, domain_id=None, description=None, created_at=None, updated_at=None, is_support=None, bandwidth=None, support_regions=None, support_sites=None, resource_type=None):
+    def __init__(self, id=None, domain_id=None, description=None, created_at=None, updated_at=None, is_support=None, bandwidth=None, support_regions=None, support_list=None, resource_type=None):
         r"""CloudConnectionCapabilityInfo
 
         The model defined in huaweicloud sdk
@@ -61,8 +61,8 @@ class CloudConnectionCapabilityInfo:
         :type bandwidth: :class:`huaweicloudsdkcc.v3.CloudConnectionDomainBandwidthValue`
         :param support_regions: 租户支持的区域列表。
         :type support_regions: list[str]
-        :param support_sites: 租户支持的Site列表。
-        :type support_sites: list[str]
+        :param support_list: 租户支持的列表。
+        :type support_list: list[str]
         :param resource_type: 
         :type resource_type: :class:`huaweicloudsdkcc.v3.CloudConnectionCapabilityKeyEnum`
         """
@@ -77,7 +77,7 @@ class CloudConnectionCapabilityInfo:
         self._is_support = None
         self._bandwidth = None
         self._support_regions = None
-        self._support_sites = None
+        self._support_list = None
         self._resource_type = None
         self.discriminator = None
 
@@ -90,7 +90,7 @@ class CloudConnectionCapabilityInfo:
         self.is_support = is_support
         self.bandwidth = bandwidth
         self.support_regions = support_regions
-        self.support_sites = support_sites
+        self.support_list = support_list
         if resource_type is not None:
             self.resource_type = resource_type
 
@@ -267,26 +267,26 @@ class CloudConnectionCapabilityInfo:
         self._support_regions = support_regions
 
     @property
-    def support_sites(self):
-        r"""Gets the support_sites of this CloudConnectionCapabilityInfo.
+    def support_list(self):
+        r"""Gets the support_list of this CloudConnectionCapabilityInfo.
 
-        租户支持的Site列表。
+        租户支持的列表。
 
-        :return: The support_sites of this CloudConnectionCapabilityInfo.
+        :return: The support_list of this CloudConnectionCapabilityInfo.
         :rtype: list[str]
         """
-        return self._support_sites
+        return self._support_list
 
-    @support_sites.setter
-    def support_sites(self, support_sites):
-        r"""Sets the support_sites of this CloudConnectionCapabilityInfo.
+    @support_list.setter
+    def support_list(self, support_list):
+        r"""Sets the support_list of this CloudConnectionCapabilityInfo.
 
-        租户支持的Site列表。
+        租户支持的列表。
 
-        :param support_sites: The support_sites of this CloudConnectionCapabilityInfo.
-        :type support_sites: list[str]
+        :param support_list: The support_list of this CloudConnectionCapabilityInfo.
+        :type support_list: list[str]
         """
-        self._support_sites = support_sites
+        self._support_list = support_list
 
     @property
     def resource_type(self):

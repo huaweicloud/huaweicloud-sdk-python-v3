@@ -45,25 +45,25 @@ class ListResolverRuleParam:
 
         The model defined in huaweicloud sdk
 
-        :param id: 转发规则的ID。
+        :param id: **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
         :type id: str
-        :param name: 规则名称。
+        :param name: **参数解释：** 规则名称。 **取值范围：** 不涉及。
         :type name: str
-        :param domain_name: 域名。
+        :param domain_name: **参数解释：** 域名。 **取值范围：** 不涉及。
         :type domain_name: str
-        :param endpoint_id: 当前规则所属的终端节点ID。
+        :param endpoint_id: **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
         :type endpoint_id: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
         :type status: str
-        :param rule_type: 规则类型。 预留字段，当前默认为FORWARD。
+        :param rule_type: **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
         :type rule_type: str
-        :param ipaddress_count: 当前规则下的IP地址数量。
+        :param ipaddress_count: **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
         :type ipaddress_count: int
-        :param routers: 关联的VPC信息。
+        :param routers: **参数解释：** 关联的VPC信息。
         :type routers: list[:class:`huaweicloudsdkdns.v2.Router`]
-        :param create_time: 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param create_time: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type create_time: str
-        :param update_time: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param update_time: **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type update_time: str
         """
         
@@ -106,7 +106,7 @@ class ListResolverRuleParam:
     def id(self):
         r"""Gets the id of this ListResolverRuleParam.
 
-        转发规则的ID。
+        **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
 
         :return: The id of this ListResolverRuleParam.
         :rtype: str
@@ -117,7 +117,7 @@ class ListResolverRuleParam:
     def id(self, id):
         r"""Sets the id of this ListResolverRuleParam.
 
-        转发规则的ID。
+        **参数解释：** 转发规则的ID。 **取值范围：** 不涉及。
 
         :param id: The id of this ListResolverRuleParam.
         :type id: str
@@ -128,7 +128,7 @@ class ListResolverRuleParam:
     def name(self):
         r"""Gets the name of this ListResolverRuleParam.
 
-        规则名称。
+        **参数解释：** 规则名称。 **取值范围：** 不涉及。
 
         :return: The name of this ListResolverRuleParam.
         :rtype: str
@@ -139,7 +139,7 @@ class ListResolverRuleParam:
     def name(self, name):
         r"""Sets the name of this ListResolverRuleParam.
 
-        规则名称。
+        **参数解释：** 规则名称。 **取值范围：** 不涉及。
 
         :param name: The name of this ListResolverRuleParam.
         :type name: str
@@ -150,7 +150,7 @@ class ListResolverRuleParam:
     def domain_name(self):
         r"""Gets the domain_name of this ListResolverRuleParam.
 
-        域名。
+        **参数解释：** 域名。 **取值范围：** 不涉及。
 
         :return: The domain_name of this ListResolverRuleParam.
         :rtype: str
@@ -161,7 +161,7 @@ class ListResolverRuleParam:
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this ListResolverRuleParam.
 
-        域名。
+        **参数解释：** 域名。 **取值范围：** 不涉及。
 
         :param domain_name: The domain_name of this ListResolverRuleParam.
         :type domain_name: str
@@ -172,7 +172,7 @@ class ListResolverRuleParam:
     def endpoint_id(self):
         r"""Gets the endpoint_id of this ListResolverRuleParam.
 
-        当前规则所属的终端节点ID。
+        **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
 
         :return: The endpoint_id of this ListResolverRuleParam.
         :rtype: str
@@ -183,7 +183,7 @@ class ListResolverRuleParam:
     def endpoint_id(self, endpoint_id):
         r"""Sets the endpoint_id of this ListResolverRuleParam.
 
-        当前规则所属的终端节点ID。
+        **参数解释：** 当前规则所属的终端节点ID。 **取值范围：** 不涉及。
 
         :param endpoint_id: The endpoint_id of this ListResolverRuleParam.
         :type endpoint_id: str
@@ -216,7 +216,7 @@ class ListResolverRuleParam:
     def rule_type(self):
         r"""Gets the rule_type of this ListResolverRuleParam.
 
-        规则类型。 预留字段，当前默认为FORWARD。
+        **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
 
         :return: The rule_type of this ListResolverRuleParam.
         :rtype: str
@@ -227,7 +227,7 @@ class ListResolverRuleParam:
     def rule_type(self, rule_type):
         r"""Sets the rule_type of this ListResolverRuleParam.
 
-        规则类型。 预留字段，当前默认为FORWARD。
+        **参数解释：** 规则类型，预留字段，当前默认为FORWARD。 **取值范围：** - FORWARD：转发规则（当前仅支持此取值）。
 
         :param rule_type: The rule_type of this ListResolverRuleParam.
         :type rule_type: str
@@ -238,7 +238,7 @@ class ListResolverRuleParam:
     def ipaddress_count(self):
         r"""Gets the ipaddress_count of this ListResolverRuleParam.
 
-        当前规则下的IP地址数量。
+        **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
 
         :return: The ipaddress_count of this ListResolverRuleParam.
         :rtype: int
@@ -249,7 +249,7 @@ class ListResolverRuleParam:
     def ipaddress_count(self, ipaddress_count):
         r"""Sets the ipaddress_count of this ListResolverRuleParam.
 
-        当前规则下的IP地址数量。
+        **参数解释：** 当前规则下的IP地址数量。 **取值范围：** 不涉及。
 
         :param ipaddress_count: The ipaddress_count of this ListResolverRuleParam.
         :type ipaddress_count: int
@@ -260,7 +260,7 @@ class ListResolverRuleParam:
     def routers(self):
         r"""Gets the routers of this ListResolverRuleParam.
 
-        关联的VPC信息。
+        **参数解释：** 关联的VPC信息。
 
         :return: The routers of this ListResolverRuleParam.
         :rtype: list[:class:`huaweicloudsdkdns.v2.Router`]
@@ -271,7 +271,7 @@ class ListResolverRuleParam:
     def routers(self, routers):
         r"""Sets the routers of this ListResolverRuleParam.
 
-        关联的VPC信息。
+        **参数解释：** 关联的VPC信息。
 
         :param routers: The routers of this ListResolverRuleParam.
         :type routers: list[:class:`huaweicloudsdkdns.v2.Router`]
@@ -282,7 +282,7 @@ class ListResolverRuleParam:
     def create_time(self):
         r"""Gets the create_time of this ListResolverRuleParam.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The create_time of this ListResolverRuleParam.
         :rtype: str
@@ -293,7 +293,7 @@ class ListResolverRuleParam:
     def create_time(self, create_time):
         r"""Sets the create_time of this ListResolverRuleParam.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param create_time: The create_time of this ListResolverRuleParam.
         :type create_time: str
@@ -304,7 +304,7 @@ class ListResolverRuleParam:
     def update_time(self):
         r"""Gets the update_time of this ListResolverRuleParam.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The update_time of this ListResolverRuleParam.
         :rtype: str
@@ -315,7 +315,7 @@ class ListResolverRuleParam:
     def update_time(self, update_time):
         r"""Sets the update_time of this ListResolverRuleParam.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param update_time: The update_time of this ListResolverRuleParam.
         :type update_time: str

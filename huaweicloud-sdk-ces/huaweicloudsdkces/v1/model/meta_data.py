@@ -31,11 +31,11 @@ class MetaData:
 
         The model defined in huaweicloud sdk
 
-        :param count: **参数解释**： 当前返回结果条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        :param count: **参数解释**： 当前返回结果条数。  **取值范围**： 在[0,2147483647]区间内
         :type count: int
-        :param total: **参数解释**： 总条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        :param total: **参数解释**： 总条数。  **取值范围**： 在[0,2147483647]区间内。
         :type total: int
-        :param marker: **参数解释**： 下一个开始的标记，用于分页。    **约束限制**： 不涉及。  **取值范围**： 长度为[1,9999]个数字 **默认取值**： 不涉及。 
+        :param marker: **参数解释**： 下一个开始的标记（告警模板ID），用于分页，当前响应体中的marker作为下一个请求的start参数。 如果当前页为最后一页，此参数为空。 **取值范围**： 以at开头，后跟字母、数字，长度最长为64。
         :type marker: str
         """
         
@@ -46,15 +46,18 @@ class MetaData:
         self._marker = None
         self.discriminator = None
 
-        self.count = count
-        self.total = total
-        self.marker = marker
+        if count is not None:
+            self.count = count
+        if total is not None:
+            self.total = total
+        if marker is not None:
+            self.marker = marker
 
     @property
     def count(self):
         r"""Gets the count of this MetaData.
 
-        **参数解释**： 当前返回结果条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        **参数解释**： 当前返回结果条数。  **取值范围**： 在[0,2147483647]区间内
 
         :return: The count of this MetaData.
         :rtype: int
@@ -65,7 +68,7 @@ class MetaData:
     def count(self, count):
         r"""Sets the count of this MetaData.
 
-        **参数解释**： 当前返回结果条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        **参数解释**： 当前返回结果条数。  **取值范围**： 在[0,2147483647]区间内
 
         :param count: The count of this MetaData.
         :type count: int
@@ -76,7 +79,7 @@ class MetaData:
     def total(self):
         r"""Gets the total of this MetaData.
 
-        **参数解释**： 总条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        **参数解释**： 总条数。  **取值范围**： 在[0,2147483647]区间内。
 
         :return: The total of this MetaData.
         :rtype: int
@@ -87,7 +90,7 @@ class MetaData:
     def total(self, total):
         r"""Sets the total of this MetaData.
 
-        **参数解释**： 总条数。    **约束限制**： 不涉及。  **取值范围**： 在[0,2147483647]区间内 **默认取值**： 不涉及。 
+        **参数解释**： 总条数。  **取值范围**： 在[0,2147483647]区间内。
 
         :param total: The total of this MetaData.
         :type total: int
@@ -98,7 +101,7 @@ class MetaData:
     def marker(self):
         r"""Gets the marker of this MetaData.
 
-        **参数解释**： 下一个开始的标记，用于分页。    **约束限制**： 不涉及。  **取值范围**： 长度为[1,9999]个数字 **默认取值**： 不涉及。 
+        **参数解释**： 下一个开始的标记（告警模板ID），用于分页，当前响应体中的marker作为下一个请求的start参数。 如果当前页为最后一页，此参数为空。 **取值范围**： 以at开头，后跟字母、数字，长度最长为64。
 
         :return: The marker of this MetaData.
         :rtype: str
@@ -109,7 +112,7 @@ class MetaData:
     def marker(self, marker):
         r"""Sets the marker of this MetaData.
 
-        **参数解释**： 下一个开始的标记，用于分页。    **约束限制**： 不涉及。  **取值范围**： 长度为[1,9999]个数字 **默认取值**： 不涉及。 
+        **参数解释**： 下一个开始的标记（告警模板ID），用于分页，当前响应体中的marker作为下一个请求的start参数。 如果当前页为最后一页，此参数为空。 **取值范围**： 以at开头，后跟字母、数字，长度最长为64。
 
         :param marker: The marker of this MetaData.
         :type marker: str

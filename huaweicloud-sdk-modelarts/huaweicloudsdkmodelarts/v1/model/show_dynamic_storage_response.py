@@ -22,8 +22,10 @@ class ShowDynamicStorageResponse(SdkResponse):
         'status': 'str',
         'uri': 'str',
         'failure_reason': 'str',
+        'mount_type': 'str',
         'efs_id': 'str',
-        'mount_type': 'str'
+        'mount_options': 'list[str]',
+        'read_only': 'bool'
     }
 
     attribute_map = {
@@ -33,16 +35,18 @@ class ShowDynamicStorageResponse(SdkResponse):
         'status': 'status',
         'uri': 'uri',
         'failure_reason': 'failure_reason',
+        'mount_type': 'mount_type',
         'efs_id': 'efs_id',
-        'mount_type': 'mount_type'
+        'mount_options': 'mount_options',
+        'read_only': 'read_only'
     }
 
-    def __init__(self, category=None, id=None, mount_path=None, status=None, uri=None, failure_reason=None, efs_id=None, mount_type=None):
+    def __init__(self, category=None, id=None, mount_path=None, status=None, uri=None, failure_reason=None, mount_type=None, efs_id=None, mount_options=None, read_only=None):
         r"""ShowDynamicStorageResponse
 
         The model defined in huaweicloud sdk
 
-        :param category: **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+        :param category: **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
         :type category: str
         :param id: **参数解释**：动态挂载实例ID。 **取值范围**：不涉及。
         :type id: str
@@ -54,10 +58,14 @@ class ShowDynamicStorageResponse(SdkResponse):
         :type uri: str
         :param failure_reason: **参数解释**：挂载失败原因，动态挂载状态为MOUNT_FAILED时返回。 **取值范围**：不涉及。
         :type failure_reason: str
-        :param efs_id: **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
-        :type efs_id: str
         :param mount_type: **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
         :type mount_type: str
+        :param efs_id: **参数解释**：EFS存储实例ID。 **取值范围**：不涉及。
+        :type efs_id: str
+        :param mount_options: **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+        :type mount_options: list[str]
+        :param read_only: **参数解释**：是否只读。 **取值范围**：不涉及。
+        :type read_only: bool
         """
         
         super().__init__()
@@ -68,8 +76,10 @@ class ShowDynamicStorageResponse(SdkResponse):
         self._status = None
         self._uri = None
         self._failure_reason = None
-        self._efs_id = None
         self._mount_type = None
+        self._efs_id = None
+        self._mount_options = None
+        self._read_only = None
         self.discriminator = None
 
         if category is not None:
@@ -84,16 +94,20 @@ class ShowDynamicStorageResponse(SdkResponse):
             self.uri = uri
         if failure_reason is not None:
             self.failure_reason = failure_reason
-        if efs_id is not None:
-            self.efs_id = efs_id
         if mount_type is not None:
             self.mount_type = mount_type
+        if efs_id is not None:
+            self.efs_id = efs_id
+        if mount_options is not None:
+            self.mount_options = mount_options
+        if read_only is not None:
+            self.read_only = read_only
 
     @property
     def category(self):
         r"""Gets the category of this ShowDynamicStorageResponse.
 
-        **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+        **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
 
         :return: The category of this ShowDynamicStorageResponse.
         :rtype: str
@@ -104,7 +118,7 @@ class ShowDynamicStorageResponse(SdkResponse):
     def category(self, category):
         r"""Sets the category of this ShowDynamicStorageResponse.
 
-        **参数解释**：存储类型。可选值为OBS/OBSFS/EFS。 **取值范围**：不涉及。
+        **参数解释**：存储类型。 **取值范围**：OBS/OBSFS。
 
         :param category: The category of this ShowDynamicStorageResponse.
         :type category: str
@@ -222,6 +236,28 @@ class ShowDynamicStorageResponse(SdkResponse):
         self._failure_reason = failure_reason
 
     @property
+    def mount_type(self):
+        r"""Gets the mount_type of this ShowDynamicStorageResponse.
+
+        **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+
+        :return: The mount_type of this ShowDynamicStorageResponse.
+        :rtype: str
+        """
+        return self._mount_type
+
+    @mount_type.setter
+    def mount_type(self, mount_type):
+        r"""Sets the mount_type of this ShowDynamicStorageResponse.
+
+        **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+
+        :param mount_type: The mount_type of this ShowDynamicStorageResponse.
+        :type mount_type: str
+        """
+        self._mount_type = mount_type
+
+    @property
     def efs_id(self):
         r"""Gets the efs_id of this ShowDynamicStorageResponse.
 
@@ -244,26 +280,48 @@ class ShowDynamicStorageResponse(SdkResponse):
         self._efs_id = efs_id
 
     @property
-    def mount_type(self):
-        r"""Gets the mount_type of this ShowDynamicStorageResponse.
+    def mount_options(self):
+        r"""Gets the mount_options of this ShowDynamicStorageResponse.
 
-        **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+        **参数解释**：挂载参数列表。 **取值范围**：不涉及。
 
-        :return: The mount_type of this ShowDynamicStorageResponse.
-        :rtype: str
+        :return: The mount_options of this ShowDynamicStorageResponse.
+        :rtype: list[str]
         """
-        return self._mount_type
+        return self._mount_options
 
-    @mount_type.setter
-    def mount_type(self, mount_type):
-        r"""Sets the mount_type of this ShowDynamicStorageResponse.
+    @mount_options.setter
+    def mount_options(self, mount_options):
+        r"""Sets the mount_options of this ShowDynamicStorageResponse.
 
-        **参数解释**：存储挂载类型。 **取值范围**：枚举类型，取值如下：  - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
+        **参数解释**：挂载参数列表。 **取值范围**：不涉及。
 
-        :param mount_type: The mount_type of this ShowDynamicStorageResponse.
-        :type mount_type: str
+        :param mount_options: The mount_options of this ShowDynamicStorageResponse.
+        :type mount_options: list[str]
         """
-        self._mount_type = mount_type
+        self._mount_options = mount_options
+
+    @property
+    def read_only(self):
+        r"""Gets the read_only of this ShowDynamicStorageResponse.
+
+        **参数解释**：是否只读。 **取值范围**：不涉及。
+
+        :return: The read_only of this ShowDynamicStorageResponse.
+        :rtype: bool
+        """
+        return self._read_only
+
+    @read_only.setter
+    def read_only(self, read_only):
+        r"""Sets the read_only of this ShowDynamicStorageResponse.
+
+        **参数解释**：是否只读。 **取值范围**：不涉及。
+
+        :param read_only: The read_only of this ShowDynamicStorageResponse.
+        :type read_only: bool
+        """
+        self._read_only = read_only
 
     def to_dict(self):
         import warnings

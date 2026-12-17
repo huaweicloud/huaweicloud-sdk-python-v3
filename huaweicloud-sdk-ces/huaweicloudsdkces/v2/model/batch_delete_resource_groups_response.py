@@ -28,7 +28,7 @@ class BatchDeleteResourceGroupsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param group_ids: 成功删除的资源分组ID列表
+        :param group_ids: **参数解释**： 成功删除的资源分组ID列表。 
         :type group_ids: list[str]
         """
         
@@ -44,7 +44,7 @@ class BatchDeleteResourceGroupsResponse(SdkResponse):
     def group_ids(self):
         r"""Gets the group_ids of this BatchDeleteResourceGroupsResponse.
 
-        成功删除的资源分组ID列表
+        **参数解释**： 成功删除的资源分组ID列表。 
 
         :return: The group_ids of this BatchDeleteResourceGroupsResponse.
         :rtype: list[str]
@@ -55,7 +55,7 @@ class BatchDeleteResourceGroupsResponse(SdkResponse):
     def group_ids(self, group_ids):
         r"""Sets the group_ids of this BatchDeleteResourceGroupsResponse.
 
-        成功删除的资源分组ID列表
+        **参数解释**： 成功删除的资源分组ID列表。 
 
         :param group_ids: The group_ids of this BatchDeleteResourceGroupsResponse.
         :type group_ids: list[str]

@@ -31,11 +31,11 @@ class VpcsData:
 
         The model defined in huaweicloud sdk
 
-        :param id: VPC的ID，UUID形式的一个资源标识。
+        :param id: **参数解释：** VPC的ID。 **取值范围：** 不涉及。
         :type id: str
-        :param inbound_endpoint_count: VPC下入站终端节点的数量。
+        :param inbound_endpoint_count: **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
         :type inbound_endpoint_count: int
-        :param outbound_endpoint_count: VPC下出站终端节点的数量。
+        :param outbound_endpoint_count: **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
         :type outbound_endpoint_count: int
         """
         
@@ -57,7 +57,7 @@ class VpcsData:
     def id(self):
         r"""Gets the id of this VpcsData.
 
-        VPC的ID，UUID形式的一个资源标识。
+        **参数解释：** VPC的ID。 **取值范围：** 不涉及。
 
         :return: The id of this VpcsData.
         :rtype: str
@@ -68,7 +68,7 @@ class VpcsData:
     def id(self, id):
         r"""Sets the id of this VpcsData.
 
-        VPC的ID，UUID形式的一个资源标识。
+        **参数解释：** VPC的ID。 **取值范围：** 不涉及。
 
         :param id: The id of this VpcsData.
         :type id: str
@@ -79,7 +79,7 @@ class VpcsData:
     def inbound_endpoint_count(self):
         r"""Gets the inbound_endpoint_count of this VpcsData.
 
-        VPC下入站终端节点的数量。
+        **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
 
         :return: The inbound_endpoint_count of this VpcsData.
         :rtype: int
@@ -90,7 +90,7 @@ class VpcsData:
     def inbound_endpoint_count(self, inbound_endpoint_count):
         r"""Sets the inbound_endpoint_count of this VpcsData.
 
-        VPC下入站终端节点的数量。
+        **参数解释：** VPC下入站终端节点的数量。 **取值范围：** 不涉及。
 
         :param inbound_endpoint_count: The inbound_endpoint_count of this VpcsData.
         :type inbound_endpoint_count: int
@@ -101,7 +101,7 @@ class VpcsData:
     def outbound_endpoint_count(self):
         r"""Gets the outbound_endpoint_count of this VpcsData.
 
-        VPC下出站终端节点的数量。
+        **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
 
         :return: The outbound_endpoint_count of this VpcsData.
         :rtype: int
@@ -112,7 +112,7 @@ class VpcsData:
     def outbound_endpoint_count(self, outbound_endpoint_count):
         r"""Sets the outbound_endpoint_count of this VpcsData.
 
-        VPC下出站终端节点的数量。
+        **参数解释：** VPC下出站终端节点的数量。 **取值范围：** 不涉及。
 
         :param outbound_endpoint_count: The outbound_endpoint_count of this VpcsData.
         :type outbound_endpoint_count: int

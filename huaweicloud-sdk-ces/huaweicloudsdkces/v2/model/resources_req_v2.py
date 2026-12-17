@@ -15,7 +15,7 @@ class ResourcesReqV2:
     sensitive_list = []
 
     openapi_types = {
-        'resources': 'list[list[Dimension]]'
+        'resources': 'list[list[DeleteAlarmResourceDimension]]'
     }
 
     attribute_map = {
@@ -28,7 +28,7 @@ class ResourcesReqV2:
         The model defined in huaweicloud sdk
 
         :param resources: **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。 
-        :type resources: list[list[Dimension]]
+        :type resources: list[list[DeleteAlarmResourceDimension]]
         """
         
         
@@ -45,7 +45,7 @@ class ResourcesReqV2:
         **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。 
 
         :return: The resources of this ResourcesReqV2.
-        :rtype: list[list[Dimension]]
+        :rtype: list[list[DeleteAlarmResourceDimension]]
         """
         return self._resources
 
@@ -56,7 +56,7 @@ class ResourcesReqV2:
         **参数解释**： 资源信息列表。 **约束限制**： 包含的资源信息最多为1000个，最少为0个。 
 
         :param resources: The resources of this ResourcesReqV2.
-        :type resources: list[list[Dimension]]
+        :type resources: list[list[DeleteAlarmResourceDimension]]
         """
         self._resources = resources
 

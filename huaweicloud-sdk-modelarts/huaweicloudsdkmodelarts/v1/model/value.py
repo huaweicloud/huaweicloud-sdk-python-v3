@@ -17,16 +17,18 @@ class Value:
     openapi_types = {
         'cpu': 'str',
         'memory': 'str',
-        'tnt004': 'str'
+        'tnt004': 'str',
+        'card': 'str'
     }
 
     attribute_map = {
         'cpu': 'cpu',
         'memory': 'memory',
-        'tnt004': 'tnt004'
+        'tnt004': 'tnt004',
+        'card': 'card'
     }
 
-    def __init__(self, cpu=None, memory=None, tnt004=None):
+    def __init__(self, cpu=None, memory=None, tnt004=None, card=None):
         r"""Value
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class Value:
         :type memory: str
         :param tnt004: GPU卡的数量。
         :type tnt004: str
+        :param card: NPU/GPU卡的数量。
+        :type card: str
         """
         
         
@@ -44,6 +48,7 @@ class Value:
         self._cpu = None
         self._memory = None
         self._tnt004 = None
+        self._card = None
         self.discriminator = None
 
         if cpu is not None:
@@ -52,6 +57,8 @@ class Value:
             self.memory = memory
         if tnt004 is not None:
             self.tnt004 = tnt004
+        if card is not None:
+            self.card = card
 
     @property
     def cpu(self):
@@ -118,6 +125,28 @@ class Value:
         :type tnt004: str
         """
         self._tnt004 = tnt004
+
+    @property
+    def card(self):
+        r"""Gets the card of this Value.
+
+        NPU/GPU卡的数量。
+
+        :return: The card of this Value.
+        :rtype: str
+        """
+        return self._card
+
+    @card.setter
+    def card(self, card):
+        r"""Sets the card of this Value.
+
+        NPU/GPU卡的数量。
+
+        :param card: The card of this Value.
+        :type card: str
+        """
+        self._card = card
 
     def to_dict(self):
         result = {}

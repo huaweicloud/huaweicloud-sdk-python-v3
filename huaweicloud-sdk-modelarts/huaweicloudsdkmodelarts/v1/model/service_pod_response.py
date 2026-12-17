@@ -22,7 +22,8 @@ class ServicePodResponse:
         'pod_role': 'str',
         'status': 'str',
         'update_time': 'int',
-        'pod_role_name': 'str'
+        'pod_role_name': 'str',
+        'pod_ip': 'str'
     }
 
     attribute_map = {
@@ -33,10 +34,11 @@ class ServicePodResponse:
         'pod_role': 'pod_role',
         'status': 'status',
         'update_time': 'update_time',
-        'pod_role_name': 'pod_role_name'
+        'pod_role_name': 'pod_role_name',
+        'pod_ip': 'pod_ip'
     }
 
-    def __init__(self, pod_id=None, pod_name=None, pod_node_ip=None, pod_node_name=None, pod_role=None, status=None, update_time=None, pod_role_name=None):
+    def __init__(self, pod_id=None, pod_name=None, pod_node_ip=None, pod_node_name=None, pod_role=None, status=None, update_time=None, pod_role_name=None, pod_ip=None):
         r"""ServicePodResponse
 
         The model defined in huaweicloud sdk
@@ -57,6 +59,8 @@ class ServicePodResponse:
         :type update_time: int
         :param pod_role_name: **参数解释：** pod所属单元名称。 **取值范围：** 不涉及。
         :type pod_role_name: str
+        :param pod_ip: **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+        :type pod_ip: str
         """
         
         
@@ -69,6 +73,7 @@ class ServicePodResponse:
         self._status = None
         self._update_time = None
         self._pod_role_name = None
+        self._pod_ip = None
         self.discriminator = None
 
         if pod_id is not None:
@@ -87,6 +92,8 @@ class ServicePodResponse:
             self.update_time = update_time
         if pod_role_name is not None:
             self.pod_role_name = pod_role_name
+        if pod_ip is not None:
+            self.pod_ip = pod_ip
 
     @property
     def pod_id(self):
@@ -263,6 +270,28 @@ class ServicePodResponse:
         :type pod_role_name: str
         """
         self._pod_role_name = pod_role_name
+
+    @property
+    def pod_ip(self):
+        r"""Gets the pod_ip of this ServicePodResponse.
+
+        **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+
+        :return: The pod_ip of this ServicePodResponse.
+        :rtype: str
+        """
+        return self._pod_ip
+
+    @pod_ip.setter
+    def pod_ip(self, pod_ip):
+        r"""Sets the pod_ip of this ServicePodResponse.
+
+        **参数解释：** pod IP地址。 **取值范围：** 不涉及。
+
+        :param pod_ip: The pod_ip of this ServicePodResponse.
+        :type pod_ip: str
+        """
+        self._pod_ip = pod_ip
 
     def to_dict(self):
         result = {}

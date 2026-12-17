@@ -18,17 +18,21 @@ class MetricTableItem:
         'allocated': 'Allocated',
         'capacity': 'Capacity',
         'available': 'Available',
-        'workload': 'WorkloadInfo'
+        'workload': 'WorkloadInfo',
+        'remaining_available': 'RemainingAvailable',
+        'parent_remaining_available': 'ParentRemainingAvailable'
     }
 
     attribute_map = {
         'allocated': 'allocated',
         'capacity': 'capacity',
         'available': 'available',
-        'workload': 'workload'
+        'workload': 'workload',
+        'remaining_available': 'remainingAvailable',
+        'parent_remaining_available': 'parentRemainingAvailable'
     }
 
-    def __init__(self, allocated=None, capacity=None, available=None, workload=None):
+    def __init__(self, allocated=None, capacity=None, available=None, workload=None, remaining_available=None, parent_remaining_available=None):
         r"""MetricTableItem
 
         The model defined in huaweicloud sdk
@@ -41,6 +45,10 @@ class MetricTableItem:
         :type available: :class:`huaweicloudsdkmodelarts.v1.Available`
         :param workload: 
         :type workload: :class:`huaweicloudsdkmodelarts.v1.WorkloadInfo`
+        :param remaining_available: 
+        :type remaining_available: :class:`huaweicloudsdkmodelarts.v1.RemainingAvailable`
+        :param parent_remaining_available: 
+        :type parent_remaining_available: :class:`huaweicloudsdkmodelarts.v1.ParentRemainingAvailable`
         """
         
         
@@ -49,6 +57,8 @@ class MetricTableItem:
         self._capacity = None
         self._available = None
         self._workload = None
+        self._remaining_available = None
+        self._parent_remaining_available = None
         self.discriminator = None
 
         if allocated is not None:
@@ -59,6 +69,10 @@ class MetricTableItem:
             self.available = available
         if workload is not None:
             self.workload = workload
+        if remaining_available is not None:
+            self.remaining_available = remaining_available
+        if parent_remaining_available is not None:
+            self.parent_remaining_available = parent_remaining_available
 
     @property
     def allocated(self):
@@ -131,6 +145,42 @@ class MetricTableItem:
         :type workload: :class:`huaweicloudsdkmodelarts.v1.WorkloadInfo`
         """
         self._workload = workload
+
+    @property
+    def remaining_available(self):
+        r"""Gets the remaining_available of this MetricTableItem.
+
+        :return: The remaining_available of this MetricTableItem.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.RemainingAvailable`
+        """
+        return self._remaining_available
+
+    @remaining_available.setter
+    def remaining_available(self, remaining_available):
+        r"""Sets the remaining_available of this MetricTableItem.
+
+        :param remaining_available: The remaining_available of this MetricTableItem.
+        :type remaining_available: :class:`huaweicloudsdkmodelarts.v1.RemainingAvailable`
+        """
+        self._remaining_available = remaining_available
+
+    @property
+    def parent_remaining_available(self):
+        r"""Gets the parent_remaining_available of this MetricTableItem.
+
+        :return: The parent_remaining_available of this MetricTableItem.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.ParentRemainingAvailable`
+        """
+        return self._parent_remaining_available
+
+    @parent_remaining_available.setter
+    def parent_remaining_available(self, parent_remaining_available):
+        r"""Sets the parent_remaining_available of this MetricTableItem.
+
+        :param parent_remaining_available: The parent_remaining_available of this MetricTableItem.
+        :type parent_remaining_available: :class:`huaweicloudsdkmodelarts.v1.ParentRemainingAvailable`
+        """
+        self._parent_remaining_available = parent_remaining_available
 
     def to_dict(self):
         result = {}

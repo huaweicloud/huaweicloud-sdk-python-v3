@@ -1,3 +1,1427 @@
+# 3.1.227 2026-12-17
+
+### HuaweiCloud SDK AAD
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListInstance**
+    - changes of response param
+      - `+ items.overseas_type`
+
+### HuaweiCloud SDK AAD
+
+- _API Version_
+  - V2
+- _Features_
+  - Support the following APIs:
+    - `UpdateInstanceName`
+    - `UpdateFrequencyControlRule`
+    - `DeleteFrequencyControlRule`
+    - `ShowAdvancedAlarmConfig`
+    - `CreateAdvancedAlarmConfig`
+    - `UpdateAdvancedAlarmConfig`
+    - `BatchDeleteAdvancedAlarmConfig`
+    - `CreateCnadAdvancedAlarmConfig`
+    - `UpdateCnadAdvancedAlarmConfig`
+    - `BatchDeleteCnadAdvancedAlarmConfig`
+    - `CreateInstance`
+    - `AddFrequencyControlRule`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListSourceIp**
+    - changes of request param
+      - `+ overseas_type`
+  - **ListFrequencyControlRule**
+    - changes of request param
+      - `+ overseas_type`
+      - `* domain_name: required -> optional`
+    - changes of response param
+      - `- items.producer`
+      - `- items.url`
+      - `- items.mode`
+      - `* items.limit_num: string -> int32`
+      - `* items.limit_period: string -> int32`
+      - `* items.lock_time: string -> int32`
+      - `* items.conditions: list<Condition> -> list<FrequencyControlCondition>`
+      - `+ items.action.detail.response.content_type: enum value [application/json,text/html,text/xml]`
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **CreateCoreSpaceCustomizedStrategy**
+    - changes of response param
+      - `+ updated_at`
+      - `+ name`
+      - `+ created_at`
+      - `+ id`
+      - `+ type`
+      - `+ steps`
+      - `+ origin_type`
+      - `- body`
+  - **UpdateCoreSpaceCustomizedStrategy**
+    - changes of response param
+      - `+ updated_at`
+      - `+ name`
+      - `+ created_at`
+      - `+ id`
+      - `+ type`
+      - `+ steps`
+      - `+ origin_type`
+      - `- body`
+  - **ShowCoreSpaceJob**
+    - changes of response param
+      - `+ ext`
+      - `+ error_msg`
+      - `+ job_name`
+      - `+ updated_at`
+      - `+ created_at`
+      - `+ error_code`
+      - `+ id`
+      - `+ space_id`
+      - `+ status`
+      - `- body`
+  - **ListCoreSpaceMemories**
+    - changes of response param
+      - `+ total`
+      - `+ offset`
+      - `+ limit`
+      - `+ items`
+      - `- body`
+  - **SearchCoreSpaceMemories**
+    - changes of response param
+      - `+ total`
+      - `+ query`
+      - `+ results`
+      - `- body`
+  - **ShowCoreBrowserProfile**
+    - changes of response param
+      - `+ last_saved_browser_session_id`
+      - `+ last_saved_browser_id`
+      - `+ last_saved_browser_name`
+      - `+ name`
+      - `+ last_saved_browser_session_name`
+      - `+ last_saved_at`
+      - `+ description`
+      - `+ created_at`
+      - `+ id`
+      - `+ tags`
+      - `- body`
+  - **ShowCoreSpace**
+    - changes of response param
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **UpdateCoreSpace**
+    - changes of response param
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **ShowCoreRuntime**
+    - changes of response param
+      - `* workload_identity_urn: uuid -> string`
+  - **UpdateCoreRuntime**
+    - changes of response param
+      - `* workload_identity_urn: uuid -> string`
+  - **CreateCoreSpace**
+    - changes of response param
+      - `+ memory_extract_enabled`
+      - `+ auth_type`
+      - `+ vpc_id`
+      - `+ message_ttl_hours`
+      - `+ model_configuration`
+      - `+ description`
+      - `+ memory_strategies_builtin`
+      - `+ created_at`
+      - `+ memory_extract_max_tokens`
+      - `+ private_access`
+      - `+ encryption_config`
+      - `+ tags`
+      - `+ public_access`
+      - `+ updated_at`
+      - `+ api_key`
+      - `+ memory_extract_max_messages`
+      - `+ name`
+      - `+ subnet_id`
+      - `+ api_key_expire_at`
+      - `+ id`
+      - `+ memory_extract_idle_seconds`
+      - `+ memory_strategies_customized`
+      - `+ status`
+      - `- body`
+  - **ListCoreRuntimes**
+    - changes of response param
+      - `* items.workload_identity_urn: uuid -> string`
+  - **CreateCoreRuntime**
+    - changes of response param
+      - `* workload_identity_urn: uuid -> string`
+
+### HuaweiCloud SDK CC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListCentralNetworkQuotas**
+    - changes of response param
+      - `+ page_info`
+  - **ListSiteNetworkQuotas**
+    - changes of response param
+      - `+ page_info`
+  - **ListCloudConnectionCapabilities**
+    - changes of response param
+      - `+ page_info`
+      - `+ capabilities.support_list`
+      - `- capabilities.support_sites`
+  - **ListCentralNetworkCapabilities**
+    - changes of response param
+      - `+ capabilities.capability: enum value [central-network.is-support-hide-policy]`
+  - **ListCloudConnections**
+    - changes of response param
+      - `+ cloud_connections.sync_tag`
+      - `+ cloud_connections.used_scene: enum value [er]`
+  - **CreateCloudConnection**
+    - changes of request param
+      - `+ cloud_connection.used_scene`
+      - `+ cloud_connection.tags`
+      - `+ cloud_connection.sync_tag`
+    - changes of response param
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **ShowCloudConnection**
+    - changes of response param
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **UpdateCloudConnection**
+    - changes of request param
+      - `+ cloud_connection.sync_tag`
+    - changes of response param
+      - `+ cloud_connection.sync_tag`
+      - `+ cloud_connection.used_scene: enum value [er]`
+  - **ListCloudConnectionsByTags**
+    - changes of response param
+      - `+ cloud_connections.sync_tag`
+      - `+ cloud_connections.used_scene: enum value [er]`
+  - **ListRegionBandwidthPackageSpecifications**
+    - changes of response param
+      - `+ region_specifications.spec_codes.min_bandwidth`
+      - `- region_specifications.spec_codes.mim_bandwidth`
+  - **ListAreaBandwidthPackageSpecifications**
+    - changes of response param
+      - `+ area_specifications.spec_codes.min_bandwidth`
+      - `- area_specifications.spec_codes.mim_bandwidth`
+  - **ShowCentralNetwork**
+    - changes of response param
+      - `+ central_network.er_instances.state`
+  - **UpdateCentralNetwork**
+    - changes of response param
+      - `+ central_network.er_instances.state`
+  - **DeleteCentralNetwork**
+    - changes of response param
+      - `+ central_network.er_instances.state`
+  - **ListCentralNetworksByTags**
+    - changes of response param
+      - `+ central_networks.er_instances.state`
+  - **ListCentralNetworks**
+    - changes of response param
+      - `+ central_networks.er_instances.state`
+  - **CreateCentralNetwork**
+    - changes of response param
+      - `+ central_network.er_instances.state`
+
+### HuaweiCloud SDK CES
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the APIs `ListAllVersion`, `ShowSpecificVersion`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowResourceGroup**
+    - changes of response param
+      - `+ type`
+      - `+ resource_level`
+      - `+ relation_ids`
+      - `+ notification_enabled`
+      - `+ tags`
+      - `+ comb_relation`
+      - `+ product_names`
+      - `+ product_resources`
+      - `+ providers`
+      - `+ notification_manner`
+      - `+ resources.name`
+      - `+ resources.product_name`
+      - `+ resources.resource_level`
+      - `* resources.dimensions: list<MetricsDimension> -> list<MetricsDimensionResp>`
+  - **ShowAlarm**
+    - changes of response param
+      - `+ metric_alarms.condition.hierarchical_value`
+  - **ListAlarms**
+    - changes of response param
+      - `+ metric_alarms.condition.hierarchical_value`
+
+### HuaweiCloud SDK CES
+
+- _API Version_
+  - V2
+- _Features_
+  - Support the following APIs:
+    - `ListSimpleTopNDims`
+    - `ListI18ns`
+    - `ListServiceEventMeta`
+    - `ListSystemMetricMeta`
+    - `ShowMetricDisplayConfig`
+    - `ListNotificationPolicyConfig`
+    - `UpdateNotificationPolicyConfig`
+    - `UpdateResourceGroupTemplateRelations`
+    - `ListTemplateResourceGroupRelations`
+    - `UpdateTemplateResourceGroupRelations`
+- _Bug Fix_
+  - None
+- _Change_
+  - **DeleteAlarmRuleResources**
+    - changes of request param
+      - `* resources: list<list<Dimension>> -> list<list<DeleteAlarmResourceDimension>>`
+  - **AddAlarmRuleResources**
+    - changes of request param
+      - `* resources: list<list<Dimension>> -> list<list<DeleteAlarmResourceDimension>>`
+  - **BatchDeleteAlarmTemplates**
+    - changes of response param
+      - `* template_ids: list<TemplateID> -> list<TemplateIDResp>`
+  - **BatchDeleteResourceGroups**
+    - changes of response param
+      - `* group_ids: list<ResourceGroupID> -> list<ResourceGroupIDResp>`
+  - **UpdateNotificationMask**
+    - changes of request param
+      - `- relation_type: enum value [ALARM_RULE]`
+      - `* resources.dimensions: list<ResourceDimension> -> list<object>`
+      - `* resources: list<Resource> -> list<object>`
+  - **ListAlarmHistories**
+    - changes of request param
+      - `+ dim_names`
+      - `+ metric_name`
+    - changes of response param
+      - `+ alarm_histories.condition.selected_unit`
+  - **ListAlarmTemplates**
+    - changes of request param
+      - `- product_name`
+  - **ShowAlarmTemplate**
+    - changes of response param
+      - `+ template_level`
+      - `* policies.hierarchical_value: object<HierarchicalValue> -> object<HierarchicalValueResp>`
+  - **ListResourceGroupsServicesResources**
+    - changes of response param
+      - `+ resources.extend_relation_id`
+      - `+ resources.product_name`
+      - `+ resources.resource_level`
+  - **ListNotificationMasks**
+    - changes of request param
+      - `+ alarm_ids`
+      - `+ relation_type: enum value [EVENT.SYS]`
+  - **ListAlarmRules**
+    - changes of request param
+      - `+ rule_type`
+      - `+ resource_group_id`
+    - changes of response param
+      - `+ alarms.rule_type`
+      - `+ alarms.ignore_insufficient_data`
+      - `+ alarms.no_data_processing_mode`
+      - `+ alarms.composite_operator`
+      - `+ alarms.masked_resources`
+  - **CreateAlarmRules**
+    - changes of request param
+      - `+ rule_type`
+      - `+ ignore_insufficient_data`
+      - `+ no_data_processing_mode`
+  - **CreateResourceGroup**
+    - changes of request param
+      - `+ notification_detail`
+  - **ShowResourceGroup**
+    - changes of response param
+      - `* tags: list<ResourceGroupTagRelation> -> list<ResourceGroupTagRelationResp>`
+      - `* instances.instance_names: list<ResourceNameItem> -> list<ResourceNameItemResp>`
+      - `* instances: list<Instance> -> list<InstanceResp>`
+      - `* comb_relation.conditions.instance_name: object<CombResourceName> -> object<CombResourceNameResp>`
+      - `* comb_relation.conditions: list<Condition> -> list<ConditionResp>`
+      - `* comb_relation: object<CombRelation> -> object<CombRelationResp>`
+  - **CreateOneClickAlarm**
+    - changes of request param
+      - `+ one_click_update_alarms.policies.alarm_policy_id`
+      - `* one_click_update_alarms.policies: list<Policy> -> list<PolicyInOneClickAlarm>`
+  - **ListOneClickAlarmRules**
+    - changes of response param
+      - `+ alarms.ignore_insufficient_data`
+      - `+ alarms.no_data_processing_mode`
+      - `* alarms.ok_notifications: list<Notification> -> list<NotificationResp>`
+      - `* alarms.policies.hierarchical_value: object<HierarchicalValue> -> object<HierarchicalValueResp>`
+      - `* alarms.policies: list<OneClickAlarmPolicy> -> list<OneClickAlarmPolicyResp>`
+      - `* alarms.alarm_notifications.notification_list: list<SMNUrn> -> list<SMNUrnResp>`
+      - `* alarms.alarm_notifications: list<Notification> -> list<NotificationResp>`
+
+### HuaweiCloud SDK CloudTable
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Remove the API `CreateCloudTableCluster`
+
+### HuaweiCloud SDK ModelArts
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the following APIs:
+    - `ShowResourceFlavor`
+    - `ShowPoolNetworkTopology`
+    - `RetryEnablePoolScope`
+    - `BatchResizeEvaluatePoolNodes`
+    - `ShowPlugin`
+    - `DeletePlugin`
+    - `PatchPlugin`
+    - `ShowInferServiceExecution`
+    - `ShowJob`
+    - `BatchDeleteInferDeploymentPod`
+    - `UpdatePoolTags`
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowOsConfig**
+    - changes of response param
+      - `+ poolScopePlugins`
+      - `+ nodeOSVersionSupport`
+      - `+ autoRecoveryDefaults`
+      - `+ networkSubnetTypes`
+      - `+ maxPoolFlavors`
+      - `+ licenseScopeType`
+      - `+ liteClusterSupportCceVersions`
+      - `+ clusterFlavorSpecs`
+      - `+ volumeTypes`
+  - **ShowDynamicStorage**
+    - changes of response param
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **DetachDynamicStorage**
+    - changes of response param
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **CreateInferIntranetConnection**
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+  - **ModifyInferIntranetConnections**
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+  - **ShowWorkloadStatistics**
+    - changes of request param
+      - `+ hostip`
+  - **AcceptScheduledEvent**
+    - changes of response param
+      - `+ nodes.privateIp`
+  - **ListEvents**
+    - changes of response param
+      - `+ total`
+  - **ShowDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **UpdateDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **DeleteDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **StartDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **StopDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **ReinstallDevServerOS**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **ChangeDevServerOS**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **RebootDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **AttachDynamicStorage**
+    - changes of request param
+      - `+ read_only`
+      - `+ mount_options`
+      - `- category: enum value [EFS]`
+    - changes of response param
+      - `+ mount_options`
+      - `+ read_only`
+      - `- category: enum value [OBS,EFS]`
+  - **ListDynamicStorages**
+    - changes of response param
+      - `+ mount_options`
+      - `+ read_only`
+      - `+ data.mount_options`
+      - `+ data.read_only`
+      - `- data.category: enum value [OBS,EFS]`
+  - **BindInferApiKey**
+    - changes of response param
+      - `* create_time: string -> integer`
+  - **DeleteInferApiKey**
+    - changes of response param
+      - `* create_time: string -> integer`
+  - **UnbindInferApiKey**
+    - changes of response param
+      - `* create_time: string -> integer`
+  - **ListInferIntranetConnectionApplications**
+    - changes of response param
+      - `* data.create_at: string -> int64`
+      - `* data.update_at: string -> int64`
+  - **ListInferIntranetConnectionReviews**
+    - changes of response param
+      - `* data.create_at: string -> int64`
+      - `* data.update_at: string -> int64`
+  - **ListInferDeploymentVersions**
+    - changes of response param
+      - `+ data.status`
+      - `+ data.async_scheduling`
+      - `+ data.scheduler_order`
+      - `* data.create_at: date-time -> int64`
+      - `* data.update_at: date-time -> int64`
+  - **ListInferDeploymentPods**
+    - changes of request param
+      - `+ pod_ip`
+    - changes of response param
+      - `+ data.pod_ip`
+  - **ShowInferDeploymentHpa**
+    - changes of response param
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **UpdateInferDeploymentHpa**
+    - changes of response param
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **CreateInferDeploymentHpa**
+    - changes of response param
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **DeleteInferDeploymentHpa**
+    - changes of response param
+      - `+ hpa_rules.metric_type`
+      - `+ hpa_rules.metric_value`
+  - **ShowAssetByCodeAndVersion**
+    - changes of response param
+      - `* support_actions: object -> list<string>`
+  - **ShowPool**
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **DeletePool**
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **PatchPool**
+    - changes of request param
+      - `+ metadata.annotations.os.modelarts/fee.install.mode`
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **ListScheduledEvents**
+    - changes of response param
+      - `+ events.nodes.privateIp`
+  - **ShowPoolNode**
+    - changes of response param
+      - `+ spec.rootVolume.volumeId`
+      - `+ spec.extendParams.hyperinstanceGroup`
+      - `+ status.privateIpV6`
+      - `+ status.remainingResources`
+      - `+ status.abnormalReason`
+      - `+ status.workloadCount`
+      - `+ status.workloadCountByBatch`
+      - `+ status.workloadCountBySpod`
+      - `+ status.fragmentCards`
+      - `+ status.fragmentCardsByBatch`
+      - `+ status.fragmentCardsBySpod`
+      - `+ status.plugins`
+      - `+ status.driver`
+      - `+ status.os`
+      - `+ status.taints`
+      - `+ status.rootVolume`
+      - `+ status.dataVolumes`
+      - `+ status.unschedulable`
+      - `+ status.faults`
+      - `+ status.resources.huawei.com/ascend-1980`
+      - `+ status.resources.card`
+  - **ListDevServers**
+    - changes of response param
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **CreateDevServer**
+    - changes of response param
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+  - **SyncDevServers**
+    - changes of response param
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ChangeHyperinstanceOS**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **GetHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **DeleteHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **StartHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **StopHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListAllDevServers**
+    - changes of response param
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ScaleUpHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ScaleDownHyperinstance**
+    - changes of response param
+      - `+ servers.endpoints.version`
+      - `+ servers.endpoints.allowed_access_ips`
+      - `+ servers.endpoints.service: enum value [CODE_SERVER]`
+  - **BatchDevServersAction**
+    - changes of response param
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ListHyperinstanceServers**
+    - changes of response param
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+  - **ListFlavors**
+    - changes of response param
+      - `+ data.arch: enum value [AARCH64,X86_64]`
+      - `- data.arch: enum value [x86_64,aarch64]`
+  - **ShowSwitchableFlavors**
+    - changes of response param
+      - `+ data.arch: enum value [AARCH64,X86_64]`
+      - `- data.arch: enum value [x86_64,aarch64]`
+  - **StartNotebook**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **StopNotebook**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **ShowInferServiceCluster**
+    - changes of response param
+      - `+ flavors.arch: enum value [x86_64,aarch64]`
+      - `- flavors.arch: enum value [arm64,X86_64]`
+  - **CreateInferApiKey**
+    - changes of request param
+      - `+ workspace_id`
+  - **ListInferApiKeys**
+    - changes of response param
+      - `* data.create_time: string -> integer`
+  - **ListInferClusterFlavors**
+    - changes of response param
+      - `+ data.arch: enum value [x86_64,aarch64]`
+      - `- data.arch: enum value [arm64,X86_64]`
+  - **BatchBindInferApiKeys**
+    - changes of request param
+      - `* key_ids: list<object> -> list<string>`
+    - changes of response param
+      - `* success_items.create_time: string -> integer`
+  - **BatchUnbindInferApiKeys**
+    - changes of response param
+      - `* success_items.create_time: string -> integer`
+  - **ListAsset**
+    - changes of response param
+      - `* data.support_actions: object -> list<string>`
+  - **ListWorkloads**
+    - changes of request param
+      - `+ userName`
+    - changes of response param
+      - `+ items.resourceRequirementList`
+  - **ListResourceFlavors**
+    - changes of response param
+      - `+ metadata`
+      - `+ apiVersion`
+      - `+ kind`
+      - `+ spec`
+      - `+ status`
+      - `+ items.metadata.labels.os.modelarts.flavor/baremetal`
+      - `+ items.metadata.labels.os.modelarts.flavor/localdisk`
+      - `+ items.metadata.labels.os.modelarts/region`
+      - `+ items.metadata.labels.os.modelarts.flavor/XParameterPlane`
+      - `+ items.metadata.annotations.os.modelarts.resourceflavor/volume.configs`
+      - `+ items.spec.dataVolumes`
+      - `+ items.spec.rootVolume`
+      - `+ items.spec.nodeConfigTemplate`
+      - `+ items.spec.creatingSteps`
+      - `+ items.spec.flavorBootType`
+      - `+ items.spec.localDiskDetail`
+      - `+ items.spec.attachableQuantity`
+  - **ListPools**
+    - changes of response param
+      - `+ items.status.nodeFragmentation`
+      - `+ items.status.nodePoolFragmentation`
+  - **CreatePool**
+    - changes of request param
+      - `+ metadata.annotations.os.modelarts/fee.install.mode`
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ status.nodePoolFragmentation`
+  - **ShowNetwork**
+    - changes of response param
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **DeleteNetwork**
+    - changes of response param
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **PatchNetwork**
+    - changes of request param
+      - `+ metadata.labels`
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+    - changes of response param
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **ListPoolNodes**
+    - changes of response param
+      - `+ items.spec.rootVolume.volumeId`
+      - `+ items.spec.extendParams.hyperinstanceGroup`
+      - `+ items.status.privateIpV6`
+      - `+ items.status.remainingResources`
+      - `+ items.status.abnormalReason`
+      - `+ items.status.workloadCount`
+      - `+ items.status.workloadCountByBatch`
+      - `+ items.status.workloadCountBySpod`
+      - `+ items.status.fragmentCards`
+      - `+ items.status.fragmentCardsByBatch`
+      - `+ items.status.fragmentCardsBySpod`
+      - `+ items.status.plugins`
+      - `+ items.status.driver`
+      - `+ items.status.os`
+      - `+ items.status.taints`
+      - `+ items.status.rootVolume`
+      - `+ items.status.dataVolumes`
+      - `+ items.status.unschedulable`
+      - `+ items.status.faults`
+      - `+ items.status.resources.huawei.com/ascend-1980`
+      - `+ items.status.resources.card`
+  - **BatchMigratePoolNodes**
+    - changes of request param
+      - `+ resourceSpec.taints.timeAdded`
+      - `* resourceSpec.taints: list<Taints> -> list<Taint>`
+      - `+ resourceSpec.extendParams.hyperinstanceGroup`
+  - **ListNodePoolNodes**
+    - changes of response param
+      - `+ items.spec.rootVolume.volumeId`
+      - `+ items.spec.extendParams.hyperinstanceGroup`
+      - `+ items.status.privateIpV6`
+      - `+ items.status.remainingResources`
+      - `+ items.status.abnormalReason`
+      - `+ items.status.workloadCount`
+      - `+ items.status.workloadCountByBatch`
+      - `+ items.status.workloadCountBySpod`
+      - `+ items.status.fragmentCards`
+      - `+ items.status.fragmentCardsByBatch`
+      - `+ items.status.fragmentCardsBySpod`
+      - `+ items.status.plugins`
+      - `+ items.status.driver`
+      - `+ items.status.os`
+      - `+ items.status.taints`
+      - `+ items.status.rootVolume`
+      - `+ items.status.dataVolumes`
+      - `+ items.status.unschedulable`
+      - `+ items.status.faults`
+      - `+ items.status.resources.huawei.com/ascend-1980`
+      - `+ items.status.resources.card`
+  - **ListHyperinstances**
+    - changes of response param
+      - `+ data.servers.endpoints.version`
+      - `+ data.servers.endpoints.allowed_access_ips`
+      - `+ data.servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListAllHyperinstances**
+    - changes of response param
+      - `+ data.servers.endpoints.version`
+      - `+ data.servers.endpoints.allowed_access_ips`
+      - `+ data.servers.endpoints.service: enum value [CODE_SERVER]`
+  - **ListNotebooks**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ data.pod_spec`
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+      - `+ data.volume.mount_options`
+      - `+ data.data_volumes.mount_options`
+      - `+ data.data_volumes.read_only`
+  - **CreateNotebook**
+    - changes of request param
+      - `+ volume.mount_options`
+      - `+ volume.category: enum value [EVS]`
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **ListAllNotebooks**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ data.pod_spec`
+      - `+ data.endpoints.version`
+      - `+ data.endpoints.allowed_access_ips`
+      - `+ data.endpoints.service: enum value [CODE_SERVER]`
+      - `+ data.volume.mount_options`
+      - `+ data.data_volumes.mount_options`
+      - `+ data.data_volumes.read_only`
+  - **ShowNotebook**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **DeleteNotebook**
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **UpdateNotebook**
+    - changes of request param
+      - `+ volume`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.category: enum value [EVS]`
+    - changes of response param
+      - `+ pod_spec`
+      - `+ endpoints.version`
+      - `+ endpoints.allowed_access_ips`
+      - `+ endpoints.service: enum value [CODE_SERVER]`
+      - `+ volume.mount_options`
+      - `+ data_volumes.mount_options`
+      - `+ data_volumes.read_only`
+  - **StartInferDeployment**
+    - changes of response param
+      - `+ agency_name`
+      - `* mirror_traffic_weight: string -> int32`
+      - `* create_at: string -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **StopInferDeployment**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **CancelInferDeployment**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ListInferDeployments**
+    - changes of response param
+      - `+ data.async_scheduling`
+      - `+ data.scheduler_order`
+      - `* data.mirror_traffic_weight: string -> int32`
+  - **CreateInferDeployment**
+    - changes of request param
+      - `+ async_scheduling`
+      - `+ agency_name`
+      - `* mirror_traffic_weight: string -> int32`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferDeployment**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferDeployment**
+    - changes of request param
+      - `+ async_scheduling`
+      - `+ agency_name`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **DeleteInferDeployment**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferDeploymentVersion**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferDeploymentScale**
+    - changes of response param
+      - `+ async_scheduling`
+      - `+ scheduler_order`
+      - `* create_at: date-time -> int64`
+      - `* update_at: date-time -> int64`
+      - `+ unit_configs.image.os_warm_up_name`
+      - `+ advanced_config.network_isolation_enable`
+      - `+ advanced_config.ports`
+      - `+ advanced_config.internal_access`
+      - `* advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowAsset**
+    - changes of response param
+      - `* support_actions: object -> list<string>`
+  - **UpdateAsset**
+    - changes of response param
+      - `* support_actions: object -> list<string>`
+  - **ShowPoolRuntimeMetrics**
+    - changes of response param
+      - `+ items.table.remainingAvailable`
+      - `+ items.table.parentRemainingAvailable`
+      - `+ items.table.allocated.value.card`
+      - `+ items.table.workload.runningResource`
+  - **CreateNetwork**
+    - changes of request param
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `- spec.connection`
+      - `* spec: object<NetworkSpec> -> object<NetworkSpecCreation>`
+    - changes of response param
+      - `+ spec.ipv6enable`
+      - `+ spec.extendCidrs`
+      - `+ spec.subnets`
+      - `+ spec.expressGateway`
+      - `+ spec.connection.sfsTurboConnectionList`
+      - `+ status.message`
+      - `+ status.ipv6enable`
+      - `+ status.vpcId`
+      - `+ status.extendCidrs`
+      - `+ status.subnets`
+      - `+ status.expressGateway`
+  - **ListNetworks**
+    - changes of response param
+      - `+ items.spec.ipv6enable`
+      - `+ items.spec.extendCidrs`
+      - `+ items.spec.subnets`
+      - `+ items.spec.expressGateway`
+      - `+ items.spec.connection.sfsTurboConnectionList`
+      - `+ items.status.message`
+      - `+ items.status.ipv6enable`
+      - `+ items.status.vpcId`
+      - `+ items.status.extendCidrs`
+      - `+ items.status.subnets`
+      - `+ items.status.expressGateway`
+  - **ShowNodePool**
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **DeleteNodePool**
+    - changes of response param
+      - `+ status.nodeFragmentation`
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **PatchNodePool**
+    - changes of request param
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+    - changes of response param
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **CreateNodePool**
+    - changes of request param
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+    - changes of response param
+      - `+ spec.resources.autoRecovery`
+      - `+ spec.resources.variant`
+      - `+ spec.resources.taints.timeAdded`
+      - `+ spec.resources.extendParams.hyperinstanceGroup`
+  - **ListNodePools**
+    - changes of response param
+      - `+ items.status.nodeFragmentation`
+      - `+ items.spec.resources.autoRecovery`
+      - `+ items.spec.resources.variant`
+      - `+ items.spec.resources.taints.timeAdded`
+      - `+ items.spec.resources.extendParams.hyperinstanceGroup`
+  - **StopInferService**
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **StartInferService**
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ListInferServices**
+    - changes of request param
+      - `+ os_warm_up_task_name`
+      - `+ service_access_type`
+      - `+ task_type`
+      - `+ user_id`
+      - `+ deploy_status`
+    - changes of response param
+      - `+ data.deployment_count`
+      - `+ data.resources`
+      - `+ data.resource_details`
+      - `+ data.deployment_status_count`
+  - **CreateInferService**
+    - changes of request param
+      - `+ group_configs.async_scheduling`
+      - `+ group_configs.agency_name`
+      - `* group_configs.mirror_traffic_weight: string -> int32`
+      - `+ group_configs.advanced_config.network_isolation_enable`
+      - `+ group_configs.advanced_config.ports`
+      - `+ group_configs.unit_configs.image.os_warm_up_name`
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **ShowInferService**
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **UpdateInferService**
+    - changes of request param
+      - `- tags`
+      - `+ group_configs.async_scheduling`
+      - `+ group_configs.agency_name`
+      - `* group_configs.mirror_traffic_weight: string -> int32`
+      - `+ group_configs.advanced_config.network_isolation_enable`
+      - `+ group_configs.advanced_config.ports`
+      - `+ group_configs.unit_configs.image.os_warm_up_name`
+    - changes of response param
+      - `* create_at: string -> int64`
+      - `* update_at: string -> int64`
+      - `+ agency_name`
+      - `+ version.instance_groups.agency_name`
+      - `* version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* version.instance_groups.create_at: string -> int64`
+      - `+ version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ version.instance_groups.advanced_config.ports`
+      - `+ version.instance_groups.advanced_config.internal_access`
+      - `* version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+  - **BatchDeleteInferServices**
+    - changes of response param
+      - `* service_responses.create_at: string -> int64`
+      - `* service_responses.update_at: string -> int64`
+      - `+ agency_name`
+      - `+ service_responses.version.instance_groups.agency_name`
+      - `* service_responses.version.instance_groups.mirror_traffic_weight: string -> int32`
+      - `* service_responses.version.instance_groups.create_at: string -> int64`
+      - `+ service_responses.version.instance_groups.unit_configs.image.os_warm_up_name`
+      - `+ service_responses.version.instance_groups.advanced_config.network_isolation_enable`
+      - `+ service_responses.version.instance_groups.advanced_config.ports`
+      - `+ service_responses.version.instance_groups.advanced_config.internal_access`
+      - `* service_responses.version.instance_groups.advanced_config.upgrade_config.rolling_update: object<RollingUpdate> -> object<RollingUpdateResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.upgrade_config: object<UpgradeConfig> -> object<UpgradeConfigResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.service_secret.secret_volumes: list<SecretVolume> -> list<SecretVolumeResponse>`
+      - `* service_responses.version.instance_groups.advanced_config.service_secret: object<ServiceSecret> -> object<ServiceSecretResponse>`
+      - `* service_responses.version.instance_groups.advanced_config: object<AdvancedConfig> -> object<AdvancedConfigResponse>`
+
+### HuaweiCloud SDK OptVerse
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowModelAsset**
+    - changes of response param
+      - `* is_available: string -> boolean`
+      - `* asset_actions: string -> list<string>`
+      - `* update_time: int64 -> date-time`
+      - `* create_time: int64 -> date-time`
+  - **ListChat**
+    - changes of request param
+      - `+ sort_dir: enum value [asc,desc]`
+      - `+ agent_type: enum value [optverse,predict,demand]`
+    - changes of response param
+      - `+ chats.domain_type`
+  - **ShowChat**
+    - changes of response param
+      - `+ domain_type`
+      - `- agent_type: enum value [vrp]`
+  - **PublishChatModel**
+    - changes of request param
+      - `- type: enum value [vrp]`
+  - **ListModelAssets**
+    - changes of request param
+      - `+ asset_source: enum value [Preset,AIGallery,Import,Publish]`
+      - `+ sort_dir: enum value [asc,desc]`
+    - changes of response param
+      - `* assets.is_available: string -> boolean`
+      - `* assets.asset_actions: string -> list<string>`
+      - `* assets.update_time: int64 -> date-time`
+      - `* assets.create_time: int64 -> date-time`
+  - **ListAlgorithms**
+    - changes of request param
+      - `+ order: enum value [asc,desc]`
+  - **CreateAlgorithm**
+    - changes of request param
+      - `+ command`
+      - `+ picture`
+  - **UpdateAlgorithm**
+    - changes of request param
+      - `+ command`
+      - `+ picture`
+  - **ListEvolveTaskMetas**
+    - changes of request param
+      - `+ sort_dir: enum value [asc,desc]`
+  - **ShowTaskRunningLog**
+    - changes of request param
+      - `- start_byte`
+      - `- end_byte`
+  - **ListModelServices**
+    - changes of request param
+      - `+ infer_type: enum value [online,edge]`
+      - `+ platform: enum value [Modelarts,CCE]`
+      - `+ sort_dir: enum value [asc,desc]`
+
+### HuaweiCloud SDK RDS
+
+- _API Version_
+  - V3
+- _Features_
+  - Support the API `BatchUpgradeInstances`
+- _Bug Fix_
+  - None
+- _Change_
+  - **UpgradeDbVersionNew**
+    - changes of request param
+      - `+ target_version`
+  - **ChangeBackupConfig**
+    - changes of request param
+      - `+ enable_standby_backup`
+  - **ShowSupabaseApplication**
+    - changes of response param
+      - `+ mode`
+  - **ListSupabaseApplicationFlavors**
+    - changes of request param
+      - `+ mode: enum value [Ha]`
+  - **ListAiApplications**
+    - changes of response param
+      - `+ data.mode`
+  - **CreateSupabaseApplication**
+    - changes of request param
+      - `+ eip`
+      - `+ mode: enum value [Ha]`
+      - `+ managed_instance.ha`
+
+### HuaweiCloud SDK SWR
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **CreateSecret**
+    - changes of request param
+      - `+ duration_seconds`
+
 # 3.1.226 2026-12-10
 
 ### HuaweiCloud SDK AgentArts

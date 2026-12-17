@@ -33,7 +33,7 @@ class WorkloadNodeVO:
 
         :param host_ip: **参数解释**：作业运行节点的IP地址。 **取值范围**：不涉及。
         :type host_ip: str
-        :param npu_topology_placement: **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+        :param npu_topology_placement: **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
         :type npu_topology_placement: str
         :param resource_requirement: 
         :type resource_requirement: :class:`huaweicloudsdkmodelarts.v1.ResourceRequirementVO`
@@ -79,7 +79,7 @@ class WorkloadNodeVO:
     def npu_topology_placement(self):
         r"""Gets the npu_topology_placement of this WorkloadNodeVO.
 
-        **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+        **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
 
         :return: The npu_topology_placement of this WorkloadNodeVO.
         :rtype: str
@@ -90,7 +90,7 @@ class WorkloadNodeVO:
     def npu_topology_placement(self, npu_topology_placement):
         r"""Sets the npu_topology_placement of this WorkloadNodeVO.
 
-        **参数解释**：NPU卡的资源使用拓扑信息，长度为16的二进制编码，右起第一位编码代表卡1。其中，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，值为0100000000000001；8卡的机型中卡1和卡7被占用，返回值为0000000001000001。 **取值范围**：不涉及。
+        **参数解释**：NPU卡的资源使用拓扑信息，长度为4的十六进制编码，转为二进制后，1表示占用，0表示空闲。例如，16卡的机型中卡1和卡15被占用，其二进制为0100000000000001，返回的十六进制值为0x4001；8卡的机型中卡1和卡7被占用，其二进制为0000000001000001，返回的十六进制值为0x0041。 **取值范围**：不涉及。
 
         :param npu_topology_placement: The npu_topology_placement of this WorkloadNodeVO.
         :type npu_topology_placement: str

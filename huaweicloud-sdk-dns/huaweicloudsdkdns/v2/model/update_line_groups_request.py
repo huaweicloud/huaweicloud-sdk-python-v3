@@ -29,7 +29,7 @@ class UpdateLineGroupsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param linegroup_id: 线路分组ID。
+        :param linegroup_id: **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type linegroup_id: str
         :param body: Body of the UpdateLineGroupsRequest
         :type body: :class:`huaweicloudsdkdns.v2.UpdateLineGroupsRequestBody`
@@ -49,7 +49,7 @@ class UpdateLineGroupsRequest:
     def linegroup_id(self):
         r"""Gets the linegroup_id of this UpdateLineGroupsRequest.
 
-        线路分组ID。
+        **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The linegroup_id of this UpdateLineGroupsRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class UpdateLineGroupsRequest:
     def linegroup_id(self, linegroup_id):
         r"""Sets the linegroup_id of this UpdateLineGroupsRequest.
 
-        线路分组ID。
+        **参数解释：** 线路分组ID。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param linegroup_id: The linegroup_id of this UpdateLineGroupsRequest.
         :type linegroup_id: str

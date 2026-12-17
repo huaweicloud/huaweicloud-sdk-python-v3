@@ -22,9 +22,9 @@ class CreateRecordSetWithLineRequestBody:
         'ttl': 'int',
         'records': 'list[str]',
         'line': 'str',
-        'tags': 'list[Tag]',
+        'tags': 'list[TagReq]',
         'weight': 'int',
-        'alias_target': 'AliasTarget'
+        'alias_target': 'AliasTargetReq'
     }
 
     attribute_map = {
@@ -55,16 +55,16 @@ class CreateRecordSetWithLineRequestBody:
         :type status: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 300
         :type ttl: int
-        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值[，填写规则请参见](tag:hws,hws_hk,hws_eu)[[添加公网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_2513.html)](tag:hws)[[添加公网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_2513.html)](tag:hws_hk)[[添加公网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_2513.html)](tag:hws_eu)。  **约束限制：** 不涉及。
         :type records: list[str]
-        :param line: **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param line: **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type line: str
-        :param tags: **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         :param weight: **参数解释：** 解析记录的权重。 **约束限制：** 别名记录不支持权重。 **取值范围：** 0~1000。 **默认取值：** - 公网记录集默认为1。 - 内网记录集默认为null。
         :type weight: int
         :param alias_target: 
-        :type alias_target: :class:`huaweicloudsdkdns.v2.AliasTarget`
+        :type alias_target: :class:`huaweicloudsdkdns.v2.AliasTargetReq`
         """
         
         
@@ -214,7 +214,7 @@ class CreateRecordSetWithLineRequestBody:
     def records(self):
         r"""Gets the records of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值[，填写规则请参见](tag:hws,hws_hk,hws_eu)[[添加公网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_2513.html)](tag:hws)[[添加公网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_2513.html)](tag:hws_hk)[[添加公网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_2513.html)](tag:hws_eu)。  **约束限制：** 不涉及。
 
         :return: The records of this CreateRecordSetWithLineRequestBody.
         :rtype: list[str]
@@ -225,7 +225,7 @@ class CreateRecordSetWithLineRequestBody:
     def records(self, records):
         r"""Sets the records of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值[，填写规则请参见](tag:hws,hws_hk,hws_eu)[[添加公网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/usermanual-dns/dns_usermanual_2513.html)](tag:hws)[[添加公网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/intl/zh-cn/usermanual-dns/dns_usermanual_2513.html)](tag:hws_hk)[[添加公网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_0006.html)或[添加内网域名解析记录](https://support.huaweicloud.com/eu/usermanual-dns/dns_usermanual_2513.html)](tag:hws_eu)。  **约束限制：** 不涉及。
 
         :param records: The records of this CreateRecordSetWithLineRequestBody.
         :type records: list[str]
@@ -236,7 +236,7 @@ class CreateRecordSetWithLineRequestBody:
     def line(self):
         r"""Gets the line of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The line of this CreateRecordSetWithLineRequestBody.
         :rtype: str
@@ -247,7 +247,7 @@ class CreateRecordSetWithLineRequestBody:
     def line(self, line):
         r"""Sets the line of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 解析线路ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析线路ID[，获取线路ID请参见](tag:hws,hws_hk,hws_eu)[[获取线路ID](https://support.huaweicloud.com/api-dns/zh-cn_topic_0085546214.html)](tag:hws)[[获取线路ID](https://support.huaweicloud.com/intl/zh-cn/api-dns/zh-cn_topic_0085546214.html)](tag:hws_hk)[[获取线路ID](https://support.huaweicloud.com/eu/api-dns/en-us_topic_0085546214.html)](tag:hws_eu)[，也可通过查询自定义线路（ListCustomLine）或查询线路分组列表（ListLineGroups）接口获取](tag:hws,hws_hk,hws_eu)。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param line: The line of this CreateRecordSetWithLineRequestBody.
         :type line: str
@@ -258,10 +258,10 @@ class CreateRecordSetWithLineRequestBody:
     def tags(self):
         r"""Gets the tags of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :return: The tags of this CreateRecordSetWithLineRequestBody.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -269,10 +269,10 @@ class CreateRecordSetWithLineRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this CreateRecordSetWithLineRequestBody.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :param tags: The tags of this CreateRecordSetWithLineRequestBody.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 
@@ -303,7 +303,7 @@ class CreateRecordSetWithLineRequestBody:
         r"""Gets the alias_target of this CreateRecordSetWithLineRequestBody.
 
         :return: The alias_target of this CreateRecordSetWithLineRequestBody.
-        :rtype: :class:`huaweicloudsdkdns.v2.AliasTarget`
+        :rtype: :class:`huaweicloudsdkdns.v2.AliasTargetReq`
         """
         return self._alias_target
 
@@ -312,7 +312,7 @@ class CreateRecordSetWithLineRequestBody:
         r"""Sets the alias_target of this CreateRecordSetWithLineRequestBody.
 
         :param alias_target: The alias_target of this CreateRecordSetWithLineRequestBody.
-        :type alias_target: :class:`huaweicloudsdkdns.v2.AliasTarget`
+        :type alias_target: :class:`huaweicloudsdkdns.v2.AliasTargetReq`
         """
         self._alias_target = alias_target
 

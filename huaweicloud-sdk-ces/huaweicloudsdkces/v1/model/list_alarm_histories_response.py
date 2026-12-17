@@ -30,7 +30,7 @@ class ListAlarmHistoriesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param alarm_histories: **参数解释**： 一条或者多条告警历史详细信息 
+        :param alarm_histories: **参数解释**： 一条或者多条告警历史详细信息。 
         :type alarm_histories: list[:class:`huaweicloudsdkces.v1.AlarmHistoryInfoResp`]
         :param meta_data: 
         :type meta_data: :class:`huaweicloudsdkces.v1.MetaDataForAlarmHistoryResp`
@@ -51,7 +51,7 @@ class ListAlarmHistoriesResponse(SdkResponse):
     def alarm_histories(self):
         r"""Gets the alarm_histories of this ListAlarmHistoriesResponse.
 
-        **参数解释**： 一条或者多条告警历史详细信息 
+        **参数解释**： 一条或者多条告警历史详细信息。 
 
         :return: The alarm_histories of this ListAlarmHistoriesResponse.
         :rtype: list[:class:`huaweicloudsdkces.v1.AlarmHistoryInfoResp`]
@@ -62,7 +62,7 @@ class ListAlarmHistoriesResponse(SdkResponse):
     def alarm_histories(self, alarm_histories):
         r"""Sets the alarm_histories of this ListAlarmHistoriesResponse.
 
-        **参数解释**： 一条或者多条告警历史详细信息 
+        **参数解释**： 一条或者多条告警历史详细信息。 
 
         :param alarm_histories: The alarm_histories of this ListAlarmHistoriesResponse.
         :type alarm_histories: list[:class:`huaweicloudsdkces.v1.AlarmHistoryInfoResp`]

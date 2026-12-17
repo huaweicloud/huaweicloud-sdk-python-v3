@@ -27,7 +27,7 @@ class Link:
 
         The model defined in huaweicloud sdk
 
-        :param _self: 当前资源的链接。
+        :param _self: **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
         :type _self: str
         """
         
@@ -43,7 +43,7 @@ class Link:
     def _self(self):
         r"""Gets the _self of this Link.
 
-        当前资源的链接。
+        **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
 
         :return: The _self of this Link.
         :rtype: str
@@ -54,7 +54,7 @@ class Link:
     def _self(self, _self):
         r"""Sets the _self of this Link.
 
-        当前资源的链接。
+        **参数解释：** 当前资源的链接。 **取值范围：** 不涉及。
 
         :param _self: The _self of this Link.
         :type _self: str

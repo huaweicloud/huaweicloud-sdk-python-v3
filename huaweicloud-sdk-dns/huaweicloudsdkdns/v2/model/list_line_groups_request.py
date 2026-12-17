@@ -33,13 +33,13 @@ class ListLineGroupsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param line_id: 线路分组ID。 模糊匹配。
+        :param line_id: **参数解释：** 线路分组ID。 模糊匹配。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type line_id: str
-        :param name: 线路分组名称。 模糊匹配。
+        :param name: **参数解释：** 线路分组名称。 模糊匹配。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
-        :param limit: 分页查询时配置每页返回的资源个数。  取值范围：0~500  取值一般为10，20，50。默认值为500。
+        :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
         :type limit: int
-        :param offset: 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
         :type offset: int
         """
         
@@ -64,7 +64,7 @@ class ListLineGroupsRequest:
     def line_id(self):
         r"""Gets the line_id of this ListLineGroupsRequest.
 
-        线路分组ID。 模糊匹配。
+        **参数解释：** 线路分组ID。 模糊匹配。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The line_id of this ListLineGroupsRequest.
         :rtype: str
@@ -75,7 +75,7 @@ class ListLineGroupsRequest:
     def line_id(self, line_id):
         r"""Sets the line_id of this ListLineGroupsRequest.
 
-        线路分组ID。 模糊匹配。
+        **参数解释：** 线路分组ID。 模糊匹配。 获取方式：通过查询线路分组列表（ListLineGroups）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param line_id: The line_id of this ListLineGroupsRequest.
         :type line_id: str
@@ -86,7 +86,7 @@ class ListLineGroupsRequest:
     def name(self):
         r"""Gets the name of this ListLineGroupsRequest.
 
-        线路分组名称。 模糊匹配。
+        **参数解释：** 线路分组名称。 模糊匹配。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The name of this ListLineGroupsRequest.
         :rtype: str
@@ -97,7 +97,7 @@ class ListLineGroupsRequest:
     def name(self, name):
         r"""Sets the name of this ListLineGroupsRequest.
 
-        线路分组名称。 模糊匹配。
+        **参数解释：** 线路分组名称。 模糊匹配。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param name: The name of this ListLineGroupsRequest.
         :type name: str
@@ -108,7 +108,7 @@ class ListLineGroupsRequest:
     def limit(self):
         r"""Gets the limit of this ListLineGroupsRequest.
 
-        分页查询时配置每页返回的资源个数。  取值范围：0~500  取值一般为10，20，50。默认值为500。
+        **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
 
         :return: The limit of this ListLineGroupsRequest.
         :rtype: int
@@ -119,7 +119,7 @@ class ListLineGroupsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListLineGroupsRequest.
 
-        分页查询时配置每页返回的资源个数。  取值范围：0~500  取值一般为10，20，50。默认值为500。
+        **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500，取值一般为10、20、50。 **默认取值：** 500
 
         :param limit: The limit of this ListLineGroupsRequest.
         :type limit: int
@@ -130,7 +130,7 @@ class ListLineGroupsRequest:
     def offset(self):
         r"""Gets the offset of this ListLineGroupsRequest.
 
-        分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :return: The offset of this ListLineGroupsRequest.
         :rtype: int
@@ -141,7 +141,7 @@ class ListLineGroupsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListLineGroupsRequest.
 
-        分页查询起始偏移量，表示从偏移量的下一个资源开始查询。  取值范围：0~2147483647  默认值为0。  当设置marker不为空时，以marker为分页起始标识，offset不生效。
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :param offset: The offset of this ListLineGroupsRequest.
         :type offset: int

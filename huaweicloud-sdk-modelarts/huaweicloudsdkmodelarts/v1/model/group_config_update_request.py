@@ -35,7 +35,9 @@ class GroupConfigUpdateRequest:
         'mirror_traffic_weight': 'int',
         'status': 'str',
         'deployment_task_limit': 'DeploymentTaskLimit',
-        'schedule_strategy': 'str'
+        'schedule_strategy': 'str',
+        'async_scheduling': 'bool',
+        'agency_name': 'str'
     }
 
     attribute_map = {
@@ -59,10 +61,12 @@ class GroupConfigUpdateRequest:
         'mirror_traffic_weight': 'mirror_traffic_weight',
         'status': 'status',
         'deployment_task_limit': 'deployment_task_limit',
-        'schedule_strategy': 'schedule_strategy'
+        'schedule_strategy': 'schedule_strategy',
+        'async_scheduling': 'async_scheduling',
+        'agency_name': 'agency_name'
     }
 
-    def __init__(self, id=None, name=None, pool_id=None, framework=None, count=None, deploy_type=None, system_log_dump_enable=None, unit_configs=None, weight=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, description=None, advanced_config=None, model=None, mirror_traffic_enable=None, mirror_traffic_weight=None, status=None, deployment_task_limit=None, schedule_strategy=None):
+    def __init__(self, id=None, name=None, pool_id=None, framework=None, count=None, deploy_type=None, system_log_dump_enable=None, unit_configs=None, weight=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, description=None, advanced_config=None, model=None, mirror_traffic_enable=None, mirror_traffic_weight=None, status=None, deployment_task_limit=None, schedule_strategy=None, async_scheduling=None, agency_name=None):
         r"""GroupConfigUpdateRequest
 
         The model defined in huaweicloud sdk
@@ -109,6 +113,10 @@ class GroupConfigUpdateRequest:
         :type deployment_task_limit: :class:`huaweicloudsdkmodelarts.v1.DeploymentTaskLimit`
         :param schedule_strategy: **参数解释：** 调度策略。 **约束限制：** 不填保留原有值。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度 **默认取值：** HIGH_AVAILABILITY。
         :type schedule_strategy: str
+        :param async_scheduling: **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+        :type async_scheduling: bool
+        :param agency_name: **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :type agency_name: str
         """
         
         
@@ -134,6 +142,8 @@ class GroupConfigUpdateRequest:
         self._status = None
         self._deployment_task_limit = None
         self._schedule_strategy = None
+        self._async_scheduling = None
+        self._agency_name = None
         self.discriminator = None
 
         if id is not None:
@@ -175,6 +185,10 @@ class GroupConfigUpdateRequest:
             self.deployment_task_limit = deployment_task_limit
         if schedule_strategy is not None:
             self.schedule_strategy = schedule_strategy
+        if async_scheduling is not None:
+            self.async_scheduling = async_scheduling
+        if agency_name is not None:
+            self.agency_name = agency_name
 
     @property
     def id(self):
@@ -625,6 +639,50 @@ class GroupConfigUpdateRequest:
         :type schedule_strategy: str
         """
         self._schedule_strategy = schedule_strategy
+
+    @property
+    def async_scheduling(self):
+        r"""Gets the async_scheduling of this GroupConfigUpdateRequest.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+
+        :return: The async_scheduling of this GroupConfigUpdateRequest.
+        :rtype: bool
+        """
+        return self._async_scheduling
+
+    @async_scheduling.setter
+    def async_scheduling(self, async_scheduling):
+        r"""Sets the async_scheduling of this GroupConfigUpdateRequest.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。注意：如果当前部署的状态是（运行中、告警、异常），则不允许修改该参数。 **取值范围：** 不涉及。
+
+        :param async_scheduling: The async_scheduling of this GroupConfigUpdateRequest.
+        :type async_scheduling: bool
+        """
+        self._async_scheduling = async_scheduling
+
+    @property
+    def agency_name(self):
+        r"""Gets the agency_name of this GroupConfigUpdateRequest.
+
+        **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+
+        :return: The agency_name of this GroupConfigUpdateRequest.
+        :rtype: str
+        """
+        return self._agency_name
+
+    @agency_name.setter
+    def agency_name(self, agency_name):
+        r"""Sets the agency_name of this GroupConfigUpdateRequest.
+
+        **参数解释：** 作业级委托名称。填写后部署时使用该委托进行鉴权与资源访问；为空则回退至操作人个人委托。 **约束限制：** 不填保留原有值。字符长度限制[1, 64]。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+
+        :param agency_name: The agency_name of this GroupConfigUpdateRequest.
+        :type agency_name: str
+        """
+        self._agency_name = agency_name
 
     def to_dict(self):
         result = {}

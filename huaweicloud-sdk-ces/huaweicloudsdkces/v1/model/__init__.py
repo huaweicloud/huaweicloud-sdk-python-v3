@@ -3,6 +3,7 @@
 from __future__ import absolute_import
 
 # import models into model package
+from huaweicloudsdkces.v1.model.api_version_resp import APIVersionResp
 from huaweicloudsdkces.v1.model.additional_info_resp import AdditionalInfoResp
 from huaweicloudsdkces.v1.model.alarm_action_enabled_resp import AlarmActionEnabledResp
 from huaweicloudsdkces.v1.model.alarm_description import AlarmDescription
@@ -62,7 +63,9 @@ from huaweicloudsdkces.v1.model.event_item_detail import EventItemDetail
 from huaweicloudsdkces.v1.model.filter import Filter
 from huaweicloudsdkces.v1.model.filter_resp import FilterResp
 from huaweicloudsdkces.v1.model.from_time_stamp_schema import FromTimeStampSchema
+from huaweicloudsdkces.v1.model.hierarchical_value_resp import HierarchicalValueResp
 from huaweicloudsdkces.v1.model.instance_statistics import InstanceStatistics
+from huaweicloudsdkces.v1.model.link_resp import LinkResp
 from huaweicloudsdkces.v1.model.list_alarm_histories_request import ListAlarmHistoriesRequest
 from huaweicloudsdkces.v1.model.list_alarm_histories_response import ListAlarmHistoriesResponse
 from huaweicloudsdkces.v1.model.list_alarm_metric_resp import ListAlarmMetricResp
@@ -70,6 +73,8 @@ from huaweicloudsdkces.v1.model.list_alarm_templates_request import ListAlarmTem
 from huaweicloudsdkces.v1.model.list_alarm_templates_response import ListAlarmTemplatesResponse
 from huaweicloudsdkces.v1.model.list_alarms_request import ListAlarmsRequest
 from huaweicloudsdkces.v1.model.list_alarms_response import ListAlarmsResponse
+from huaweicloudsdkces.v1.model.list_all_version_request import ListAllVersionRequest
+from huaweicloudsdkces.v1.model.list_all_version_response import ListAllVersionResponse
 from huaweicloudsdkces.v1.model.list_event_detail_request import ListEventDetailRequest
 from huaweicloudsdkces.v1.model.list_event_detail_response import ListEventDetailResponse
 from huaweicloudsdkces.v1.model.list_events_request import ListEventsRequest
@@ -102,6 +107,7 @@ from huaweicloudsdkces.v1.model.resource import Resource
 from huaweicloudsdkces.v1.model.resource_group import ResourceGroup
 from huaweicloudsdkces.v1.model.resource_group_info import ResourceGroupInfo
 from huaweicloudsdkces.v1.model.resource_group_tag_relation import ResourceGroupTagRelation
+from huaweicloudsdkces.v1.model.resource_group_tag_relation_resp import ResourceGroupTagRelationResp
 from huaweicloudsdkces.v1.model.resource_namespace import ResourceNamespace
 from huaweicloudsdkces.v1.model.resource_quotas_resp import ResourceQuotasResp
 from huaweicloudsdkces.v1.model.smn_urn import SMNUrn
@@ -118,12 +124,15 @@ from huaweicloudsdkces.v1.model.show_quotas_request import ShowQuotasRequest
 from huaweicloudsdkces.v1.model.show_quotas_response import ShowQuotasResponse
 from huaweicloudsdkces.v1.model.show_resource_group_request import ShowResourceGroupRequest
 from huaweicloudsdkces.v1.model.show_resource_group_response import ShowResourceGroupResponse
-from huaweicloudsdkces.v1.model.status_schema import StatusSchema
+from huaweicloudsdkces.v1.model.show_specific_version_request import ShowSpecificVersionRequest
+from huaweicloudsdkces.v1.model.show_specific_version_response import ShowSpecificVersionResponse
 from huaweicloudsdkces.v1.model.status_schema_resp import StatusSchemaResp
 from huaweicloudsdkces.v1.model.suppress_duration import SuppressDuration
 from huaweicloudsdkces.v1.model.suppress_duration_resp import SuppressDurationResp
 from huaweicloudsdkces.v1.model.tms_key import TMSKey
+from huaweicloudsdkces.v1.model.tms_key_resp import TMSKeyResp
 from huaweicloudsdkces.v1.model.tms_value import TMSValue
+from huaweicloudsdkces.v1.model.tms_value_resp import TMSValueResp
 from huaweicloudsdkces.v1.model.template_item import TemplateItem
 from huaweicloudsdkces.v1.model.to_time_stamp_schema import ToTimeStampSchema
 from huaweicloudsdkces.v1.model.total_meta_data import TotalMetaData

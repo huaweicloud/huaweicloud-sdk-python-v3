@@ -3389,6 +3389,8 @@ class DnsClient(Client):
             query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
         if 'router_id' in local_var_params:
             query_params.append(('router_id', local_var_params['router_id']))
+        if 'shared_status' in local_var_params:
+            query_params.append(('shared_status', local_var_params['shared_status']))
 
         header_params = {}
 
@@ -3625,6 +3627,8 @@ class DnsClient(Client):
             query_params.append(('offset', local_var_params['offset']))
         if 'marker' in local_var_params:
             query_params.append(('marker', local_var_params['marker']))
+        if 'shared_status' in local_var_params:
+            query_params.append(('shared_status', local_var_params['shared_status']))
 
         header_params = {}
 

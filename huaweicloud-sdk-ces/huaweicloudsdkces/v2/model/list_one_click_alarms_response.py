@@ -28,7 +28,7 @@ class ListOneClickAlarmsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param one_click_alarms: 一键告警列表
+        :param one_click_alarms: **参数解释**： 一键告警列表。 **约束限制**： 一键告警对象数量为1到1000。 
         :type one_click_alarms: list[:class:`huaweicloudsdkces.v2.ListOneClickAlarmsRespOneClickAlarms`]
         """
         
@@ -44,7 +44,7 @@ class ListOneClickAlarmsResponse(SdkResponse):
     def one_click_alarms(self):
         r"""Gets the one_click_alarms of this ListOneClickAlarmsResponse.
 
-        一键告警列表
+        **参数解释**： 一键告警列表。 **约束限制**： 一键告警对象数量为1到1000。 
 
         :return: The one_click_alarms of this ListOneClickAlarmsResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.ListOneClickAlarmsRespOneClickAlarms`]
@@ -55,7 +55,7 @@ class ListOneClickAlarmsResponse(SdkResponse):
     def one_click_alarms(self, one_click_alarms):
         r"""Sets the one_click_alarms of this ListOneClickAlarmsResponse.
 
-        一键告警列表
+        **参数解释**： 一键告警列表。 **约束限制**： 一键告警对象数量为1到1000。 
 
         :param one_click_alarms: The one_click_alarms of this ListOneClickAlarmsResponse.
         :type one_click_alarms: list[:class:`huaweicloudsdkces.v2.ListOneClickAlarmsRespOneClickAlarms`]

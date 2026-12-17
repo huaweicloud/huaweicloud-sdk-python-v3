@@ -22,7 +22,8 @@ class ResourceExtendParams:
         'taint_policy_on_existing_nodes': 'str',
         'tag_policy_on_existing_nodes': 'str',
         'x_parameter_plane_subnet': 'str',
-        'node_pool_name': 'str'
+        'node_pool_name': 'str',
+        'hyperinstance_group': 'str'
     }
 
     attribute_map = {
@@ -33,10 +34,11 @@ class ResourceExtendParams:
         'taint_policy_on_existing_nodes': 'taintPolicyOnExistingNodes',
         'tag_policy_on_existing_nodes': 'tagPolicyOnExistingNodes',
         'x_parameter_plane_subnet': 'XParameterPlaneSubnet',
-        'node_pool_name': 'nodePoolName'
+        'node_pool_name': 'nodePoolName',
+        'hyperinstance_group': 'hyperinstanceGroup'
     }
 
-    def __init__(self, docker_base_size=None, post_install=None, runtime=None, label_policy_on_existing_nodes=None, taint_policy_on_existing_nodes=None, tag_policy_on_existing_nodes=None, x_parameter_plane_subnet=None, node_pool_name=None):
+    def __init__(self, docker_base_size=None, post_install=None, runtime=None, label_policy_on_existing_nodes=None, taint_policy_on_existing_nodes=None, tag_policy_on_existing_nodes=None, x_parameter_plane_subnet=None, node_pool_name=None, hyperinstance_group=None):
         r"""ResourceExtendParams
 
         The model defined in huaweicloud sdk
@@ -57,6 +59,8 @@ class ResourceExtendParams:
         :type x_parameter_plane_subnet: str
         :param node_pool_name: **参数解释**：用户指定的节点池名称。最小长度为2，最大长度为50的小写字母、中划线-、数字组成，由小写字母开头，不能以-，-default结尾。 **取值范围**：不涉及
         :type node_pool_name: str
+        :param hyperinstance_group: **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+        :type hyperinstance_group: str
         """
         
         
@@ -69,6 +73,7 @@ class ResourceExtendParams:
         self._tag_policy_on_existing_nodes = None
         self._x_parameter_plane_subnet = None
         self._node_pool_name = None
+        self._hyperinstance_group = None
         self.discriminator = None
 
         if docker_base_size is not None:
@@ -87,6 +92,8 @@ class ResourceExtendParams:
             self.x_parameter_plane_subnet = x_parameter_plane_subnet
         if node_pool_name is not None:
             self.node_pool_name = node_pool_name
+        if hyperinstance_group is not None:
+            self.hyperinstance_group = hyperinstance_group
 
     @property
     def docker_base_size(self):
@@ -263,6 +270,28 @@ class ResourceExtendParams:
         :type node_pool_name: str
         """
         self._node_pool_name = node_pool_name
+
+    @property
+    def hyperinstance_group(self):
+        r"""Gets the hyperinstance_group of this ResourceExtendParams.
+
+        **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+
+        :return: The hyperinstance_group of this ResourceExtendParams.
+        :rtype: str
+        """
+        return self._hyperinstance_group
+
+    @hyperinstance_group.setter
+    def hyperinstance_group(self, hyperinstance_group):
+        r"""Sets the hyperinstance_group of this ResourceExtendParams.
+
+        **参数解释**：支持的指定超平面网络，非超节点时不涉及。 **取值范围**：不涉及。
+
+        :param hyperinstance_group: The hyperinstance_group of this ResourceExtendParams.
+        :type hyperinstance_group: str
+        """
+        self._hyperinstance_group = hyperinstance_group
 
     def to_dict(self):
         result = {}

@@ -30,7 +30,7 @@ class ListBatchOperationTasksResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param tasks: 批量操作任务列表。
+        :param tasks: **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
         :type tasks: list[:class:`huaweicloudsdkdns.v2.ListBatchOperationTasksItem`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListBatchOperationTasksResponse(SdkResponse):
     def tasks(self):
         r"""Gets the tasks of this ListBatchOperationTasksResponse.
 
-        批量操作任务列表。
+        **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
 
         :return: The tasks of this ListBatchOperationTasksResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ListBatchOperationTasksItem`]
@@ -62,7 +62,7 @@ class ListBatchOperationTasksResponse(SdkResponse):
     def tasks(self, tasks):
         r"""Sets the tasks of this ListBatchOperationTasksResponse.
 
-        批量操作任务列表。
+        **参数解释：** 批量操作任务列表。 该字段为数组，每个元素包含批量任务ID、类型及状态等。
 
         :param tasks: The tasks of this ListBatchOperationTasksResponse.
         :type tasks: list[:class:`huaweicloudsdkdns.v2.ListBatchOperationTasksItem`]

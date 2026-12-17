@@ -29,9 +29,9 @@ class BatchTransferPublicZonesTaskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param zone_names: **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_names: **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
         :type zone_names: list[str]
-        :param target_user: **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param target_user: **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type target_user: str
         """
         
@@ -48,7 +48,7 @@ class BatchTransferPublicZonesTaskRequestBody:
     def zone_names(self):
         r"""Gets the zone_names of this BatchTransferPublicZonesTaskRequestBody.
 
-        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
 
         :return: The zone_names of this BatchTransferPublicZonesTaskRequestBody.
         :rtype: list[str]
@@ -59,7 +59,7 @@ class BatchTransferPublicZonesTaskRequestBody:
     def zone_names(self, zone_names):
         r"""Sets the zone_names of this BatchTransferPublicZonesTaskRequestBody.
 
-        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名。 该字段为字符串数组，每个元素为一个待转移的公网域名名称。 **约束限制：** 不涉及。
 
         :param zone_names: The zone_names of this BatchTransferPublicZonesTaskRequestBody.
         :type zone_names: list[str]
@@ -70,7 +70,7 @@ class BatchTransferPublicZonesTaskRequestBody:
     def target_user(self):
         r"""Gets the target_user of this BatchTransferPublicZonesTaskRequestBody.
 
-        **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The target_user of this BatchTransferPublicZonesTaskRequestBody.
         :rtype: str
@@ -81,7 +81,7 @@ class BatchTransferPublicZonesTaskRequestBody:
     def target_user(self, target_user):
         r"""Sets the target_user of this BatchTransferPublicZonesTaskRequestBody.
 
-        **参数解释：** 对方账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 对方账号ID。 获取方式：通过IAM服务查询用户列表接口获取，或联系对方账号获取其账号ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param target_user: The target_user of this BatchTransferPublicZonesTaskRequestBody.
         :type target_user: str

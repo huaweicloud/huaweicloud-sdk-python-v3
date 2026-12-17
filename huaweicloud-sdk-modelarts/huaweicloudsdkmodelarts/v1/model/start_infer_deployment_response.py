@@ -35,17 +35,18 @@ class StartInferDeploymentResponse(SdkResponse):
         'running_count': 'int',
         'deploy_type': 'str',
         'mirror_traffic_enable': 'bool',
-        'mirror_traffic_weight': 'str',
+        'mirror_traffic_weight': 'int',
         'version_count': 'int',
         'workload_type': 'str',
         'update_at': 'int',
         'lts_state': 'str',
         'infer_name': 'str',
         'model': 'InferModelResponse',
-        'advanced_config': 'AdvancedConfig',
+        'advanced_config': 'AdvancedConfigResponse',
         'description': 'str',
-        'create_at': 'str',
-        'schedule_strategy': 'str'
+        'create_at': 'int',
+        'schedule_strategy': 'str',
+        'agency_name': 'str'
     }
 
     attribute_map = {
@@ -78,10 +79,11 @@ class StartInferDeploymentResponse(SdkResponse):
         'advanced_config': 'advanced_config',
         'description': 'description',
         'create_at': 'create_at',
-        'schedule_strategy': 'schedule_strategy'
+        'schedule_strategy': 'schedule_strategy',
+        'agency_name': 'agency_name'
     }
 
-    def __init__(self, id=None, name=None, pool_id=None, count=None, system_log_dump_enable=None, unit_configs=None, weight=None, traffic_ratio=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, framework=None, version=None, version_id=None, status=None, running_count=None, deploy_type=None, mirror_traffic_enable=None, mirror_traffic_weight=None, version_count=None, workload_type=None, update_at=None, lts_state=None, infer_name=None, model=None, advanced_config=None, description=None, create_at=None, schedule_strategy=None):
+    def __init__(self, id=None, name=None, pool_id=None, count=None, system_log_dump_enable=None, unit_configs=None, weight=None, traffic_ratio=None, secret_type=None, secret_name=None, priority=None, high_avail_switch=None, framework=None, version=None, version_id=None, status=None, running_count=None, deploy_type=None, mirror_traffic_enable=None, mirror_traffic_weight=None, version_count=None, workload_type=None, update_at=None, lts_state=None, infer_name=None, model=None, advanced_config=None, description=None, create_at=None, schedule_strategy=None, agency_name=None):
         r"""StartInferDeploymentResponse
 
         The model defined in huaweicloud sdk
@@ -90,7 +92,7 @@ class StartInferDeploymentResponse(SdkResponse):
         :type id: str
         :param name: **参数解释：** 部署名称。 **取值范围：** 不涉及。
         :type name: str
-        :param pool_id: **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+        :param pool_id: **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type pool_id: str
         :param count: **参数解释：** 部署场景下，服务实例数量。 **约束限制：** 不涉及。 **取值范围：** [1, 128]。 **默认取值：** 不涉及。
         :type count: int
@@ -112,7 +114,7 @@ class StartInferDeploymentResponse(SdkResponse):
         :type high_avail_switch: bool
         :param framework: **参数解释：** 算法框架。 **取值范围：** - COMMON： 普通在线服务。
         :type framework: str
-        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        :param version: **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
         :type version: str
         :param version_id: **参数解释：** 版本id，可通过查询version列表查询。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type version_id: str
@@ -125,7 +127,7 @@ class StartInferDeploymentResponse(SdkResponse):
         :param mirror_traffic_enable: **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
         :type mirror_traffic_enable: bool
         :param mirror_traffic_weight: **参数解释：** 镜像流量权重。 **取值范围：** 50。
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         :param version_count: **参数解释：** 服务版本数量。 **取值范围：** 不涉及。
         :type version_count: int
         :param workload_type: **参数解释：** 工作负载类型。 **取值范围：** 不涉及。
@@ -139,13 +141,15 @@ class StartInferDeploymentResponse(SdkResponse):
         :param model: 
         :type model: :class:`huaweicloudsdkmodelarts.v1.InferModelResponse`
         :param advanced_config: 
-        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         :param description: **参数解释：** 部署描述。
         :type description: str
         :param create_at: 参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
-        :type create_at: str
+        :type create_at: int
         :param schedule_strategy: **参数解释：** 调度策略。 **取值范围：** - HIGH_AVAILABILITY：高可用调度 - HIGH_UTILIZATION：紧凑调度 - HIGH_PERFORMANCE：高性能调度
         :type schedule_strategy: str
+        :param agency_name: **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+        :type agency_name: str
         """
         
         super().__init__()
@@ -180,6 +184,7 @@ class StartInferDeploymentResponse(SdkResponse):
         self._description = None
         self._create_at = None
         self._schedule_strategy = None
+        self._agency_name = None
         self.discriminator = None
 
         if id is not None:
@@ -242,6 +247,8 @@ class StartInferDeploymentResponse(SdkResponse):
             self.create_at = create_at
         if schedule_strategy is not None:
             self.schedule_strategy = schedule_strategy
+        if agency_name is not None:
+            self.agency_name = agency_name
 
     @property
     def id(self):
@@ -291,7 +298,7 @@ class StartInferDeploymentResponse(SdkResponse):
     def pool_id(self):
         r"""Gets the pool_id of this StartInferDeploymentResponse.
 
-        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The pool_id of this StartInferDeploymentResponse.
         :rtype: str
@@ -302,7 +309,7 @@ class StartInferDeploymentResponse(SdkResponse):
     def pool_id(self, pool_id):
         r"""Sets the pool_id of this StartInferDeploymentResponse.
 
-        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。 **取值范围：** 不涉及。
+        **参数解释：** 资源池ID，查询指定资源池下的服务，默认不过滤。可通过[查询资源池列表](ShowPool.xml)获取。为空时表示使用公共池部署。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param pool_id: The pool_id of this StartInferDeploymentResponse.
         :type pool_id: str
@@ -533,7 +540,7 @@ class StartInferDeploymentResponse(SdkResponse):
     def version(self):
         r"""Gets the version of this StartInferDeploymentResponse.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
 
         :return: The version of this StartInferDeploymentResponse.
         :rtype: str
@@ -544,7 +551,7 @@ class StartInferDeploymentResponse(SdkResponse):
     def version(self, version):
         r"""Sets the version of this StartInferDeploymentResponse.
 
-        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 1.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
+        **参数解释：** 服务版本号，以数字及点号组成，形如1.0.1。 **约束限制：** 不涉及。 **取值范围：** 0.0.0 ~ 99.99.99，长度不超过8位。 **默认取值：** 不涉及。
 
         :param version: The version of this StartInferDeploymentResponse.
         :type version: str
@@ -668,7 +675,7 @@ class StartInferDeploymentResponse(SdkResponse):
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :return: The mirror_traffic_weight of this StartInferDeploymentResponse.
-        :rtype: str
+        :rtype: int
         """
         return self._mirror_traffic_weight
 
@@ -679,7 +686,7 @@ class StartInferDeploymentResponse(SdkResponse):
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :param mirror_traffic_weight: The mirror_traffic_weight of this StartInferDeploymentResponse.
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         """
         self._mirror_traffic_weight = mirror_traffic_weight
 
@@ -816,7 +823,7 @@ class StartInferDeploymentResponse(SdkResponse):
         r"""Gets the advanced_config of this StartInferDeploymentResponse.
 
         :return: The advanced_config of this StartInferDeploymentResponse.
-        :rtype: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         """
         return self._advanced_config
 
@@ -825,7 +832,7 @@ class StartInferDeploymentResponse(SdkResponse):
         r"""Sets the advanced_config of this StartInferDeploymentResponse.
 
         :param advanced_config: The advanced_config of this StartInferDeploymentResponse.
-        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         """
         self._advanced_config = advanced_config
 
@@ -858,7 +865,7 @@ class StartInferDeploymentResponse(SdkResponse):
         参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
 
         :return: The create_at of this StartInferDeploymentResponse.
-        :rtype: str
+        :rtype: int
         """
         return self._create_at
 
@@ -869,7 +876,7 @@ class StartInferDeploymentResponse(SdkResponse):
         参数解释： 创建时间，根据创建时的当前时间自动生成。 取值范围： 毫秒级时间戳，13位数字，如1609459200000。
 
         :param create_at: The create_at of this StartInferDeploymentResponse.
-        :type create_at: str
+        :type create_at: int
         """
         self._create_at = create_at
 
@@ -894,6 +901,28 @@ class StartInferDeploymentResponse(SdkResponse):
         :type schedule_strategy: str
         """
         self._schedule_strategy = schedule_strategy
+
+    @property
+    def agency_name(self):
+        r"""Gets the agency_name of this StartInferDeploymentResponse.
+
+        **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+
+        :return: The agency_name of this StartInferDeploymentResponse.
+        :rtype: str
+        """
+        return self._agency_name
+
+    @agency_name.setter
+    def agency_name(self, agency_name):
+        r"""Sets the agency_name of this StartInferDeploymentResponse.
+
+        **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
+
+        :param agency_name: The agency_name of this StartInferDeploymentResponse.
+        :type agency_name: str
+        """
+        self._agency_name = agency_name
 
     def to_dict(self):
         import warnings

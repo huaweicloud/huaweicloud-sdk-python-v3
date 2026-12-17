@@ -31,7 +31,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param zone_names: **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_names: **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
         :type zone_names: list[str]
         :param filter: 
         :type filter: :class:`huaweicloudsdkdns.v2.BatchUpdatePublicRecordsetsFilter`
@@ -54,7 +54,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody:
     def zone_names(self):
         r"""Gets the zone_names of this BatchUpdatePublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
 
         :return: The zone_names of this BatchUpdatePublicRecordsetsTaskRequestBody.
         :rtype: list[str]
@@ -65,7 +65,7 @@ class BatchUpdatePublicRecordsetsTaskRequestBody:
     def zone_names(self, zone_names):
         r"""Sets the zone_names of this BatchUpdatePublicRecordsetsTaskRequestBody.
 
-        **参数解释：** 托管该记录的域名。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 托管该记录的域名。 该字段为字符串数组，每个元素为一个公网域名名称。 **约束限制：** 不涉及。
 
         :param zone_names: The zone_names of this BatchUpdatePublicRecordsetsTaskRequestBody.
         :type zone_names: list[str]

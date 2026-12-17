@@ -27,7 +27,7 @@ class SetRecordSetsStatusRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param status: **参数解释：** 解析记录状态。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析
+        :param status: **参数解释：** 解析记录状态。 **约束限制：** 不涉及。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析  **默认取值：** 不涉及。
         :type status: str
         """
         
@@ -42,7 +42,7 @@ class SetRecordSetsStatusRequestBody:
     def status(self):
         r"""Gets the status of this SetRecordSetsStatusRequestBody.
 
-        **参数解释：** 解析记录状态。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析
+        **参数解释：** 解析记录状态。 **约束限制：** 不涉及。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析  **默认取值：** 不涉及。
 
         :return: The status of this SetRecordSetsStatusRequestBody.
         :rtype: str
@@ -53,7 +53,7 @@ class SetRecordSetsStatusRequestBody:
     def status(self, status):
         r"""Sets the status of this SetRecordSetsStatusRequestBody.
 
-        **参数解释：** 解析记录状态。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析
+        **参数解释：** 解析记录状态。 **约束限制：** 不涉及。 **取值范围：** - ENABLE：启用解析 - DISABLE：暂停解析  **默认取值：** 不涉及。
 
         :param status: The status of this SetRecordSetsStatusRequestBody.
         :type status: str

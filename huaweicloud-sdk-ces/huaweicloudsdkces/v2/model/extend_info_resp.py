@@ -47,27 +47,27 @@ class ExtendInfoResp:
 
         The model defined in huaweicloud sdk
 
-        :param filter: **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值 
+        :param filter: **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值 
         :type filter: str
-        :param period: **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天 
+        :param period: **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天 
         :type period: str
-        :param display_time: **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天 
+        :param display_time: **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天 
         :type display_time: int
-        :param refresh_time: **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟 
+        :param refresh_time: **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟 
         :type refresh_time: int
-        :param _from: **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        :param _from: **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。 
         :type _from: int
-        :param to: **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        :param to: **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。 
         :type to: int
-        :param screen_color: **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符 
+        :param screen_color: **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。 
         :type screen_color: str
-        :param enable_screen_auto_play: **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否 
+        :param enable_screen_auto_play: **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否 
         :type enable_screen_auto_play: bool
-        :param time_interval: **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟 
+        :param time_interval: **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟 
         :type time_interval: int
-        :param enable_legend: **参数解释** 是否开启图例 **取值范围** - true 是 - false 否 
+        :param enable_legend: **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否 
         :type enable_legend: bool
-        :param full_screen_widget_num: **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535] 
+        :param full_screen_widget_num: **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。 
         :type full_screen_widget_num: int
         """
         
@@ -113,7 +113,7 @@ class ExtendInfoResp:
     def filter(self):
         r"""Gets the filter of this ExtendInfoResp.
 
-        **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值 
+        **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值 
 
         :return: The filter of this ExtendInfoResp.
         :rtype: str
@@ -124,7 +124,7 @@ class ExtendInfoResp:
     def filter(self, filter):
         r"""Sets the filter of this ExtendInfoResp.
 
-        **参数解释** 表示指标聚合方式 **取值范围** 枚举值： - average 平均值 - min 最小值 - max 最大值 - sum 求和值 
+        **参数解释**： 表示指标聚合方式。 **取值范围**： - average：平均值 - min：最小值 - max：最大值 - sum：求和值 
 
         :param filter: The filter of this ExtendInfoResp.
         :type filter: str
@@ -135,7 +135,7 @@ class ExtendInfoResp:
     def period(self):
         r"""Gets the period of this ExtendInfoResp.
 
-        **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天 
+        **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天 
 
         :return: The period of this ExtendInfoResp.
         :rtype: str
@@ -146,7 +146,7 @@ class ExtendInfoResp:
     def period(self, period):
         r"""Sets the period of this ExtendInfoResp.
 
-        **参数解释** 表示指标聚合周期 **取值范围** - 1 原始值 - 60 一分钟 - 300 5分钟 - 1200 20分钟 - 3600 1小时 - 14400 4小时 - 86400 1天 
+        **参数解释**： 表示指标聚合周期。 **取值范围**： - 1：原始值 - 60：一分钟 - 300：5分钟 - 1200：20分钟 - 3600：1小时 - 14400：4小时 - 86400：1天 
 
         :param period: The period of this ExtendInfoResp.
         :type period: str
@@ -157,7 +157,7 @@ class ExtendInfoResp:
     def display_time(self):
         r"""Gets the display_time of this ExtendInfoResp.
 
-        **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天 
+        **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天 
 
         :return: The display_time of this ExtendInfoResp.
         :rtype: int
@@ -168,7 +168,7 @@ class ExtendInfoResp:
     def display_time(self, display_time):
         r"""Sets the display_time of this ExtendInfoResp.
 
-        **参数解释** 展示时间 **取值范围** 枚举值： - 0 自定义时间 - 5 5分钟 - 15 15分钟 - 30 30分钟 - 60 1小时 - 120 2小时 - 180 3小时 - 720 12小时 - 1440 24小时 - 10080 7天 - 43200 30天 
+        **参数解释**： 展示时间。 **取值范围**： - 0：自定义时间 - 5：5分钟 - 15：15分钟 - 30：30分钟 - 60：1小时 - 120：2小时 - 180：3小时 - 720：12小时 - 1440：24小时 - 10080：7天 - 43200：30天 
 
         :param display_time: The display_time of this ExtendInfoResp.
         :type display_time: int
@@ -179,7 +179,7 @@ class ExtendInfoResp:
     def refresh_time(self):
         r"""Gets the refresh_time of this ExtendInfoResp.
 
-        **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟 
+        **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟 
 
         :return: The refresh_time of this ExtendInfoResp.
         :rtype: int
@@ -190,7 +190,7 @@ class ExtendInfoResp:
     def refresh_time(self, refresh_time):
         r"""Sets the refresh_time of this ExtendInfoResp.
 
-        **参数解释** 刷新时间 **取值范围** 枚举值： - 0 不刷新 - 10 10秒 - 60 1分钟 - 300 5分钟 - 1200 20分钟 
+        **参数解释**： 刷新时间。 **取值范围**： - 0：不刷新 - 10：10秒 - 60：1分钟 - 300：5分钟 - 1200：20分钟 
 
         :param refresh_time: The refresh_time of this ExtendInfoResp.
         :type refresh_time: int
@@ -201,7 +201,7 @@ class ExtendInfoResp:
     def _from(self):
         r"""Gets the _from of this ExtendInfoResp.
 
-        **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。 
 
         :return: The _from of this ExtendInfoResp.
         :rtype: int
@@ -212,7 +212,7 @@ class ExtendInfoResp:
     def _from(self, _from):
         r"""Sets the _from of this ExtendInfoResp.
 
-        **参数解释** 开始时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        **参数解释**： 开始时间。 **取值范围**： 时间戳取值为0到9999999999999。 
 
         :param _from: The _from of this ExtendInfoResp.
         :type _from: int
@@ -223,7 +223,7 @@ class ExtendInfoResp:
     def to(self):
         r"""Gets the to of this ExtendInfoResp.
 
-        **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。 
 
         :return: The to of this ExtendInfoResp.
         :rtype: int
@@ -234,7 +234,7 @@ class ExtendInfoResp:
     def to(self, to):
         r"""Sets the to of this ExtendInfoResp.
 
-        **参数解释** 结束时间 **取值范围** 时间戳取值为[0,9999999999999] 
+        **参数解释**： 结束时间。 **取值范围**： 时间戳取值为0到9999999999999。 
 
         :param to: The to of this ExtendInfoResp.
         :type to: int
@@ -245,7 +245,7 @@ class ExtendInfoResp:
     def screen_color(self):
         r"""Gets the screen_color of this ExtendInfoResp.
 
-        **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符 
+        **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。 
 
         :return: The screen_color of this ExtendInfoResp.
         :rtype: str
@@ -256,7 +256,7 @@ class ExtendInfoResp:
     def screen_color(self, screen_color):
         r"""Sets the screen_color of this ExtendInfoResp.
 
-        **参数解释** 监控大屏背景颜色 **取值范围** 背景颜色长度最长为100个字符 
+        **参数解释**： 监控大屏背景颜色。 **取值范围**： 背景颜色长度最长为100个字符。 
 
         :param screen_color: The screen_color of this ExtendInfoResp.
         :type screen_color: str
@@ -267,7 +267,7 @@ class ExtendInfoResp:
     def enable_screen_auto_play(self):
         r"""Gets the enable_screen_auto_play of this ExtendInfoResp.
 
-        **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否 
+        **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否 
 
         :return: The enable_screen_auto_play of this ExtendInfoResp.
         :rtype: bool
@@ -278,7 +278,7 @@ class ExtendInfoResp:
     def enable_screen_auto_play(self, enable_screen_auto_play):
         r"""Sets the enable_screen_auto_play of this ExtendInfoResp.
 
-        **参数解释** 监控大屏是否自动切换 **取值范围** - true 是 - false 否 
+        **参数解释**： 监控大屏是否自动切换。 **取值范围**： - true：是 - false：否 
 
         :param enable_screen_auto_play: The enable_screen_auto_play of this ExtendInfoResp.
         :type enable_screen_auto_play: bool
@@ -289,7 +289,7 @@ class ExtendInfoResp:
     def time_interval(self):
         r"""Gets the time_interval of this ExtendInfoResp.
 
-        **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟 
+        **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟 
 
         :return: The time_interval of this ExtendInfoResp.
         :rtype: int
@@ -300,7 +300,7 @@ class ExtendInfoResp:
     def time_interval(self, time_interval):
         r"""Sets the time_interval of this ExtendInfoResp.
 
-        **参数解释**  监控大屏自动切换时间间隔  **取值范围**  枚举值：  - 10000 10秒  - 30000 30秒  - 60000 1分钟 
+        **参数解释**： 监控大屏自动切换时间间隔。 **取值范围**： - 10000：10秒 - 30000：30秒 - 60000：1分钟 
 
         :param time_interval: The time_interval of this ExtendInfoResp.
         :type time_interval: int
@@ -311,7 +311,7 @@ class ExtendInfoResp:
     def enable_legend(self):
         r"""Gets the enable_legend of this ExtendInfoResp.
 
-        **参数解释** 是否开启图例 **取值范围** - true 是 - false 否 
+        **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否 
 
         :return: The enable_legend of this ExtendInfoResp.
         :rtype: bool
@@ -322,7 +322,7 @@ class ExtendInfoResp:
     def enable_legend(self, enable_legend):
         r"""Sets the enable_legend of this ExtendInfoResp.
 
-        **参数解释** 是否开启图例 **取值范围** - true 是 - false 否 
+        **参数解释**： 是否开启图例。 **取值范围**： - true：是 - false：否 
 
         :param enable_legend: The enable_legend of this ExtendInfoResp.
         :type enable_legend: bool
@@ -333,7 +333,7 @@ class ExtendInfoResp:
     def full_screen_widget_num(self):
         r"""Gets the full_screen_widget_num of this ExtendInfoResp.
 
-        **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535] 
+        **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。 
 
         :return: The full_screen_widget_num of this ExtendInfoResp.
         :rtype: int
@@ -344,7 +344,7 @@ class ExtendInfoResp:
     def full_screen_widget_num(self, full_screen_widget_num):
         r"""Sets the full_screen_widget_num of this ExtendInfoResp.
 
-        **参数解释** 大屏展示视图数量 **取值范围** 视图数量为[0,65535] 
+        **参数解释**： 大屏展示视图数量。 **取值范围**： 视图数量为0到65535。 
 
         :param full_screen_widget_num: The full_screen_widget_num of this ExtendInfoResp.
         :type full_screen_widget_num: int

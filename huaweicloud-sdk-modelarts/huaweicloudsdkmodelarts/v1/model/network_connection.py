@@ -15,29 +15,36 @@ class NetworkConnection:
     sensitive_list = []
 
     openapi_types = {
-        'peer_connection_list': 'list[PeerConnectionItem]'
+        'peer_connection_list': 'list[PeerConnectionItem]',
+        'sfs_turbo_connection_list': 'list[SfsTurboConnectionItem]'
     }
 
     attribute_map = {
-        'peer_connection_list': 'peerConnectionList'
+        'peer_connection_list': 'peerConnectionList',
+        'sfs_turbo_connection_list': 'sfsTurboConnectionList'
     }
 
-    def __init__(self, peer_connection_list=None):
+    def __init__(self, peer_connection_list=None, sfs_turbo_connection_list=None):
         r"""NetworkConnection
 
         The model defined in huaweicloud sdk
 
         :param peer_connection_list: **参数解释**：Peer方式打通网络列表。
         :type peer_connection_list: list[:class:`huaweicloudsdkmodelarts.v1.PeerConnectionItem`]
+        :param sfs_turbo_connection_list: **参数解释**：挂载网卡方式打通sfsturbo列表。
+        :type sfs_turbo_connection_list: list[:class:`huaweicloudsdkmodelarts.v1.SfsTurboConnectionItem`]
         """
         
         
 
         self._peer_connection_list = None
+        self._sfs_turbo_connection_list = None
         self.discriminator = None
 
         if peer_connection_list is not None:
             self.peer_connection_list = peer_connection_list
+        if sfs_turbo_connection_list is not None:
+            self.sfs_turbo_connection_list = sfs_turbo_connection_list
 
     @property
     def peer_connection_list(self):
@@ -60,6 +67,28 @@ class NetworkConnection:
         :type peer_connection_list: list[:class:`huaweicloudsdkmodelarts.v1.PeerConnectionItem`]
         """
         self._peer_connection_list = peer_connection_list
+
+    @property
+    def sfs_turbo_connection_list(self):
+        r"""Gets the sfs_turbo_connection_list of this NetworkConnection.
+
+        **参数解释**：挂载网卡方式打通sfsturbo列表。
+
+        :return: The sfs_turbo_connection_list of this NetworkConnection.
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.SfsTurboConnectionItem`]
+        """
+        return self._sfs_turbo_connection_list
+
+    @sfs_turbo_connection_list.setter
+    def sfs_turbo_connection_list(self, sfs_turbo_connection_list):
+        r"""Sets the sfs_turbo_connection_list of this NetworkConnection.
+
+        **参数解释**：挂载网卡方式打通sfsturbo列表。
+
+        :param sfs_turbo_connection_list: The sfs_turbo_connection_list of this NetworkConnection.
+        :type sfs_turbo_connection_list: list[:class:`huaweicloudsdkmodelarts.v1.SfsTurboConnectionItem`]
+        """
+        self._sfs_turbo_connection_list = sfs_turbo_connection_list
 
     def to_dict(self):
         result = {}

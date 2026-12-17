@@ -27,7 +27,7 @@ class BatchDeleteRecordSetWithLineRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param recordset_ids: **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param recordset_ids: **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
         :type recordset_ids: list[str]
         """
         
@@ -42,7 +42,7 @@ class BatchDeleteRecordSetWithLineRequestBody:
     def recordset_ids(self):
         r"""Gets the recordset_ids of this BatchDeleteRecordSetWithLineRequestBody.
 
-        **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
 
         :return: The recordset_ids of this BatchDeleteRecordSetWithLineRequestBody.
         :rtype: list[str]
@@ -53,7 +53,7 @@ class BatchDeleteRecordSetWithLineRequestBody:
     def recordset_ids(self, recordset_ids):
         r"""Sets the recordset_ids of this BatchDeleteRecordSetWithLineRequestBody.
 
-        **参数解释：** 记录集ID列表。 **约束限制：** 最多支持100个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 记录集ID列表。该字段为字符串数组，每个元素为一条记录集ID。 获取方式：通过查询域名下的记录集列表（ShowRecordSetByZone）接口获取。 **约束限制：** 最多支持100个。
 
         :param recordset_ids: The recordset_ids of this BatchDeleteRecordSetWithLineRequestBody.
         :type recordset_ids: list[str]

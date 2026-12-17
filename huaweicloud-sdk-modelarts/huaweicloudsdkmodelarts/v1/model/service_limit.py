@@ -39,7 +39,7 @@ class ServiceLimit:
         :type rate_limit: :class:`huaweicloudsdkmodelarts.v1.RateLimit`
         :param request_size_limit: **参数解释：** 请求大小限制。 **约束限制：** 不涉及。 **取值范围：** 1-50M。 **默认取值：** 不涉及。
         :type request_size_limit: int
-        :param request_timeout: **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+        :param request_timeout: **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
         :type request_timeout: int
         :param ip_white_list: **参数解释：** IP白名单。 **约束限制：** 不涉及。
         :type ip_white_list: list[str]
@@ -108,7 +108,7 @@ class ServiceLimit:
     def request_timeout(self):
         r"""Gets the request_timeout of this ServiceLimit.
 
-        **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+        **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
 
         :return: The request_timeout of this ServiceLimit.
         :rtype: int
@@ -119,7 +119,7 @@ class ServiceLimit:
     def request_timeout(self, request_timeout):
         r"""Sets the request_timeout of this ServiceLimit.
 
-        **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到7200秒。 **默认取值：** 不涉及。
+        **参数解释：** 超时时间。 **约束限制：** 不涉及。 **取值范围：** 1到1200秒。 **默认取值：** 30秒。
 
         :param request_timeout: The request_timeout of this ServiceLimit.
         :type request_timeout: int

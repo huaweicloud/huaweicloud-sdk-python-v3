@@ -36,13 +36,13 @@ class ShowZoneNameServerResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param all_hw_dns: **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
+        :param all_hw_dns: **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
         :type all_hw_dns: bool
-        :param include_hw_dns: **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
+        :param include_hw_dns: **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
         :type include_hw_dns: bool
-        :param dns_servers: **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
+        :param dns_servers: **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
         :type dns_servers: list[str]
-        :param expected_dns_servers: **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+        :param expected_dns_servers: **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
         :type expected_dns_servers: list[str]
         :param domain_name: **参数解释：** 公网域名。 **取值范围：** 不涉及。
         :type domain_name: str
@@ -72,7 +72,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def all_hw_dns(self):
         r"""Gets the all_hw_dns of this ShowZoneNameServerResponse.
 
-        **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
 
         :return: The all_hw_dns of this ShowZoneNameServerResponse.
         :rtype: bool
@@ -83,7 +83,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def all_hw_dns(self, all_hw_dns):
         r"""Sets the all_hw_dns of this ShowZoneNameServerResponse.
 
-        **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** 是否全部为华为云DNS服务器地址。 **取值范围：** - true：全部为华为云DNS服务器地址。 - false：不全部为华为云DNS服务器地址。
 
         :param all_hw_dns: The all_hw_dns of this ShowZoneNameServerResponse.
         :type all_hw_dns: bool
@@ -94,7 +94,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def include_hw_dns(self):
         r"""Gets the include_hw_dns of this ShowZoneNameServerResponse.
 
-        **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
+        **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
 
         :return: The include_hw_dns of this ShowZoneNameServerResponse.
         :rtype: bool
@@ -105,7 +105,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def include_hw_dns(self, include_hw_dns):
         r"""Sets the include_hw_dns of this ShowZoneNameServerResponse.
 
-        **参数解释：** 是否包含华为云DNS服务器地址。  **取值范围：** 不涉及。
+        **参数解释：** 是否包含华为云DNS服务器地址。 **取值范围：** - true：包含华为云DNS服务器地址。 - false：不包含华为云DNS服务器地址。
 
         :param include_hw_dns: The include_hw_dns of this ShowZoneNameServerResponse.
         :type include_hw_dns: bool
@@ -116,7 +116,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def dns_servers(self):
         r"""Gets the dns_servers of this ShowZoneNameServerResponse.
 
-        **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
 
         :return: The dns_servers of this ShowZoneNameServerResponse.
         :rtype: list[str]
@@ -127,7 +127,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def dns_servers(self, dns_servers):
         r"""Sets the dns_servers of this ShowZoneNameServerResponse.
 
-        **参数解释：** DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** DNS服务器地址。 该字段为字符串数组，每个元素为一个DNS服务器地址。
 
         :param dns_servers: The dns_servers of this ShowZoneNameServerResponse.
         :type dns_servers: list[str]
@@ -138,7 +138,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def expected_dns_servers(self):
         r"""Gets the expected_dns_servers of this ShowZoneNameServerResponse.
 
-        **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
 
         :return: The expected_dns_servers of this ShowZoneNameServerResponse.
         :rtype: list[str]
@@ -149,7 +149,7 @@ class ShowZoneNameServerResponse(SdkResponse):
     def expected_dns_servers(self, expected_dns_servers):
         r"""Sets the expected_dns_servers of this ShowZoneNameServerResponse.
 
-        **参数解释：** 期望的DNS服务器地址。 **取值范围：** 不涉及。
+        **参数解释：** 期望的DNS服务器地址。 该字段为字符串数组，每个元素为一个期望的DNS服务器地址。
 
         :param expected_dns_servers: The expected_dns_servers of this ShowZoneNameServerResponse.
         :type expected_dns_servers: list[str]

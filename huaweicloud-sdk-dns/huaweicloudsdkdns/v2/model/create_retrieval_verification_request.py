@@ -27,7 +27,7 @@ class CreateRetrievalVerificationRequest:
 
         The model defined in huaweicloud sdk
 
-        :param id: 找回请求ID。
+        :param id: **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         """
         
@@ -42,7 +42,7 @@ class CreateRetrievalVerificationRequest:
     def id(self):
         r"""Gets the id of this CreateRetrievalVerificationRequest.
 
-        找回请求ID。
+        **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this CreateRetrievalVerificationRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class CreateRetrievalVerificationRequest:
     def id(self, id):
         r"""Sets the id of this CreateRetrievalVerificationRequest.
 
-        找回请求ID。
+        **参数解释：** 域名找回请求ID。 获取方式：通过查询公网域名找回（ShowRetrieval）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this CreateRetrievalVerificationRequest.
         :type id: str

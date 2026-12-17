@@ -69,7 +69,7 @@ class CreateTriggerRequestBody:
         :type enable: str
         :param name: 触发器名
         :type name: str
-        :param trigger_mode: 触发器类型，cce、cci，默认为cce
+        :param trigger_mode: 触发器类型，cce、cci、cce-autopilot，默认为cce
         :type trigger_mode: str
         :param trigger_type: 触发条件，all、tag、regular
         :type trigger_type: str
@@ -332,7 +332,7 @@ class CreateTriggerRequestBody:
     def trigger_mode(self):
         r"""Gets the trigger_mode of this CreateTriggerRequestBody.
 
-        触发器类型，cce、cci，默认为cce
+        触发器类型，cce、cci、cce-autopilot，默认为cce
 
         :return: The trigger_mode of this CreateTriggerRequestBody.
         :rtype: str
@@ -343,7 +343,7 @@ class CreateTriggerRequestBody:
     def trigger_mode(self, trigger_mode):
         r"""Sets the trigger_mode of this CreateTriggerRequestBody.
 
-        触发器类型，cce、cci，默认为cce
+        触发器类型，cce、cci、cce-autopilot，默认为cce
 
         :param trigger_mode: The trigger_mode of this CreateTriggerRequestBody.
         :type trigger_mode: str

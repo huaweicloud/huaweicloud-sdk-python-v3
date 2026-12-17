@@ -17,16 +17,18 @@ class CreateApiKeyReq:
     openapi_types = {
         'name': 'str',
         'description': 'str',
-        'scope': 'str'
+        'scope': 'str',
+        'workspace_id': 'str'
     }
 
     attribute_map = {
         'name': 'name',
         'description': 'description',
-        'scope': 'scope'
+        'scope': 'scope',
+        'workspace_id': 'workspace_id'
     }
 
-    def __init__(self, name=None, description=None, scope=None):
+    def __init__(self, name=None, description=None, scope=None, workspace_id=None):
         r"""CreateApiKeyReq
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class CreateApiKeyReq:
         :type description: str
         :param scope: **参数解释：** api-key生效范围。 **约束限制：** 不涉及。 **取值范围：** - USER：表示生效范围为用户级别，可以访问该用户创建的所有在线服务。 - SERVICE：表示生效范围为单个服务，可以访问绑定该api-key的在线服务。 **默认取值：** 不涉及。
         :type scope: str
+        :param workspace_id: **参数解释：** 工作空间ID。[获取方法请参见[查询工作空间列表](ListWorkspace.xml)。](tag:hc)未创建工作空间时默认值为\&quot;0\&quot;，存在创建并使用的工作空间，以实际取值为准。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \&quot;0\&quot;。
+        :type workspace_id: str
         """
         
         
@@ -44,12 +48,15 @@ class CreateApiKeyReq:
         self._name = None
         self._description = None
         self._scope = None
+        self._workspace_id = None
         self.discriminator = None
 
         self.name = name
         if description is not None:
             self.description = description
         self.scope = scope
+        if workspace_id is not None:
+            self.workspace_id = workspace_id
 
     @property
     def name(self):
@@ -116,6 +123,28 @@ class CreateApiKeyReq:
         :type scope: str
         """
         self._scope = scope
+
+    @property
+    def workspace_id(self):
+        r"""Gets the workspace_id of this CreateApiKeyReq.
+
+        **参数解释：** 工作空间ID。[获取方法请参见[查询工作空间列表](ListWorkspace.xml)。](tag:hc)未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \"0\"。
+
+        :return: The workspace_id of this CreateApiKeyReq.
+        :rtype: str
+        """
+        return self._workspace_id
+
+    @workspace_id.setter
+    def workspace_id(self, workspace_id):
+        r"""Sets the workspace_id of this CreateApiKeyReq.
+
+        **参数解释：** 工作空间ID。[获取方法请参见[查询工作空间列表](ListWorkspace.xml)。](tag:hc)未创建工作空间时默认值为\"0\"，存在创建并使用的工作空间，以实际取值为准。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** \"0\"。
+
+        :param workspace_id: The workspace_id of this CreateApiKeyReq.
+        :type workspace_id: str
+        """
+        self._workspace_id = workspace_id
 
     def to_dict(self):
         result = {}

@@ -82,7 +82,7 @@ class ShowTriggerResponse(SdkResponse):
         :type name: str
         :param trigger_history: 触发器历史
         :type trigger_history: list[:class:`huaweicloudsdkswr.v2.TriggerHistories`]
-        :param trigger_mode: 触发器类型，cce、cci
+        :param trigger_mode: 触发器类型，cce、cci、cce-autopilot
         :type trigger_mode: str
         :param trigger_type: 触发条件，all、tag、regular
         :type trigger_type: str
@@ -428,7 +428,7 @@ class ShowTriggerResponse(SdkResponse):
     def trigger_mode(self):
         r"""Gets the trigger_mode of this ShowTriggerResponse.
 
-        触发器类型，cce、cci
+        触发器类型，cce、cci、cce-autopilot
 
         :return: The trigger_mode of this ShowTriggerResponse.
         :rtype: str
@@ -439,7 +439,7 @@ class ShowTriggerResponse(SdkResponse):
     def trigger_mode(self, trigger_mode):
         r"""Sets the trigger_mode of this ShowTriggerResponse.
 
-        触发器类型，cce、cci
+        触发器类型，cce、cci、cce-autopilot
 
         :param trigger_mode: The trigger_mode of this ShowTriggerResponse.
         :type trigger_mode: str

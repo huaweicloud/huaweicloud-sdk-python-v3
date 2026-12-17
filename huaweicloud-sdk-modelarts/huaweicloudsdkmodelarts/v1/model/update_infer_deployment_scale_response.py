@@ -39,7 +39,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         'schedule_strategy': 'str',
         'unit_configs': 'list[UnitConfig]',
         'model': 'GroupModel',
-        'advanced_config': 'AdvancedConfig',
+        'advanced_config': 'AdvancedConfigResponse',
         'mirror_traffic_enable': 'bool',
         'mirror_traffic_weight': 'int',
         'user_name': 'str',
@@ -47,8 +47,10 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         'last_used_time': 'datetime',
         'deployment_task_limit': 'DeploymentTaskLimit',
         'frozen_infos': 'list[FrozenInfo]',
-        'create_at': 'datetime',
-        'update_at': 'datetime'
+        'create_at': 'int',
+        'update_at': 'int',
+        'async_scheduling': 'bool',
+        'scheduler_order': 'str'
     }
 
     attribute_map = {
@@ -84,10 +86,12 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         'deployment_task_limit': 'deployment_task_limit',
         'frozen_infos': 'frozen_infos',
         'create_at': 'create_at',
-        'update_at': 'update_at'
+        'update_at': 'update_at',
+        'async_scheduling': 'async_scheduling',
+        'scheduler_order': 'scheduler_order'
     }
 
-    def __init__(self, id=None, name=None, deployment_name=None, infer_name=None, description=None, pool_id=None, framework=None, version=None, version_id=None, version_count=None, count=None, weight=None, priority=None, secret_type=None, secret_name=None, status=None, deploy_type=None, workload_type=None, high_avail_switch=None, system_log_dump_enable=None, schedule_strategy=None, unit_configs=None, model=None, advanced_config=None, mirror_traffic_enable=None, mirror_traffic_weight=None, user_name=None, agency_name=None, last_used_time=None, deployment_task_limit=None, frozen_infos=None, create_at=None, update_at=None):
+    def __init__(self, id=None, name=None, deployment_name=None, infer_name=None, description=None, pool_id=None, framework=None, version=None, version_id=None, version_count=None, count=None, weight=None, priority=None, secret_type=None, secret_name=None, status=None, deploy_type=None, workload_type=None, high_avail_switch=None, system_log_dump_enable=None, schedule_strategy=None, unit_configs=None, model=None, advanced_config=None, mirror_traffic_enable=None, mirror_traffic_weight=None, user_name=None, agency_name=None, last_used_time=None, deployment_task_limit=None, frozen_infos=None, create_at=None, update_at=None, async_scheduling=None, scheduler_order=None):
         r"""UpdateInferDeploymentScaleResponse
 
         The model defined in huaweicloud sdk
@@ -139,14 +143,14 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         :param model: 
         :type model: :class:`huaweicloudsdkmodelarts.v1.GroupModel`
         :param advanced_config: 
-        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         :param mirror_traffic_enable: **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及。
         :type mirror_traffic_enable: bool
         :param mirror_traffic_weight: **参数解释：** 镜像流量权重。 **取值范围：** 不涉及。
         :type mirror_traffic_weight: int
         :param user_name: **参数解释：** 用户名。 **取值范围：** 不涉及。
         :type user_name: str
-        :param agency_name: **参数解释：** 委托名称。 **取值范围：** 不涉及。
+        :param agency_name: **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
         :type agency_name: str
         :param last_used_time: **参数解释：** 最后使用时间。 **取值范围：** 不涉及。
         :type last_used_time: datetime
@@ -155,9 +159,13 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         :param frozen_infos: **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
         :type frozen_infos: list[:class:`huaweicloudsdkmodelarts.v1.FrozenInfo`]
         :param create_at: **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
-        :type create_at: datetime
+        :type create_at: int
         :param update_at: **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
-        :type update_at: datetime
+        :type update_at: int
+        :param async_scheduling: **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+        :type async_scheduling: bool
+        :param scheduler_order: **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+        :type scheduler_order: str
         """
         
         super().__init__()
@@ -195,6 +203,8 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         self._frozen_infos = None
         self._create_at = None
         self._update_at = None
+        self._async_scheduling = None
+        self._scheduler_order = None
         self.discriminator = None
 
         if id is not None:
@@ -263,6 +273,10 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
             self.create_at = create_at
         if update_at is not None:
             self.update_at = update_at
+        if async_scheduling is not None:
+            self.async_scheduling = async_scheduling
+        if scheduler_order is not None:
+            self.scheduler_order = scheduler_order
 
     @property
     def id(self):
@@ -771,7 +785,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         r"""Gets the advanced_config of this UpdateInferDeploymentScaleResponse.
 
         :return: The advanced_config of this UpdateInferDeploymentScaleResponse.
-        :rtype: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         """
         return self._advanced_config
 
@@ -780,7 +794,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         r"""Sets the advanced_config of this UpdateInferDeploymentScaleResponse.
 
         :param advanced_config: The advanced_config of this UpdateInferDeploymentScaleResponse.
-        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfig`
+        :type advanced_config: :class:`huaweicloudsdkmodelarts.v1.AdvancedConfigResponse`
         """
         self._advanced_config = advanced_config
 
@@ -854,7 +868,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
     def agency_name(self):
         r"""Gets the agency_name of this UpdateInferDeploymentScaleResponse.
 
-        **参数解释：** 委托名称。 **取值范围：** 不涉及。
+        **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
 
         :return: The agency_name of this UpdateInferDeploymentScaleResponse.
         :rtype: str
@@ -865,7 +879,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
     def agency_name(self, agency_name):
         r"""Sets the agency_name of this UpdateInferDeploymentScaleResponse.
 
-        **参数解释：** 委托名称。 **取值范围：** 不涉及。
+        **参数解释：** 作业级委托名称。为空表示未配置作业级委托，运行时使用操作人个人委托。 **取值范围：** 不涉及。
 
         :param agency_name: The agency_name of this UpdateInferDeploymentScaleResponse.
         :type agency_name: str
@@ -941,7 +955,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
 
         :return: The create_at of this UpdateInferDeploymentScaleResponse.
-        :rtype: datetime
+        :rtype: int
         """
         return self._create_at
 
@@ -952,7 +966,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字
 
         :param create_at: The create_at of this UpdateInferDeploymentScaleResponse.
-        :type create_at: datetime
+        :type create_at: int
         """
         self._create_at = create_at
 
@@ -963,7 +977,7 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
 
         :return: The update_at of this UpdateInferDeploymentScaleResponse.
-        :rtype: datetime
+        :rtype: int
         """
         return self._update_at
 
@@ -974,9 +988,53 @@ class UpdateInferDeploymentScaleResponse(SdkResponse):
         **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字。
 
         :param update_at: The update_at of this UpdateInferDeploymentScaleResponse.
-        :type update_at: datetime
+        :type update_at: int
         """
         self._update_at = update_at
+
+    @property
+    def async_scheduling(self):
+        r"""Gets the async_scheduling of this UpdateInferDeploymentScaleResponse.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :return: The async_scheduling of this UpdateInferDeploymentScaleResponse.
+        :rtype: bool
+        """
+        return self._async_scheduling
+
+    @async_scheduling.setter
+    def async_scheduling(self, async_scheduling):
+        r"""Sets the async_scheduling of this UpdateInferDeploymentScaleResponse.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :param async_scheduling: The async_scheduling of this UpdateInferDeploymentScaleResponse.
+        :type async_scheduling: bool
+        """
+        self._async_scheduling = async_scheduling
+
+    @property
+    def scheduler_order(self):
+        r"""Gets the scheduler_order of this UpdateInferDeploymentScaleResponse.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :return: The scheduler_order of this UpdateInferDeploymentScaleResponse.
+        :rtype: str
+        """
+        return self._scheduler_order
+
+    @scheduler_order.setter
+    def scheduler_order(self, scheduler_order):
+        r"""Sets the scheduler_order of this UpdateInferDeploymentScaleResponse.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :param scheduler_order: The scheduler_order of this UpdateInferDeploymentScaleResponse.
+        :type scheduler_order: str
+        """
+        self._scheduler_order = scheduler_order
 
     def to_dict(self):
         import warnings

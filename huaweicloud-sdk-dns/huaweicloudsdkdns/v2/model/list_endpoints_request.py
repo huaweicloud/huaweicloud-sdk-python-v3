@@ -35,15 +35,15 @@ class ListEndpointsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param direction: 终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        :param direction: **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
         :type direction: str
-        :param vpc_id: 待查询的终端节点所属VPC的ID。
+        :param vpc_id: **参数解释：** 待查询的终端节点所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type vpc_id: str
-        :param name: 终端节点名称。
+        :param name: **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
         :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500。 **默认取值：** 500
         :type limit: int
-        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
         :type offset: int
         """
         
@@ -70,7 +70,7 @@ class ListEndpointsRequest:
     def direction(self):
         r"""Gets the direction of this ListEndpointsRequest.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
 
         :return: The direction of this ListEndpointsRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class ListEndpointsRequest:
     def direction(self, direction):
         r"""Sets the direction of this ListEndpointsRequest.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
 
         :param direction: The direction of this ListEndpointsRequest.
         :type direction: str
@@ -92,7 +92,7 @@ class ListEndpointsRequest:
     def vpc_id(self):
         r"""Gets the vpc_id of this ListEndpointsRequest.
 
-        待查询的终端节点所属VPC的ID。
+        **参数解释：** 待查询的终端节点所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The vpc_id of this ListEndpointsRequest.
         :rtype: str
@@ -103,7 +103,7 @@ class ListEndpointsRequest:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this ListEndpointsRequest.
 
-        待查询的终端节点所属VPC的ID。
+        **参数解释：** 待查询的终端节点所属VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param vpc_id: The vpc_id of this ListEndpointsRequest.
         :type vpc_id: str
@@ -114,7 +114,7 @@ class ListEndpointsRequest:
     def name(self):
         r"""Gets the name of this ListEndpointsRequest.
 
-        终端节点名称。
+        **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The name of this ListEndpointsRequest.
         :rtype: str
@@ -125,7 +125,7 @@ class ListEndpointsRequest:
     def name(self, name):
         r"""Sets the name of this ListEndpointsRequest.
 
-        终端节点名称。
+        **参数解释：** 终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param name: The name of this ListEndpointsRequest.
         :type name: str
@@ -158,7 +158,7 @@ class ListEndpointsRequest:
     def offset(self):
         r"""Gets the offset of this ListEndpointsRequest.
 
-        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :return: The offset of this ListEndpointsRequest.
         :rtype: int
@@ -169,7 +169,7 @@ class ListEndpointsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListEndpointsRequest.
 
-        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
+        **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 与limit参数配合实现分页查询。 **取值范围：** 0~2147483647。 **默认取值：** 0
 
         :param offset: The offset of this ListEndpointsRequest.
         :type offset: int

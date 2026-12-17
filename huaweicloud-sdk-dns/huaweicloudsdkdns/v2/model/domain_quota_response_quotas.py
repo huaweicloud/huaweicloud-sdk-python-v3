@@ -35,11 +35,11 @@ class DomainQuotaResponseQuotas:
 
         :param quota_key: **参数解释：** 资源类型。 **取值范围：** - zone：公网域名配额 - private_zone：内网域名配额 - record_set：记录集配额 - url_record：显性/隐性URL记录集配额 - ptr_record：反向解析配额 - custom_line：自定义线路配额 - line_group：线路分组配额 - inbound_endpoint：入站终端节点配额 - outbound_endpoint：出站终端节点配额 - resolver_rule：转发规则配额
         :type quota_key: str
-        :param quota_limit: 资源配额的最大值。
+        :param quota_limit: **参数解释：** 资源配额的最大值。 **取值范围：** 不涉及。
         :type quota_limit: int
-        :param used: 配额已使用数量。
+        :param used: **参数解释：** 配额已使用数量。 **取值范围：** 不涉及。
         :type used: int
-        :param unit: 配额统计单位，取固定值“count”。
+        :param unit: **参数解释：** 配额统计单位，取固定值“count”。 **取值范围：** - count：配额统计单位。
         :type unit: str
         """
         
@@ -82,7 +82,7 @@ class DomainQuotaResponseQuotas:
     def quota_limit(self):
         r"""Gets the quota_limit of this DomainQuotaResponseQuotas.
 
-        资源配额的最大值。
+        **参数解释：** 资源配额的最大值。 **取值范围：** 不涉及。
 
         :return: The quota_limit of this DomainQuotaResponseQuotas.
         :rtype: int
@@ -93,7 +93,7 @@ class DomainQuotaResponseQuotas:
     def quota_limit(self, quota_limit):
         r"""Sets the quota_limit of this DomainQuotaResponseQuotas.
 
-        资源配额的最大值。
+        **参数解释：** 资源配额的最大值。 **取值范围：** 不涉及。
 
         :param quota_limit: The quota_limit of this DomainQuotaResponseQuotas.
         :type quota_limit: int
@@ -104,7 +104,7 @@ class DomainQuotaResponseQuotas:
     def used(self):
         r"""Gets the used of this DomainQuotaResponseQuotas.
 
-        配额已使用数量。
+        **参数解释：** 配额已使用数量。 **取值范围：** 不涉及。
 
         :return: The used of this DomainQuotaResponseQuotas.
         :rtype: int
@@ -115,7 +115,7 @@ class DomainQuotaResponseQuotas:
     def used(self, used):
         r"""Sets the used of this DomainQuotaResponseQuotas.
 
-        配额已使用数量。
+        **参数解释：** 配额已使用数量。 **取值范围：** 不涉及。
 
         :param used: The used of this DomainQuotaResponseQuotas.
         :type used: int
@@ -126,7 +126,7 @@ class DomainQuotaResponseQuotas:
     def unit(self):
         r"""Gets the unit of this DomainQuotaResponseQuotas.
 
-        配额统计单位，取固定值“count”。
+        **参数解释：** 配额统计单位，取固定值“count”。 **取值范围：** - count：配额统计单位。
 
         :return: The unit of this DomainQuotaResponseQuotas.
         :rtype: str
@@ -137,7 +137,7 @@ class DomainQuotaResponseQuotas:
     def unit(self, unit):
         r"""Sets the unit of this DomainQuotaResponseQuotas.
 
-        配额统计单位，取固定值“count”。
+        **参数解释：** 配额统计单位，取固定值“count”。 **取值范围：** - count：配额统计单位。
 
         :param unit: The unit of this DomainQuotaResponseQuotas.
         :type unit: str

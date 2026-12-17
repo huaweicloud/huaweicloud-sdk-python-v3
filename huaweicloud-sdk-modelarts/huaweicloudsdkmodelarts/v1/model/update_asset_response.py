@@ -29,7 +29,7 @@ class UpdateAssetResponse(SdkResponse):
         'asset_code': 'str',
         'asset_version': 'str',
         'tags': 'dict(str, list[str])',
-        'support_actions': 'object',
+        'support_actions': 'list[str]',
         'asset_location': 'str',
         'actions': 'list[AssetActionRsp]',
         'status': 'str',
@@ -97,7 +97,7 @@ class UpdateAssetResponse(SdkResponse):
         :param tags: **参数解释**：资产tag。 **约束限制**：不涉及。
         :type tags: dict(str, list[str])
         :param support_actions: **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
-        :type support_actions: object
+        :type support_actions: list[str]
         :param asset_location: **参数解释**：资产文件存储地址,支持OBS（对象存储服务）协议的URL和相对路径。 **取值范围**：0-1024位字符。
         :type asset_location: str
         :param actions: **参数解释**：资产可执行操作详情配置。 **约束限制**：不涉及。
@@ -480,7 +480,7 @@ class UpdateAssetResponse(SdkResponse):
         **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
 
         :return: The support_actions of this UpdateAssetResponse.
-        :rtype: object
+        :rtype: list[str]
         """
         return self._support_actions
 
@@ -491,7 +491,7 @@ class UpdateAssetResponse(SdkResponse):
         **参数解释**：资产支持的操作列表，例如监督微调:SFT,LORA微调:LORA,在线部署:ONLINE-DEPLOY,强化学习:AgenticRL。 **约束限制**：不涉及。
 
         :param support_actions: The support_actions of this UpdateAssetResponse.
-        :type support_actions: object
+        :type support_actions: list[str]
         """
         self._support_actions = support_actions
 

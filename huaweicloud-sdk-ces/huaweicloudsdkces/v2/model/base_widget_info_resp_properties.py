@@ -45,25 +45,25 @@ class BaseWidgetInfoRespProperties:
 
         The model defined in huaweicloud sdk
 
-        :param filter: **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 
+        :param filter: **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 
         :type filter: str
-        :param top_n: **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647 
+        :param top_n: **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。 
         :type top_n: int
-        :param order: **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 
+        :param order: **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 
         :type order: str
-        :param description: **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符 
+        :param description: **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。 
         :type description: str
-        :param last_week_compare_enable: **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        :param last_week_compare_enable: **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
         :type last_week_compare_enable: bool
-        :param yesterday_compare_enable: **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        :param yesterday_compare_enable: **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
         :type yesterday_compare_enable: bool
-        :param legend_location: **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 
+        :param legend_location: **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 
         :type legend_location: str
-        :param legend_values: **参数解释** 当前时序数据需要在图例中展示的统计值名称列表 
+        :param legend_values: **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。 
         :type legend_values: list[str]
-        :param thresholds: **参数解释** 监控视图的阈值辅助线配置 
+        :param thresholds: **参数解释**： 监控视图的阈值辅助线配置。 
         :type thresholds: list[:class:`huaweicloudsdkces.v2.ThresholdInfoResp`]
-        :param is_all_compare_enable: **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效 
+        :param is_all_compare_enable: **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效 
         :type is_all_compare_enable: bool
         """
         
@@ -106,7 +106,7 @@ class BaseWidgetInfoRespProperties:
     def filter(self):
         r"""Gets the filter of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 
+        **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 
 
         :return: The filter of this BaseWidgetInfoRespProperties.
         :rtype: str
@@ -117,7 +117,7 @@ class BaseWidgetInfoRespProperties:
     def filter(self, filter):
         r"""Sets the filter of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 聚合类型 **取值范围** 目前只有TopN这一种类型，折线图不支持该参数 
+        **参数解释**： 聚合类型。 **取值范围**： 目前只有TopN这一种类型，折线图不支持该参数。 
 
         :param filter: The filter of this BaseWidgetInfoRespProperties.
         :type filter: str
@@ -128,7 +128,7 @@ class BaseWidgetInfoRespProperties:
     def top_n(self):
         r"""Gets the top_n of this BaseWidgetInfoRespProperties.
 
-        **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647 
+        **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。 
 
         :return: The top_n of this BaseWidgetInfoRespProperties.
         :rtype: int
@@ -139,7 +139,7 @@ class BaseWidgetInfoRespProperties:
     def top_n(self, top_n):
         r"""Sets the top_n of this BaseWidgetInfoRespProperties.
 
-        **参数解释** Top前N个；折线图时为随机展示的时序数据条数 **取值范围** 最小值为1，最大值为2147483647 
+        **参数解释**： Top前N个；折线图时为随机展示的时序数据条数。 **取值范围**： 最小值为1，最大值为2147483647。 
 
         :param top_n: The top_n of this BaseWidgetInfoRespProperties.
         :type top_n: int
@@ -150,7 +150,7 @@ class BaseWidgetInfoRespProperties:
     def order(self):
         r"""Gets the order of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 
+        **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 
 
         :return: The order of this BaseWidgetInfoRespProperties.
         :rtype: str
@@ -161,7 +161,7 @@ class BaseWidgetInfoRespProperties:
     def order(self, order):
         r"""Sets the order of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 排序字段 **取值范围** - asc:正序 - desc:倒序 
+        **参数解释**： 排序字段。 **取值范围**： - asc：正序 - desc：倒序 
 
         :param order: The order of this BaseWidgetInfoRespProperties.
         :type order: str
@@ -172,7 +172,7 @@ class BaseWidgetInfoRespProperties:
     def description(self):
         r"""Gets the description of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符 
+        **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。 
 
         :return: The description of this BaseWidgetInfoRespProperties.
         :rtype: str
@@ -183,7 +183,7 @@ class BaseWidgetInfoRespProperties:
     def description(self, description):
         r"""Sets the description of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 监控视图的描述信息 **取值范围** 长度为[0,200]个字符 
+        **参数解释**： 监控视图的描述信息。 **取值范围**： 长度为0到200个字符。 
 
         :param description: The description of this BaseWidgetInfoRespProperties.
         :type description: str
@@ -194,7 +194,7 @@ class BaseWidgetInfoRespProperties:
     def last_week_compare_enable(self):
         r"""Gets the last_week_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
 
         :return: The last_week_compare_enable of this BaseWidgetInfoRespProperties.
         :rtype: bool
@@ -205,7 +205,7 @@ class BaseWidgetInfoRespProperties:
     def last_week_compare_enable(self, last_week_compare_enable):
         r"""Sets the last_week_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 是否展示同比（上周同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 是否展示同比（上周同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
 
         :param last_week_compare_enable: The last_week_compare_enable of this BaseWidgetInfoRespProperties.
         :type last_week_compare_enable: bool
@@ -216,7 +216,7 @@ class BaseWidgetInfoRespProperties:
     def yesterday_compare_enable(self):
         r"""Gets the yesterday_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
 
         :return: The yesterday_compare_enable of this BaseWidgetInfoRespProperties.
         :rtype: bool
@@ -227,7 +227,7 @@ class BaseWidgetInfoRespProperties:
     def yesterday_compare_enable(self, yesterday_compare_enable):
         r"""Sets the yesterday_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 是否展示环比（昨天同一时间）数据 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 是否展示环比（昨天同一时间）数据。 **取值范围**： - true：展示 - false：不展示 
 
         :param yesterday_compare_enable: The yesterday_compare_enable of this BaseWidgetInfoRespProperties.
         :type yesterday_compare_enable: bool
@@ -238,7 +238,7 @@ class BaseWidgetInfoRespProperties:
     def legend_location(self):
         r"""Gets the legend_location of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 
+        **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 
 
         :return: The legend_location of this BaseWidgetInfoRespProperties.
         :rtype: str
@@ -249,7 +249,7 @@ class BaseWidgetInfoRespProperties:
     def legend_location(self, legend_location):
         r"""Sets the legend_location of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 图例位置标记 **取值范围** - hide:表示隐藏图例 - right:表示图例放在监控视图右侧 - bottom:表示图例放在监控视图底部 
+        **参数解释**： 图例位置标记。 **取值范围**： - hide：表示隐藏图例 - right：表示图例放在监控视图右侧 - bottom：表示图例放在监控视图底部 
 
         :param legend_location: The legend_location of this BaseWidgetInfoRespProperties.
         :type legend_location: str
@@ -260,7 +260,7 @@ class BaseWidgetInfoRespProperties:
     def legend_values(self):
         r"""Gets the legend_values of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 当前时序数据需要在图例中展示的统计值名称列表 
+        **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。 
 
         :return: The legend_values of this BaseWidgetInfoRespProperties.
         :rtype: list[str]
@@ -271,7 +271,7 @@ class BaseWidgetInfoRespProperties:
     def legend_values(self, legend_values):
         r"""Sets the legend_values of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 当前时序数据需要在图例中展示的统计值名称列表 
+        **参数解释**： 当前时序数据需要在图例中展示的统计值名称列表。 
 
         :param legend_values: The legend_values of this BaseWidgetInfoRespProperties.
         :type legend_values: list[str]
@@ -282,7 +282,7 @@ class BaseWidgetInfoRespProperties:
     def thresholds(self):
         r"""Gets the thresholds of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 监控视图的阈值辅助线配置 
+        **参数解释**： 监控视图的阈值辅助线配置。 
 
         :return: The thresholds of this BaseWidgetInfoRespProperties.
         :rtype: list[:class:`huaweicloudsdkces.v2.ThresholdInfoResp`]
@@ -293,7 +293,7 @@ class BaseWidgetInfoRespProperties:
     def thresholds(self, thresholds):
         r"""Sets the thresholds of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 监控视图的阈值辅助线配置 
+        **参数解释**： 监控视图的阈值辅助线配置。 
 
         :param thresholds: The thresholds of this BaseWidgetInfoRespProperties.
         :type thresholds: list[:class:`huaweicloudsdkces.v2.ThresholdInfoResp`]
@@ -304,7 +304,7 @@ class BaseWidgetInfoRespProperties:
     def is_all_compare_enable(self):
         r"""Gets the is_all_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效 
+        **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效 
 
         :return: The is_all_compare_enable of this BaseWidgetInfoRespProperties.
         :rtype: bool
@@ -315,7 +315,7 @@ class BaseWidgetInfoRespProperties:
     def is_all_compare_enable(self, is_all_compare_enable):
         r"""Sets the is_all_compare_enable of this BaseWidgetInfoRespProperties.
 
-        **参数解释** 同比环比总开关是否生效 **取值范围** - true:生效 - false:不生效 
+        **参数解释**： 同比环比总开关是否生效。 **取值范围**： - true：生效 - false：不生效 
 
         :param is_all_compare_enable: The is_all_compare_enable of this BaseWidgetInfoRespProperties.
         :type is_all_compare_enable: bool

@@ -32,7 +32,7 @@ class RegisterV2TenantImageResponse(SdkResponse):
         'image_namespace': 'image_namespace',
         'image_name': 'image_name',
         'visibility': 'visibility',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, image_id=None, category=None, image_registry=None, image_namespace=None, image_name=None, visibility=None, x_request_id=None):

@@ -34,7 +34,7 @@ class ListPublicZonesResponse(SdkResponse):
 
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
-        :param zones: **参数解释：** 查询公网域名的列表响应。 **取值范围：** 不涉及。
+        :param zones: **参数解释：** 公网域名列表。该字段为数组，每个元素包含域名的ID、名称、状态、描述等信息。
         :type zones: list[:class:`huaweicloudsdkdns.v2.PublicZoneResp`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -76,7 +76,7 @@ class ListPublicZonesResponse(SdkResponse):
     def zones(self):
         r"""Gets the zones of this ListPublicZonesResponse.
 
-        **参数解释：** 查询公网域名的列表响应。 **取值范围：** 不涉及。
+        **参数解释：** 公网域名列表。该字段为数组，每个元素包含域名的ID、名称、状态、描述等信息。
 
         :return: The zones of this ListPublicZonesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.PublicZoneResp`]
@@ -87,7 +87,7 @@ class ListPublicZonesResponse(SdkResponse):
     def zones(self, zones):
         r"""Sets the zones of this ListPublicZonesResponse.
 
-        **参数解释：** 查询公网域名的列表响应。 **取值范围：** 不涉及。
+        **参数解释：** 公网域名列表。该字段为数组，每个元素包含域名的ID、名称、状态、描述等信息。
 
         :param zones: The zones of this ListPublicZonesResponse.
         :type zones: list[:class:`huaweicloudsdkdns.v2.PublicZoneResp`]

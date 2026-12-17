@@ -27,7 +27,7 @@ class DeleteCustomLineRequest:
 
         The model defined in huaweicloud sdk
 
-        :param line_id: 自定义线路ID。
+        :param line_id: **参数解释：** 自定义线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type line_id: str
         """
         
@@ -42,7 +42,7 @@ class DeleteCustomLineRequest:
     def line_id(self):
         r"""Gets the line_id of this DeleteCustomLineRequest.
 
-        自定义线路ID。
+        **参数解释：** 自定义线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The line_id of this DeleteCustomLineRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class DeleteCustomLineRequest:
     def line_id(self, line_id):
         r"""Sets the line_id of this DeleteCustomLineRequest.
 
-        自定义线路ID。
+        **参数解释：** 自定义线路ID。 获取方式：通过查询自定义线路（ListCustomLine）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param line_id: The line_id of this DeleteCustomLineRequest.
         :type line_id: str

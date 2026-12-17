@@ -34,7 +34,7 @@ class ListPublicZoneLinesResponse(SdkResponse):
 
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
-        :param lines: **参数解释：** 查询公网域名的线路列表响应。 **取值范围：** 不涉及。
+        :param lines: **参数解释：** 查询公网域名的线路列表响应。 该字段为数组，每个元素包含线路、线路名称及创建时间。
         :type lines: list[:class:`huaweicloudsdkdns.v2.PublicZoneLines`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -76,7 +76,7 @@ class ListPublicZoneLinesResponse(SdkResponse):
     def lines(self):
         r"""Gets the lines of this ListPublicZoneLinesResponse.
 
-        **参数解释：** 查询公网域名的线路列表响应。 **取值范围：** 不涉及。
+        **参数解释：** 查询公网域名的线路列表响应。 该字段为数组，每个元素包含线路、线路名称及创建时间。
 
         :return: The lines of this ListPublicZoneLinesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.PublicZoneLines`]
@@ -87,7 +87,7 @@ class ListPublicZoneLinesResponse(SdkResponse):
     def lines(self, lines):
         r"""Sets the lines of this ListPublicZoneLinesResponse.
 
-        **参数解释：** 查询公网域名的线路列表响应。 **取值范围：** 不涉及。
+        **参数解释：** 查询公网域名的线路列表响应。 该字段为数组，每个元素包含线路、线路名称及创建时间。
 
         :param lines: The lines of this ListPublicZoneLinesResponse.
         :type lines: list[:class:`huaweicloudsdkdns.v2.PublicZoneLines`]

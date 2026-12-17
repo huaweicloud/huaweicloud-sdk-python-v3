@@ -27,7 +27,8 @@ class ListPrivateZonesRequest:
         'sort_key': 'str',
         'sort_dir': 'str',
         'enterprise_project_id': 'str',
-        'router_id': 'str'
+        'router_id': 'str',
+        'shared_status': 'str'
     }
 
     attribute_map = {
@@ -43,27 +44,28 @@ class ListPrivateZonesRequest:
         'sort_key': 'sort_key',
         'sort_dir': 'sort_dir',
         'enterprise_project_id': 'enterprise_project_id',
-        'router_id': 'router_id'
+        'router_id': 'router_id',
+        'shared_status': 'shared_status'
     }
 
-    def __init__(self, type=None, limit=None, marker=None, offset=None, tags=None, name=None, id=None, status=None, search_mode=None, sort_key=None, sort_dir=None, enterprise_project_id=None, router_id=None):
+    def __init__(self, type=None, limit=None, marker=None, offset=None, tags=None, name=None, id=None, status=None, search_mode=None, sort_key=None, sort_dir=None, enterprise_project_id=None, router_id=None, shared_status=None):
         r"""ListPrivateZonesRequest
 
         The model defined in huaweicloud sdk
 
-        :param type: **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名 **默认取值：** 不涉及。
+        :param type: **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名  **默认取值：** 不涉及。
         :type type: str
         :param limit: **参数解释：** 分页查询时配置每页返回的资源个数。 **约束限制：** 不涉及。 **取值范围：** 0~500。 **默认取值：** 500
         :type limit: int
-        :param marker: **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param marker: **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type marker: str
         :param offset: **参数解释：** 分页查询起始偏移量，表示从偏移量的下一个资源开始查询。 **约束限制：** 当设置marker不为空时，以marker为分页起始标识，offset不生效。 **取值范围：** 0~2147483647。 **默认取值：** 0
         :type offset: int
-        :param tags: **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&amp;ast;开头时，则按照&amp;ast;后面的值全模糊匹配。  **取值范围：** 最多可以查询20个标签。 **默认取值：** 不涉及。
+        :param tags: **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&amp;ast;开头时，则按照&amp;ast;后面的值全模糊匹配。 - 最多可以查询20个标签。  **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type tags: str
         :param name: **参数解释：** 域名。 搜索模式默认为模糊搜索。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type name: str
-        :param id: **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param id: **参数解释：** 域名ID。 获取方式：通过查询内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type id: str
         :param status: **参数解释：** 内网域名状态。 **约束限制：** 不涉及。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - PENDING_DISABLE：暂停中 - DISABLE：暂停 - ERROR：失败  **默认取值：** 不涉及。
         :type status: str
@@ -73,10 +75,12 @@ class ListPrivateZonesRequest:
         :type sort_key: str
         :param sort_dir: **参数解释：** 查询结果中域名列表的排序方式。 **约束限制：** 不涉及。 **取值范围：** - desc：降序排序 - asc：升序排序  **默认取值：** desc
         :type sort_dir: str
-        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。             **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
         :type enterprise_project_id: str
-        :param router_id: **参数解释：** 关联VPC的ID。  **约束限制：** 不涉及。             **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param router_id: **参数解释：** 关联VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type router_id: str
+        :param shared_status: **参数解释：** 查询共享状态的过滤条件，用于按资源归属筛选内网域名。 **约束限制：** - 当该参数传空或不传时，默认查询本账号创建的内网域名。 - 使用该参数可查询共享的内网域名列表或与ID（id）参数配合使用查询具体的内网域名。 - 使用该参数过滤时，仅支持以limit和marker参数进行分页查询。  **取值范围：** - sharedwithme：查询其他账号共享给本账号的内网域名。  **默认取值：** 不涉及。
+        :type shared_status: str
         """
         
         
@@ -94,6 +98,7 @@ class ListPrivateZonesRequest:
         self._sort_dir = None
         self._enterprise_project_id = None
         self._router_id = None
+        self._shared_status = None
         self.discriminator = None
 
         self.type = type
@@ -121,12 +126,14 @@ class ListPrivateZonesRequest:
             self.enterprise_project_id = enterprise_project_id
         if router_id is not None:
             self.router_id = router_id
+        if shared_status is not None:
+            self.shared_status = shared_status
 
     @property
     def type(self):
         r"""Gets the type of this ListPrivateZonesRequest.
 
-        **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名 **默认取值：** 不涉及。
+        **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名  **默认取值：** 不涉及。
 
         :return: The type of this ListPrivateZonesRequest.
         :rtype: str
@@ -137,7 +144,7 @@ class ListPrivateZonesRequest:
     def type(self, type):
         r"""Sets the type of this ListPrivateZonesRequest.
 
-        **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名 **默认取值：** 不涉及。
+        **参数解释：** 待查询域名的类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名  **默认取值：** 不涉及。
 
         :param type: The type of this ListPrivateZonesRequest.
         :type type: str
@@ -170,7 +177,7 @@ class ListPrivateZonesRequest:
     def marker(self):
         r"""Gets the marker of this ListPrivateZonesRequest.
 
-        **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The marker of this ListPrivateZonesRequest.
         :rtype: str
@@ -181,7 +188,7 @@ class ListPrivateZonesRequest:
     def marker(self, marker):
         r"""Sets the marker of this ListPrivateZonesRequest.
 
-        **参数解释：** 分页查询的起始资源ID。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 分页查询的起始资源ID。 获取方式：从上一页查询结果中最后一个资源的ID获取。 - 查询第一页时，设置为空。 - 查询下一页时，设置为上一页最后一条资源的ID。  **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param marker: The marker of this ListPrivateZonesRequest.
         :type marker: str
@@ -214,7 +221,7 @@ class ListPrivateZonesRequest:
     def tags(self):
         r"""Gets the tags of this ListPrivateZonesRequest.
 
-        **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&ast;开头时，则按照&ast;后面的值全模糊匹配。  **取值范围：** 最多可以查询20个标签。 **默认取值：** 不涉及。
+        **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&ast;开头时，则按照&ast;后面的值全模糊匹配。 - 最多可以查询20个标签。  **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The tags of this ListPrivateZonesRequest.
         :rtype: str
@@ -225,7 +232,7 @@ class ListPrivateZonesRequest:
     def tags(self, tags):
         r"""Sets the tags of this ListPrivateZonesRequest.
 
-        **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&ast;开头时，则按照&ast;后面的值全模糊匹配。  **取值范围：** 最多可以查询20个标签。 **默认取值：** 不涉及。
+        **参数解释：** 内网域名的标签，包括标签键和标签值。 取值格式：key1,value1|key2,value2。该字段为字符串，按key1,value1|key2,value2格式表示多个标签，每个标签含key（标签键，必选）和value（标签值，可选），用于资源标签的分类管理与筛选。 **约束限制：** - 多个标签之间用“|”分开，每个标签的键值用英文逗号“,”相隔。 - 多个标签之间为“与”的关系。 - 搜索模式为精确搜索。如果资源标签值value是以&ast;开头时，则按照&ast;后面的值全模糊匹配。 - 最多可以查询20个标签。  **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param tags: The tags of this ListPrivateZonesRequest.
         :type tags: str
@@ -258,7 +265,7 @@ class ListPrivateZonesRequest:
     def id(self):
         r"""Gets the id of this ListPrivateZonesRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The id of this ListPrivateZonesRequest.
         :rtype: str
@@ -269,7 +276,7 @@ class ListPrivateZonesRequest:
     def id(self, id):
         r"""Sets the id of this ListPrivateZonesRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param id: The id of this ListPrivateZonesRequest.
         :type id: str
@@ -368,7 +375,7 @@ class ListPrivateZonesRequest:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this ListPrivateZonesRequest.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。             **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :return: The enterprise_project_id of this ListPrivateZonesRequest.
         :rtype: str
@@ -379,7 +386,7 @@ class ListPrivateZonesRequest:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this ListPrivateZonesRequest.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。             **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :param enterprise_project_id: The enterprise_project_id of this ListPrivateZonesRequest.
         :type enterprise_project_id: str
@@ -390,7 +397,7 @@ class ListPrivateZonesRequest:
     def router_id(self):
         r"""Gets the router_id of this ListPrivateZonesRequest.
 
-        **参数解释：** 关联VPC的ID。  **约束限制：** 不涉及。             **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 关联VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The router_id of this ListPrivateZonesRequest.
         :rtype: str
@@ -401,12 +408,34 @@ class ListPrivateZonesRequest:
     def router_id(self, router_id):
         r"""Sets the router_id of this ListPrivateZonesRequest.
 
-        **参数解释：** 关联VPC的ID。  **约束限制：** 不涉及。             **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 关联VPC的ID。 获取方式：通过查询虚拟私有云VPC列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param router_id: The router_id of this ListPrivateZonesRequest.
         :type router_id: str
         """
         self._router_id = router_id
+
+    @property
+    def shared_status(self):
+        r"""Gets the shared_status of this ListPrivateZonesRequest.
+
+        **参数解释：** 查询共享状态的过滤条件，用于按资源归属筛选内网域名。 **约束限制：** - 当该参数传空或不传时，默认查询本账号创建的内网域名。 - 使用该参数可查询共享的内网域名列表或与ID（id）参数配合使用查询具体的内网域名。 - 使用该参数过滤时，仅支持以limit和marker参数进行分页查询。  **取值范围：** - sharedwithme：查询其他账号共享给本账号的内网域名。  **默认取值：** 不涉及。
+
+        :return: The shared_status of this ListPrivateZonesRequest.
+        :rtype: str
+        """
+        return self._shared_status
+
+    @shared_status.setter
+    def shared_status(self, shared_status):
+        r"""Sets the shared_status of this ListPrivateZonesRequest.
+
+        **参数解释：** 查询共享状态的过滤条件，用于按资源归属筛选内网域名。 **约束限制：** - 当该参数传空或不传时，默认查询本账号创建的内网域名。 - 使用该参数可查询共享的内网域名列表或与ID（id）参数配合使用查询具体的内网域名。 - 使用该参数过滤时，仅支持以limit和marker参数进行分页查询。  **取值范围：** - sharedwithme：查询其他账号共享给本账号的内网域名。  **默认取值：** 不涉及。
+
+        :param shared_status: The shared_status of this ListPrivateZonesRequest.
+        :type shared_status: str
+        """
+        self._shared_status = shared_status
 
     def to_dict(self):
         result = {}

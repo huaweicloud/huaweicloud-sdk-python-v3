@@ -23,6 +23,7 @@ class ShowChatResponse(SdkResponse):
         'update_time': 'str',
         'repo_ids': 'list[str]',
         'agent_type': 'AgentType',
+        'domain_type': 'DomainType',
         'route_id': 'str',
         'chat_messages': 'list[list[object]]',
         'x_chat_route_id': 'str'
@@ -36,12 +37,13 @@ class ShowChatResponse(SdkResponse):
         'update_time': 'update_time',
         'repo_ids': 'repo_ids',
         'agent_type': 'agent_type',
+        'domain_type': 'domain_type',
         'route_id': 'route_id',
         'chat_messages': 'chat_messages',
         'x_chat_route_id': 'X-Chat-Route-Id'
     }
 
-    def __init__(self, id=None, title=None, alias=None, create_time=None, update_time=None, repo_ids=None, agent_type=None, route_id=None, chat_messages=None, x_chat_route_id=None):
+    def __init__(self, id=None, title=None, alias=None, create_time=None, update_time=None, repo_ids=None, agent_type=None, domain_type=None, route_id=None, chat_messages=None, x_chat_route_id=None):
         r"""ShowChatResponse
 
         The model defined in huaweicloud sdk
@@ -60,6 +62,8 @@ class ShowChatResponse(SdkResponse):
         :type repo_ids: list[str]
         :param agent_type: 
         :type agent_type: :class:`huaweicloudsdkoptverse.v1.AgentType`
+        :param domain_type: 
+        :type domain_type: :class:`huaweicloudsdkoptverse.v1.DomainType`
         :param route_id: **参数解释**： 对话路由ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type route_id: str
         :param chat_messages: **参数解释**： 对话消息列表，每轮对话为一个二元数组，包含用户问题(Object)和Agent回答(Array)。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
@@ -77,6 +81,7 @@ class ShowChatResponse(SdkResponse):
         self._update_time = None
         self._repo_ids = None
         self._agent_type = None
+        self._domain_type = None
         self._route_id = None
         self._chat_messages = None
         self._x_chat_route_id = None
@@ -96,6 +101,8 @@ class ShowChatResponse(SdkResponse):
             self.repo_ids = repo_ids
         if agent_type is not None:
             self.agent_type = agent_type
+        if domain_type is not None:
+            self.domain_type = domain_type
         if route_id is not None:
             self.route_id = route_id
         if chat_messages is not None:
@@ -252,6 +259,24 @@ class ShowChatResponse(SdkResponse):
         :type agent_type: :class:`huaweicloudsdkoptverse.v1.AgentType`
         """
         self._agent_type = agent_type
+
+    @property
+    def domain_type(self):
+        r"""Gets the domain_type of this ShowChatResponse.
+
+        :return: The domain_type of this ShowChatResponse.
+        :rtype: :class:`huaweicloudsdkoptverse.v1.DomainType`
+        """
+        return self._domain_type
+
+    @domain_type.setter
+    def domain_type(self, domain_type):
+        r"""Sets the domain_type of this ShowChatResponse.
+
+        :param domain_type: The domain_type of this ShowChatResponse.
+        :type domain_type: :class:`huaweicloudsdkoptverse.v1.DomainType`
+        """
+        self._domain_type = domain_type
 
     @property
     def route_id(self):

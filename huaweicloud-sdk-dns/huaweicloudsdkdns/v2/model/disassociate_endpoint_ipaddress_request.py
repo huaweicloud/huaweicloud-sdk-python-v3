@@ -29,9 +29,9 @@ class DisassociateEndpointIpaddressRequest:
 
         The model defined in huaweicloud sdk
 
-        :param endpoint_id: 终端节点ID。
+        :param endpoint_id: **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type endpoint_id: str
-        :param ipaddress_id: IP地址ID。
+        :param ipaddress_id: **参数解释：** IP地址ID。 获取方式：通过查询终端节点IP地址列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type ipaddress_id: str
         """
         
@@ -48,7 +48,7 @@ class DisassociateEndpointIpaddressRequest:
     def endpoint_id(self):
         r"""Gets the endpoint_id of this DisassociateEndpointIpaddressRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The endpoint_id of this DisassociateEndpointIpaddressRequest.
         :rtype: str
@@ -59,7 +59,7 @@ class DisassociateEndpointIpaddressRequest:
     def endpoint_id(self, endpoint_id):
         r"""Sets the endpoint_id of this DisassociateEndpointIpaddressRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param endpoint_id: The endpoint_id of this DisassociateEndpointIpaddressRequest.
         :type endpoint_id: str
@@ -70,7 +70,7 @@ class DisassociateEndpointIpaddressRequest:
     def ipaddress_id(self):
         r"""Gets the ipaddress_id of this DisassociateEndpointIpaddressRequest.
 
-        IP地址ID。
+        **参数解释：** IP地址ID。 获取方式：通过查询终端节点IP地址列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The ipaddress_id of this DisassociateEndpointIpaddressRequest.
         :rtype: str
@@ -81,7 +81,7 @@ class DisassociateEndpointIpaddressRequest:
     def ipaddress_id(self, ipaddress_id):
         r"""Sets the ipaddress_id of this DisassociateEndpointIpaddressRequest.
 
-        IP地址ID。
+        **参数解释：** IP地址ID。 获取方式：通过查询终端节点IP地址列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param ipaddress_id: The ipaddress_id of this DisassociateEndpointIpaddressRequest.
         :type ipaddress_id: str

@@ -15,7 +15,7 @@ class BatchHandTags:
     sensitive_list = []
 
     openapi_types = {
-        'tags': 'list[Tag]',
+        'tags': 'list[TagReq]',
         'action': 'str'
     }
 
@@ -29,9 +29,9 @@ class BatchHandTags:
 
         The model defined in huaweicloud sdk
 
-        :param tags: 标签列表。删除时tags结构体不能缺失。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
-        :param action: 操作标识（区分大小写）：create（创建）、delete（删除）。
+        :param tags: **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
+        :param action: **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
         :type action: str
         """
         
@@ -48,10 +48,10 @@ class BatchHandTags:
     def tags(self):
         r"""Gets the tags of this BatchHandTags.
 
-        标签列表。删除时tags结构体不能缺失。
+        **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
 
         :return: The tags of this BatchHandTags.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -59,10 +59,10 @@ class BatchHandTags:
     def tags(self, tags):
         r"""Sets the tags of this BatchHandTags.
 
-        标签列表。删除时tags结构体不能缺失。
+        **参数解释：** 标签列表。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 删除时tags结构体不能缺失。
 
         :param tags: The tags of this BatchHandTags.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 
@@ -70,7 +70,7 @@ class BatchHandTags:
     def action(self):
         r"""Gets the action of this BatchHandTags.
 
-        操作标识（区分大小写）：create（创建）、delete（删除）。
+        **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
 
         :return: The action of this BatchHandTags.
         :rtype: str
@@ -81,7 +81,7 @@ class BatchHandTags:
     def action(self, action):
         r"""Sets the action of this BatchHandTags.
 
-        操作标识（区分大小写）：create（创建）、delete（删除）。
+        **参数解释：** 操作标识（区分大小写）。 **约束限制：** 不涉及。 **取值范围：** - create：创建 - delete：删除  **默认取值：** 不涉及。
 
         :param action: The action of this BatchHandTags.
         :type action: str

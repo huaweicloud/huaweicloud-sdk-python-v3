@@ -22,7 +22,7 @@ class ShowV2EndpointResourceLimitResponse(SdkResponse):
 
     attribute_map = {
         'body': 'body',
-        'x_request_id': 'X-request-id'
+        'x_request_id': 'X-Request-Id'
     }
 
     def __init__(self, body=None, x_request_id=None):

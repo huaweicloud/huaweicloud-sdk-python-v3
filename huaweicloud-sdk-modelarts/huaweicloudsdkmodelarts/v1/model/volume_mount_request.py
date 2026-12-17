@@ -22,7 +22,8 @@ class VolumeMountRequest:
         'mount_path': 'str',
         'read_only': 'bool',
         'dew_secret_name': 'str',
-        'capacity': 'int'
+        'capacity': 'int',
+        'mount_options': 'list[str]'
     }
 
     attribute_map = {
@@ -33,15 +34,16 @@ class VolumeMountRequest:
         'mount_path': 'mount_path',
         'read_only': 'read_only',
         'dew_secret_name': 'dew_secret_name',
-        'capacity': 'capacity'
+        'capacity': 'capacity',
+        'mount_options': 'mount_options'
     }
 
-    def __init__(self, category=None, ownership=None, uri=None, id=None, mount_path=None, read_only=None, dew_secret_name=None, capacity=None):
+    def __init__(self, category=None, ownership=None, uri=None, id=None, mount_path=None, read_only=None, dew_secret_name=None, capacity=None, mount_options=None):
         r"""VolumeMountRequest
 
         The model defined in huaweicloud sdk
 
-        :param category: **参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
+        :param category: **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
         :type category: str
         :param ownership: **参数解释**：资源所属 **参数约束**：不涉及。 **取值范围**：枚举类型，取值如下： - MANAGED：托管，即资源在服务上。 - DEDICATED：非托管，即资源在用户账号上，只有在category为EFS时支持。 **默认取值**：不涉及。
         :type ownership: str
@@ -51,12 +53,14 @@ class VolumeMountRequest:
         :type id: str
         :param mount_path: **参数解释**：在Notebook实例中挂载的路径 **参数约束**：最大长度 256 字符
         :type mount_path: str
-        :param read_only: **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：不涉及
+        :param read_only: **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：工作目录不支持挂载为只读，设置只读时忽略
         :type read_only: bool
         :param dew_secret_name: **参数解释**：DEW存储的用户AKSK凭据名称 **参数约束**：当category为OBS时必填，仅支持大小写字母、数字、中划线、下划线，长度 1-64 字符
         :type dew_secret_name: str
         :param capacity: **参数解释**：EVS云硬盘存储容量，单位GB。 **约束限制**：category为EVS时有效。 **取值范围**：不涉及。 **默认取值**：5。
         :type capacity: int
+        :param mount_options: **参数解释**：挂载参数列表。 **约束限制**：最多20项，相同文件系统（OBS桶/并行文件系统/SFS Turbo）的工作目录挂载和扩展存储挂载点，挂载参数必须一致 **取值范围**：不涉及。 **默认取值**：无。
+        :type mount_options: list[str]
         """
         
         
@@ -69,6 +73,7 @@ class VolumeMountRequest:
         self._read_only = None
         self._dew_secret_name = None
         self._capacity = None
+        self._mount_options = None
         self.discriminator = None
 
         self.category = category
@@ -85,12 +90,14 @@ class VolumeMountRequest:
             self.dew_secret_name = dew_secret_name
         if capacity is not None:
             self.capacity = capacity
+        if mount_options is not None:
+            self.mount_options = mount_options
 
     @property
     def category(self):
         r"""Gets the category of this VolumeMountRequest.
 
-        **参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
+        **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
 
         :return: The category of this VolumeMountRequest.
         :rtype: str
@@ -101,7 +108,7 @@ class VolumeMountRequest:
     def category(self, category):
         r"""Sets the category of this VolumeMountRequest.
 
-        **参数解释**：notebook支持的扩展存储类型，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/usermanual-standard-modelarts/devtool-modelarts_0004.html#section7)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/usermanual-standard-modelarts/devtool-modelarts_0004.html#section6)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,fcs-super) **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
+        **参数解释**：支持的存储类型。不同存储类型的差异，详见[[开发环境中如何选择存储](https://support.huaweicloud.com/devtool-modelarts/devtool-modelarts_0005.html)](tag:hc)[[开发环境中如何选择存储](https://support.huaweicloud.com/intl/zh-cn/devtool-modelarts/devtool-modelarts_0005.html)](tag:hk)[《用户指南》的“开发环境中如何选择存储”章节](tag:fcs,hcso)。 **约束限制**：不涉及 **默认取值**：不涉及。 **取值范围**：枚举类型，取值如下： - EVS：云硬盘 - OBS：对象存储服务 - OBSFS：并行文件系统（PFS） - EFS：弹性文件服务（SFS Turbo）
 
         :param category: The category of this VolumeMountRequest.
         :type category: str
@@ -200,7 +207,7 @@ class VolumeMountRequest:
     def read_only(self):
         r"""Gets the read_only of this VolumeMountRequest.
 
-        **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：不涉及
+        **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：工作目录不支持挂载为只读，设置只读时忽略
 
         :return: The read_only of this VolumeMountRequest.
         :rtype: bool
@@ -211,7 +218,7 @@ class VolumeMountRequest:
     def read_only(self, read_only):
         r"""Sets the read_only of this VolumeMountRequest.
 
-        **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：不涉及
+        **参数解释**：扩展存储挂载目录是否只读。默认值为false，可读写 **参数约束**：工作目录不支持挂载为只读，设置只读时忽略
 
         :param read_only: The read_only of this VolumeMountRequest.
         :type read_only: bool
@@ -261,6 +268,28 @@ class VolumeMountRequest:
         :type capacity: int
         """
         self._capacity = capacity
+
+    @property
+    def mount_options(self):
+        r"""Gets the mount_options of this VolumeMountRequest.
+
+        **参数解释**：挂载参数列表。 **约束限制**：最多20项，相同文件系统（OBS桶/并行文件系统/SFS Turbo）的工作目录挂载和扩展存储挂载点，挂载参数必须一致 **取值范围**：不涉及。 **默认取值**：无。
+
+        :return: The mount_options of this VolumeMountRequest.
+        :rtype: list[str]
+        """
+        return self._mount_options
+
+    @mount_options.setter
+    def mount_options(self, mount_options):
+        r"""Sets the mount_options of this VolumeMountRequest.
+
+        **参数解释**：挂载参数列表。 **约束限制**：最多20项，相同文件系统（OBS桶/并行文件系统/SFS Turbo）的工作目录挂载和扩展存储挂载点，挂载参数必须一致 **取值范围**：不涉及。 **默认取值**：无。
+
+        :param mount_options: The mount_options of this VolumeMountRequest.
+        :type mount_options: list[str]
+        """
+        self._mount_options = mount_options
 
     def to_dict(self):
         result = {}

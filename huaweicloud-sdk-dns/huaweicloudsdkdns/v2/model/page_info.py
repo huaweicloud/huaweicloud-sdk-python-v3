@@ -35,7 +35,7 @@ class PageInfo:
         :type next_marker: str
         :param previous_marker: **参数解释：** 上一页的页面标识。 **取值范围：** 不涉及。
         :type previous_marker: str
-        :param current_count: **参数解释：** 页面数量。 **取值范围：** 不涉及。
+        :param current_count: **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
         :type current_count: int
         """
         
@@ -101,7 +101,7 @@ class PageInfo:
     def current_count(self):
         r"""Gets the current_count of this PageInfo.
 
-        **参数解释：** 页面数量。 **取值范围：** 不涉及。
+        **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
 
         :return: The current_count of this PageInfo.
         :rtype: int
@@ -112,7 +112,7 @@ class PageInfo:
     def current_count(self, current_count):
         r"""Sets the current_count of this PageInfo.
 
-        **参数解释：** 页面数量。 **取值范围：** 不涉及。
+        **参数解释：** 当前页返回的资源数量。 **取值范围：** 不涉及。
 
         :param current_count: The current_count of this PageInfo.
         :type current_count: int

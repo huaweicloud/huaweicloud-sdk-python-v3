@@ -20,9 +20,9 @@ class CreatePrivateZoneReq:
         'zone_type': 'str',
         'email': 'str',
         'ttl': 'int',
-        'router': 'Router',
+        'router': 'RouterReq',
         'proxy_pattern': 'str',
-        'tags': 'list[Tag]',
+        'tags': 'list[TagReq]',
         'enterprise_project_id': 'str'
     }
 
@@ -47,19 +47,19 @@ class CreatePrivateZoneReq:
         :type name: str
         :param description: **参数解释：** 域名的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
         :type description: str
-        :param zone_type: **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名。 **默认取值：** 不涉及。
+        :param zone_type: **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名。  **默认取值：** 不涉及。
         :type zone_type: str
         :param email: **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type email: str
         :param ttl: **参数解释：** 用于填写默认生成的SOA记录中有效缓存时间，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 300
         :type ttl: int
         :param router: 
-        :type router: :class:`huaweicloudsdkdns.v2.Router`
+        :type router: :class:`huaweicloudsdkdns.v2.RouterReq`
         :param proxy_pattern: **参数解释：** 内网域名的子域名递归解析代理模式。 **约束限制：** 不涉及。 **取值范围：** - AUTHORITY：当前域名未开启递归解析代理 - RECURSIVE：当前域名已开启递归解析代理  **默认取值：** AUTHORITY。
         :type proxy_pattern: str
-        :param tags: **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
-        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
+        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
         :type enterprise_project_id: str
         """
         
@@ -140,7 +140,7 @@ class CreatePrivateZoneReq:
     def zone_type(self):
         r"""Gets the zone_type of this CreatePrivateZoneReq.
 
-        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名。 **默认取值：** 不涉及。
+        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名。  **默认取值：** 不涉及。
 
         :return: The zone_type of this CreatePrivateZoneReq.
         :rtype: str
@@ -151,7 +151,7 @@ class CreatePrivateZoneReq:
     def zone_type(self, zone_type):
         r"""Sets the zone_type of this CreatePrivateZoneReq.
 
-        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** private：内网域名。 **默认取值：** 不涉及。
+        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - private：内网域名。  **默认取值：** 不涉及。
 
         :param zone_type: The zone_type of this CreatePrivateZoneReq.
         :type zone_type: str
@@ -207,7 +207,7 @@ class CreatePrivateZoneReq:
         r"""Gets the router of this CreatePrivateZoneReq.
 
         :return: The router of this CreatePrivateZoneReq.
-        :rtype: :class:`huaweicloudsdkdns.v2.Router`
+        :rtype: :class:`huaweicloudsdkdns.v2.RouterReq`
         """
         return self._router
 
@@ -216,7 +216,7 @@ class CreatePrivateZoneReq:
         r"""Sets the router of this CreatePrivateZoneReq.
 
         :param router: The router of this CreatePrivateZoneReq.
-        :type router: :class:`huaweicloudsdkdns.v2.Router`
+        :type router: :class:`huaweicloudsdkdns.v2.RouterReq`
         """
         self._router = router
 
@@ -246,10 +246,10 @@ class CreatePrivateZoneReq:
     def tags(self):
         r"""Gets the tags of this CreatePrivateZoneReq.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :return: The tags of this CreatePrivateZoneReq.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -257,10 +257,10 @@ class CreatePrivateZoneReq:
     def tags(self, tags):
         r"""Sets the tags of this CreatePrivateZoneReq.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :param tags: The tags of this CreatePrivateZoneReq.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 
@@ -268,7 +268,7 @@ class CreatePrivateZoneReq:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreatePrivateZoneReq.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :return: The enterprise_project_id of this CreatePrivateZoneReq.
         :rtype: str
@@ -279,7 +279,7 @@ class CreatePrivateZoneReq:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreatePrivateZoneReq.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :param enterprise_project_id: The enterprise_project_id of this CreatePrivateZoneReq.
         :type enterprise_project_id: str

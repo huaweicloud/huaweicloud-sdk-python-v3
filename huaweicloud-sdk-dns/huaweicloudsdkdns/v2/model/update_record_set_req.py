@@ -43,7 +43,7 @@ class UpdateRecordSetReq:
         :type type: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 默认为空，表示维持原值。
         :type ttl: int
-        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 默认为空，表示维持原值。
+        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。默认为空，表示维持原值。 **约束限制：** 不涉及。
         :type records: list[str]
         """
         
@@ -159,7 +159,7 @@ class UpdateRecordSetReq:
     def records(self):
         r"""Gets the records of this UpdateRecordSetReq.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 默认为空，表示维持原值。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。默认为空，表示维持原值。 **约束限制：** 不涉及。
 
         :return: The records of this UpdateRecordSetReq.
         :rtype: list[str]
@@ -170,7 +170,7 @@ class UpdateRecordSetReq:
     def records(self, records):
         r"""Sets the records of this UpdateRecordSetReq.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 默认为空，表示维持原值。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。默认为空，表示维持原值。 **约束限制：** 不涉及。
 
         :param records: The records of this UpdateRecordSetReq.
         :type records: list[str]

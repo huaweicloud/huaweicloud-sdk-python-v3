@@ -19,7 +19,7 @@ class BindInferApiKeyResponse(SdkResponse):
         'key_id': 'str',
         'name': 'str',
         'description': 'str',
-        'create_time': 'str',
+        'create_time': 'int',
         'scope': 'str',
         'domain_id': 'str',
         'project_id': 'str',
@@ -51,7 +51,7 @@ class BindInferApiKeyResponse(SdkResponse):
         :param description: **参数解释：** api-key的描述，在[创建API_KEY](CreateInferApiKey.xml)时自定义。 **取值范围：** 支持1-256个字符，可以包含字母、汉字、数字、连字符和下划线。
         :type description: str
         :param create_time: **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
-        :type create_time: str
+        :type create_time: int
         :param scope: **参数解释：** api-key生效范围。 **取值范围：** - USER：表示生效范围为用户级别，可以访问该用户创建的所有在线服务。 - SERVICE：表示生效范围为单个服务，可以访问绑定该api-key的在线服务。
         :type scope: str
         :param domain_id: **参数解释：** 用户domain ID。获取方法请参见[获取账号名和账号ID](modelarts_03_0148.xml)。 **取值范围：** 账号ID。
@@ -169,7 +169,7 @@ class BindInferApiKeyResponse(SdkResponse):
         **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :return: The create_time of this BindInferApiKeyResponse.
-        :rtype: str
+        :rtype: int
         """
         return self._create_time
 
@@ -180,7 +180,7 @@ class BindInferApiKeyResponse(SdkResponse):
         **参数解释：** api-key的创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :param create_time: The create_time of this BindInferApiKeyResponse.
-        :type create_time: str
+        :type create_time: int
         """
         self._create_time = create_time
 

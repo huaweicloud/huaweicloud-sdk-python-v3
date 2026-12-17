@@ -33,13 +33,13 @@ class CreateEndpointRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param name: 待创建的终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        :param name: **参数解释：** 待创建的终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
         :type name: str
-        :param direction: 终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        :param direction: **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
         :type direction: str
-        :param region: 当前子网所在的region。
+        :param region: **参数解释：** 当前子网所在的region。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type region: str
-        :param ipaddresses: 终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。
+        :param ipaddresses: **参数解释：** 终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。 该字段为数组，每个元素包含子网ID及IP地址。 **约束限制：** 不涉及。
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpaddressInfo`]
         """
         
@@ -60,7 +60,7 @@ class CreateEndpointRequestBody:
     def name(self):
         r"""Gets the name of this CreateEndpointRequestBody.
 
-        待创建的终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 待创建的终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :return: The name of this CreateEndpointRequestBody.
         :rtype: str
@@ -71,7 +71,7 @@ class CreateEndpointRequestBody:
     def name(self, name):
         r"""Sets the name of this CreateEndpointRequestBody.
 
-        待创建的终端节点名称。 取值范围：1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。
+        **参数解释：** 待创建的终端节点名称。 **约束限制：** 不涉及。 **取值范围：** 1-64个字符，支持数字、字母、中文、_（下划线）、-（中划线）、.（点）。 **默认取值：** 不涉及。
 
         :param name: The name of this CreateEndpointRequestBody.
         :type name: str
@@ -82,7 +82,7 @@ class CreateEndpointRequestBody:
     def direction(self):
         r"""Gets the direction of this CreateEndpointRequestBody.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
 
         :return: The direction of this CreateEndpointRequestBody.
         :rtype: str
@@ -93,7 +93,7 @@ class CreateEndpointRequestBody:
     def direction(self, direction):
         r"""Sets the direction of this CreateEndpointRequestBody.
 
-        终端节点方向。 取值： inbound，表示入站终端节点。 outbound，表示出站终端节点。
+        **参数解释：** 终端节点方向。 **约束限制：** 不涉及。 **取值范围：** - inbound：表示入站终端节点。 - outbound：表示出站终端节点。  **默认取值：** 不涉及。
 
         :param direction: The direction of this CreateEndpointRequestBody.
         :type direction: str
@@ -104,7 +104,7 @@ class CreateEndpointRequestBody:
     def region(self):
         r"""Gets the region of this CreateEndpointRequestBody.
 
-        当前子网所在的region。
+        **参数解释：** 当前子网所在的region。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The region of this CreateEndpointRequestBody.
         :rtype: str
@@ -115,7 +115,7 @@ class CreateEndpointRequestBody:
     def region(self, region):
         r"""Sets the region of this CreateEndpointRequestBody.
 
-        当前子网所在的region。
+        **参数解释：** 当前子网所在的region。 获取方式：通过查询区域列表接口或参见地区和终端节点获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param region: The region of this CreateEndpointRequestBody.
         :type region: str
@@ -126,7 +126,7 @@ class CreateEndpointRequestBody:
     def ipaddresses(self):
         r"""Gets the ipaddresses of this CreateEndpointRequestBody.
 
-        终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。
+        **参数解释：** 终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。 该字段为数组，每个元素包含子网ID及IP地址。 **约束限制：** 不涉及。
 
         :return: The ipaddresses of this CreateEndpointRequestBody.
         :rtype: list[:class:`huaweicloudsdkdns.v2.IpaddressInfo`]
@@ -137,7 +137,7 @@ class CreateEndpointRequestBody:
     def ipaddresses(self, ipaddresses):
         r"""Sets the ipaddresses of this CreateEndpointRequestBody.
 
-        终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。
+        **参数解释：** 终端节点的IP地址和子网信息。最少需要添加2个IP地址，最多可以添加6个IP地址。 该字段为数组，每个元素包含子网ID及IP地址。 **约束限制：** 不涉及。
 
         :param ipaddresses: The ipaddresses of this CreateEndpointRequestBody.
         :type ipaddresses: list[:class:`huaweicloudsdkdns.v2.IpaddressInfo`]

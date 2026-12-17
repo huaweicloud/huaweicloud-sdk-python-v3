@@ -46,13 +46,13 @@ class ShowBatchOperationTaskResponse(SdkResponse):
         :type type: str
         :param status: **参数解释：** 任务状态。 **取值范围：** - PENDING：执行中 - DONE：已完成
         :type status: str
-        :param created_at: **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        :param created_at: **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
         :param success_count: **参数解释：** 批量操作成功的数量。 **取值范围：** 不涉及。
         :type success_count: int
         :param error_count: **参数解释：** 批量操作失败的数量。 **取值范围：** 不涉及。
         :type error_count: int
-        :param error_items: 批量操作任务列表。
+        :param error_items: **参数解释：** 批量操作任务中失败条目的列表。 该字段为数组，每个元素为一条批量操作失败的错误条目。
         :type error_items: list[:class:`huaweicloudsdkdns.v2.ShowBatchOperationTaskErrorItem`]
         """
         
@@ -152,7 +152,7 @@ class ShowBatchOperationTaskResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this ShowBatchOperationTaskResponse.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this ShowBatchOperationTaskResponse.
         :rtype: str
@@ -163,7 +163,7 @@ class ShowBatchOperationTaskResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this ShowBatchOperationTaskResponse.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd HH:mm:ss。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this ShowBatchOperationTaskResponse.
         :type created_at: str
@@ -218,7 +218,7 @@ class ShowBatchOperationTaskResponse(SdkResponse):
     def error_items(self):
         r"""Gets the error_items of this ShowBatchOperationTaskResponse.
 
-        批量操作任务列表。
+        **参数解释：** 批量操作任务中失败条目的列表。 该字段为数组，每个元素为一条批量操作失败的错误条目。
 
         :return: The error_items of this ShowBatchOperationTaskResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ShowBatchOperationTaskErrorItem`]
@@ -229,7 +229,7 @@ class ShowBatchOperationTaskResponse(SdkResponse):
     def error_items(self, error_items):
         r"""Sets the error_items of this ShowBatchOperationTaskResponse.
 
-        批量操作任务列表。
+        **参数解释：** 批量操作任务中失败条目的列表。 该字段为数组，每个元素为一条批量操作失败的错误条目。
 
         :param error_items: The error_items of this ShowBatchOperationTaskResponse.
         :type error_items: list[:class:`huaweicloudsdkdns.v2.ShowBatchOperationTaskErrorItem`]

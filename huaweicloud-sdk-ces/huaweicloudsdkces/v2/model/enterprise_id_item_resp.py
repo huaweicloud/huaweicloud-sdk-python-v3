@@ -27,7 +27,7 @@ class EnterpriseIdItemResp:
 
         The model defined in huaweicloud sdk
 
-        :param enterprise_id: **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
+        :param enterprise_id: **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
         :type enterprise_id: str
         """
         
@@ -43,7 +43,7 @@ class EnterpriseIdItemResp:
     def enterprise_id(self):
         r"""Gets the enterprise_id of this EnterpriseIdItemResp.
 
-        **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
+        **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
 
         :return: The enterprise_id of this EnterpriseIdItemResp.
         :rtype: str
@@ -54,7 +54,7 @@ class EnterpriseIdItemResp:
     def enterprise_id(self, enterprise_id):
         r"""Sets the enterprise_id of this EnterpriseIdItemResp.
 
-        **参数解释** 企业项目ID **取值范围** 只能包含小写字母、数字、“-”、“_”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
+        **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”，可以自定义企业项目ID，长度为36个字符。也可以为0（代表默认企业项目ID）。 
 
         :param enterprise_id: The enterprise_id of this EnterpriseIdItemResp.
         :type enterprise_id: str

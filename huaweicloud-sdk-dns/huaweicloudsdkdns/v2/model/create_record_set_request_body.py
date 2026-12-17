@@ -21,7 +21,7 @@ class CreateRecordSetRequestBody:
         'status': 'str',
         'ttl': 'int',
         'records': 'list[str]',
-        'tags': 'list[Tag]'
+        'tags': 'list[TagReq]'
     }
 
     attribute_map = {
@@ -49,10 +49,10 @@ class CreateRecordSetRequestBody:
         :type status: str
         :param ttl: **参数解释：** 解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 300
         :type ttl: int
-        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param records: **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
         :type records: list[str]
-        :param tags: **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         
         
@@ -192,7 +192,7 @@ class CreateRecordSetRequestBody:
     def records(self):
         r"""Gets the records of this CreateRecordSetRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :return: The records of this CreateRecordSetRequestBody.
         :rtype: list[str]
@@ -203,7 +203,7 @@ class CreateRecordSetRequestBody:
     def records(self, records):
         r"""Sets the records of this CreateRecordSetRequestBody.
 
-        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 解析记录的值。不同类型解析记录对应的值的规则不同。 该字段为字符串数组，每个元素为一条解析记录值。 **约束限制：** 不涉及。
 
         :param records: The records of this CreateRecordSetRequestBody.
         :type records: list[str]
@@ -214,10 +214,10 @@ class CreateRecordSetRequestBody:
     def tags(self):
         r"""Gets the tags of this CreateRecordSetRequestBody.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :return: The tags of this CreateRecordSetRequestBody.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -225,10 +225,10 @@ class CreateRecordSetRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this CreateRecordSetRequestBody.
 
-        **参数解释：** 资源标签。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :param tags: The tags of this CreateRecordSetRequestBody.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 

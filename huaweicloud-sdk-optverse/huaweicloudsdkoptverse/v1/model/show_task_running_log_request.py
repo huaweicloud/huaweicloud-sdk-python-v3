@@ -16,41 +16,34 @@ class ShowTaskRunningLogRequest:
 
     openapi_types = {
         'evolve_task_id': 'str',
-        'start_byte': 'int',
-        'end_byte': 'int'
+        'body': 'ShowTaskRunningLogRequestBody'
     }
 
     attribute_map = {
         'evolve_task_id': 'evolve_task_id',
-        'start_byte': 'start_byte',
-        'end_byte': 'end_byte'
+        'body': 'body'
     }
 
-    def __init__(self, evolve_task_id=None, start_byte=None, end_byte=None):
+    def __init__(self, evolve_task_id=None, body=None):
         r"""ShowTaskRunningLogRequest
 
         The model defined in huaweicloud sdk
 
         :param evolve_task_id: **参数解释**： 演化任务标识符。 **约束限制**： 不涉及 **取值范围**： 仅支持字母、数字、中划线和下划线，长度为[1-128]个字符。 **默认取值**： 不涉及 
         :type evolve_task_id: str
-        :param start_byte: **参数解释**： 算法的启动时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-        :type start_byte: int
-        :param end_byte: **参数解释**： 算法的最后更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-        :type end_byte: int
+        :param body: Body of the ShowTaskRunningLogRequest
+        :type body: :class:`huaweicloudsdkoptverse.v1.ShowTaskRunningLogRequestBody`
         """
         
         
 
         self._evolve_task_id = None
-        self._start_byte = None
-        self._end_byte = None
+        self._body = None
         self.discriminator = None
 
         self.evolve_task_id = evolve_task_id
-        if start_byte is not None:
-            self.start_byte = start_byte
-        if end_byte is not None:
-            self.end_byte = end_byte
+        if body is not None:
+            self.body = body
 
     @property
     def evolve_task_id(self):
@@ -75,48 +68,22 @@ class ShowTaskRunningLogRequest:
         self._evolve_task_id = evolve_task_id
 
     @property
-    def start_byte(self):
-        r"""Gets the start_byte of this ShowTaskRunningLogRequest.
+    def body(self):
+        r"""Gets the body of this ShowTaskRunningLogRequest.
 
-        **参数解释**： 算法的启动时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-
-        :return: The start_byte of this ShowTaskRunningLogRequest.
-        :rtype: int
+        :return: The body of this ShowTaskRunningLogRequest.
+        :rtype: :class:`huaweicloudsdkoptverse.v1.ShowTaskRunningLogRequestBody`
         """
-        return self._start_byte
+        return self._body
 
-    @start_byte.setter
-    def start_byte(self, start_byte):
-        r"""Sets the start_byte of this ShowTaskRunningLogRequest.
+    @body.setter
+    def body(self, body):
+        r"""Sets the body of this ShowTaskRunningLogRequest.
 
-        **参数解释**： 算法的启动时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-
-        :param start_byte: The start_byte of this ShowTaskRunningLogRequest.
-        :type start_byte: int
+        :param body: The body of this ShowTaskRunningLogRequest.
+        :type body: :class:`huaweicloudsdkoptverse.v1.ShowTaskRunningLogRequestBody`
         """
-        self._start_byte = start_byte
-
-    @property
-    def end_byte(self):
-        r"""Gets the end_byte of this ShowTaskRunningLogRequest.
-
-        **参数解释**： 算法的最后更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-
-        :return: The end_byte of this ShowTaskRunningLogRequest.
-        :rtype: int
-        """
-        return self._end_byte
-
-    @end_byte.setter
-    def end_byte(self, end_byte):
-        r"""Sets the end_byte of this ShowTaskRunningLogRequest.
-
-        **参数解释**： 算法的最后更新时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
-
-        :param end_byte: The end_byte of this ShowTaskRunningLogRequest.
-        :type end_byte: int
-        """
-        self._end_byte = end_byte
+        self._body = body
 
     def to_dict(self):
         result = {}

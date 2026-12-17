@@ -39,7 +39,7 @@ class ServiceLimitResponse:
         :type rate_limit: :class:`huaweicloudsdkmodelarts.v1.RateLimitResponse`
         :param request_size_limit: **参数解释：** 请求大小限制。 **取值范围：** 1-50M。
         :type request_size_limit: int
-        :param request_timeout: **参数解释：** 超时时间。 **取值范围：** 1到7200秒。
+        :param request_timeout: **参数解释：** 超时时间。 **取值范围：** 1到1200秒。
         :type request_timeout: int
         :param ip_white_list: **参数解释：** IP白名单。
         :type ip_white_list: list[str]
@@ -108,7 +108,7 @@ class ServiceLimitResponse:
     def request_timeout(self):
         r"""Gets the request_timeout of this ServiceLimitResponse.
 
-        **参数解释：** 超时时间。 **取值范围：** 1到7200秒。
+        **参数解释：** 超时时间。 **取值范围：** 1到1200秒。
 
         :return: The request_timeout of this ServiceLimitResponse.
         :rtype: int
@@ -119,7 +119,7 @@ class ServiceLimitResponse:
     def request_timeout(self, request_timeout):
         r"""Sets the request_timeout of this ServiceLimitResponse.
 
-        **参数解释：** 超时时间。 **取值范围：** 1到7200秒。
+        **参数解释：** 超时时间。 **取值范围：** 1到1200秒。
 
         :param request_timeout: The request_timeout of this ServiceLimitResponse.
         :type request_timeout: int

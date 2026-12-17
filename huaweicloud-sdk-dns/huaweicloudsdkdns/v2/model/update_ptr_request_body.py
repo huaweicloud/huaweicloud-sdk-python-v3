@@ -31,11 +31,11 @@ class UpdatePtrRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param ptrdnames: 反向解析记录对应的域名列表，最大个数不超过10个。
+        :param ptrdnames: **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
         :type ptrdnames: list[str]
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
         :type ttl: int
         """
         
@@ -56,7 +56,7 @@ class UpdatePtrRequestBody:
     def ptrdnames(self):
         r"""Gets the ptrdnames of this UpdatePtrRequestBody.
 
-        反向解析记录对应的域名列表，最大个数不超过10个。
+        **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
 
         :return: The ptrdnames of this UpdatePtrRequestBody.
         :rtype: list[str]
@@ -67,7 +67,7 @@ class UpdatePtrRequestBody:
     def ptrdnames(self, ptrdnames):
         r"""Sets the ptrdnames of this UpdatePtrRequestBody.
 
-        反向解析记录对应的域名列表，最大个数不超过10个。
+        **参数解释：** 反向解析记录对应的域名列表。 该字段为字符串数组，每个元素为一个反向解析记录的域名。 **约束限制：** 最大个数不超过10个。
 
         :param ptrdnames: The ptrdnames of this UpdatePtrRequestBody.
         :type ptrdnames: list[str]
@@ -78,7 +78,7 @@ class UpdatePtrRequestBody:
     def description(self):
         r"""Gets the description of this UpdatePtrRequestBody.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The description of this UpdatePtrRequestBody.
         :rtype: str
@@ -89,7 +89,7 @@ class UpdatePtrRequestBody:
     def description(self, description):
         r"""Sets the description of this UpdatePtrRequestBody.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param description: The description of this UpdatePtrRequestBody.
         :type description: str
@@ -100,7 +100,7 @@ class UpdatePtrRequestBody:
     def ttl(self):
         r"""Gets the ttl of this UpdatePtrRequestBody.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :return: The ttl of this UpdatePtrRequestBody.
         :rtype: int
@@ -111,7 +111,7 @@ class UpdatePtrRequestBody:
     def ttl(self, ttl):
         r"""Sets the ttl of this UpdatePtrRequestBody.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。取值范围：1～2147483647
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 不涉及。
 
         :param ttl: The ttl of this UpdatePtrRequestBody.
         :type ttl: int

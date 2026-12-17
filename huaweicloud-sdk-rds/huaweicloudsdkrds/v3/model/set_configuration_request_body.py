@@ -15,28 +15,36 @@ class SetConfigurationRequestBody:
     sensitive_list = []
 
     openapi_types = {
-        'default_backup_method': 'str'
+        'default_backup_method': 'str',
+        'enable_standby_backup': 'bool'
     }
 
     attribute_map = {
-        'default_backup_method': 'default_backup_method'
+        'default_backup_method': 'default_backup_method',
+        'enable_standby_backup': 'enable_standby_backup'
     }
 
-    def __init__(self, default_backup_method=None):
+    def __init__(self, default_backup_method=None, enable_standby_backup=None):
         r"""SetConfigurationRequestBody
 
         The model defined in huaweicloud sdk
 
         :param default_backup_method: 备份方式 - EBACKUP - PHYSICALBACKUP
         :type default_backup_method: str
+        :param enable_standby_backup: 是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+        :type enable_standby_backup: bool
         """
         
         
 
         self._default_backup_method = None
+        self._enable_standby_backup = None
         self.discriminator = None
 
-        self.default_backup_method = default_backup_method
+        if default_backup_method is not None:
+            self.default_backup_method = default_backup_method
+        if enable_standby_backup is not None:
+            self.enable_standby_backup = enable_standby_backup
 
     @property
     def default_backup_method(self):
@@ -59,6 +67,28 @@ class SetConfigurationRequestBody:
         :type default_backup_method: str
         """
         self._default_backup_method = default_backup_method
+
+    @property
+    def enable_standby_backup(self):
+        r"""Gets the enable_standby_backup of this SetConfigurationRequestBody.
+
+        是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+
+        :return: The enable_standby_backup of this SetConfigurationRequestBody.
+        :rtype: bool
+        """
+        return self._enable_standby_backup
+
+    @enable_standby_backup.setter
+    def enable_standby_backup(self, enable_standby_backup):
+        r"""Sets the enable_standby_backup of this SetConfigurationRequestBody.
+
+        是否启用备机备份 - true：启用备机备份。 - false：不启用备机备份。
+
+        :param enable_standby_backup: The enable_standby_backup of this SetConfigurationRequestBody.
+        :type enable_standby_backup: bool
+        """
+        self._enable_standby_backup = enable_standby_backup
 
     def to_dict(self):
         result = {}

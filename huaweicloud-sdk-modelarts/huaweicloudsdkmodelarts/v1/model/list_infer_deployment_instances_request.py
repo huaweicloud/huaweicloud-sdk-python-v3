@@ -15,8 +15,8 @@ class ListInferDeploymentInstancesRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
-        'name': 'str',
+        'service_id': 'str',
+        'deployment_id': 'str',
         'status': 'list[str]',
         'limit': 'int',
         'offset': 'str',
@@ -24,23 +24,23 @@ class ListInferDeploymentInstancesRequest:
     }
 
     attribute_map = {
-        'id': 'id',
-        'name': 'name',
+        'service_id': 'service_id',
+        'deployment_id': 'deployment_id',
         'status': 'status',
         'limit': 'limit',
         'offset': 'offset',
         'instance_name': 'instance_name'
     }
 
-    def __init__(self, id=None, name=None, status=None, limit=None, offset=None, instance_name=None):
+    def __init__(self, service_id=None, deployment_id=None, status=None, limit=None, offset=None, instance_name=None):
         r"""ListInferDeploymentInstancesRequest
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释：** 服务唯一id
-        :type id: str
-        :param name: **参数解释：** 服务部署名字，可以为all
-        :type name: str
+        :param service_id: **参数解释：** 服务唯一id
+        :type service_id: str
+        :param deployment_id: **参数解释：** 服务部署id，可以为all
+        :type deployment_id: str
         :param status: **参数解释：** 服务实例状态，一次支持多种状态筛选，多种状态以\&quot;,\&quot;连接，不能存在空格。默认不过滤。取值范围有4种RUNNING（运行中）、ERROR（错误）、INIT（初始化）、DELETED（已删除)。 **约束限制：** 不涉及。
         :type status: list[str]
         :param limit: **参数解释：** 指定每一页返回的最大条目数。 **约束限制：** 不涉及。 **取值范围：** [1,500] **默认取值：** 10。
@@ -53,16 +53,16 @@ class ListInferDeploymentInstancesRequest:
         
         
 
-        self._id = None
-        self._name = None
+        self._service_id = None
+        self._deployment_id = None
         self._status = None
         self._limit = None
         self._offset = None
         self._instance_name = None
         self.discriminator = None
 
-        self.id = id
-        self.name = name
+        self.service_id = service_id
+        self.deployment_id = deployment_id
         if status is not None:
             self.status = status
         if limit is not None:
@@ -73,48 +73,48 @@ class ListInferDeploymentInstancesRequest:
             self.instance_name = instance_name
 
     @property
-    def id(self):
-        r"""Gets the id of this ListInferDeploymentInstancesRequest.
+    def service_id(self):
+        r"""Gets the service_id of this ListInferDeploymentInstancesRequest.
 
         **参数解释：** 服务唯一id
 
-        :return: The id of this ListInferDeploymentInstancesRequest.
+        :return: The service_id of this ListInferDeploymentInstancesRequest.
         :rtype: str
         """
-        return self._id
+        return self._service_id
 
-    @id.setter
-    def id(self, id):
-        r"""Sets the id of this ListInferDeploymentInstancesRequest.
+    @service_id.setter
+    def service_id(self, service_id):
+        r"""Sets the service_id of this ListInferDeploymentInstancesRequest.
 
         **参数解释：** 服务唯一id
 
-        :param id: The id of this ListInferDeploymentInstancesRequest.
-        :type id: str
+        :param service_id: The service_id of this ListInferDeploymentInstancesRequest.
+        :type service_id: str
         """
-        self._id = id
+        self._service_id = service_id
 
     @property
-    def name(self):
-        r"""Gets the name of this ListInferDeploymentInstancesRequest.
+    def deployment_id(self):
+        r"""Gets the deployment_id of this ListInferDeploymentInstancesRequest.
 
-        **参数解释：** 服务部署名字，可以为all
+        **参数解释：** 服务部署id，可以为all
 
-        :return: The name of this ListInferDeploymentInstancesRequest.
+        :return: The deployment_id of this ListInferDeploymentInstancesRequest.
         :rtype: str
         """
-        return self._name
+        return self._deployment_id
 
-    @name.setter
-    def name(self, name):
-        r"""Sets the name of this ListInferDeploymentInstancesRequest.
+    @deployment_id.setter
+    def deployment_id(self, deployment_id):
+        r"""Sets the deployment_id of this ListInferDeploymentInstancesRequest.
 
-        **参数解释：** 服务部署名字，可以为all
+        **参数解释：** 服务部署id，可以为all
 
-        :param name: The name of this ListInferDeploymentInstancesRequest.
-        :type name: str
+        :param deployment_id: The deployment_id of this ListInferDeploymentInstancesRequest.
+        :type deployment_id: str
         """
-        self._name = name
+        self._deployment_id = deployment_id
 
     @property
     def status(self):

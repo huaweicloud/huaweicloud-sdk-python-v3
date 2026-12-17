@@ -32,7 +32,7 @@ class ListAlarmRuleResourcesResponse(SdkResponse):
 
         :param resources: **参数解释**： 资源信息。 
         :type resources: list[list[DimensionResp]]
-        :param count: **参数解释**： 资源总数。 **取值范围**： [0,2147483647] 
+        :param count: **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。 
         :type count: int
         """
         
@@ -73,7 +73,7 @@ class ListAlarmRuleResourcesResponse(SdkResponse):
     def count(self):
         r"""Gets the count of this ListAlarmRuleResourcesResponse.
 
-        **参数解释**： 资源总数。 **取值范围**： [0,2147483647] 
+        **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。 
 
         :return: The count of this ListAlarmRuleResourcesResponse.
         :rtype: int
@@ -84,7 +84,7 @@ class ListAlarmRuleResourcesResponse(SdkResponse):
     def count(self, count):
         r"""Sets the count of this ListAlarmRuleResourcesResponse.
 
-        **参数解释**： 资源总数。 **取值范围**： [0,2147483647] 
+        **参数解释**： 资源总数。 **取值范围**： 整数，0到2147483647。 
 
         :param count: The count of this ListAlarmRuleResourcesResponse.
         :type count: int

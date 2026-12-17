@@ -29,9 +29,9 @@ class BatchCreatePublicZonesTaskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param zone_names: **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **默认取值：** 不涉及。
+        :param zone_names: **参数解释：** 域名。 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 该字段为字符串数组，每个元素为一个待创建的公网域名名称。 **约束限制：** 不涉及。
         :type zone_names: list[str]
-        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
+        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
         :type enterprise_project_id: str
         """
         
@@ -49,7 +49,7 @@ class BatchCreatePublicZonesTaskRequestBody:
     def zone_names(self):
         r"""Gets the zone_names of this BatchCreatePublicZonesTaskRequestBody.
 
-        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **默认取值：** 不涉及。
+        **参数解释：** 域名。 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 该字段为字符串数组，每个元素为一个待创建的公网域名名称。 **约束限制：** 不涉及。
 
         :return: The zone_names of this BatchCreatePublicZonesTaskRequestBody.
         :rtype: list[str]
@@ -60,7 +60,7 @@ class BatchCreatePublicZonesTaskRequestBody:
     def zone_names(self, zone_names):
         r"""Sets the zone_names of this BatchCreatePublicZonesTaskRequestBody.
 
-        **参数解释：** 域名。 **约束限制：** 不涉及。 **取值范围：** 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 **默认取值：** 不涉及。
+        **参数解释：** 域名。 由多个以点分隔的字符串组成，可包含字母、数字、汉字、中划线，中划线不能在开头或末尾，单个字符串不超过63个字符，域名总长度不超过254个字符。 该字段为字符串数组，每个元素为一个待创建的公网域名名称。 **约束限制：** 不涉及。
 
         :param zone_names: The zone_names of this BatchCreatePublicZonesTaskRequestBody.
         :type zone_names: list[str]
@@ -71,7 +71,7 @@ class BatchCreatePublicZonesTaskRequestBody:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this BatchCreatePublicZonesTaskRequestBody.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
 
         :return: The enterprise_project_id of this BatchCreatePublicZonesTaskRequestBody.
         :rtype: str
@@ -82,7 +82,7 @@ class BatchCreatePublicZonesTaskRequestBody:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this BatchCreatePublicZonesTaskRequestBody.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 不涉及。
 
         :param enterprise_project_id: The enterprise_project_id of this BatchCreatePublicZonesTaskRequestBody.
         :type enterprise_project_id: str

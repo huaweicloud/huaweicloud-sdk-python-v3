@@ -27,7 +27,7 @@ class ShowResolverRuleRequest:
 
         The model defined in huaweicloud sdk
 
-        :param resolverrule_id: 转发规则ID。
+        :param resolverrule_id: **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type resolverrule_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowResolverRuleRequest:
     def resolverrule_id(self):
         r"""Gets the resolverrule_id of this ShowResolverRuleRequest.
 
-        转发规则ID。
+        **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The resolverrule_id of this ShowResolverRuleRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowResolverRuleRequest:
     def resolverrule_id(self, resolverrule_id):
         r"""Sets the resolverrule_id of this ShowResolverRuleRequest.
 
-        转发规则ID。
+        **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param resolverrule_id: The resolverrule_id of this ShowResolverRuleRequest.
         :type resolverrule_id: str

@@ -31,11 +31,11 @@ class ResourceGroupTagRelation:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释** TMS标签键规范 **约束限制** 不涉及 **取值范围** 长度为[1,128]个字符 **默认取值** 不涉及 
+        :param key: **参数解释**： TMS标签键，用于标识和分类资源的标签键，遵循TMS标签键规范。 **约束限制**： 不涉及 **取值范围**： 长度为1~128个字符，由中文字符、英文字母、数字、下划线（_）、连字符（-）组成。 **默认取值**： 不涉及 
         :type key: str
-        :param operator: **参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 
+        :param operator: **参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 
         :type operator: str
-        :param value: **参数解释** TMS标签值规范 **约束限制** 不涉及 **取值范围** 长度为[0，43]个字符 **默认取值** 不涉及 
+        :param value: **参数解释**： TMS标签值，与标签键配合使用，遵循TMS标签值规范。 **约束限制**： 不涉及 **取值范围**： 长度为0~43个字符，由中文字符、英文字母、数字、下划线线（_）、连字符（-）组成。 **默认取值**： 不涉及 
         :type value: str
         """
         
@@ -56,7 +56,7 @@ class ResourceGroupTagRelation:
     def key(self):
         r"""Gets the key of this ResourceGroupTagRelation.
 
-        **参数解释** TMS标签键规范 **约束限制** 不涉及 **取值范围** 长度为[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： TMS标签键，用于标识和分类资源的标签键，遵循TMS标签键规范。 **约束限制**： 不涉及 **取值范围**： 长度为1~128个字符，由中文字符、英文字母、数字、下划线（_）、连字符（-）组成。 **默认取值**： 不涉及 
 
         :return: The key of this ResourceGroupTagRelation.
         :rtype: str
@@ -67,7 +67,7 @@ class ResourceGroupTagRelation:
     def key(self, key):
         r"""Sets the key of this ResourceGroupTagRelation.
 
-        **参数解释** TMS标签键规范 **约束限制** 不涉及 **取值范围** 长度为[1,128]个字符 **默认取值** 不涉及 
+        **参数解释**： TMS标签键，用于标识和分类资源的标签键，遵循TMS标签键规范。 **约束限制**： 不涉及 **取值范围**： 长度为1~128个字符，由中文字符、英文字母、数字、下划线（_）、连字符（-）组成。 **默认取值**： 不涉及 
 
         :param key: The key of this ResourceGroupTagRelation.
         :type key: str
@@ -78,7 +78,7 @@ class ResourceGroupTagRelation:
     def operator(self):
         r"""Gets the operator of this ResourceGroupTagRelation.
 
-        **参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 
+        **参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 
 
         :return: The operator of this ResourceGroupTagRelation.
         :rtype: str
@@ -89,7 +89,7 @@ class ResourceGroupTagRelation:
     def operator(self, operator):
         r"""Sets the operator of this ResourceGroupTagRelation.
 
-        **参数解释** tag操作符，含义是标签key与value的关系 **约束限制** 不涉及 **取值范围** - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部 - all: 表示全部 **默认取值** 不涉及 
+        **参数解释**： tag操作符，含义是标签key与value的关系。 **约束限制**： 不涉及 **取值范围**： - include: 表示包含 - prefix: 表示前缀 - suffix: 表示后缀 - notInclude: 表示不包含 - equal: 表示相等，当operator为equal，value为空字符串时表示为全部。 - all: 表示全部 **默认取值**： 不涉及 
 
         :param operator: The operator of this ResourceGroupTagRelation.
         :type operator: str
@@ -100,7 +100,7 @@ class ResourceGroupTagRelation:
     def value(self):
         r"""Gets the value of this ResourceGroupTagRelation.
 
-        **参数解释** TMS标签值规范 **约束限制** 不涉及 **取值范围** 长度为[0，43]个字符 **默认取值** 不涉及 
+        **参数解释**： TMS标签值，与标签键配合使用，遵循TMS标签值规范。 **约束限制**： 不涉及 **取值范围**： 长度为0~43个字符，由中文字符、英文字母、数字、下划线线（_）、连字符（-）组成。 **默认取值**： 不涉及 
 
         :return: The value of this ResourceGroupTagRelation.
         :rtype: str
@@ -111,7 +111,7 @@ class ResourceGroupTagRelation:
     def value(self, value):
         r"""Sets the value of this ResourceGroupTagRelation.
 
-        **参数解释** TMS标签值规范 **约束限制** 不涉及 **取值范围** 长度为[0，43]个字符 **默认取值** 不涉及 
+        **参数解释**： TMS标签值，与标签键配合使用，遵循TMS标签值规范。 **约束限制**： 不涉及 **取值范围**： 长度为0~43个字符，由中文字符、英文字母、数字、下划线线（_）、连字符（-）组成。 **默认取值**： 不涉及 
 
         :param value: The value of this ResourceGroupTagRelation.
         :type value: str

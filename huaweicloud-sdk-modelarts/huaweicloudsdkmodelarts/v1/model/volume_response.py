@@ -19,7 +19,9 @@ class VolumeResponse:
         'mount_path': 'str',
         'url': 'str',
         'status': 'str',
-        'mount_type': 'str'
+        'mount_type': 'str',
+        'mount_options': 'list[str]',
+        'read_only': 'bool'
     }
 
     attribute_map = {
@@ -27,10 +29,12 @@ class VolumeResponse:
         'mount_path': 'mount_path',
         'url': 'url',
         'status': 'status',
-        'mount_type': 'mount_type'
+        'mount_type': 'mount_type',
+        'mount_options': 'mount_options',
+        'read_only': 'read_only'
     }
 
-    def __init__(self, category=None, mount_path=None, url=None, status=None, mount_type=None):
+    def __init__(self, category=None, mount_path=None, url=None, status=None, mount_type=None, mount_options=None, read_only=None):
         r"""VolumeResponse
 
         The model defined in huaweicloud sdk
@@ -45,6 +49,10 @@ class VolumeResponse:
         :type status: str
         :param mount_type: **参数解释**：存储挂载类型，枚举类。 **约束限制**：无限制。 - STATIC:不支持在实例运行期间挂载以及卸载的存储 - DYNAMIC:支持在实例运行期间挂载以及卸载的存储
         :type mount_type: str
+        :param mount_options: **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+        :type mount_options: list[str]
+        :param read_only: **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+        :type read_only: bool
         """
         
         
@@ -54,6 +62,8 @@ class VolumeResponse:
         self._url = None
         self._status = None
         self._mount_type = None
+        self._mount_options = None
+        self._read_only = None
         self.discriminator = None
 
         if category is not None:
@@ -66,6 +76,10 @@ class VolumeResponse:
             self.status = status
         if mount_type is not None:
             self.mount_type = mount_type
+        if mount_options is not None:
+            self.mount_options = mount_options
+        if read_only is not None:
+            self.read_only = read_only
 
     @property
     def category(self):
@@ -176,6 +190,50 @@ class VolumeResponse:
         :type mount_type: str
         """
         self._mount_type = mount_type
+
+    @property
+    def mount_options(self):
+        r"""Gets the mount_options of this VolumeResponse.
+
+        **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+
+        :return: The mount_options of this VolumeResponse.
+        :rtype: list[str]
+        """
+        return self._mount_options
+
+    @mount_options.setter
+    def mount_options(self, mount_options):
+        r"""Sets the mount_options of this VolumeResponse.
+
+        **参数解释**：挂载参数列表。 **取值范围**：不涉及。
+
+        :param mount_options: The mount_options of this VolumeResponse.
+        :type mount_options: list[str]
+        """
+        self._mount_options = mount_options
+
+    @property
+    def read_only(self):
+        r"""Gets the read_only of this VolumeResponse.
+
+        **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+
+        :return: The read_only of this VolumeResponse.
+        :rtype: bool
+        """
+        return self._read_only
+
+    @read_only.setter
+    def read_only(self, read_only):
+        r"""Sets the read_only of this VolumeResponse.
+
+        **参数解释**：是否只读。 **取值范围**：true：只读，false：读写。
+
+        :param read_only: The read_only of this VolumeResponse.
+        :type read_only: bool
+        """
+        self._read_only = read_only
 
     def to_dict(self):
         result = {}

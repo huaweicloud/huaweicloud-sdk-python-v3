@@ -29,9 +29,9 @@ class AddResourcesReq:
 
         The model defined in huaweicloud sdk
 
-        :param resources: 当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息
+        :param resources: **参数解释**： 当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息。 当资源分组的资源层级为子维度时，不能为空。 **约束限制**： 包含的资源数量为1到1000。 
         :type resources: list[:class:`huaweicloudsdkces.v2.Resource`]
-        :param product_resources: [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递
+        :param product_resources: **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递。 当资源分组的资源层级为云产品时，不能为空。 **约束限制**： 包含的资源数量为1到50。 
         :type product_resources: list[:class:`huaweicloudsdkces.v2.ProductResource`]
         """
         
@@ -50,7 +50,7 @@ class AddResourcesReq:
     def resources(self):
         r"""Gets the resources of this AddResourcesReq.
 
-        当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息
+        **参数解释**： 当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息。 当资源分组的资源层级为子维度时，不能为空。 **约束限制**： 包含的资源数量为1到1000。 
 
         :return: The resources of this AddResourcesReq.
         :rtype: list[:class:`huaweicloudsdkces.v2.Resource`]
@@ -61,7 +61,7 @@ class AddResourcesReq:
     def resources(self, resources):
         r"""Sets the resources of this AddResourcesReq.
 
-        当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息
+        **参数解释**： 当资源添加方式为手动创建、资源层级为子维度时，资源分组新增资源时只需传递新增的资源信息。 当资源分组的资源层级为子维度时，不能为空。 **约束限制**： 包含的资源数量为1到1000。 
 
         :param resources: The resources of this AddResourcesReq.
         :type resources: list[:class:`huaweicloudsdkces.v2.Resource`]
@@ -72,7 +72,7 @@ class AddResourcesReq:
     def product_resources(self):
         r"""Gets the product_resources of this AddResourcesReq.
 
-        [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递
+        **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递。 当资源分组的资源层级为云产品时，不能为空。 **约束限制**： 包含的资源数量为1到50。 
 
         :return: The product_resources of this AddResourcesReq.
         :rtype: list[:class:`huaweicloudsdkces.v2.ProductResource`]
@@ -83,7 +83,7 @@ class AddResourcesReq:
     def product_resources(self, product_resources):
         r"""Sets the product_resources of this AddResourcesReq.
 
-        [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递
+        **参数解释**： [天翼云、移动云不支持该字段。](tag:ctc,cmcc)当资源添加方式为手动创建、资源层级为云产品时，资源分组新增资源时需要将已有资源信息和新增的资源信息一起传递。 当资源分组的资源层级为云产品时，不能为空。 **约束限制**： 包含的资源数量为1到50。 
 
         :param product_resources: The product_resources of this AddResourcesReq.
         :type product_resources: list[:class:`huaweicloudsdkces.v2.ProductResource`]

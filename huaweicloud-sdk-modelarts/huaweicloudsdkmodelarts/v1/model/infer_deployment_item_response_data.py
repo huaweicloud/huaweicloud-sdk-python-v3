@@ -22,7 +22,7 @@ class InferDeploymentItemResponseData:
         'status': 'str',
         'lts_state': 'str',
         'mirror_traffic_enable': 'bool',
-        'mirror_traffic_weight': 'str',
+        'mirror_traffic_weight': 'int',
         'weight': 'int',
         'traffic_ratio': 'str',
         'pool_id': 'str',
@@ -30,7 +30,9 @@ class InferDeploymentItemResponseData:
         'deploy_type': 'str',
         'create_at': 'int',
         'update_at': 'int',
-        'frozen_infos': 'list[FrozenInfo]'
+        'frozen_infos': 'list[FrozenInfo]',
+        'async_scheduling': 'bool',
+        'scheduler_order': 'str'
     }
 
     attribute_map = {
@@ -49,10 +51,12 @@ class InferDeploymentItemResponseData:
         'deploy_type': 'deploy_type',
         'create_at': 'create_at',
         'update_at': 'update_at',
-        'frozen_infos': 'frozen_infos'
+        'frozen_infos': 'frozen_infos',
+        'async_scheduling': 'async_scheduling',
+        'scheduler_order': 'scheduler_order'
     }
 
-    def __init__(self, id=None, name=None, infer_name=None, service_group_name=None, status=None, lts_state=None, mirror_traffic_enable=None, mirror_traffic_weight=None, weight=None, traffic_ratio=None, pool_id=None, version=None, deploy_type=None, create_at=None, update_at=None, frozen_infos=None):
+    def __init__(self, id=None, name=None, infer_name=None, service_group_name=None, status=None, lts_state=None, mirror_traffic_enable=None, mirror_traffic_weight=None, weight=None, traffic_ratio=None, pool_id=None, version=None, deploy_type=None, create_at=None, update_at=None, frozen_infos=None, async_scheduling=None, scheduler_order=None):
         r"""InferDeploymentItemResponseData
 
         The model defined in huaweicloud sdk
@@ -72,7 +76,7 @@ class InferDeploymentItemResponseData:
         :param mirror_traffic_enable: **参数解释：** 是否开启镜像流量。 **取值范围：** 不涉及
         :type mirror_traffic_enable: bool
         :param mirror_traffic_weight: **参数解释：** 镜像流量权重。 **取值范围：** 50。
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         :param weight: **参数解释：** 权重百分比，分配到此模型的流量权重，仅当模型部署为在线服务时需要配置。 **取值范围：** [0, 100]。
         :type weight: int
         :param traffic_ratio: **参数解释：** 流量比例，单个部署实例预期接收用户的流量与总流量比值，是由流量权重配置和部署状态计算所得的值。 **取值范围：** 0.00%~100.00%。
@@ -89,6 +93,10 @@ class InferDeploymentItemResponseData:
         :type update_at: int
         :param frozen_infos: **参数解释：** 当服务或者部署被冻结时返回的冻结类型信息。
         :type frozen_infos: list[:class:`huaweicloudsdkmodelarts.v1.FrozenInfo`]
+        :param async_scheduling: **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+        :type async_scheduling: bool
+        :param scheduler_order: **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+        :type scheduler_order: str
         """
         
         
@@ -109,6 +117,8 @@ class InferDeploymentItemResponseData:
         self._create_at = None
         self._update_at = None
         self._frozen_infos = None
+        self._async_scheduling = None
+        self._scheduler_order = None
         self.discriminator = None
 
         if id is not None:
@@ -143,6 +153,10 @@ class InferDeploymentItemResponseData:
             self.update_at = update_at
         if frozen_infos is not None:
             self.frozen_infos = frozen_infos
+        if async_scheduling is not None:
+            self.async_scheduling = async_scheduling
+        if scheduler_order is not None:
+            self.scheduler_order = scheduler_order
 
     @property
     def id(self):
@@ -305,7 +319,7 @@ class InferDeploymentItemResponseData:
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :return: The mirror_traffic_weight of this InferDeploymentItemResponseData.
-        :rtype: str
+        :rtype: int
         """
         return self._mirror_traffic_weight
 
@@ -316,7 +330,7 @@ class InferDeploymentItemResponseData:
         **参数解释：** 镜像流量权重。 **取值范围：** 50。
 
         :param mirror_traffic_weight: The mirror_traffic_weight of this InferDeploymentItemResponseData.
-        :type mirror_traffic_weight: str
+        :type mirror_traffic_weight: int
         """
         self._mirror_traffic_weight = mirror_traffic_weight
 
@@ -495,6 +509,50 @@ class InferDeploymentItemResponseData:
         :type frozen_infos: list[:class:`huaweicloudsdkmodelarts.v1.FrozenInfo`]
         """
         self._frozen_infos = frozen_infos
+
+    @property
+    def async_scheduling(self):
+        r"""Gets the async_scheduling of this InferDeploymentItemResponseData.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :return: The async_scheduling of this InferDeploymentItemResponseData.
+        :rtype: bool
+        """
+        return self._async_scheduling
+
+    @async_scheduling.setter
+    def async_scheduling(self, async_scheduling):
+        r"""Sets the async_scheduling of this InferDeploymentItemResponseData.
+
+        **参数解释：** 资源等待策略开关，true为排队等待，false为立即结束。 **取值范围：** 不涉及。
+
+        :param async_scheduling: The async_scheduling of this InferDeploymentItemResponseData.
+        :type async_scheduling: bool
+        """
+        self._async_scheduling = async_scheduling
+
+    @property
+    def scheduler_order(self):
+        r"""Gets the scheduler_order of this InferDeploymentItemResponseData.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :return: The scheduler_order of this InferDeploymentItemResponseData.
+        :rtype: str
+        """
+        return self._scheduler_order
+
+    @scheduler_order.setter
+    def scheduler_order(self, scheduler_order):
+        r"""Sets the scheduler_order of this InferDeploymentItemResponseData.
+
+        **参数解释：** 排队序号，有值的时候表示在队列中的排队序号。-1表示排队数量超过20 **取值范围：** 不涉及。
+
+        :param scheduler_order: The scheduler_order of this InferDeploymentItemResponseData.
+        :type scheduler_order: str
+        """
+        self._scheduler_order = scheduler_order
 
     def to_dict(self):
         result = {}

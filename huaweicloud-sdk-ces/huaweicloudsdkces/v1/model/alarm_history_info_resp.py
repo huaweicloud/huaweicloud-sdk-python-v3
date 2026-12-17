@@ -63,29 +63,29 @@ class AlarmHistoryInfoResp:
 
         The model defined in huaweicloud sdk
 
-        :param alarm_id: **参数解释**： 告警规则的ID，如：al1603131199286dzxpqK3Ez。 **取值范围**： 字符串长度为24 
+        :param alarm_id: **参数解释**： 告警规则的ID，如：al260110T163723S8DUtBVrM。 **取值范围**： 字符串长度为24。 
         :type alarm_id: str
-        :param alarm_name: **参数解释**： 告警规则的名称，如：alarm-test01 **取值范围**： 字符串长度在 1 到 128 之间 
+        :param alarm_name: **参数解释**： 告警规则的名称，如：alarm-test01。 **取值范围**： 字符串长度在1到128之间。 
         :type alarm_name: str
-        :param alarm_description: **参数解释**： 告警规则的描述 **取值范围**： 字符串长度在 0 到 256 之间 
+        :param alarm_description: **参数解释**： 告警规则的描述。 **取值范围**： 字符串长度在0到256之间。 
         :type alarm_description: str
         :param metric: 
         :type metric: :class:`huaweicloudsdkces.v1.MetricInfoResp`
         :param condition: 
         :type condition: :class:`huaweicloudsdkces.v1.ConditionResp`
-        :param alarm_level: **参数解释**： 告警记录的告警级别。 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        :param alarm_level: **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
         :type alarm_level: int
-        :param alarm_type: **参数解释**： 告警规则类型 **取值范围**： 枚举值: - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        :param alarm_type: **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警。 - RESOURCE_GROUP：资源分组指标告警。 - MULTI_INSTANCE：指定资源指标告警。 - EVENT.SYS：系统事件告警。 - EVENT.CUSTOM：自定义事件告警。 - DNSHealthCheck：健康检查告警。 
         :type alarm_type: str
-        :param alarm_enabled: **参数解释**： 告警规则是否被启用 **取值范围**： 值为true或者false - true：开启 - false：关闭 
+        :param alarm_enabled: **参数解释**： 告警规则是否被启用。 **取值范围**： - true：开启 - false：关闭 
         :type alarm_enabled: bool
-        :param alarm_action_enabled: **参数解释**： 是否发送通知 **取值范围**： 值为true或者false - true：发送通知 - false：不发送通知 
+        :param alarm_action_enabled: **参数解释**： 是否发送通知。 **取值范围**： - true：发送通知。 - false：不发送通知。 
         :type alarm_action_enabled: bool
-        :param alarm_actions: **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        :param alarm_actions: **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         :type alarm_actions: list[list[NotificationResp]]
-        :param ok_actions: **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        :param ok_actions: **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         :type ok_actions: list[list[NotificationResp]]
-        :param insufficientdata_actions: **参数解释**： 数据不足时触发告警时，通知组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  } 
+        :param insufficientdata_actions: **参数解释**： 数据不足时触发告警时，联系组/主题订阅的信息。结构如下：{  \&quot;type\&quot;: \&quot;notification\&quot;, \&quot;notificationList\&quot;: [\&quot;urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\&quot;]  }。 
         :type insufficientdata_actions: list[list[NotificationResp]]
         :param update_time: **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒，如：1603131199000 **取值范围**： 不涉及 
         :type update_time: int
@@ -93,13 +93,13 @@ class AlarmHistoryInfoResp:
         :type enterprise_project_id: str
         :param trigger_time: **参数解释**： 计算出该条告警历史的时间，UNIX时间戳，单位毫秒，如：1603131199469 **取值范围**： 不涉及 
         :type trigger_time: int
-        :param alarm_status: **参数解释**： 告警规则的状态 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
+        :param alarm_status: **参数解释**： 告警规则的状态 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
         :type alarm_status: str
         :param datapoints: **参数解释**： 计算出该条告警历史的资源监控数据的一组数据上报时间和监控数值 
         :type datapoints: list[:class:`huaweicloudsdkces.v1.DataPointForAlarmHistoryResp`]
         :param additional_info: 
         :type additional_info: :class:`huaweicloudsdkces.v1.AdditionalInfoResp`
-        :param notification_manner: **参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 
+        :param notification_manner: **参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 
         :type notification_manner: str
         """
         
@@ -169,7 +169,7 @@ class AlarmHistoryInfoResp:
     def alarm_id(self):
         r"""Gets the alarm_id of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的ID，如：al1603131199286dzxpqK3Ez。 **取值范围**： 字符串长度为24 
+        **参数解释**： 告警规则的ID，如：al260110T163723S8DUtBVrM。 **取值范围**： 字符串长度为24。 
 
         :return: The alarm_id of this AlarmHistoryInfoResp.
         :rtype: str
@@ -180,7 +180,7 @@ class AlarmHistoryInfoResp:
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的ID，如：al1603131199286dzxpqK3Ez。 **取值范围**： 字符串长度为24 
+        **参数解释**： 告警规则的ID，如：al260110T163723S8DUtBVrM。 **取值范围**： 字符串长度为24。 
 
         :param alarm_id: The alarm_id of this AlarmHistoryInfoResp.
         :type alarm_id: str
@@ -191,7 +191,7 @@ class AlarmHistoryInfoResp:
     def alarm_name(self):
         r"""Gets the alarm_name of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的名称，如：alarm-test01 **取值范围**： 字符串长度在 1 到 128 之间 
+        **参数解释**： 告警规则的名称，如：alarm-test01。 **取值范围**： 字符串长度在1到128之间。 
 
         :return: The alarm_name of this AlarmHistoryInfoResp.
         :rtype: str
@@ -202,7 +202,7 @@ class AlarmHistoryInfoResp:
     def alarm_name(self, alarm_name):
         r"""Sets the alarm_name of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的名称，如：alarm-test01 **取值范围**： 字符串长度在 1 到 128 之间 
+        **参数解释**： 告警规则的名称，如：alarm-test01。 **取值范围**： 字符串长度在1到128之间。 
 
         :param alarm_name: The alarm_name of this AlarmHistoryInfoResp.
         :type alarm_name: str
@@ -213,7 +213,7 @@ class AlarmHistoryInfoResp:
     def alarm_description(self):
         r"""Gets the alarm_description of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的描述 **取值范围**： 字符串长度在 0 到 256 之间 
+        **参数解释**： 告警规则的描述。 **取值范围**： 字符串长度在0到256之间。 
 
         :return: The alarm_description of this AlarmHistoryInfoResp.
         :rtype: str
@@ -224,7 +224,7 @@ class AlarmHistoryInfoResp:
     def alarm_description(self, alarm_description):
         r"""Sets the alarm_description of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的描述 **取值范围**： 字符串长度在 0 到 256 之间 
+        **参数解释**： 告警规则的描述。 **取值范围**： 字符串长度在0到256之间。 
 
         :param alarm_description: The alarm_description of this AlarmHistoryInfoResp.
         :type alarm_description: str
@@ -271,7 +271,7 @@ class AlarmHistoryInfoResp:
     def alarm_level(self):
         r"""Gets the alarm_level of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警记录的告警级别。 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :return: The alarm_level of this AlarmHistoryInfoResp.
         :rtype: int
@@ -282,7 +282,7 @@ class AlarmHistoryInfoResp:
     def alarm_level(self, alarm_level):
         r"""Sets the alarm_level of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警记录的告警级别。 **取值范围**： 枚举值： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警记录的告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :param alarm_level: The alarm_level of this AlarmHistoryInfoResp.
         :type alarm_level: int
@@ -293,7 +293,7 @@ class AlarmHistoryInfoResp:
     def alarm_type(self):
         r"""Gets the alarm_type of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则类型 **取值范围**： 枚举值: - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警。 - RESOURCE_GROUP：资源分组指标告警。 - MULTI_INSTANCE：指定资源指标告警。 - EVENT.SYS：系统事件告警。 - EVENT.CUSTOM：自定义事件告警。 - DNSHealthCheck：健康检查告警。 
 
         :return: The alarm_type of this AlarmHistoryInfoResp.
         :rtype: str
@@ -304,7 +304,7 @@ class AlarmHistoryInfoResp:
     def alarm_type(self, alarm_type):
         r"""Sets the alarm_type of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则类型 **取值范围**： 枚举值: - ALL_INSTANCE：全部资源指标告警 - RESOURCE_GROUP：资源分组指标告警 - MULTI_INSTANCE：指定资源指标告警 - EVENT.SYS：系统事件告警 - EVENT.CUSTOM：自定义事件告警 - DNSHealthCheck：健康检查告警 
+        **参数解释**： 告警规则类型。 **取值范围**： - ALL_INSTANCE：全部资源指标告警。 - RESOURCE_GROUP：资源分组指标告警。 - MULTI_INSTANCE：指定资源指标告警。 - EVENT.SYS：系统事件告警。 - EVENT.CUSTOM：自定义事件告警。 - DNSHealthCheck：健康检查告警。 
 
         :param alarm_type: The alarm_type of this AlarmHistoryInfoResp.
         :type alarm_type: str
@@ -315,7 +315,7 @@ class AlarmHistoryInfoResp:
     def alarm_enabled(self):
         r"""Gets the alarm_enabled of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则是否被启用 **取值范围**： 值为true或者false - true：开启 - false：关闭 
+        **参数解释**： 告警规则是否被启用。 **取值范围**： - true：开启 - false：关闭 
 
         :return: The alarm_enabled of this AlarmHistoryInfoResp.
         :rtype: bool
@@ -326,7 +326,7 @@ class AlarmHistoryInfoResp:
     def alarm_enabled(self, alarm_enabled):
         r"""Sets the alarm_enabled of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则是否被启用 **取值范围**： 值为true或者false - true：开启 - false：关闭 
+        **参数解释**： 告警规则是否被启用。 **取值范围**： - true：开启 - false：关闭 
 
         :param alarm_enabled: The alarm_enabled of this AlarmHistoryInfoResp.
         :type alarm_enabled: bool
@@ -337,7 +337,7 @@ class AlarmHistoryInfoResp:
     def alarm_action_enabled(self):
         r"""Gets the alarm_action_enabled of this AlarmHistoryInfoResp.
 
-        **参数解释**： 是否发送通知 **取值范围**： 值为true或者false - true：发送通知 - false：不发送通知 
+        **参数解释**： 是否发送通知。 **取值范围**： - true：发送通知。 - false：不发送通知。 
 
         :return: The alarm_action_enabled of this AlarmHistoryInfoResp.
         :rtype: bool
@@ -348,7 +348,7 @@ class AlarmHistoryInfoResp:
     def alarm_action_enabled(self, alarm_action_enabled):
         r"""Sets the alarm_action_enabled of this AlarmHistoryInfoResp.
 
-        **参数解释**： 是否发送通知 **取值范围**： 值为true或者false - true：发送通知 - false：不发送通知 
+        **参数解释**： 是否发送通知。 **取值范围**： - true：发送通知。 - false：不发送通知。 
 
         :param alarm_action_enabled: The alarm_action_enabled of this AlarmHistoryInfoResp.
         :type alarm_action_enabled: bool
@@ -359,7 +359,7 @@ class AlarmHistoryInfoResp:
     def alarm_actions(self):
         r"""Gets the alarm_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :return: The alarm_actions of this AlarmHistoryInfoResp.
         :rtype: list[list[NotificationResp]]
@@ -370,7 +370,7 @@ class AlarmHistoryInfoResp:
     def alarm_actions(self, alarm_actions):
         r"""Sets the alarm_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :param alarm_actions: The alarm_actions of this AlarmHistoryInfoResp.
         :type alarm_actions: list[list[NotificationResp]]
@@ -381,7 +381,7 @@ class AlarmHistoryInfoResp:
     def ok_actions(self):
         r"""Gets the ok_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :return: The ok_actions of this AlarmHistoryInfoResp.
         :rtype: list[list[NotificationResp]]
@@ -392,7 +392,7 @@ class AlarmHistoryInfoResp:
     def ok_actions(self, ok_actions):
         r"""Sets the ok_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警恢复时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 告警恢复时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :param ok_actions: The ok_actions of this AlarmHistoryInfoResp.
         :type ok_actions: list[list[NotificationResp]]
@@ -403,7 +403,7 @@ class AlarmHistoryInfoResp:
     def insufficientdata_actions(self):
         r"""Gets the insufficientdata_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 数据不足时触发告警时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 数据不足时触发告警时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :return: The insufficientdata_actions of this AlarmHistoryInfoResp.
         :rtype: list[list[NotificationResp]]
@@ -414,7 +414,7 @@ class AlarmHistoryInfoResp:
     def insufficientdata_actions(self, insufficientdata_actions):
         r"""Sets the insufficientdata_actions of this AlarmHistoryInfoResp.
 
-        **参数解释**： 数据不足时触发告警时，通知组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  } 
+        **参数解释**： 数据不足时触发告警时，联系组/主题订阅的信息。结构如下：{  \"type\": \"notification\", \"notificationList\": [\"urn:smn:southchina:68438a86d98e427e907e0097b7e35d47:sd\"]  }。 
 
         :param insufficientdata_actions: The insufficientdata_actions of this AlarmHistoryInfoResp.
         :type insufficientdata_actions: list[list[NotificationResp]]
@@ -491,7 +491,7 @@ class AlarmHistoryInfoResp:
     def alarm_status(self):
         r"""Gets the alarm_status of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的状态 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
+        **参数解释**： 告警规则的状态 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
 
         :return: The alarm_status of this AlarmHistoryInfoResp.
         :rtype: str
@@ -502,7 +502,7 @@ class AlarmHistoryInfoResp:
     def alarm_status(self, alarm_status):
         r"""Sets the alarm_status of this AlarmHistoryInfoResp.
 
-        **参数解释**： 告警规则的状态 **取值范围**： 枚举值： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
+        **参数解释**： 告警规则的状态 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 - invalid：已失效 
 
         :param alarm_status: The alarm_status of this AlarmHistoryInfoResp.
         :type alarm_status: str
@@ -553,7 +553,7 @@ class AlarmHistoryInfoResp:
     def notification_manner(self):
         r"""Gets the notification_manner of this AlarmHistoryInfoResp.
 
-        **参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 
+        **参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 
 
         :return: The notification_manner of this AlarmHistoryInfoResp.
         :rtype: str
@@ -564,7 +564,7 @@ class AlarmHistoryInfoResp:
     def notification_manner(self, notification_manner):
         r"""Sets the notification_manner of this AlarmHistoryInfoResp.
 
-        **参数解释** 通知方式 **取值范围**： 枚举值： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：通知组 - TOPIC_SUBSCRIPTION：主题订阅 
+        **参数解释**： 通知方式 **取值范围**： - NOTIFICATION_POLICY：通知策略 - NOTIFICATION_GROUP：联系组 - TOPIC_SUBSCRIPTION：主题订阅 
 
         :param notification_manner: The notification_manner of this AlarmHistoryInfoResp.
         :type notification_manner: str

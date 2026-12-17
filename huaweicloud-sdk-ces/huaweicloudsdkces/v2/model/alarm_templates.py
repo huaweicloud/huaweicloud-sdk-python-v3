@@ -35,15 +35,15 @@ class AlarmTemplates:
 
         The model defined in huaweicloud sdk
 
-        :param template_id: **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        :param template_id: **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
         :type template_id: str
-        :param template_name: **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        :param template_name: **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
         :type template_name: str
         :param template_type: 
         :type template_type: :class:`huaweicloudsdkces.v2.TemplateType`
-        :param create_time: **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        :param create_time: **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
         :type create_time: datetime
-        :param template_description: **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        :param template_description: **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
         :type template_description: str
         """
         
@@ -67,7 +67,7 @@ class AlarmTemplates:
     def template_id(self):
         r"""Gets the template_id of this AlarmTemplates.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
 
         :return: The template_id of this AlarmTemplates.
         :rtype: str
@@ -78,7 +78,7 @@ class AlarmTemplates:
     def template_id(self, template_id):
         r"""Sets the template_id of this AlarmTemplates.
 
-        **参数解释**： 告警模板的ID。     **约束限制**： 不涉及。 **取值范围**： 以at开头，后跟字母、数字，长度为[2,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的ID。 **取值范围**： 以at开头，后跟字母、数字，长度为2到64个字符。 
 
         :param template_id: The template_id of this AlarmTemplates.
         :type template_id: str
@@ -89,7 +89,7 @@ class AlarmTemplates:
     def template_name(self):
         r"""Gets the template_name of this AlarmTemplates.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
 
         :return: The template_name of this AlarmTemplates.
         :rtype: str
@@ -100,7 +100,7 @@ class AlarmTemplates:
     def template_name(self, template_name):
         r"""Sets the template_name of this AlarmTemplates.
 
-        **参数解释**： 告警模板的名称。 **约束限制**： 不涉及。 **取值范围**： 以字母或汉字开头，可包含字母、数字、汉字、_、-，长度为[1,128]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警模板的名称。 **取值范围**： 可包含字母、数字、汉字、_、-、(、)、.、空格，长度为1到128个字符。 
 
         :param template_name: The template_name of this AlarmTemplates.
         :type template_name: str
@@ -129,7 +129,7 @@ class AlarmTemplates:
     def create_time(self):
         r"""Gets the create_time of this AlarmTemplates.
 
-        **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
 
         :return: The create_time of this AlarmTemplates.
         :rtype: datetime
@@ -140,7 +140,7 @@ class AlarmTemplates:
     def create_time(self, create_time):
         r"""Sets the create_time of this AlarmTemplates.
 
-        **参数解释**： 告警模板的创建时间 **取值范围**： 不涉及。 
+        **参数解释**： 告警模板的创建时间 2006-01-02T15:04:05.000Z **取值范围**： 不涉及。 
 
         :param create_time: The create_time of this AlarmTemplates.
         :type create_time: datetime
@@ -151,7 +151,7 @@ class AlarmTemplates:
     def template_description(self):
         r"""Gets the template_description of this AlarmTemplates.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
 
         :return: The template_description of this AlarmTemplates.
         :rtype: str
@@ -162,7 +162,7 @@ class AlarmTemplates:
     def template_description(self, template_description):
         r"""Sets the template_description of this AlarmTemplates.
 
-        **参数解释**： 告警模板的描述     **约束限制**： 不涉及。 **取值范围**： 长度范围[0,256]。          **默认取值**： 空字符串。 
+        **参数解释**： 告警模板的描述。 **取值范围**： 长度范围0到256。 
 
         :param template_description: The template_description of this AlarmTemplates.
         :type template_description: str

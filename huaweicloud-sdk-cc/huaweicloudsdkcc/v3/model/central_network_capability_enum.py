@@ -11,6 +11,7 @@ class CentralNetworkCapabilityEnum:
     CENTRAL_NETWORK_IS_SUPPORT_ENTERPRISE_PROJECT = "central-network.is-support-enterprise-project"
     CENTRAL_NETWORK_IS_SUPPORT_TAG = "central-network.is-support-tag"
     CENTRAL_NETWORK_IS_SUPPORT_CUSTOM_ER_TABLE = "central-network.is-support-custom-er-table"
+    CENTRAL_NETWORK_IS_SUPPORT_HIDE_POLICY = "central-network.is-support-hide-policy"
     CONNECTION_BANDWIDTH_SIZE_RANGE = "connection-bandwidth.size-range"
     CONNECTION_BANDWIDTH_CHARGE_MODE = "connection-bandwidth.charge-mode"
     CONNECTION_BANDWIDTH_FREE_LINE = "connection-bandwidth.free-line"

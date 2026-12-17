@@ -30,9 +30,9 @@ class ListNotificationMaskResourcesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param resources: **参数解释**： 通知屏蔽资源列表 
+        :param resources: **参数解释**： 通知屏蔽资源列表。 
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourceResp`]
-        :param count: **参数解释**： 资源总数 **取值范围**： [0,100] 
+        :param count: **参数解释**： 资源总数。 **取值范围**： 0到100之间的整数。 
         :type count: int
         """
         
@@ -51,7 +51,7 @@ class ListNotificationMaskResourcesResponse(SdkResponse):
     def resources(self):
         r"""Gets the resources of this ListNotificationMaskResourcesResponse.
 
-        **参数解释**： 通知屏蔽资源列表 
+        **参数解释**： 通知屏蔽资源列表。 
 
         :return: The resources of this ListNotificationMaskResourcesResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.ResourceResp`]
@@ -62,7 +62,7 @@ class ListNotificationMaskResourcesResponse(SdkResponse):
     def resources(self, resources):
         r"""Sets the resources of this ListNotificationMaskResourcesResponse.
 
-        **参数解释**： 通知屏蔽资源列表 
+        **参数解释**： 通知屏蔽资源列表。 
 
         :param resources: The resources of this ListNotificationMaskResourcesResponse.
         :type resources: list[:class:`huaweicloudsdkces.v2.ResourceResp`]
@@ -73,7 +73,7 @@ class ListNotificationMaskResourcesResponse(SdkResponse):
     def count(self):
         r"""Gets the count of this ListNotificationMaskResourcesResponse.
 
-        **参数解释**： 资源总数 **取值范围**： [0,100] 
+        **参数解释**： 资源总数。 **取值范围**： 0到100之间的整数。 
 
         :return: The count of this ListNotificationMaskResourcesResponse.
         :rtype: int
@@ -84,7 +84,7 @@ class ListNotificationMaskResourcesResponse(SdkResponse):
     def count(self, count):
         r"""Sets the count of this ListNotificationMaskResourcesResponse.
 
-        **参数解释**： 资源总数 **取值范围**： [0,100] 
+        **参数解释**： 资源总数。 **取值范围**： 0到100之间的整数。 
 
         :param count: The count of this ListNotificationMaskResourcesResponse.
         :type count: int

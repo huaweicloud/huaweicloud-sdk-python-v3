@@ -28,7 +28,7 @@ class BatchDeleteNotificationMasksResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param notification_mask_ids: 删除成功的屏蔽规则ID
+        :param notification_mask_ids: **参数解释**： 删除成功的屏蔽规则ID 
         :type notification_mask_ids: list[str]
         """
         
@@ -44,7 +44,7 @@ class BatchDeleteNotificationMasksResponse(SdkResponse):
     def notification_mask_ids(self):
         r"""Gets the notification_mask_ids of this BatchDeleteNotificationMasksResponse.
 
-        删除成功的屏蔽规则ID
+        **参数解释**： 删除成功的屏蔽规则ID 
 
         :return: The notification_mask_ids of this BatchDeleteNotificationMasksResponse.
         :rtype: list[str]
@@ -55,7 +55,7 @@ class BatchDeleteNotificationMasksResponse(SdkResponse):
     def notification_mask_ids(self, notification_mask_ids):
         r"""Sets the notification_mask_ids of this BatchDeleteNotificationMasksResponse.
 
-        删除成功的屏蔽规则ID
+        **参数解释**： 删除成功的屏蔽规则ID 
 
         :param notification_mask_ids: The notification_mask_ids of this BatchDeleteNotificationMasksResponse.
         :type notification_mask_ids: list[str]

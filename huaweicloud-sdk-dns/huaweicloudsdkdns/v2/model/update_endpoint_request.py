@@ -29,7 +29,7 @@ class UpdateEndpointRequest:
 
         The model defined in huaweicloud sdk
 
-        :param endpoint_id: 终端节点ID。
+        :param endpoint_id: **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type endpoint_id: str
         :param body: Body of the UpdateEndpointRequest
         :type body: :class:`huaweicloudsdkdns.v2.UpdateEndpointRequestBody`
@@ -49,7 +49,7 @@ class UpdateEndpointRequest:
     def endpoint_id(self):
         r"""Gets the endpoint_id of this UpdateEndpointRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The endpoint_id of this UpdateEndpointRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class UpdateEndpointRequest:
     def endpoint_id(self, endpoint_id):
         r"""Sets the endpoint_id of this UpdateEndpointRequest.
 
-        终端节点ID。
+        **参数解释：** 终端节点ID。 获取方式：通过查询终端节点列表（ListEndpoints）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param endpoint_id: The endpoint_id of this UpdateEndpointRequest.
         :type endpoint_id: str

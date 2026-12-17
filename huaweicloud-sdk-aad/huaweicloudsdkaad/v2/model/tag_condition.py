@@ -29,9 +29,9 @@ class TagCondition:
 
         The model defined in huaweicloud sdk
 
-        :param category: 防护动作
+        :param category: 用户标识字段，其值固定为referer。
         :type category: str
-        :param contents: 字段内容
+        :param contents: 用户标识字段内容。
         :type contents: list[str]
         """
         
@@ -50,7 +50,7 @@ class TagCondition:
     def category(self):
         r"""Gets the category of this TagCondition.
 
-        防护动作
+        用户标识字段，其值固定为referer。
 
         :return: The category of this TagCondition.
         :rtype: str
@@ -61,7 +61,7 @@ class TagCondition:
     def category(self, category):
         r"""Sets the category of this TagCondition.
 
-        防护动作
+        用户标识字段，其值固定为referer。
 
         :param category: The category of this TagCondition.
         :type category: str
@@ -72,7 +72,7 @@ class TagCondition:
     def contents(self):
         r"""Gets the contents of this TagCondition.
 
-        字段内容
+        用户标识字段内容。
 
         :return: The contents of this TagCondition.
         :rtype: list[str]
@@ -83,7 +83,7 @@ class TagCondition:
     def contents(self, contents):
         r"""Sets the contents of this TagCondition.
 
-        字段内容
+        用户标识字段内容。
 
         :param contents: The contents of this TagCondition.
         :type contents: list[str]

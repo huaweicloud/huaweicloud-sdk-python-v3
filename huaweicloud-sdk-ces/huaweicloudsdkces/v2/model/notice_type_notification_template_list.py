@@ -31,11 +31,11 @@ class NoticeTypeNotificationTemplateList:
 
         The model defined in huaweicloud sdk
 
-        :param notice_type: 通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)
+        :param notice_type: **参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 
         :type notice_type: str
-        :param alarm_notification_template_id: **参数解释**： 通知模板id **约束限制**： 不涉及。 **取值范围**： 长度为[3,64]个字符。 **默认取值**： 不涉及 
+        :param alarm_notification_template_id: **参数解释**： 通知模板ID。 **约束限制**： 不涉及。 **取值范围**： 长度为3到64个字符。 **默认取值**： 不涉及 
         :type alarm_notification_template_id: str
-        :param alarm_notification_template_name: **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为[1,200]个字符。 **默认取值**： 不涉及 
+        :param alarm_notification_template_name: **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为1到200个字符。 **默认取值**： 不涉及 
         :type alarm_notification_template_name: str
         """
         
@@ -55,7 +55,7 @@ class NoticeTypeNotificationTemplateList:
     def notice_type(self):
         r"""Gets the notice_type of this NoticeTypeNotificationTemplateList.
 
-        通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)
+        **参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 
 
         :return: The notice_type of this NoticeTypeNotificationTemplateList.
         :rtype: str
@@ -66,7 +66,7 @@ class NoticeTypeNotificationTemplateList:
     def notice_type(self, notice_type):
         r"""Sets the notice_type of this NoticeTypeNotificationTemplateList.
 
-        通知类型, sms(短信)/email/http(s)/smn/welink/dingding(钉钉)/wechat(微信)/feishu(飞书)/wecomgroup(微信企业版)
+        **参数解释**： 通知类型 **约束限制**： 不涉及。 **取值范围**： - sms:短信 - email: 邮件 - http(s)：http或者https - smn：SMN - welink：Welink - dingding：钉钉 - wechat：企业微信 - feishu：飞书: **默认取值**： 不涉及 
 
         :param notice_type: The notice_type of this NoticeTypeNotificationTemplateList.
         :type notice_type: str
@@ -77,7 +77,7 @@ class NoticeTypeNotificationTemplateList:
     def alarm_notification_template_id(self):
         r"""Gets the alarm_notification_template_id of this NoticeTypeNotificationTemplateList.
 
-        **参数解释**： 通知模板id **约束限制**： 不涉及。 **取值范围**： 长度为[3,64]个字符。 **默认取值**： 不涉及 
+        **参数解释**： 通知模板ID。 **约束限制**： 不涉及。 **取值范围**： 长度为3到64个字符。 **默认取值**： 不涉及 
 
         :return: The alarm_notification_template_id of this NoticeTypeNotificationTemplateList.
         :rtype: str
@@ -88,7 +88,7 @@ class NoticeTypeNotificationTemplateList:
     def alarm_notification_template_id(self, alarm_notification_template_id):
         r"""Sets the alarm_notification_template_id of this NoticeTypeNotificationTemplateList.
 
-        **参数解释**： 通知模板id **约束限制**： 不涉及。 **取值范围**： 长度为[3,64]个字符。 **默认取值**： 不涉及 
+        **参数解释**： 通知模板ID。 **约束限制**： 不涉及。 **取值范围**： 长度为3到64个字符。 **默认取值**： 不涉及 
 
         :param alarm_notification_template_id: The alarm_notification_template_id of this NoticeTypeNotificationTemplateList.
         :type alarm_notification_template_id: str
@@ -99,7 +99,7 @@ class NoticeTypeNotificationTemplateList:
     def alarm_notification_template_name(self):
         r"""Gets the alarm_notification_template_name of this NoticeTypeNotificationTemplateList.
 
-        **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为[1,200]个字符。 **默认取值**： 不涉及 
+        **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为1到200个字符。 **默认取值**： 不涉及 
 
         :return: The alarm_notification_template_name of this NoticeTypeNotificationTemplateList.
         :rtype: str
@@ -110,7 +110,7 @@ class NoticeTypeNotificationTemplateList:
     def alarm_notification_template_name(self, alarm_notification_template_name):
         r"""Sets the alarm_notification_template_name of this NoticeTypeNotificationTemplateList.
 
-        **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为[1,200]个字符。 **默认取值**： 不涉及 
+        **参数解释**： 通知模板名 **约束限制**： 不涉及。 **取值范围**： 长度为1到200个字符。 **默认取值**： 不涉及 
 
         :param alarm_notification_template_name: The alarm_notification_template_name of this NoticeTypeNotificationTemplateList.
         :type alarm_notification_template_name: str

@@ -41,17 +41,17 @@ class IpaddressesData:
 
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_DELETE：删除中 - ERROR：失败
         :type status: str
-        :param id: 终端节点的ID，UUID形式的一个资源标识。
+        :param id: **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
         :type id: str
-        :param ip: IP地址信息。
+        :param ip: **参数解释：** IP地址信息。 **取值范围：** 不涉及。
         :type ip: str
-        :param create_time: 创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param create_time: **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type create_time: str
-        :param update_time: 更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。
+        :param update_time: **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type update_time: str
-        :param subnet_id: 子网ID。
+        :param subnet_id: **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
         :type subnet_id: str
-        :param error_info: 错误信息。
+        :param error_info: **参数解释：** 错误信息。 **取值范围：** 不涉及。
         :type error_info: str
         """
         
@@ -107,7 +107,7 @@ class IpaddressesData:
     def id(self):
         r"""Gets the id of this IpaddressesData.
 
-        终端节点的ID，UUID形式的一个资源标识。
+        **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
 
         :return: The id of this IpaddressesData.
         :rtype: str
@@ -118,7 +118,7 @@ class IpaddressesData:
     def id(self, id):
         r"""Sets the id of this IpaddressesData.
 
-        终端节点的ID，UUID形式的一个资源标识。
+        **参数解释：** 终端节点的ID。 **取值范围：** 不涉及。
 
         :param id: The id of this IpaddressesData.
         :type id: str
@@ -129,7 +129,7 @@ class IpaddressesData:
     def ip(self):
         r"""Gets the ip of this IpaddressesData.
 
-        IP地址信息。
+        **参数解释：** IP地址信息。 **取值范围：** 不涉及。
 
         :return: The ip of this IpaddressesData.
         :rtype: str
@@ -140,7 +140,7 @@ class IpaddressesData:
     def ip(self, ip):
         r"""Sets the ip of this IpaddressesData.
 
-        IP地址信息。
+        **参数解释：** IP地址信息。 **取值范围：** 不涉及。
 
         :param ip: The ip of this IpaddressesData.
         :type ip: str
@@ -151,7 +151,7 @@ class IpaddressesData:
     def create_time(self):
         r"""Gets the create_time of this IpaddressesData.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The create_time of this IpaddressesData.
         :rtype: str
@@ -162,7 +162,7 @@ class IpaddressesData:
     def create_time(self, create_time):
         r"""Sets the create_time of this IpaddressesData.
 
-        创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param create_time: The create_time of this IpaddressesData.
         :type create_time: str
@@ -173,7 +173,7 @@ class IpaddressesData:
     def update_time(self):
         r"""Gets the update_time of this IpaddressesData.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The update_time of this IpaddressesData.
         :rtype: str
@@ -184,7 +184,7 @@ class IpaddressesData:
     def update_time(self, update_time):
         r"""Sets the update_time of this IpaddressesData.
 
-        更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。
+        **参数解释：** 更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param update_time: The update_time of this IpaddressesData.
         :type update_time: str
@@ -195,7 +195,7 @@ class IpaddressesData:
     def subnet_id(self):
         r"""Gets the subnet_id of this IpaddressesData.
 
-        子网ID。
+        **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
 
         :return: The subnet_id of this IpaddressesData.
         :rtype: str
@@ -206,7 +206,7 @@ class IpaddressesData:
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this IpaddressesData.
 
-        子网ID。
+        **参数解释：** IPv4子网ID。 **取值范围：** 不涉及。
 
         :param subnet_id: The subnet_id of this IpaddressesData.
         :type subnet_id: str
@@ -217,7 +217,7 @@ class IpaddressesData:
     def error_info(self):
         r"""Gets the error_info of this IpaddressesData.
 
-        错误信息。
+        **参数解释：** 错误信息。 **取值范围：** 不涉及。
 
         :return: The error_info of this IpaddressesData.
         :rtype: str
@@ -228,7 +228,7 @@ class IpaddressesData:
     def error_info(self, error_info):
         r"""Sets the error_info of this IpaddressesData.
 
-        错误信息。
+        **参数解释：** 错误信息。 **取值范围：** 不涉及。
 
         :param error_info: The error_info of this IpaddressesData.
         :type error_info: str

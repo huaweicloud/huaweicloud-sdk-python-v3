@@ -29,7 +29,7 @@ class UpdateResolverRuleRequest:
 
         The model defined in huaweicloud sdk
 
-        :param resolverrule_id: 转发规则ID。
+        :param resolverrule_id: **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type resolverrule_id: str
         :param body: Body of the UpdateResolverRuleRequest
         :type body: :class:`huaweicloudsdkdns.v2.UpdateResolverRuleRequestBody`
@@ -49,7 +49,7 @@ class UpdateResolverRuleRequest:
     def resolverrule_id(self):
         r"""Gets the resolverrule_id of this UpdateResolverRuleRequest.
 
-        转发规则ID。
+        **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The resolverrule_id of this UpdateResolverRuleRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class UpdateResolverRuleRequest:
     def resolverrule_id(self, resolverrule_id):
         r"""Sets the resolverrule_id of this UpdateResolverRuleRequest.
 
-        转发规则ID。
+        **参数解释：** 转发规则ID。 获取方式：通过查询解析器转发规则列表（ListResolverRules）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param resolverrule_id: The resolverrule_id of this UpdateResolverRuleRequest.
         :type resolverrule_id: str

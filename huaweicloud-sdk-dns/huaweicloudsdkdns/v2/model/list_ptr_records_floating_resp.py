@@ -45,25 +45,25 @@ class ListPtrRecordsFloatingResp:
 
         The model defined in huaweicloud sdk
 
-        :param id: 反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        :param id: **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
         :type id: str
-        :param ptrdname: 反向解析记录对应的域名。
+        :param ptrdname: **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
         :type ptrdname: str
-        :param description: 对反向解析记录的描述。
+        :param description: **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
         :type description: str
-        :param ttl: 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        :param ttl: **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 不涉及。
         :type ttl: int
-        :param address: 弹性公网IP的IP地址。
+        :param address: **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
         :type address: str
         :param status: **参数解释：** 资源状态。 **取值范围：** - ACTIVE：正常 - PENDING_CREATE：创建中 - PENDING_UPDATE：更新中 - PENDING_DELETE：删除中 - PENDING_FREEZE：冻结中 - FREEZE：冻结 - ILLEGAL：违规冻结 - POLICE：公安冻结 - ERROR：失败
         :type status: str
-        :param action: 对该资源的当前操作。  取值范围：CREATE，UPDATE，DELETE，NONE。 CREATE：表示创建，UPDATE：表示更新，DELETE：表示删除，NONE：表示无操作
+        :param action: **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
         :type action: str
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
         :param tags: **参数解释：** 资源标签。 **取值范围：** 不涉及。
         :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
-        :param enterprise_project_id: 反向解析关联的企业项目ID，长度不超过36个字符。
+        :param enterprise_project_id: **参数解释：** 资源所属的企业项目ID。 **取值范围：** 长度不超过36个字符。
         :type enterprise_project_id: str
         """
         
@@ -106,7 +106,7 @@ class ListPtrRecordsFloatingResp:
     def id(self):
         r"""Gets the id of this ListPtrRecordsFloatingResp.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :return: The id of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -117,7 +117,7 @@ class ListPtrRecordsFloatingResp:
     def id(self, id):
         r"""Sets the id of this ListPtrRecordsFloatingResp.
 
-        反向解析记录的ID，格式形如{region}:{floatingip_id}。
+        **参数解释：** 反向解析记录的ID。 **取值范围：** 格式形如{region}:{floatingip_id}。
 
         :param id: The id of this ListPtrRecordsFloatingResp.
         :type id: str
@@ -128,7 +128,7 @@ class ListPtrRecordsFloatingResp:
     def ptrdname(self):
         r"""Gets the ptrdname of this ListPtrRecordsFloatingResp.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :return: The ptrdname of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -139,7 +139,7 @@ class ListPtrRecordsFloatingResp:
     def ptrdname(self, ptrdname):
         r"""Sets the ptrdname of this ListPtrRecordsFloatingResp.
 
-        反向解析记录对应的域名。
+        **参数解释：** 反向解析记录对应的域名。 **取值范围：** 不涉及。
 
         :param ptrdname: The ptrdname of this ListPtrRecordsFloatingResp.
         :type ptrdname: str
@@ -150,7 +150,7 @@ class ListPtrRecordsFloatingResp:
     def description(self):
         r"""Gets the description of this ListPtrRecordsFloatingResp.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :return: The description of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -161,7 +161,7 @@ class ListPtrRecordsFloatingResp:
     def description(self, description):
         r"""Sets the description of this ListPtrRecordsFloatingResp.
 
-        对反向解析记录的描述。
+        **参数解释：** 对反向解析记录的描述。 **取值范围：** 不涉及。
 
         :param description: The description of this ListPtrRecordsFloatingResp.
         :type description: str
@@ -172,7 +172,7 @@ class ListPtrRecordsFloatingResp:
     def ttl(self):
         r"""Gets the ttl of this ListPtrRecordsFloatingResp.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 不涉及。
 
         :return: The ttl of this ListPtrRecordsFloatingResp.
         :rtype: int
@@ -183,7 +183,7 @@ class ListPtrRecordsFloatingResp:
     def ttl(self, ttl):
         r"""Sets the ttl of this ListPtrRecordsFloatingResp.
 
-        反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。
+        **参数解释：** 反向解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。 **取值范围：** 不涉及。
 
         :param ttl: The ttl of this ListPtrRecordsFloatingResp.
         :type ttl: int
@@ -194,7 +194,7 @@ class ListPtrRecordsFloatingResp:
     def address(self):
         r"""Gets the address of this ListPtrRecordsFloatingResp.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :return: The address of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -205,7 +205,7 @@ class ListPtrRecordsFloatingResp:
     def address(self, address):
         r"""Sets the address of this ListPtrRecordsFloatingResp.
 
-        弹性公网IP的IP地址。
+        **参数解释：** 弹性公网IP的IP地址。 **取值范围：** 不涉及。
 
         :param address: The address of this ListPtrRecordsFloatingResp.
         :type address: str
@@ -238,7 +238,7 @@ class ListPtrRecordsFloatingResp:
     def action(self):
         r"""Gets the action of this ListPtrRecordsFloatingResp.
 
-        对该资源的当前操作。  取值范围：CREATE，UPDATE，DELETE，NONE。 CREATE：表示创建，UPDATE：表示更新，DELETE：表示删除，NONE：表示无操作
+        **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
 
         :return: The action of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -249,7 +249,7 @@ class ListPtrRecordsFloatingResp:
     def action(self, action):
         r"""Sets the action of this ListPtrRecordsFloatingResp.
 
-        对该资源的当前操作。  取值范围：CREATE，UPDATE，DELETE，NONE。 CREATE：表示创建，UPDATE：表示更新，DELETE：表示删除，NONE：表示无操作
+        **参数解释：** 对该资源的当前操作。 **取值范围：** - CREATE：创建操作 - UPDATE：更新操作 - DELETE：删除操作 - NONE：无操作
 
         :param action: The action of this ListPtrRecordsFloatingResp.
         :type action: str
@@ -300,7 +300,7 @@ class ListPtrRecordsFloatingResp:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this ListPtrRecordsFloatingResp.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。
+        **参数解释：** 资源所属的企业项目ID。 **取值范围：** 长度不超过36个字符。
 
         :return: The enterprise_project_id of this ListPtrRecordsFloatingResp.
         :rtype: str
@@ -311,7 +311,7 @@ class ListPtrRecordsFloatingResp:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this ListPtrRecordsFloatingResp.
 
-        反向解析关联的企业项目ID，长度不超过36个字符。
+        **参数解释：** 资源所属的企业项目ID。 **取值范围：** 长度不超过36个字符。
 
         :param enterprise_project_id: The enterprise_project_id of this ListPtrRecordsFloatingResp.
         :type enterprise_project_id: str

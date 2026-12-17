@@ -30,9 +30,9 @@ class ListTagResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param resources: 标签资源信息列表。
+        :param resources: **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
         :type resources: list[:class:`huaweicloudsdkdns.v2.ResourceItem`]
-        :param total_count: 资源总数。
+        :param total_count: **参数解释：** 资源总数。 **取值范围：** 不涉及。
         :type total_count: int
         """
         
@@ -51,7 +51,7 @@ class ListTagResponse(SdkResponse):
     def resources(self):
         r"""Gets the resources of this ListTagResponse.
 
-        标签资源信息列表。
+        **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
 
         :return: The resources of this ListTagResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ResourceItem`]
@@ -62,7 +62,7 @@ class ListTagResponse(SdkResponse):
     def resources(self, resources):
         r"""Sets the resources of this ListTagResponse.
 
-        标签资源信息列表。
+        **参数解释：** 标签资源信息列表。 该字段为数组，每个元素包含资源ID、资源详情及标签等。
 
         :param resources: The resources of this ListTagResponse.
         :type resources: list[:class:`huaweicloudsdkdns.v2.ResourceItem`]
@@ -73,7 +73,7 @@ class ListTagResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListTagResponse.
 
-        资源总数。
+        **参数解释：** 资源总数。 **取值范围：** 不涉及。
 
         :return: The total_count of this ListTagResponse.
         :rtype: int
@@ -84,7 +84,7 @@ class ListTagResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListTagResponse.
 
-        资源总数。
+        **参数解释：** 资源总数。 **取值范围：** 不涉及。
 
         :param total_count: The total_count of this ListTagResponse.
         :type total_count: int

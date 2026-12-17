@@ -47,27 +47,27 @@ class AsyncAssociateRGAndTemplatesReq:
 
         The model defined in huaweicloud sdk
 
-        :param template_ids: 告警模板编号列表，当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则
+        :param template_ids: **参数解释**： 告警模板编号列表。 **约束限制**： 所包含的告警模板编号数量为0到100。当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则。 
         :type template_ids: list[str]
-        :param notification_enabled: **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        :param notification_enabled: **参数解释**： 是否开启告警通知。   **约束限制**： 若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。若notification_enabled为false，对应的alarm_notifications、ok_notifications都为空。  **取值范围**： - true：开启。 - false：关闭。 **默认取值**： true 
         :type notification_enabled: bool
-        :param alarm_notifications: 告警触发通知列表
+        :param alarm_notifications: **参数解释**： 告警触发通知列表。 **约束限制**： 列表对象个数为0到10。 
         :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
-        :param ok_notifications: 告警恢复通知列表
+        :param ok_notifications: **参数解释**： 告警恢复通知列表。 **约束限制**： 列表对象个数为0到10。 
         :type ok_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
-        :param notification_begin_time: **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        :param notification_begin_time: **参数解释**： 告警通知开启时间，如：00:00。 **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
         :type notification_begin_time: str
-        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        :param notification_end_time: **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
         :type notification_end_time: str
-        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
         :type effective_timezone: str
-        :param enterprise_project_id: **参数解释**： 企业项目ID。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID         **默认取值**： 不涉及。 
+        :param enterprise_project_id: **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。 **默认取值**： 不涉及。 
         :type enterprise_project_id: str
-        :param notification_manner: **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为NOTIFICATION_GROUP、TOPIC_SUBSCRIPTION、NOTIFICATION_POLICY - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
+        :param notification_manner: **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
         :type notification_manner: str
-        :param notification_policy_ids: 关联的通知策略ID列表
+        :param notification_policy_ids: **参数解释**： 关联的通知策略ID列表。 **约束限制**： 列表策略ID数量为0到20。 
         :type notification_policy_ids: list[str]
-        :param notice_type_notification_template_list: 告警通知模板列表
+        :param notice_type_notification_template_list: **参数解释**： 告警通知模板列表 **约束限制**： 包含的告警通知模板数量为0到10。 
         :type notice_type_notification_template_list: list[:class:`huaweicloudsdkces.v2.NoticeTypeNotificationTemplateList`]
         """
         
@@ -111,7 +111,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def template_ids(self):
         r"""Gets the template_ids of this AsyncAssociateRGAndTemplatesReq.
 
-        告警模板编号列表，当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则
+        **参数解释**： 告警模板编号列表。 **约束限制**： 所包含的告警模板编号数量为0到100。当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则。 
 
         :return: The template_ids of this AsyncAssociateRGAndTemplatesReq.
         :rtype: list[str]
@@ -122,7 +122,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def template_ids(self, template_ids):
         r"""Sets the template_ids of this AsyncAssociateRGAndTemplatesReq.
 
-        告警模板编号列表，当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则
+        **参数解释**： 告警模板编号列表。 **约束限制**： 所包含的告警模板编号数量为0到100。当ID列表为空时，将删除该资源分组已关联的告警模板所创建的告警规则。 
 
         :param template_ids: The template_ids of this AsyncAssociateRGAndTemplatesReq.
         :type template_ids: list[str]
@@ -133,7 +133,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_enabled(self):
         r"""Gets the notification_enabled of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警通知。   **约束限制**： 若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。若notification_enabled为false，对应的alarm_notifications、ok_notifications都为空。  **取值范围**： - true：开启。 - false：关闭。 **默认取值**： true 
 
         :return: The notification_enabled of this AsyncAssociateRGAndTemplatesReq.
         :rtype: bool
@@ -144,7 +144,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_enabled(self, notification_enabled):
         r"""Sets the notification_enabled of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 是否开启告警通知。说明：若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。    **约束限制**： 不涉及。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 **默认取值**： true 
+        **参数解释**： 是否开启告警通知。   **约束限制**： 若notification_enabled为true，对应的alarm_notifications、ok_notifications至少有一个不能为空。若notification_enabled为false，对应的alarm_notifications、ok_notifications都为空。  **取值范围**： - true：开启。 - false：关闭。 **默认取值**： true 
 
         :param notification_enabled: The notification_enabled of this AsyncAssociateRGAndTemplatesReq.
         :type notification_enabled: bool
@@ -155,7 +155,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def alarm_notifications(self):
         r"""Gets the alarm_notifications of this AsyncAssociateRGAndTemplatesReq.
 
-        告警触发通知列表
+        **参数解释**： 告警触发通知列表。 **约束限制**： 列表对象个数为0到10。 
 
         :return: The alarm_notifications of this AsyncAssociateRGAndTemplatesReq.
         :rtype: list[:class:`huaweicloudsdkces.v2.Notification`]
@@ -166,7 +166,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def alarm_notifications(self, alarm_notifications):
         r"""Sets the alarm_notifications of this AsyncAssociateRGAndTemplatesReq.
 
-        告警触发通知列表
+        **参数解释**： 告警触发通知列表。 **约束限制**： 列表对象个数为0到10。 
 
         :param alarm_notifications: The alarm_notifications of this AsyncAssociateRGAndTemplatesReq.
         :type alarm_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
@@ -177,7 +177,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def ok_notifications(self):
         r"""Gets the ok_notifications of this AsyncAssociateRGAndTemplatesReq.
 
-        告警恢复通知列表
+        **参数解释**： 告警恢复通知列表。 **约束限制**： 列表对象个数为0到10。 
 
         :return: The ok_notifications of this AsyncAssociateRGAndTemplatesReq.
         :rtype: list[:class:`huaweicloudsdkces.v2.Notification`]
@@ -188,7 +188,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def ok_notifications(self, ok_notifications):
         r"""Sets the ok_notifications of this AsyncAssociateRGAndTemplatesReq.
 
-        告警恢复通知列表
+        **参数解释**： 告警恢复通知列表。 **约束限制**： 列表对象个数为0到10。 
 
         :param ok_notifications: The ok_notifications of this AsyncAssociateRGAndTemplatesReq.
         :type ok_notifications: list[:class:`huaweicloudsdkces.v2.Notification`]
@@ -199,7 +199,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_begin_time(self):
         r"""Gets the notification_begin_time of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
 
         :return: The notification_begin_time of this AsyncAssociateRGAndTemplatesReq.
         :rtype: str
@@ -210,7 +210,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_begin_time(self, notification_begin_time):
         r"""Sets the notification_begin_time of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 告警通知开启时间。如 00:00    **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知开启时间，如：00:00。 **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
 
         :param notification_begin_time: The notification_begin_time of this AsyncAssociateRGAndTemplatesReq.
         :type notification_begin_time: str
@@ -221,7 +221,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_end_time(self):
         r"""Gets the notification_end_time of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
 
         :return: The notification_end_time of this AsyncAssociateRGAndTemplatesReq.
         :rtype: str
@@ -232,7 +232,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_end_time(self, notification_end_time):
         r"""Sets the notification_end_time of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 不涉及。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 告警通知关闭时间。如 08:00  **约束限制**： 当notification_enabled字段为true时，该字段必填。 **取值范围**： 只能包含数字、“:”，长度为1到64个字符。           **默认取值**： 不涉及。 
 
         :param notification_end_time: The notification_end_time of this AsyncAssociateRGAndTemplatesReq.
         :type notification_end_time: str
@@ -243,7 +243,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def effective_timezone(self):
         r"""Gets the effective_timezone of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
 
         :return: The effective_timezone of this AsyncAssociateRGAndTemplatesReq.
         :rtype: str
@@ -254,7 +254,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def effective_timezone(self, effective_timezone):
         r"""Sets the effective_timezone of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为[1,16]个字符。           **默认取值**： 不涉及。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。    **约束限制**： 不涉及。 **取值范围**： 长度为1到16个字符。           **默认取值**： 不涉及。 
 
         :param effective_timezone: The effective_timezone of this AsyncAssociateRGAndTemplatesReq.
         :type effective_timezone: str
@@ -265,7 +265,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 企业项目ID。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID         **默认取值**： 不涉及。 
+        **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。 **默认取值**： 不涉及。 
 
         :return: The enterprise_project_id of this AsyncAssociateRGAndTemplatesReq.
         :rtype: str
@@ -276,7 +276,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 企业项目ID。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID         **默认取值**： 不涉及。 
+        **参数解释**： 企业项目ID。如何查询企业项目ID，请参考[[获取企业项目ID](https://support.huaweicloud.com/api-ces/ces_03_0061.html)](tag:hc)[[获取企业项目ID](https://support.huaweicloud.com/intl/zh-cn/api-ces/ces_03_0061.html)](tag:hk)[[获取企业项目ID](https://support.huaweicloud.com/eu/en-us/api-ces/ces_03_0061.html)](tag:hws_eu)[[获取企业项目ID](ces_03_0061.xml)](tag:ax,cmcc,ctc,dt,dt_test,hcso_dt,fcs,fcs_vm,mix,g42,hk_g42,hk_sbc,hk_tm,hk_vdf,hws_ocb,ocb,sbc,srg)。     **约束限制**： 不涉及。 **取值范围**： 只能包含小写字母、数字、“-”。0 代表默认企业项目ID。 **默认取值**： 不涉及。 
 
         :param enterprise_project_id: The enterprise_project_id of this AsyncAssociateRGAndTemplatesReq.
         :type enterprise_project_id: str
@@ -287,7 +287,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_manner(self):
         r"""Gets the notification_manner of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为NOTIFICATION_GROUP、TOPIC_SUBSCRIPTION、NOTIFICATION_POLICY - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
+        **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
 
         :return: The notification_manner of this AsyncAssociateRGAndTemplatesReq.
         :rtype: str
@@ -298,7 +298,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_manner(self, notification_manner):
         r"""Sets the notification_manner of this AsyncAssociateRGAndTemplatesReq.
 
-        **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： 枚举值。取值为NOTIFICATION_GROUP、TOPIC_SUBSCRIPTION、NOTIFICATION_POLICY - NOTIFICATION_GROUP: 通知组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
+        **参数解释**： 通知方式。 **约束限制**： 不涉及。 **取值范围**： - NOTIFICATION_GROUP: 联系组 - TOPIC_SUBSCRIPTION: 主题订阅 - NOTIFICATION_POLICY: 通知策略 **默认取值**： 不涉及。 
 
         :param notification_manner: The notification_manner of this AsyncAssociateRGAndTemplatesReq.
         :type notification_manner: str
@@ -309,7 +309,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_policy_ids(self):
         r"""Gets the notification_policy_ids of this AsyncAssociateRGAndTemplatesReq.
 
-        关联的通知策略ID列表
+        **参数解释**： 关联的通知策略ID列表。 **约束限制**： 列表策略ID数量为0到20。 
 
         :return: The notification_policy_ids of this AsyncAssociateRGAndTemplatesReq.
         :rtype: list[str]
@@ -320,7 +320,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notification_policy_ids(self, notification_policy_ids):
         r"""Sets the notification_policy_ids of this AsyncAssociateRGAndTemplatesReq.
 
-        关联的通知策略ID列表
+        **参数解释**： 关联的通知策略ID列表。 **约束限制**： 列表策略ID数量为0到20。 
 
         :param notification_policy_ids: The notification_policy_ids of this AsyncAssociateRGAndTemplatesReq.
         :type notification_policy_ids: list[str]
@@ -331,7 +331,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notice_type_notification_template_list(self):
         r"""Gets the notice_type_notification_template_list of this AsyncAssociateRGAndTemplatesReq.
 
-        告警通知模板列表
+        **参数解释**： 告警通知模板列表 **约束限制**： 包含的告警通知模板数量为0到10。 
 
         :return: The notice_type_notification_template_list of this AsyncAssociateRGAndTemplatesReq.
         :rtype: list[:class:`huaweicloudsdkces.v2.NoticeTypeNotificationTemplateList`]
@@ -342,7 +342,7 @@ class AsyncAssociateRGAndTemplatesReq:
     def notice_type_notification_template_list(self, notice_type_notification_template_list):
         r"""Sets the notice_type_notification_template_list of this AsyncAssociateRGAndTemplatesReq.
 
-        告警通知模板列表
+        **参数解释**： 告警通知模板列表 **约束限制**： 包含的告警通知模板数量为0到10。 
 
         :param notice_type_notification_template_list: The notice_type_notification_template_list of this AsyncAssociateRGAndTemplatesReq.
         :type notice_type_notification_template_list: list[:class:`huaweicloudsdkces.v2.NoticeTypeNotificationTemplateList`]

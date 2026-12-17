@@ -21,7 +21,8 @@ class ChatRsp:
         'creator': 'str',
         'create_time': 'str',
         'update_time': 'str',
-        'top_time': 'str'
+        'top_time': 'str',
+        'domain_type': 'DomainType'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class ChatRsp:
         'creator': 'creator',
         'create_time': 'create_time',
         'update_time': 'update_time',
-        'top_time': 'top_time'
+        'top_time': 'top_time',
+        'domain_type': 'domain_type'
     }
 
-    def __init__(self, id=None, title=None, alias=None, creator=None, create_time=None, update_time=None, top_time=None):
+    def __init__(self, id=None, title=None, alias=None, creator=None, create_time=None, update_time=None, top_time=None, domain_type=None):
         r"""ChatRsp
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class ChatRsp:
         :type update_time: str
         :param top_time: **参数解释**： 置顶对话时间。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type top_time: str
+        :param domain_type: 
+        :type domain_type: :class:`huaweicloudsdkoptverse.v1.DomainType`
         """
         
         
@@ -64,6 +68,7 @@ class ChatRsp:
         self._create_time = None
         self._update_time = None
         self._top_time = None
+        self._domain_type = None
         self.discriminator = None
 
         if id is not None:
@@ -80,6 +85,8 @@ class ChatRsp:
             self.update_time = update_time
         if top_time is not None:
             self.top_time = top_time
+        if domain_type is not None:
+            self.domain_type = domain_type
 
     @property
     def id(self):
@@ -234,6 +241,24 @@ class ChatRsp:
         :type top_time: str
         """
         self._top_time = top_time
+
+    @property
+    def domain_type(self):
+        r"""Gets the domain_type of this ChatRsp.
+
+        :return: The domain_type of this ChatRsp.
+        :rtype: :class:`huaweicloudsdkoptverse.v1.DomainType`
+        """
+        return self._domain_type
+
+    @domain_type.setter
+    def domain_type(self, domain_type):
+        r"""Sets the domain_type of this ChatRsp.
+
+        :param domain_type: The domain_type of this ChatRsp.
+        :type domain_type: :class:`huaweicloudsdkoptverse.v1.DomainType`
+        """
+        self._domain_type = domain_type
 
     def to_dict(self):
         result = {}

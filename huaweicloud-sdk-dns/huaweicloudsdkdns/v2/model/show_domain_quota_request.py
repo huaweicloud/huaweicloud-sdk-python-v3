@@ -27,7 +27,7 @@ class ShowDomainQuotaRequest:
 
         The model defined in huaweicloud sdk
 
-        :param domain_id: 租户ID。
+        :param domain_id: **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type domain_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowDomainQuotaRequest:
     def domain_id(self):
         r"""Gets the domain_id of this ShowDomainQuotaRequest.
 
-        租户ID。
+        **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The domain_id of this ShowDomainQuotaRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowDomainQuotaRequest:
     def domain_id(self, domain_id):
         r"""Sets the domain_id of this ShowDomainQuotaRequest.
 
-        租户ID。
+        **参数解释：** 租户ID。 获取方式：通过管理控制台或调用IAM服务API获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param domain_id: The domain_id of this ShowDomainQuotaRequest.
         :type domain_id: str

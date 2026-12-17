@@ -31,7 +31,7 @@ class BatchDeleteZonesRequestBody:
 
         :param zone_type: **参数解释：** 待删除域名的类型。 **约束限制：** 不涉及。 **取值范围：** - public：公网域名 - private：内网域名  **默认取值：** 不涉及。
         :type zone_type: str
-        :param zone_ids: **参数解释：** 待删除域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_ids: **参数解释：** 待删除域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
         :type zone_ids: list[str]
         """
         
@@ -70,7 +70,7 @@ class BatchDeleteZonesRequestBody:
     def zone_ids(self):
         r"""Gets the zone_ids of this BatchDeleteZonesRequestBody.
 
-        **参数解释：** 待删除域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 待删除域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
 
         :return: The zone_ids of this BatchDeleteZonesRequestBody.
         :rtype: list[str]
@@ -81,7 +81,7 @@ class BatchDeleteZonesRequestBody:
     def zone_ids(self, zone_ids):
         r"""Sets the zone_ids of this BatchDeleteZonesRequestBody.
 
-        **参数解释：** 待删除域名ID列表。 **约束限制：** 最多支持50个。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 待删除域名ID列表。该字段为字符串数组，每个元素为一个域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 最多支持50个。
 
         :param zone_ids: The zone_ids of this BatchDeleteZonesRequestBody.
         :type zone_ids: list[str]

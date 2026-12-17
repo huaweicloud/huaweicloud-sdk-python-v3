@@ -18,16 +18,18 @@ class ListPrivateZonesResponse(SdkResponse):
     openapi_types = {
         'links': 'PageLink',
         'metadata': 'Metadata',
-        'zones': 'list[PrivateZoneResp]'
+        'zones': 'list[PrivateZoneResp]',
+        'page_info': 'PageInfo'
     }
 
     attribute_map = {
         'links': 'links',
         'metadata': 'metadata',
-        'zones': 'zones'
+        'zones': 'zones',
+        'page_info': 'page_info'
     }
 
-    def __init__(self, links=None, metadata=None, zones=None):
+    def __init__(self, links=None, metadata=None, zones=None, page_info=None):
         r"""ListPrivateZonesResponse
 
         The model defined in huaweicloud sdk
@@ -36,8 +38,10 @@ class ListPrivateZonesResponse(SdkResponse):
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
-        :param zones: **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        :param zones: **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
         :type zones: list[:class:`huaweicloudsdkdns.v2.PrivateZoneResp`]
+        :param page_info: 
+        :type page_info: :class:`huaweicloudsdkdns.v2.PageInfo`
         """
         
         super().__init__()
@@ -45,6 +49,7 @@ class ListPrivateZonesResponse(SdkResponse):
         self._links = None
         self._metadata = None
         self._zones = None
+        self._page_info = None
         self.discriminator = None
 
         if links is not None:
@@ -53,6 +58,8 @@ class ListPrivateZonesResponse(SdkResponse):
             self.metadata = metadata
         if zones is not None:
             self.zones = zones
+        if page_info is not None:
+            self.page_info = page_info
 
     @property
     def links(self):
@@ -94,7 +101,7 @@ class ListPrivateZonesResponse(SdkResponse):
     def zones(self):
         r"""Gets the zones of this ListPrivateZonesResponse.
 
-        **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
 
         :return: The zones of this ListPrivateZonesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.PrivateZoneResp`]
@@ -105,12 +112,30 @@ class ListPrivateZonesResponse(SdkResponse):
     def zones(self, zones):
         r"""Sets the zones of this ListPrivateZonesResponse.
 
-        **参数解释：** 域名列表信息。 **取值范围：** 不涉及。
+        **参数解释：** 域名列表信息。 该字段为数组，每个元素包含域名ID、名称、类型及状态等。
 
         :param zones: The zones of this ListPrivateZonesResponse.
         :type zones: list[:class:`huaweicloudsdkdns.v2.PrivateZoneResp`]
         """
         self._zones = zones
+
+    @property
+    def page_info(self):
+        r"""Gets the page_info of this ListPrivateZonesResponse.
+
+        :return: The page_info of this ListPrivateZonesResponse.
+        :rtype: :class:`huaweicloudsdkdns.v2.PageInfo`
+        """
+        return self._page_info
+
+    @page_info.setter
+    def page_info(self, page_info):
+        r"""Sets the page_info of this ListPrivateZonesResponse.
+
+        :param page_info: The page_info of this ListPrivateZonesResponse.
+        :type page_info: :class:`huaweicloudsdkdns.v2.PageInfo`
+        """
+        self._page_info = page_info
 
     def to_dict(self):
         import warnings

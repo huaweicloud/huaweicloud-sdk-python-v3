@@ -33,6 +33,75 @@ class AadAsyncClient(Client):
 
         return client_builder
 
+    def add_frequency_control_rule_async(self, request):
+        r"""添加频率控制规则
+
+        添加频率控制规则。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for AddFrequencyControlRule
+        :type request: :class:`huaweicloudsdkaad.v2.AddFrequencyControlRuleRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.AddFrequencyControlRuleResponse`
+        """
+        http_info = self._add_frequency_control_rule_http_info(request)
+        return self._call_api(**http_info)
+
+    def add_frequency_control_rule_async_invoker(self, request):
+        http_info = self._add_frequency_control_rule_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _add_frequency_control_rule_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/aad/policies/waf/frequency-control-rule",
+            "request_type": request.__class__.__name__,
+            "response_type": "AddFrequencyControlRuleResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'domain_name' in local_var_params:
+            query_params.append(('domain_name', local_var_params['domain_name']))
+        if 'overseas_type' in local_var_params:
+            query_params.append(('overseas_type', local_var_params['overseas_type']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def add_waf_white_ip_rule_async(self, request):
         r"""防护策略web-cc黑白名单-创建黑白名单规则
 
@@ -58,6 +127,266 @@ class AadAsyncClient(Client):
             "resource_path": "/v2/aad/policies/waf/blackwhite-list",
             "request_type": request.__class__.__name__,
             "response_type": "AddWafWhiteIpRuleResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_advanced_alarm_config_async(self, request):
+        r"""批量删除高级告警通知配置
+
+        批量删除高级告警通知配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for BatchDeleteAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.BatchDeleteAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.BatchDeleteAdvancedAlarmConfigResponse`
+        """
+        http_info = self._batch_delete_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._batch_delete_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _batch_delete_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/aad/alarms/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_delete_cnad_advanced_alarm_config_async(self, request):
+        r"""批量删除高级高警配置
+
+        批量删除高级高警配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for BatchDeleteCnadAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.BatchDeleteCnadAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.BatchDeleteCnadAdvancedAlarmConfigResponse`
+        """
+        http_info = self._batch_delete_cnad_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_delete_cnad_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._batch_delete_cnad_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _batch_delete_cnad_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/cnad/alarms/batch-delete",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchDeleteCnadAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_advanced_alarm_config_async(self, request):
+        r"""创建高级告警通知配置
+
+        创建高级告警通知配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.CreateAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.CreateAdvancedAlarmConfigResponse`
+        """
+        http_info = self._create_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._create_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/aad/alarms",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_cnad_advanced_alarm_config_async(self, request):
+        r"""设置高级告警配置
+
+        设置告警配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateCnadAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.CreateCnadAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.CreateCnadAdvancedAlarmConfigResponse`
+        """
+        http_info = self._create_cnad_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_cnad_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._create_cnad_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_cnad_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/cnad/alarm-config",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCnadAdvancedAlarmConfigResponse"
             }
 
         local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
@@ -163,6 +492,71 @@ class AadAsyncClient(Client):
 
         return http_info
 
+    def create_instance_async(self, request):
+        r"""创建实例
+
+        创建实例
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateInstance
+        :type request: :class:`huaweicloudsdkaad.v2.CreateInstanceRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.CreateInstanceResponse`
+        """
+        http_info = self._create_instance_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_instance_async_invoker(self, request):
+        http_info = self._create_instance_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_instance_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v2/aad/instance",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateInstanceResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def delete_domain_async(self, request):
         r"""删除防护域名
 
@@ -207,6 +601,75 @@ class AadAsyncClient(Client):
         body = None
         if 'body' in local_var_params:
             body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_frequency_control_rule_async(self, request):
+        r"""删除频率控制规则
+
+        删除频率控制规则。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for DeleteFrequencyControlRule
+        :type request: :class:`huaweicloudsdkaad.v2.DeleteFrequencyControlRuleRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.DeleteFrequencyControlRuleResponse`
+        """
+        http_info = self._delete_frequency_control_rule_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_frequency_control_rule_async_invoker(self, request):
+        http_info = self._delete_frequency_control_rule_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _delete_frequency_control_rule_http_info(self, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v2/aad/policies/{policy_id}/waf/frequency-control-rule",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteFrequencyControlRuleResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'policy_id' in local_var_params:
+            path_params['policy_id'] = local_var_params['policy_id']
+
+        query_params = []
+        if 'domain_name' in local_var_params:
+            query_params.append(('domain_name', local_var_params['domain_name']))
+        if 'overseas_type' in local_var_params:
+            query_params.append(('overseas_type', local_var_params['overseas_type']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
         if isinstance(request, SdkStreamRequest):
             body = request.get_file_stream()
 
@@ -615,6 +1078,8 @@ class AadAsyncClient(Client):
         query_params = []
         if 'domain_name' in local_var_params:
             query_params.append(('domain_name', local_var_params['domain_name']))
+        if 'overseas_type' in local_var_params:
+            query_params.append(('overseas_type', local_var_params['overseas_type']))
 
         header_params = {}
 
@@ -810,6 +1275,8 @@ class AadAsyncClient(Client):
         path_params = {}
 
         query_params = []
+        if 'overseas_type' in local_var_params:
+            query_params.append(('overseas_type', local_var_params['overseas_type']))
 
         header_params = {}
 
@@ -1311,6 +1778,73 @@ class AadAsyncClient(Client):
             query_params.append(('type', local_var_params['type']))
         if 'instance_id' in local_var_params:
             query_params.append(('instance_id', local_var_params['instance_id']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_advanced_alarm_config_async(self, request):
+        r"""查询高级告警通知配置
+
+        查询高级告警通知配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ShowAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.ShowAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.ShowAdvancedAlarmConfigResponse`
+        """
+        http_info = self._show_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._show_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _show_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v3/aad/alarms",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -1939,6 +2473,140 @@ class AadAsyncClient(Client):
 
         return http_info
 
+    def update_advanced_alarm_config_async(self, request):
+        r"""更新高级告警通知配置
+
+        更新高级告警通知配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.UpdateAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.UpdateAdvancedAlarmConfigResponse`
+        """
+        http_info = self._update_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._update_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v3/aad/alarms/{alarm_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'alarm_id' in local_var_params:
+            path_params['alarm_id'] = local_var_params['alarm_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_cnad_advanced_alarm_config_async(self, request):
+        r"""更新高级告警配置
+
+        更新高级告警配置。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateCnadAdvancedAlarmConfig
+        :type request: :class:`huaweicloudsdkaad.v2.UpdateCnadAdvancedAlarmConfigRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.UpdateCnadAdvancedAlarmConfigResponse`
+        """
+        http_info = self._update_cnad_advanced_alarm_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_cnad_advanced_alarm_config_async_invoker(self, request):
+        http_info = self._update_cnad_advanced_alarm_config_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_cnad_advanced_alarm_config_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/cnad/alarms/{alarm_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCnadAdvancedAlarmConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'alarm_id' in local_var_params:
+            path_params['alarm_id'] = local_var_params['alarm_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def update_domain_config_async(self, request):
         r"""修改域名配置
 
@@ -2046,6 +2714,144 @@ class AadAsyncClient(Client):
             path_params['rule_id'] = local_var_params['rule_id']
         if 'ip' in local_var_params:
             path_params['ip'] = local_var_params['ip']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_frequency_control_rule_async(self, request):
+        r"""修改频率控制规则
+
+        修改频率控制规则。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateFrequencyControlRule
+        :type request: :class:`huaweicloudsdkaad.v2.UpdateFrequencyControlRuleRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.UpdateFrequencyControlRuleResponse`
+        """
+        http_info = self._update_frequency_control_rule_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_frequency_control_rule_async_invoker(self, request):
+        http_info = self._update_frequency_control_rule_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_frequency_control_rule_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/aad/policies/{policy_id}/waf/frequency-control-rule",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateFrequencyControlRuleResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'policy_id' in local_var_params:
+            path_params['policy_id'] = local_var_params['policy_id']
+
+        query_params = []
+        if 'domain_name' in local_var_params:
+            query_params.append(('domain_name', local_var_params['domain_name']))
+        if 'overseas_type' in local_var_params:
+            query_params.append(('overseas_type', local_var_params['overseas_type']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_instance_name_async(self, request):
+        r"""修改实例名称
+
+        修改实例名称
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateInstanceName
+        :type request: :class:`huaweicloudsdkaad.v2.UpdateInstanceNameRequest`
+        :rtype: :class:`huaweicloudsdkaad.v2.UpdateInstanceNameResponse`
+        """
+        http_info = self._update_instance_name_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_instance_name_async_invoker(self, request):
+        http_info = self._update_instance_name_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_instance_name_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/aad/instances/{instance_id}/name",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateInstanceNameResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'instance_id' in local_var_params:
+            path_params['instance_id'] = local_var_params['instance_id']
 
         query_params = []
 

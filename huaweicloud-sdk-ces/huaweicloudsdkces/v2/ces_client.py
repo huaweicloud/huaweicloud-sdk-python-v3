@@ -36,7 +36,7 @@ class CesClient(Client):
     def add_alarm_rule_resources(self, request):
         r"""批量增加告警规则资源
 
-        批量增加告警规则资源(资源分组类型的告警规则不支持)，资源分组类型的修改请使用资源分组管理相关接口
+        批量增加告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -103,7 +103,7 @@ class CesClient(Client):
     def batch_create_resources(self, request):
         r"""自定义资源分组批量增加关联资源
 
-        给自定义资源分组,即类型为手动添加的资源分组,批量增加关联资源
+        给自定义资源分组，即类型为手动添加的资源分组，批量增加关联资源。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -495,7 +495,7 @@ class CesClient(Client):
     def batch_delete_resources(self, request):
         r"""自定义资源分组批量删除关联资源
 
-        给自定义资源分组,即类型为手动添加的资源分组,批量删除关联资源
+        给自定义资源分组，即类型为手动添加的资源分组，批量删除关联资源。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -692,7 +692,7 @@ class CesClient(Client):
     def batch_update_notification_mask_time(self, request):
         r"""批量修改告警通知屏蔽规则的屏蔽时间
 
-        批量修改告警通知屏蔽规则的屏蔽时间
+        批量修改告警通知屏蔽规则的屏蔽时间。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -959,6 +959,7 @@ class CesClient(Client):
         r"""批量更新监控视图
 
         批量更新监控视图
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1154,6 +1155,7 @@ class CesClient(Client):
         r"""创建/复制/批量创建监控视图到指定的监控看板
 
         创建/复制/批量创建监控视图到指定的监控看板
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1286,6 +1288,7 @@ class CesClient(Client):
         r"""创建/复制监控看板
 
         创建/复制监控看板
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1415,7 +1418,7 @@ class CesClient(Client):
     def delete_alarm_rule_resources(self, request):
         r"""批量删除告警规则资源
 
-        批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口
+        批量删除告警规则资源（资源分组类型的告警规则不支持），资源分组类型的修改请使用资源分组管理相关接口。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1483,6 +1486,7 @@ class CesClient(Client):
         r"""批量删除监控看板
 
         批量删除监控看板
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1548,6 +1552,7 @@ class CesClient(Client):
         r"""删除指定监控视图
 
         删除指定监控视图
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1685,7 +1690,7 @@ class CesClient(Client):
     def list_alarm_histories(self, request):
         r"""查询告警记录列表
 
-        查询告警记录列表
+        查询告警记录列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1752,6 +1757,10 @@ class CesClient(Client):
             query_params.append(('order_by', local_var_params['order_by']))
         if 'mask_status' in local_var_params:
             query_params.append(('mask_status', local_var_params['mask_status']))
+        if 'dim_names' in local_var_params:
+            query_params.append(('dim_names', local_var_params['dim_names']))
+        if 'metric_name' in local_var_params:
+            query_params.append(('metric_name', local_var_params['metric_name']))
 
         header_params = {}
 
@@ -1782,7 +1791,7 @@ class CesClient(Client):
     def list_alarm_rule_policies(self, request):
         r"""查询告警规则策略列表
 
-        根据告警规则ID查询策略列表
+        根据告警规则ID查询策略列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1851,7 +1860,7 @@ class CesClient(Client):
     def list_alarm_rule_resources(self, request):
         r"""查询告警规则资源列表
 
-        根据告警规则ID查询告警规则资源列表
+        根据告警规则ID查询告警规则资源列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -1971,6 +1980,10 @@ class CesClient(Client):
             query_params.append(('offset', local_var_params['offset']))
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
+        if 'rule_type' in local_var_params:
+            query_params.append(('rule_type', local_var_params['rule_type']))
+        if 'resource_group_id' in local_var_params:
+            query_params.append(('resource_group_id', local_var_params['resource_group_id']))
 
         header_params = {}
 
@@ -2115,8 +2128,6 @@ class CesClient(Client):
             query_params.append(('template_type', local_var_params['template_type']))
         if 'template_name' in local_var_params:
             query_params.append(('template_name', local_var_params['template_name']))
-        if 'product_name' in local_var_params:
-            query_params.append(('product_name', local_var_params['product_name']))
 
         header_params = {}
 
@@ -2213,6 +2224,7 @@ class CesClient(Client):
         r"""查询监控看板列表
 
         查询监控看板列表
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2286,6 +2298,7 @@ class CesClient(Client):
         r"""查询指定监控看板下的监控视图列表
 
         查询指定监控看板下的监控视图列表
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2324,6 +2337,75 @@ class CesClient(Client):
             query_params.append(('group_id', local_var_params['group_id']))
 
         header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_i18ns(self, request):
+        r"""查询国际化信息列表
+
+        分页查询国际化信息
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListI18ns
+        :type request: :class:`huaweicloudsdkces.v2.ListI18nsRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListI18nsResponse`
+        """
+        http_info = self._list_i18ns_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_i18ns_invoker(self, request):
+        http_info = self._list_i18ns_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_i18ns_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/ns-i18n",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListI18nsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -2491,10 +2573,73 @@ class CesClient(Client):
 
         return http_info
 
+    def list_notification_policy_config(self, request):
+        r"""查询全局通知策略
+
+        查询全局通知策略。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListNotificationPolicyConfig
+        :type request: :class:`huaweicloudsdkces.v2.ListNotificationPolicyConfigRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListNotificationPolicyConfigResponse`
+        """
+        http_info = self._list_notification_policy_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_notification_policy_config_invoker(self, request):
+        http_info = self._list_notification_policy_config_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_notification_policy_config_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/config/notification-policy",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListNotificationPolicyConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_one_click_alarm_rules(self, request):
         r"""查询一键告警关联告警规则列表
 
-        查询一键告警关联告警规则列表
+        查询一键告警关联告警规则列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2622,7 +2767,7 @@ class CesClient(Client):
     def list_resource_groups(self, request):
         r"""查询资源分组列表
 
-        查询资源分组列表
+        查询资源分组列表。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2783,6 +2928,296 @@ class CesClient(Client):
 
         return http_info
 
+    def list_service_event_meta(self, request):
+        r"""云服务事件列表接口
+
+        云服务事件列表接口，用于获取对应云服务的事件列表。
+        可通过云服务命名空间等条件过滤查询，支持分页。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListServiceEventMeta
+        :type request: :class:`huaweicloudsdkces.v2.ListServiceEventMetaRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListServiceEventMetaResponse`
+        """
+        http_info = self._list_service_event_meta_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_service_event_meta_invoker(self, request):
+        http_info = self._list_service_event_meta_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_service_event_meta_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/service-event-meta",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListServiceEventMetaResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
+        if 'namespace' in local_var_params:
+            query_params.append(('namespace', local_var_params['namespace']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_simple_top_n_dims(self, request):
+        r"""按条件查询云服务指标TopN资源信息
+
+        按条件查询云服务指标TopN资源信息。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListSimpleTopNDims
+        :type request: :class:`huaweicloudsdkces.v2.ListSimpleTopNDimsRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListSimpleTopNDimsResponse`
+        """
+        http_info = self._list_simple_top_n_dims_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_simple_top_n_dims_invoker(self, request):
+        http_info = self._list_simple_top_n_dims_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_simple_top_n_dims_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/simple-topn-dims",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListSimpleTopNDimsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'namespace' in local_var_params:
+            query_params.append(('namespace', local_var_params['namespace']))
+        if 'metric_name' in local_var_params:
+            query_params.append(('metric_name', local_var_params['metric_name']))
+        if 'filter_dims' in local_var_params:
+            query_params.append(('filter_dims', local_var_params['filter_dims']))
+        if 'timestamp' in local_var_params:
+            query_params.append(('timestamp', local_var_params['timestamp']))
+        if 'top_n' in local_var_params:
+            query_params.append(('top_n', local_var_params['top_n']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_system_metric_meta(self, request):
+        r"""云服务指标列表接口
+
+        云服务指标列表接口，用于获取对应云服务的指标列表。
+        可通过云服务命名空间、维度名、指标名等条件过滤查询，支持分页。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListSystemMetricMeta
+        :type request: :class:`huaweicloudsdkces.v2.ListSystemMetricMetaRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListSystemMetricMetaResponse`
+        """
+        http_info = self._list_system_metric_meta_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_system_metric_meta_invoker(self, request):
+        http_info = self._list_system_metric_meta_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_system_metric_meta_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/system-metric-meta",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListSystemMetricMetaResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'language' in local_var_params:
+            query_params.append(('language', local_var_params['language']))
+        if 'namespace' in local_var_params:
+            query_params.append(('namespace', local_var_params['namespace']))
+        if 'dim_name' in local_var_params:
+            query_params.append(('dim_name', local_var_params['dim_name']))
+        if 'metric_name' in local_var_params:
+            query_params.append(('metric_name', local_var_params['metric_name']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_template_resource_group_relations(self, request):
+        r"""查询指定告警模板与资源分组关联关系
+
+        查询指定告警模板与资源分组关联关系
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListTemplateResourceGroupRelations
+        :type request: :class:`huaweicloudsdkces.v2.ListTemplateResourceGroupRelationsRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ListTemplateResourceGroupRelationsResponse`
+        """
+        http_info = self._list_template_resource_group_relations_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_template_resource_group_relations_invoker(self, request):
+        http_info = self._list_template_resource_group_relations_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_template_resource_group_relations_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/alarm-templates/{template_id}/resource-groups",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListTemplateResourceGroupRelationsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'template_id' in local_var_params:
+            path_params['template_id'] = local_var_params['template_id']
+
+        query_params = []
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_alarm_template(self, request):
         r"""查询告警模板详情
 
@@ -2848,10 +3283,75 @@ class CesClient(Client):
 
         return http_info
 
+    def show_metric_display_config(self, request):
+        r"""查询云服务指标数据存储是否在当前区域
+
+        查询云服务指标数据存储是否在当前区域。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowMetricDisplayConfig
+        :type request: :class:`huaweicloudsdkces.v2.ShowMetricDisplayConfigRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.ShowMetricDisplayConfigResponse`
+        """
+        http_info = self._show_metric_display_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_metric_display_config_invoker(self, request):
+        http_info = self._show_metric_display_config_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_metric_display_config_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v2/{project_id}/metric-display-config",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowMetricDisplayConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'namespace' in local_var_params:
+            query_params.append(('namespace', local_var_params['namespace']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_resource_group(self, request):
         r"""查询指定资源分组详情
 
-        查询指定资源分组详情
+        查询指定资源分组详情。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2917,6 +3417,7 @@ class CesClient(Client):
         r"""查询指定监控视图信息
 
         查询指定监控视图信息
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -2981,7 +3482,7 @@ class CesClient(Client):
     def update_alarm_notifications(self, request):
         r"""修改告警规则告警通知信息
 
-        修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口
+        修改告警规则告警通知信息，告警策略&amp;资源请使用对应接口。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3048,7 +3549,7 @@ class CesClient(Client):
     def update_alarm_rule_policies(self, request):
         r"""修改告警规则策略(全量修改)
 
-        修改告警规则策略(全量修改)
+        修改告警规则策略(全量修改)。
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3183,6 +3684,7 @@ class CesClient(Client):
         r"""修改监控看板
 
         修改监控看板
+        [目前华东-青岛、拉美-墨西哥城一、土耳其-伊斯坦布尔、亚太-雅加达、中东-利雅得、亚太-马尼拉6个局点不支持该接口](tag:hws,hws_hk)
         
         Please refer to HUAWEI cloud API Explorer for details.
 
@@ -3283,6 +3785,71 @@ class CesClient(Client):
         path_params = {}
         if 'notification_mask_id' in local_var_params:
             path_params['notification_mask_id'] = local_var_params['notification_mask_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_notification_policy_config(self, request):
+        r"""修改全局通知策略
+
+        修改全局通知策略
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateNotificationPolicyConfig
+        :type request: :class:`huaweicloudsdkces.v2.UpdateNotificationPolicyConfigRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.UpdateNotificationPolicyConfigResponse`
+        """
+        http_info = self._update_notification_policy_config_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_notification_policy_config_invoker(self, request):
+        http_info = self._update_notification_policy_config_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_notification_policy_config_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/{project_id}/config/notification-policy",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateNotificationPolicyConfigResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
 
         query_params = []
 
@@ -3449,8 +4016,9 @@ class CesClient(Client):
         return http_info
 
     def update_resource_group_association_alarm_template(self, request):
-        r"""资源分组异步关联自定义告警模板
+        r"""资源分组异步关联自定义告警模板（已废弃）
 
+        本接口已废弃，请使用新接口[修改资源分组与告警模板关联关系](UpdateResourceGroupTemplateRelations.xml)
         提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
         
         Please refer to HUAWEI cloud API Explorer for details.
@@ -3484,6 +4052,142 @@ class CesClient(Client):
         path_params = {}
         if 'group_id' in local_var_params:
             path_params['group_id'] = local_var_params['group_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_resource_group_template_relations(self, request):
+        r"""修改资源分组与告警模板关联关系
+
+        提交资源分组批量关联自定义告警模板异步任务，由异步任务覆盖性创建告警规则。
+        每个用户创建处于待执行状态的异步任务数量上限为100个，单个资源分组仅可有1个未完成的任务。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateResourceGroupTemplateRelations
+        :type request: :class:`huaweicloudsdkces.v2.UpdateResourceGroupTemplateRelationsRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.UpdateResourceGroupTemplateRelationsResponse`
+        """
+        http_info = self._update_resource_group_template_relations_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_resource_group_template_relations_invoker(self, request):
+        http_info = self._update_resource_group_template_relations_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_resource_group_template_relations_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/{project_id}/resource-groups/{group_id}/alarm-templates",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateResourceGroupTemplateRelationsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'group_id' in local_var_params:
+            path_params['group_id'] = local_var_params['group_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_template_resource_group_relations(self, request):
+        r"""修改告警模板与资源分组关联关系
+
+        提交告警模板批量关联资源分组异步任务，由异步任务覆盖性创建告警规则。
+        每个用户创建处于待执行状态的异步任务数量上限为100个，单个告警模板仅可有1个未完成的任务。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateTemplateResourceGroupRelations
+        :type request: :class:`huaweicloudsdkces.v2.UpdateTemplateResourceGroupRelationsRequest`
+        :rtype: :class:`huaweicloudsdkces.v2.UpdateTemplateResourceGroupRelationsResponse`
+        """
+        http_info = self._update_template_resource_group_relations_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_template_resource_group_relations_invoker(self, request):
+        http_info = self._update_template_resource_group_relations_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_template_resource_group_relations_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v2/{project_id}/alarm-templates/{template_id}/resource-groups",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateTemplateResourceGroupRelationsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'template_id' in local_var_params:
+            path_params['template_id'] = local_var_params['template_id']
 
         query_params = []
 

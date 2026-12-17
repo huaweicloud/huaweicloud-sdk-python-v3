@@ -30,7 +30,7 @@ class ListCustomLineResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param lines: 线路列表。
+        :param lines: **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
         :type lines: list[:class:`huaweicloudsdkdns.v2.Line`]
         :param metadata: 
         :type metadata: :class:`huaweicloudsdkdns.v2.Metadata`
@@ -51,7 +51,7 @@ class ListCustomLineResponse(SdkResponse):
     def lines(self):
         r"""Gets the lines of this ListCustomLineResponse.
 
-        线路列表。
+        **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
 
         :return: The lines of this ListCustomLineResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.Line`]
@@ -62,7 +62,7 @@ class ListCustomLineResponse(SdkResponse):
     def lines(self, lines):
         r"""Sets the lines of this ListCustomLineResponse.
 
-        线路列表。
+        **参数解释：** 线路列表。 该字段为数组，每个元素包含线路ID、名称、IP地址段等信息。
 
         :param lines: The lines of this ListCustomLineResponse.
         :type lines: list[:class:`huaweicloudsdkdns.v2.Line`]

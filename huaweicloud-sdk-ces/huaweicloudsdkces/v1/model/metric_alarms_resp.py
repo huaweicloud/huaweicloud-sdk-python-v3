@@ -65,9 +65,9 @@ class MetricAlarmsResp:
 
         The model defined in huaweicloud sdk
 
-        :param alarm_name: **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为[1,128]。 
+        :param alarm_name: **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为1~128。 
         :type alarm_name: str
-        :param alarm_description: **参数解释**： 告警描述。 **取值范围**： 长度[0,256]个字符。 
+        :param alarm_description: **参数解释**： 告警规则描述信息。 **取值范围**： 长度[0,256]个字符。 
         :type alarm_description: str
         :param relation_id: **参数解释**： 告警规则的ID或者资源分组ID。 **取值范围**： 不涉及 
         :type relation_id: str
@@ -75,33 +75,33 @@ class MetricAlarmsResp:
         :type metric: :class:`huaweicloudsdkces.v1.ListAlarmMetricResp`
         :param condition: 
         :type condition: :class:`huaweicloudsdkces.v1.AlarmRuleConditionResp`
-        :param alarm_enabled: **参数解释**： 是否启用该条告警。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
+        :param alarm_enabled: **参数解释**： 是否启用该条告警。 **取值范围**： - true：开启。 - false：关闭。 
         :type alarm_enabled: bool
-        :param alarm_level: **参数解释**： 告警级别。 **取值范围**： 取值为1、2、3、4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        :param alarm_level: **参数解释**： 告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
         :type alarm_level: int
         :param alarm_type: **参数解释**： 告警类型。 **取值范围**： 针对事件类型的告警时，告警类型为EVENT.SYS（系统事件）或EVENT.CUSTOM（自定义事件）。 针对资源分组的告警时，告警类型为RESOURCE_GROUP。 针对指定资源的告警时，告警类型为MULTI_INSTANCE。 - EVENT.SYS：针对系统事件的告警类型 - EVENT.CUSTOM：针对自定义事件的告警类型 - RESOURCE_GROUP：针对资源分组的告警类型 - MULTI_INSTANCE：指定资源的告警类型 
         :type alarm_type: str
-        :param alarm_action_enabled: **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： 布尔值。 - true：开启告警通知。 - false：不开启告警通知。 
+        :param alarm_action_enabled: **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： - true：开启告警通知。 - false：不开启告警通知。 
         :type alarm_action_enabled: bool
-        :param ignore_insufficient_data: **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： 值为true或者false - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
+        :param ignore_insufficient_data: **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
         :type ignore_insufficient_data: bool
-        :param alarm_actions: **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        :param alarm_actions: **参数解释**： 告警触发时，联系组/主题订阅的信息。 
         :type alarm_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
-        :param ok_actions: **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        :param ok_actions: **参数解释**： 告警触发时，联系组/主题订阅的信息。 
         :type ok_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
-        :param insufficientdata_actions: **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        :param insufficientdata_actions: **参数解释**： 告警触发时，联系组/主题订阅的信息。 
         :type insufficientdata_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
-        :param alarm_action_begin_time: **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        :param alarm_action_begin_time: **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
         :type alarm_action_begin_time: str
-        :param alarm_action_end_time: **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        :param alarm_action_end_time: **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
         :type alarm_action_end_time: str
-        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot; **取值范围**： 长度为[1,16]个字符。 
+        :param effective_timezone: **参数解释**： 时区，形如：\&quot;GMT-08:00\&quot;、\&quot;GMT+08:00\&quot;、\&quot;GMT+0:00\&quot;。 **取值范围**： 长度为1~16个字符。 
         :type effective_timezone: str
-        :param alarm_id: **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24 
+        :param alarm_id: **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24。 
         :type alarm_id: str
-        :param update_time: **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围** 0 - 9999999999999 
+        :param update_time: **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围**： 0 - 9999999999999 
         :type update_time: int
-        :param alarm_state: **参数解释**： 告警状态。 **取值范围**： 只能为ok、alarm、insufficient_data。 - ok：正常 - alarm：告警 - insufficient_data：数据不足 
+        :param alarm_state: **参数解释**： 告警状态。 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 
         :type alarm_state: str
         :param enterprise_project_id: **参数解释**： 企业项目ID。 **取值范围**： 只能包含小写字母、数字、“-”、“_”，长度为36个字符。也可取值0或all_granted_eps。0：代表默认企业项目ID，all_granted_eps：代表所有企业项目ID。 
         :type enterprise_project_id: str
@@ -176,7 +176,7 @@ class MetricAlarmsResp:
     def alarm_name(self):
         r"""Gets the alarm_name of this MetricAlarmsResp.
 
-        **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为[1,128]。 
+        **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为1~128。 
 
         :return: The alarm_name of this MetricAlarmsResp.
         :rtype: str
@@ -187,7 +187,7 @@ class MetricAlarmsResp:
     def alarm_name(self, alarm_name):
         r"""Sets the alarm_name of this MetricAlarmsResp.
 
-        **参数解释**： 告警名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为[1,128]。 
+        **参数解释**： 告警规则名称。 **取值范围**： 只能包含0-9/a-z/A-Z/_/-或汉字，字符长度为1~128。 
 
         :param alarm_name: The alarm_name of this MetricAlarmsResp.
         :type alarm_name: str
@@ -198,7 +198,7 @@ class MetricAlarmsResp:
     def alarm_description(self):
         r"""Gets the alarm_description of this MetricAlarmsResp.
 
-        **参数解释**： 告警描述。 **取值范围**： 长度[0,256]个字符。 
+        **参数解释**： 告警规则描述信息。 **取值范围**： 长度[0,256]个字符。 
 
         :return: The alarm_description of this MetricAlarmsResp.
         :rtype: str
@@ -209,7 +209,7 @@ class MetricAlarmsResp:
     def alarm_description(self, alarm_description):
         r"""Sets the alarm_description of this MetricAlarmsResp.
 
-        **参数解释**： 告警描述。 **取值范围**： 长度[0,256]个字符。 
+        **参数解释**： 告警规则描述信息。 **取值范围**： 长度[0,256]个字符。 
 
         :param alarm_description: The alarm_description of this MetricAlarmsResp.
         :type alarm_description: str
@@ -278,7 +278,7 @@ class MetricAlarmsResp:
     def alarm_enabled(self):
         r"""Gets the alarm_enabled of this MetricAlarmsResp.
 
-        **参数解释**： 是否启用该条告警。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
+        **参数解释**： 是否启用该条告警。 **取值范围**： - true：开启。 - false：关闭。 
 
         :return: The alarm_enabled of this MetricAlarmsResp.
         :rtype: bool
@@ -289,7 +289,7 @@ class MetricAlarmsResp:
     def alarm_enabled(self, alarm_enabled):
         r"""Sets the alarm_enabled of this MetricAlarmsResp.
 
-        **参数解释**： 是否启用该条告警。 **取值范围**： 布尔值。 - true:开启。 - false:关闭。 
+        **参数解释**： 是否启用该条告警。 **取值范围**： - true：开启。 - false：关闭。 
 
         :param alarm_enabled: The alarm_enabled of this MetricAlarmsResp.
         :type alarm_enabled: bool
@@ -300,7 +300,7 @@ class MetricAlarmsResp:
     def alarm_level(self):
         r"""Gets the alarm_level of this MetricAlarmsResp.
 
-        **参数解释**： 告警级别。 **取值范围**： 取值为1、2、3、4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :return: The alarm_level of this MetricAlarmsResp.
         :rtype: int
@@ -311,7 +311,7 @@ class MetricAlarmsResp:
     def alarm_level(self, alarm_level):
         r"""Sets the alarm_level of this MetricAlarmsResp.
 
-        **参数解释**： 告警级别。 **取值范围**： 取值为1、2、3、4 - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
+        **参数解释**： 告警级别。 **取值范围**： - 1：紧急 - 2：重要 - 3：次要 - 4：提示 
 
         :param alarm_level: The alarm_level of this MetricAlarmsResp.
         :type alarm_level: int
@@ -344,7 +344,7 @@ class MetricAlarmsResp:
     def alarm_action_enabled(self):
         r"""Gets the alarm_action_enabled of this MetricAlarmsResp.
 
-        **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： 布尔值。 - true：开启告警通知。 - false：不开启告警通知。 
+        **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： - true：开启告警通知。 - false：不开启告警通知。 
 
         :return: The alarm_action_enabled of this MetricAlarmsResp.
         :rtype: bool
@@ -355,7 +355,7 @@ class MetricAlarmsResp:
     def alarm_action_enabled(self, alarm_action_enabled):
         r"""Sets the alarm_action_enabled of this MetricAlarmsResp.
 
-        **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： 布尔值。 - true：开启告警通知。 - false：不开启告警通知。 
+        **参数解释**： 该条告警触发时，是否开启告警通知。 **取值范围**： - true：开启告警通知。 - false：不开启告警通知。 
 
         :param alarm_action_enabled: The alarm_action_enabled of this MetricAlarmsResp.
         :type alarm_action_enabled: bool
@@ -366,7 +366,7 @@ class MetricAlarmsResp:
     def ignore_insufficient_data(self):
         r"""Gets the ignore_insufficient_data of this MetricAlarmsResp.
 
-        **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： 值为true或者false - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
+        **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
 
         :return: The ignore_insufficient_data of this MetricAlarmsResp.
         :rtype: bool
@@ -377,7 +377,7 @@ class MetricAlarmsResp:
     def ignore_insufficient_data(self, ignore_insufficient_data):
         r"""Sets the ignore_insufficient_data of this MetricAlarmsResp.
 
-        **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： 值为true或者false - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
+        **参数解释**： 数据不足时，是否产生告警记录(不会发送通知)。 **取值范围**： - true：数据不足时，产生告警记录 - false：数据不足时，不产生告警记录 
 
         :param ignore_insufficient_data: The ignore_insufficient_data of this MetricAlarmsResp.
         :type ignore_insufficient_data: bool
@@ -388,7 +388,7 @@ class MetricAlarmsResp:
     def alarm_actions(self):
         r"""Gets the alarm_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :return: The alarm_actions of this MetricAlarmsResp.
         :rtype: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -399,7 +399,7 @@ class MetricAlarmsResp:
     def alarm_actions(self, alarm_actions):
         r"""Sets the alarm_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :param alarm_actions: The alarm_actions of this MetricAlarmsResp.
         :type alarm_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -410,7 +410,7 @@ class MetricAlarmsResp:
     def ok_actions(self):
         r"""Gets the ok_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :return: The ok_actions of this MetricAlarmsResp.
         :rtype: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -421,7 +421,7 @@ class MetricAlarmsResp:
     def ok_actions(self, ok_actions):
         r"""Sets the ok_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :param ok_actions: The ok_actions of this MetricAlarmsResp.
         :type ok_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -432,7 +432,7 @@ class MetricAlarmsResp:
     def insufficientdata_actions(self):
         r"""Gets the insufficientdata_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :return: The insufficientdata_actions of this MetricAlarmsResp.
         :rtype: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -443,7 +443,7 @@ class MetricAlarmsResp:
     def insufficientdata_actions(self, insufficientdata_actions):
         r"""Sets the insufficientdata_actions of this MetricAlarmsResp.
 
-        **参数解释**： 告警触发时，通知组/主题订阅的信息。 
+        **参数解释**： 告警触发时，联系组/主题订阅的信息。 
 
         :param insufficientdata_actions: The insufficientdata_actions of this MetricAlarmsResp.
         :type insufficientdata_actions: list[:class:`huaweicloudsdkces.v1.NotificationResp`]
@@ -454,7 +454,7 @@ class MetricAlarmsResp:
     def alarm_action_begin_time(self):
         r"""Gets the alarm_action_begin_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
 
         :return: The alarm_action_begin_time of this MetricAlarmsResp.
         :rtype: str
@@ -465,7 +465,7 @@ class MetricAlarmsResp:
     def alarm_action_begin_time(self, alarm_action_begin_time):
         r"""Sets the alarm_action_begin_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警规则生效的开始时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
 
         :param alarm_action_begin_time: The alarm_action_begin_time of this MetricAlarmsResp.
         :type alarm_action_begin_time: str
@@ -476,7 +476,7 @@ class MetricAlarmsResp:
     def alarm_action_end_time(self):
         r"""Gets the alarm_action_end_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
 
         :return: The alarm_action_end_time of this MetricAlarmsResp.
         :rtype: str
@@ -487,7 +487,7 @@ class MetricAlarmsResp:
     def alarm_action_end_time(self, alarm_action_end_time):
         r"""Sets the alarm_action_end_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为[1,64]个字符。 
+        **参数解释**： 告警规则生效的结束时间，告警规则仅在生效时间内发送通知消息。例如alarm_action_begin_time为8:00，alarm_action_end_time为20:00时，则对应的告警规则仅在08:00-20:00发送通知消息。 **取值范围**： 只能包含数字、“:”，长度为1~64个字符。 
 
         :param alarm_action_end_time: The alarm_action_end_time of this MetricAlarmsResp.
         :type alarm_action_end_time: str
@@ -498,7 +498,7 @@ class MetricAlarmsResp:
     def effective_timezone(self):
         r"""Gets the effective_timezone of this MetricAlarmsResp.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\" **取值范围**： 长度为[1,16]个字符。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。 **取值范围**： 长度为1~16个字符。 
 
         :return: The effective_timezone of this MetricAlarmsResp.
         :rtype: str
@@ -509,7 +509,7 @@ class MetricAlarmsResp:
     def effective_timezone(self, effective_timezone):
         r"""Sets the effective_timezone of this MetricAlarmsResp.
 
-        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\" **取值范围**： 长度为[1,16]个字符。 
+        **参数解释**： 时区，形如：\"GMT-08:00\"、\"GMT+08:00\"、\"GMT+0:00\"。 **取值范围**： 长度为1~16个字符。 
 
         :param effective_timezone: The effective_timezone of this MetricAlarmsResp.
         :type effective_timezone: str
@@ -520,7 +520,7 @@ class MetricAlarmsResp:
     def alarm_id(self):
         r"""Gets the alarm_id of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24 
+        **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24。 
 
         :return: The alarm_id of this MetricAlarmsResp.
         :rtype: str
@@ -531,7 +531,7 @@ class MetricAlarmsResp:
     def alarm_id(self, alarm_id):
         r"""Sets the alarm_id of this MetricAlarmsResp.
 
-        **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24 
+        **参数解释**： 告警规则的ID。 **取值范围**： 以al开头，后跟22个数字或字母。字符长度为24。 
 
         :param alarm_id: The alarm_id of this MetricAlarmsResp.
         :type alarm_id: str
@@ -542,7 +542,7 @@ class MetricAlarmsResp:
     def update_time(self):
         r"""Gets the update_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围** 0 - 9999999999999 
+        **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围**： 0 - 9999999999999 
 
         :return: The update_time of this MetricAlarmsResp.
         :rtype: int
@@ -553,7 +553,7 @@ class MetricAlarmsResp:
     def update_time(self, update_time):
         r"""Sets the update_time of this MetricAlarmsResp.
 
-        **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围** 0 - 9999999999999 
+        **参数解释**： 告警状态变更的时间，UNIX时间戳，单位毫秒。 **取值范围**： 0 - 9999999999999 
 
         :param update_time: The update_time of this MetricAlarmsResp.
         :type update_time: int
@@ -564,7 +564,7 @@ class MetricAlarmsResp:
     def alarm_state(self):
         r"""Gets the alarm_state of this MetricAlarmsResp.
 
-        **参数解释**： 告警状态。 **取值范围**： 只能为ok、alarm、insufficient_data。 - ok：正常 - alarm：告警 - insufficient_data：数据不足 
+        **参数解释**： 告警状态。 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 
 
         :return: The alarm_state of this MetricAlarmsResp.
         :rtype: str
@@ -575,7 +575,7 @@ class MetricAlarmsResp:
     def alarm_state(self, alarm_state):
         r"""Sets the alarm_state of this MetricAlarmsResp.
 
-        **参数解释**： 告警状态。 **取值范围**： 只能为ok、alarm、insufficient_data。 - ok：正常 - alarm：告警 - insufficient_data：数据不足 
+        **参数解释**： 告警状态。 **取值范围**： - ok：正常 - alarm：告警 - insufficient_data：数据不足 
 
         :param alarm_state: The alarm_state of this MetricAlarmsResp.
         :type alarm_state: str

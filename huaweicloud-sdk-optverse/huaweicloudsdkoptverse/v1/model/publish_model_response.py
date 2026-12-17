@@ -28,7 +28,7 @@ class PublishModelResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param model_id: **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+        :param model_id: **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type model_id: str
         """
         
@@ -44,7 +44,7 @@ class PublishModelResponse(SdkResponse):
     def model_id(self):
         r"""Gets the model_id of this PublishModelResponse.
 
-        **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+        **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The model_id of this PublishModelResponse.
         :rtype: str
@@ -55,7 +55,7 @@ class PublishModelResponse(SdkResponse):
     def model_id(self, model_id):
         r"""Sets the model_id of this PublishModelResponse.
 
-        **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
+        **参数解释**： 生成的模型ID。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param model_id: The model_id of this PublishModelResponse.
         :type model_id: str

@@ -18,16 +18,18 @@ class ListAuraSessionStatementRecordsResponse(SdkResponse):
     openapi_types = {
         'records': 'list[SessionStatementRecord]',
         'current_count': 'int',
-        'next_marker': 'str'
+        'next_marker': 'str',
+        'x_request_id': 'str'
     }
 
     attribute_map = {
         'records': 'records',
         'current_count': 'current_count',
-        'next_marker': 'next_marker'
+        'next_marker': 'next_marker',
+        'x_request_id': 'X-Request-Id'
     }
 
-    def __init__(self, records=None, current_count=None, next_marker=None):
+    def __init__(self, records=None, current_count=None, next_marker=None, x_request_id=None):
         r"""ListAuraSessionStatementRecordsResponse
 
         The model defined in huaweicloud sdk
@@ -38,6 +40,8 @@ class ListAuraSessionStatementRecordsResponse(SdkResponse):
         :type current_count: int
         :param next_marker: **参数解释**：下一页查询marker值，若为空表示当前已是最后一页。 **取值范围**：长度为1~64个字符，支持大小写英文字母、数字、连字符。
         :type next_marker: str
+        :param x_request_id: 
+        :type x_request_id: str
         """
         
         super().__init__()
@@ -45,6 +49,7 @@ class ListAuraSessionStatementRecordsResponse(SdkResponse):
         self._records = None
         self._current_count = None
         self._next_marker = None
+        self._x_request_id = None
         self.discriminator = None
 
         if records is not None:
@@ -53,6 +58,8 @@ class ListAuraSessionStatementRecordsResponse(SdkResponse):
             self.current_count = current_count
         if next_marker is not None:
             self.next_marker = next_marker
+        if x_request_id is not None:
+            self.x_request_id = x_request_id
 
     @property
     def records(self):
@@ -119,6 +126,24 @@ class ListAuraSessionStatementRecordsResponse(SdkResponse):
         :type next_marker: str
         """
         self._next_marker = next_marker
+
+    @property
+    def x_request_id(self):
+        r"""Gets the x_request_id of this ListAuraSessionStatementRecordsResponse.
+
+        :return: The x_request_id of this ListAuraSessionStatementRecordsResponse.
+        :rtype: str
+        """
+        return self._x_request_id
+
+    @x_request_id.setter
+    def x_request_id(self, x_request_id):
+        r"""Sets the x_request_id of this ListAuraSessionStatementRecordsResponse.
+
+        :param x_request_id: The x_request_id of this ListAuraSessionStatementRecordsResponse.
+        :type x_request_id: str
+        """
+        self._x_request_id = x_request_id
 
     def to_dict(self):
         import warnings

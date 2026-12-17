@@ -33,9 +33,9 @@ class ResourcesInListResp:
 
         :param resource_group_id: **参数解释**： 资源分组ID，监控范围为资源分组时，存在该值。 **取值范围**： 以rg开头，后跟22个字母或数字。 
         :type resource_group_id: str
-        :param resource_group_name: **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。 
+        :param resource_group_name: **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。 
         :type resource_group_name: str
-        :param dimensions: **参数解释**： 维度信息。 
+        :param dimensions: **参数解释**： 维度信息列表。 
         :type dimensions: list[:class:`huaweicloudsdkces.v2.MetricDimensionResp`]
         """
         
@@ -79,7 +79,7 @@ class ResourcesInListResp:
     def resource_group_name(self):
         r"""Gets the resource_group_name of this ResourcesInListResp.
 
-        **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。 
 
         :return: The resource_group_name of this ResourcesInListResp.
         :rtype: str
@@ -90,7 +90,7 @@ class ResourcesInListResp:
     def resource_group_name(self, resource_group_name):
         r"""Sets the resource_group_name of this ResourcesInListResp.
 
-        **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为[1,128]个字符。 
+        **参数解释**： 资源分组名称，监控范围为资源分组时，存在该值。 **取值范围**： 长度为1到128个字符。 
 
         :param resource_group_name: The resource_group_name of this ResourcesInListResp.
         :type resource_group_name: str
@@ -101,7 +101,7 @@ class ResourcesInListResp:
     def dimensions(self):
         r"""Gets the dimensions of this ResourcesInListResp.
 
-        **参数解释**： 维度信息。 
+        **参数解释**： 维度信息列表。 
 
         :return: The dimensions of this ResourcesInListResp.
         :rtype: list[:class:`huaweicloudsdkces.v2.MetricDimensionResp`]
@@ -112,7 +112,7 @@ class ResourcesInListResp:
     def dimensions(self, dimensions):
         r"""Sets the dimensions of this ResourcesInListResp.
 
-        **参数解释**： 维度信息。 
+        **参数解释**： 维度信息列表。 
 
         :param dimensions: The dimensions of this ResourcesInListResp.
         :type dimensions: list[:class:`huaweicloudsdkces.v2.MetricDimensionResp`]

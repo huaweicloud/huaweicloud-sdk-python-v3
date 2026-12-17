@@ -21,7 +21,7 @@ class CreatePublicZoneReq:
         'email': 'str',
         'ttl': 'int',
         'enterprise_project_id': 'str',
-        'tags': 'list[Tag]'
+        'tags': 'list[TagReq]'
     }
 
     attribute_map = {
@@ -43,16 +43,16 @@ class CreatePublicZoneReq:
         :type name: str
         :param description: **参数解释：** 域名的描述信息。 **约束限制：** 不涉及。 **取值范围：** 长度不超过255个字符。 **默认取值：** 不涉及。
         :type description: str
-        :param zone_type: **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** public：公网域名 **默认取值：** 不涉及。
+        :param zone_type: **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - public：公网域名  **默认取值：** 不涉及。
         :type zone_type: str
         :param email: **参数解释：** 管理该域名的管理员邮箱，用于生成该域名的SOA记录。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type email: str
         :param ttl: **参数解释：** 用于填写默认生成的SOA记录中有效缓存时间，以秒为单位。 **约束限制：** 不涉及。 **取值范围：** 1~2147483647。 **默认取值：** 300
         :type ttl: int
-        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        :param enterprise_project_id: **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
         :type enterprise_project_id: str
-        :param tags: **参数解释：** 资源标签。 **取值范围：** 不涉及。
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :param tags: **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         
         
@@ -128,7 +128,7 @@ class CreatePublicZoneReq:
     def zone_type(self):
         r"""Gets the zone_type of this CreatePublicZoneReq.
 
-        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** public：公网域名 **默认取值：** 不涉及。
+        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - public：公网域名  **默认取值：** 不涉及。
 
         :return: The zone_type of this CreatePublicZoneReq.
         :rtype: str
@@ -139,7 +139,7 @@ class CreatePublicZoneReq:
     def zone_type(self, zone_type):
         r"""Sets the zone_type of this CreatePublicZoneReq.
 
-        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** public：公网域名 **默认取值：** 不涉及。
+        **参数解释：** 域名类型。 **约束限制：** 不涉及。 **取值范围：** - public：公网域名  **默认取值：** 不涉及。
 
         :param zone_type: The zone_type of this CreatePublicZoneReq.
         :type zone_type: str
@@ -194,7 +194,7 @@ class CreatePublicZoneReq:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreatePublicZoneReq.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :return: The enterprise_project_id of this CreatePublicZoneReq.
         :rtype: str
@@ -205,7 +205,7 @@ class CreatePublicZoneReq:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreatePublicZoneReq.
 
-        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
+        **参数解释：** 域名所属的企业项目ID。可以使用该字段过滤企业项目下的域名。 获取方式：通过查询企业项目列表接口获取。 **约束限制：** 不涉及。 **取值范围：** 最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。 **默认取值：** 0
 
         :param enterprise_project_id: The enterprise_project_id of this CreatePublicZoneReq.
         :type enterprise_project_id: str
@@ -216,10 +216,10 @@ class CreatePublicZoneReq:
     def tags(self):
         r"""Gets the tags of this CreatePublicZoneReq.
 
-        **参数解释：** 资源标签。 **取值范围：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :return: The tags of this CreatePublicZoneReq.
-        :rtype: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :rtype: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         return self._tags
 
@@ -227,10 +227,10 @@ class CreatePublicZoneReq:
     def tags(self, tags):
         r"""Sets the tags of this CreatePublicZoneReq.
 
-        **参数解释：** 资源标签。 **取值范围：** 不涉及。
+        **参数解释：** 资源标签。 该字段为数组，每个元素包含标签键和标签值，用于资源标签的分类管理与筛选。 **约束限制：** 最多可以添加20个标签。
 
         :param tags: The tags of this CreatePublicZoneReq.
-        :type tags: list[:class:`huaweicloudsdkdns.v2.Tag`]
+        :type tags: list[:class:`huaweicloudsdkdns.v2.TagReq`]
         """
         self._tags = tags
 

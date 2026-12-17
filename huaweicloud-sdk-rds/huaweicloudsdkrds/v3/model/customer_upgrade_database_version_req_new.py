@@ -17,16 +17,18 @@ class CustomerUpgradeDatabaseVersionReqNew:
     openapi_types = {
         'is_delayed': 'bool',
         'second_switch': 'bool',
-        'support_rollback': 'bool'
+        'support_rollback': 'bool',
+        'target_version': 'str'
     }
 
     attribute_map = {
         'is_delayed': 'is_delayed',
         'second_switch': 'second_switch',
-        'support_rollback': 'support_rollback'
+        'support_rollback': 'support_rollback',
+        'target_version': 'target_version'
     }
 
-    def __init__(self, is_delayed=None, second_switch=None, support_rollback=None):
+    def __init__(self, is_delayed=None, second_switch=None, support_rollback=None, target_version=None):
         r"""CustomerUpgradeDatabaseVersionReqNew
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class CustomerUpgradeDatabaseVersionReqNew:
         :type second_switch: bool
         :param support_rollback: **参数解释**： 是否支持升级成功后能够回滚。  **约束限制**： 该配置仅对RDS for MySQL 8.0 和5.7实例生效。  **取值范围**： - true：支持小版本升级成功后回滚，小版本升级时长会增加。升级完成后实例会进入观察状态，期间数据库可以正常读写。如果确认无误，需要确认完成。如果出现问题，可以回滚，恢复到原始小版本。 - false：小版本升级后不支持回滚。  **默认取值**： false
         :type support_rollback: bool
+        :param target_version: **参数解释**： 指定升级的目标小版本号。 **约束限制**： 仅 RDS for PostgreSQL 实例支持；仅当实例支持指定小版本升级时生效。 **取值范围**： 格式为 x.y.z，例如 16.6.241100。 **默认取值**： 不传时默认升级到当前大版本的最新小版本。
+        :type target_version: str
         """
         
         
@@ -44,6 +48,7 @@ class CustomerUpgradeDatabaseVersionReqNew:
         self._is_delayed = None
         self._second_switch = None
         self._support_rollback = None
+        self._target_version = None
         self.discriminator = None
 
         if is_delayed is not None:
@@ -52,6 +57,8 @@ class CustomerUpgradeDatabaseVersionReqNew:
             self.second_switch = second_switch
         if support_rollback is not None:
             self.support_rollback = support_rollback
+        if target_version is not None:
+            self.target_version = target_version
 
     @property
     def is_delayed(self):
@@ -118,6 +125,28 @@ class CustomerUpgradeDatabaseVersionReqNew:
         :type support_rollback: bool
         """
         self._support_rollback = support_rollback
+
+    @property
+    def target_version(self):
+        r"""Gets the target_version of this CustomerUpgradeDatabaseVersionReqNew.
+
+        **参数解释**： 指定升级的目标小版本号。 **约束限制**： 仅 RDS for PostgreSQL 实例支持；仅当实例支持指定小版本升级时生效。 **取值范围**： 格式为 x.y.z，例如 16.6.241100。 **默认取值**： 不传时默认升级到当前大版本的最新小版本。
+
+        :return: The target_version of this CustomerUpgradeDatabaseVersionReqNew.
+        :rtype: str
+        """
+        return self._target_version
+
+    @target_version.setter
+    def target_version(self, target_version):
+        r"""Sets the target_version of this CustomerUpgradeDatabaseVersionReqNew.
+
+        **参数解释**： 指定升级的目标小版本号。 **约束限制**： 仅 RDS for PostgreSQL 实例支持；仅当实例支持指定小版本升级时生效。 **取值范围**： 格式为 x.y.z，例如 16.6.241100。 **默认取值**： 不传时默认升级到当前大版本的最新小版本。
+
+        :param target_version: The target_version of this CustomerUpgradeDatabaseVersionReqNew.
+        :type target_version: str
+        """
+        self._target_version = target_version
 
     def to_dict(self):
         result = {}

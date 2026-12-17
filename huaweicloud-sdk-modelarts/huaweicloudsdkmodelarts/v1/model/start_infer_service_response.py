@@ -29,8 +29,8 @@ class StartInferServiceResponse(SdkResponse):
         'tags': 'list[TagsResponse]',
         'deploy_timeout_minutes': 'int',
         'schedule': 'list[ScheduleConfigResponse]',
-        'create_at': 'str',
-        'update_at': 'str',
+        'create_at': 'int',
+        'update_at': 'int',
         'task_type': 'str',
         'provider': 'str',
         'frozen_infos': 'list[FrozenInfo]'
@@ -72,7 +72,7 @@ class StartInferServiceResponse(SdkResponse):
         :type type: str
         :param deploy_type: **参数解释：** 部署方式。 **取值范围：** - SINGLE：单机单卡。 - MULTI：多机多卡。
         :type deploy_type: str
-        :param status: **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+        :param status: **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
         :type status: str
         :param failure_reason: **参数解释：** 在线服务失败原因。 **取值范围：** 不涉及。
         :type failure_reason: str
@@ -89,9 +89,9 @@ class StartInferServiceResponse(SdkResponse):
         :param schedule: **参数解释：** 定时停止配置。
         :type schedule: list[:class:`huaweicloudsdkmodelarts.v1.ScheduleConfigResponse`]
         :param create_at: **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
-        :type create_at: str
+        :type create_at: int
         :param update_at: **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
-        :type update_at: str
+        :type update_at: int
         :param task_type: **参数解释：** 模型类型。 **取值范围：** - TEXT_GENERATION：文本生成 - IMAGE_UNDERSTANDING：图像理解 - VIDEO_GENERATION：视频生成 - IMAGE_GENERATION：图像生成 - RERANK：重排序 - VECTOR_MODEL：向量模型 - EMBEDDING：Embedding嵌入
         :type task_type: str
         :param provider: **参数解释：** 服务提供者的账号id（创建服务时通过X-Auth-Token-Provider请求头解析iam token而来），该值不为空时，该服务的所有更新操作需要在请求头中添加X-Auth-Token-Provider，取值为该账号id的domain级或project级token。
@@ -273,7 +273,7 @@ class StartInferServiceResponse(SdkResponse):
     def status(self):
         r"""Gets the status of this StartInferServiceResponse.
 
-        **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+        **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
 
         :return: The status of this StartInferServiceResponse.
         :rtype: str
@@ -284,7 +284,7 @@ class StartInferServiceResponse(SdkResponse):
     def status(self, status):
         r"""Sets the status of this StartInferServiceResponse.
 
-        **参数解释：** 服务当前状态。 **取值范围：** - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。 - INIT：待部署。
+        **参数解释：** 服务当前状态。 **取值范围：** - INIT：待部署。 - CREATING：创建中 。 - QUEUE：排队中 。 - DEPLOYING：部署中 。 - FAILED：失败 。 - STOPPED：停止。 - RUNNING：运行中。 - DELETING：删除中 。 - STOPPING：停止中 。 - CONCERNING：告警 。 - UPGRADING：升级中 。 - ERROR：异常 。
 
         :param status: The status of this StartInferServiceResponse.
         :type status: str
@@ -448,7 +448,7 @@ class StartInferServiceResponse(SdkResponse):
         **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :return: The create_at of this StartInferServiceResponse.
-        :rtype: str
+        :rtype: int
         """
         return self._create_at
 
@@ -459,7 +459,7 @@ class StartInferServiceResponse(SdkResponse):
         **参数解释：** 创建时间，根据创建时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :param create_at: The create_at of this StartInferServiceResponse.
-        :type create_at: str
+        :type create_at: int
         """
         self._create_at = create_at
 
@@ -470,7 +470,7 @@ class StartInferServiceResponse(SdkResponse):
         **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :return: The update_at of this StartInferServiceResponse.
-        :rtype: str
+        :rtype: int
         """
         return self._update_at
 
@@ -481,7 +481,7 @@ class StartInferServiceResponse(SdkResponse):
         **参数解释：** 更新时间，根据更新时的当前时间自动生成。 **取值范围：** 毫秒级时间戳，13位数字，如1609459200000。
 
         :param update_at: The update_at of this StartInferServiceResponse.
-        :type update_at: str
+        :type update_at: int
         """
         self._update_at = update_at
 

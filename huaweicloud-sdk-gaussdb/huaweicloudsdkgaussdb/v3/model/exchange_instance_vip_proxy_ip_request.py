@@ -35,7 +35,7 @@ class ExchangeInstanceVipProxyIpRequest:
         :type x_language: str
         :param instance_id: **参数解释**：  实例ID，此参数是实例的唯一标识。  获取方法请参见[查询实例列表](https://support.huaweicloud.com/api-taurusdb/ListGaussMySqlInstancesUnifyStatus.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为in07，长度为36个字符。  **默认取值**：  不涉及。
         :type instance_id: str
-        :param proxy_id: **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/taurusdb_11_0016.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
+        :param proxy_id: **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/ShowGaussMySqlProxyList.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
         :type proxy_id: str
         """
         
@@ -99,7 +99,7 @@ class ExchangeInstanceVipProxyIpRequest:
     def proxy_id(self):
         r"""Gets the proxy_id of this ExchangeInstanceVipProxyIpRequest.
 
-        **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/taurusdb_11_0016.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
+        **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/ShowGaussMySqlProxyList.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
 
         :return: The proxy_id of this ExchangeInstanceVipProxyIpRequest.
         :rtype: str
@@ -110,7 +110,7 @@ class ExchangeInstanceVipProxyIpRequest:
     def proxy_id(self, proxy_id):
         r"""Sets the proxy_id of this ExchangeInstanceVipProxyIpRequest.
 
-        **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/taurusdb_11_0016.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
+        **参数解释**：  数据库代理ID，此参数是数据库代理的唯一标识。  获取方法请参见[查询数据库代理](https://support.huaweicloud.com/api-taurusdb/ShowGaussMySqlProxyList.html)。  **约束限制**：  不涉及。  **取值范围**：  只能由英文字母、数字组成，后缀为po01，长度为36个字符。  **默认取值**：  不涉及。
 
         :param proxy_id: The proxy_id of this ExchangeInstanceVipProxyIpRequest.
         :type proxy_id: str

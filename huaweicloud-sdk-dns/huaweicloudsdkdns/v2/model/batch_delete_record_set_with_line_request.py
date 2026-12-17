@@ -29,7 +29,7 @@ class BatchDeleteRecordSetWithLineRequest:
 
         The model defined in huaweicloud sdk
 
-        :param zone_id: **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        :param zone_id: **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type zone_id: str
         :param body: Body of the BatchDeleteRecordSetWithLineRequest
         :type body: :class:`huaweicloudsdkdns.v2.BatchDeleteRecordSetWithLineRequestBody`
@@ -49,7 +49,7 @@ class BatchDeleteRecordSetWithLineRequest:
     def zone_id(self):
         r"""Gets the zone_id of this BatchDeleteRecordSetWithLineRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :return: The zone_id of this BatchDeleteRecordSetWithLineRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class BatchDeleteRecordSetWithLineRequest:
     def zone_id(self, zone_id):
         r"""Sets the zone_id of this BatchDeleteRecordSetWithLineRequest.
 
-        **参数解释：** 域名ID。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
+        **参数解释：** 域名ID。 获取方式：通过查询公网域名列表（ListPublicZones）或内网域名列表（ListPrivateZones）接口获取。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
 
         :param zone_id: The zone_id of this BatchDeleteRecordSetWithLineRequest.
         :type zone_id: str

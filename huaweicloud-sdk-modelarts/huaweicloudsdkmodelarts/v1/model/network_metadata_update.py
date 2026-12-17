@@ -15,29 +15,36 @@ class NetworkMetadataUpdate:
     sensitive_list = []
 
     openapi_types = {
-        'annotations': 'NetworkMetadataAnnotations'
+        'annotations': 'NetworkMetadataAnnotations',
+        'labels': 'NetworkUpdateLabels'
     }
 
     attribute_map = {
-        'annotations': 'annotations'
+        'annotations': 'annotations',
+        'labels': 'labels'
     }
 
-    def __init__(self, annotations=None):
+    def __init__(self, annotations=None, labels=None):
         r"""NetworkMetadataUpdate
 
         The model defined in huaweicloud sdk
 
         :param annotations: 
         :type annotations: :class:`huaweicloudsdkmodelarts.v1.NetworkMetadataAnnotations`
+        :param labels: 
+        :type labels: :class:`huaweicloudsdkmodelarts.v1.NetworkUpdateLabels`
         """
         
         
 
         self._annotations = None
+        self._labels = None
         self.discriminator = None
 
         if annotations is not None:
             self.annotations = annotations
+        if labels is not None:
+            self.labels = labels
 
     @property
     def annotations(self):
@@ -56,6 +63,24 @@ class NetworkMetadataUpdate:
         :type annotations: :class:`huaweicloudsdkmodelarts.v1.NetworkMetadataAnnotations`
         """
         self._annotations = annotations
+
+    @property
+    def labels(self):
+        r"""Gets the labels of this NetworkMetadataUpdate.
+
+        :return: The labels of this NetworkMetadataUpdate.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.NetworkUpdateLabels`
+        """
+        return self._labels
+
+    @labels.setter
+    def labels(self, labels):
+        r"""Sets the labels of this NetworkMetadataUpdate.
+
+        :param labels: The labels of this NetworkMetadataUpdate.
+        :type labels: :class:`huaweicloudsdkmodelarts.v1.NetworkUpdateLabels`
+        """
+        self._labels = labels
 
     def to_dict(self):
         result = {}

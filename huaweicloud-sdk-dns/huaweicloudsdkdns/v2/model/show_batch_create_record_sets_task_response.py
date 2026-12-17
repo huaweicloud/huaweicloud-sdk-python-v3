@@ -46,9 +46,9 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
         :type task_id: str
         :param status: **参数解释：** 任务状态。 **取值范围：** - PENDING：处理中 - DONE：已完成
         :type status: str
-        :param created_at: **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param created_at: **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type created_at: str
-        :param updated_at: **参数解释：** 任务的更新时间。 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        :param updated_at: **参数解释：** 任务的更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
         :type updated_at: str
         :param total_count: **参数解释：** 批量创建记录集的总数。 **取值范围：** 不涉及。
         :type total_count: int
@@ -56,7 +56,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
         :type success_count: int
         :param error_count: **参数解释：** 记录集创建失败的数量。 **取值范围：** 不涉及。
         :type error_count: int
-        :param error_items: **参数解释：** 记录集创建失败的条目。 **取值范围：** 不涉及。
+        :param error_items: **参数解释：** 记录集创建失败的条目。 该字段为数组，每个元素包含创建失败的记录集、错误码及错误信息等。
         :type error_items: list[:class:`huaweicloudsdkdns.v2.ShowBatchCreateRecordSetsTaskErrorItem`]
         """
         
@@ -137,7 +137,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The created_at of this ShowBatchCreateRecordSetsTaskResponse.
         :rtype: str
@@ -148,7 +148,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 任务的创建时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 任务的创建时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param created_at: The created_at of this ShowBatchCreateRecordSetsTaskResponse.
         :type created_at: str
@@ -159,7 +159,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 任务的更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 任务的更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :return: The updated_at of this ShowBatchCreateRecordSetsTaskResponse.
         :rtype: str
@@ -170,7 +170,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 任务的更新时间。 格式：yyyy-MM-dd'T'HH:mm:ss.SSS。 **取值范围：** 不涉及。
+        **参数解释：** 任务的更新时间。 使用UTC+0时间格式，格式为yyyy-MM-dd'T'HH:mm:ss.SSS，例如：2023-01-01T12:00:00.000。 **取值范围：** 不涉及。
 
         :param updated_at: The updated_at of this ShowBatchCreateRecordSetsTaskResponse.
         :type updated_at: str
@@ -247,7 +247,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def error_items(self):
         r"""Gets the error_items of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 记录集创建失败的条目。 **取值范围：** 不涉及。
+        **参数解释：** 记录集创建失败的条目。 该字段为数组，每个元素包含创建失败的记录集、错误码及错误信息等。
 
         :return: The error_items of this ShowBatchCreateRecordSetsTaskResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ShowBatchCreateRecordSetsTaskErrorItem`]
@@ -258,7 +258,7 @@ class ShowBatchCreateRecordSetsTaskResponse(SdkResponse):
     def error_items(self, error_items):
         r"""Sets the error_items of this ShowBatchCreateRecordSetsTaskResponse.
 
-        **参数解释：** 记录集创建失败的条目。 **取值范围：** 不涉及。
+        **参数解释：** 记录集创建失败的条目。 该字段为数组，每个元素包含创建失败的记录集、错误码及错误信息等。
 
         :param error_items: The error_items of this ShowBatchCreateRecordSetsTaskResponse.
         :type error_items: list[:class:`huaweicloudsdkdns.v2.ShowBatchCreateRecordSetsTaskErrorItem`]

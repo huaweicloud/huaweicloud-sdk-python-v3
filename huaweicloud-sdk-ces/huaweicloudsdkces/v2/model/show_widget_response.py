@@ -50,29 +50,29 @@ class ShowWidgetResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param widget_id: **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符 
+        :param widget_id: **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。 
         :type widget_id: str
-        :param group_id: **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组 
+        :param group_id: **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。 
         :type group_id: str
-        :param metrics: **参数解释** 指标列表 
+        :param metrics: **参数解释**： 指标列表。 
         :type metrics: list[:class:`huaweicloudsdkces.v2.WidgetMetricResp`]
-        :param title: **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \&quot; ≤ &lt; &gt; &amp; % _ : / ; “ &#39; ? + , ~ ， （ ） º ( ) [ . - 
+        :param title: **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \&quot; ≤ &lt; &gt; &amp; % _ : / ; “ &#39; ? + , ~ ， （ ） º ( ) [ . -。 
         :type title: str
-        :param threshold: **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308 
+        :param threshold: **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 
         :type threshold: float
-        :param threshold_enabled: **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示 
+        :param threshold_enabled: **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示 
         :type threshold_enabled: bool
-        :param view: **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 
+        :param view: **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 
         :type view: str
-        :param metric_display_mode: **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示 
+        :param metric_display_mode: **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示 
         :type metric_display_mode: str
         :param properties: 
         :type properties: :class:`huaweicloudsdkces.v2.BaseWidgetInfoRespProperties`
         :param location: 
         :type location: :class:`huaweicloudsdkces.v2.BaseWidgetInfoRespLocation`
-        :param unit: **参数解释** 单位 **取值范围** 长度为[0,32]个字符 
+        :param unit: **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。 
         :type unit: str
-        :param create_time: **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999 
+        :param create_time: **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。 
         :type create_time: int
         """
         
@@ -121,7 +121,7 @@ class ShowWidgetResponse(SdkResponse):
     def widget_id(self):
         r"""Gets the widget_id of this ShowWidgetResponse.
 
-        **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符 
+        **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。 
 
         :return: The widget_id of this ShowWidgetResponse.
         :rtype: str
@@ -132,7 +132,7 @@ class ShowWidgetResponse(SdkResponse):
     def widget_id(self, widget_id):
         r"""Sets the widget_id of this ShowWidgetResponse.
 
-        **参数解释** 视图id **取值范围** 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符 
+        **参数解释**： 视图ID。 **取值范围**： 字符串必须以wg开头，后跟22个字母和数字，总长度为24个字符。 
 
         :param widget_id: The widget_id of this ShowWidgetResponse.
         :type widget_id: str
@@ -143,7 +143,7 @@ class ShowWidgetResponse(SdkResponse):
     def group_id(self):
         r"""Gets the group_id of this ShowWidgetResponse.
 
-        **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组 
+        **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。 
 
         :return: The group_id of this ShowWidgetResponse.
         :rtype: str
@@ -154,7 +154,7 @@ class ShowWidgetResponse(SdkResponse):
     def group_id(self, group_id):
         r"""Sets the group_id of this ShowWidgetResponse.
 
-        **参数解释** 视图分组id **取值范围** 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组 
+        **参数解释**： 视图分组id。 **取值范围**： 字符串必须以dg开头，包含22个字母和数字，长度为24个字符或者为default，default代表不分组。 
 
         :param group_id: The group_id of this ShowWidgetResponse.
         :type group_id: str
@@ -165,7 +165,7 @@ class ShowWidgetResponse(SdkResponse):
     def metrics(self):
         r"""Gets the metrics of this ShowWidgetResponse.
 
-        **参数解释** 指标列表 
+        **参数解释**： 指标列表。 
 
         :return: The metrics of this ShowWidgetResponse.
         :rtype: list[:class:`huaweicloudsdkces.v2.WidgetMetricResp`]
@@ -176,7 +176,7 @@ class ShowWidgetResponse(SdkResponse):
     def metrics(self, metrics):
         r"""Sets the metrics of this ShowWidgetResponse.
 
-        **参数解释** 指标列表 
+        **参数解释**： 指标列表。 
 
         :param metrics: The metrics of this ShowWidgetResponse.
         :type metrics: list[:class:`huaweicloudsdkces.v2.WidgetMetricResp`]
@@ -187,7 +187,7 @@ class ShowWidgetResponse(SdkResponse):
     def title(self):
         r"""Gets the title of this ShowWidgetResponse.
 
-        **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - 
+        **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 
 
         :return: The title of this ShowWidgetResponse.
         :rtype: str
@@ -198,7 +198,7 @@ class ShowWidgetResponse(SdkResponse):
     def title(self, title):
         r"""Sets the title of this ShowWidgetResponse.
 
-        **参数解释** 监控视图标题 **取值范围** 长度为[1,128]个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . - 
+        **参数解释**： 监控视图标题。 **取值范围**： 长度为1到128个字符，允许包括以下内容：1、中文汉字；2、拉丁字母；3、英文大小写字母；4、数字(0-9)；5、符号： ” \" ≤ < > & % _ : / ; “ ' ? + , ~ ， （ ） º ( ) [ . -。 
 
         :param title: The title of this ShowWidgetResponse.
         :type title: str
@@ -209,7 +209,7 @@ class ShowWidgetResponse(SdkResponse):
     def threshold(self):
         r"""Gets the threshold of this ShowWidgetResponse.
 
-        **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308 
+        **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 
 
         :return: The threshold of this ShowWidgetResponse.
         :rtype: float
@@ -220,7 +220,7 @@ class ShowWidgetResponse(SdkResponse):
     def threshold(self, threshold):
         r"""Sets the threshold of this ShowWidgetResponse.
 
-        **参数解释** 监控视图指标的阈值 **取值范围** 最小值为0，最大值为1.7976931348623157e+308 
+        **参数解释**： 监控视图指标的阈值。 **取值范围**： 最小值为0，最大值为1.7976931348623157e+308。 
 
         :param threshold: The threshold of this ShowWidgetResponse.
         :type threshold: float
@@ -231,7 +231,7 @@ class ShowWidgetResponse(SdkResponse):
     def threshold_enabled(self):
         r"""Gets the threshold_enabled of this ShowWidgetResponse.
 
-        **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示 
 
         :return: The threshold_enabled of this ShowWidgetResponse.
         :rtype: bool
@@ -242,7 +242,7 @@ class ShowWidgetResponse(SdkResponse):
     def threshold_enabled(self, threshold_enabled):
         r"""Sets the threshold_enabled of this ShowWidgetResponse.
 
-        **参数解释** 阈值是否展示 **取值范围** - true:展示 - false:不展示 
+        **参数解释**： 阈值是否展示。 **取值范围**： - true：展示 - false：不展示 
 
         :param threshold_enabled: The threshold_enabled of this ShowWidgetResponse.
         :type threshold_enabled: bool
@@ -253,7 +253,7 @@ class ShowWidgetResponse(SdkResponse):
     def view(self):
         r"""Gets the view of this ShowWidgetResponse.
 
-        **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 
+        **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 
 
         :return: The view of this ShowWidgetResponse.
         :rtype: str
@@ -264,7 +264,7 @@ class ShowWidgetResponse(SdkResponse):
     def view(self, view):
         r"""Sets the view of this ShowWidgetResponse.
 
-        **参数解释** 监控视图图表类型 **取值范围** - bar:条形图 - line:折线图 - bar_chart:柱状图 - table:表格 - circular_bar:环形柱状图 - area_chart:面积图 - gauge:仪表盘 - stat:数字 
+        **参数解释**： 监控视图图表类型。 **取值范围**： - bar：条形图 - line：折线图 - bar_chart：柱状图 - table：表格 - circular_bar：环形柱状图 - area_chart：面积图 - gauge：仪表盘 - stat：数字 
 
         :param view: The view of this ShowWidgetResponse.
         :type view: str
@@ -275,7 +275,7 @@ class ShowWidgetResponse(SdkResponse):
     def metric_display_mode(self):
         r"""Gets the metric_display_mode of this ShowWidgetResponse.
 
-        **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示 
+        **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示 
 
         :return: The metric_display_mode of this ShowWidgetResponse.
         :rtype: str
@@ -286,7 +286,7 @@ class ShowWidgetResponse(SdkResponse):
     def metric_display_mode(self, metric_display_mode):
         r"""Sets the metric_display_mode of this ShowWidgetResponse.
 
-        **参数解释** 指标展示类型 **取值范围** - single:单指标展示 - multiple:多指标展示 
+        **参数解释**： 指标展示类型。 **取值范围**： - single：单指标展示 - multiple：多指标展示 
 
         :param metric_display_mode: The metric_display_mode of this ShowWidgetResponse.
         :type metric_display_mode: str
@@ -333,7 +333,7 @@ class ShowWidgetResponse(SdkResponse):
     def unit(self):
         r"""Gets the unit of this ShowWidgetResponse.
 
-        **参数解释** 单位 **取值范围** 长度为[0,32]个字符 
+        **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。 
 
         :return: The unit of this ShowWidgetResponse.
         :rtype: str
@@ -344,7 +344,7 @@ class ShowWidgetResponse(SdkResponse):
     def unit(self, unit):
         r"""Sets the unit of this ShowWidgetResponse.
 
-        **参数解释** 单位 **取值范围** 长度为[0,32]个字符 
+        **参数解释**： 单位。 **取值范围**： 长度为0到32个字符。 
 
         :param unit: The unit of this ShowWidgetResponse.
         :type unit: str
@@ -355,7 +355,7 @@ class ShowWidgetResponse(SdkResponse):
     def create_time(self):
         r"""Gets the create_time of this ShowWidgetResponse.
 
-        **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999 
+        **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。 
 
         :return: The create_time of this ShowWidgetResponse.
         :rtype: int
@@ -366,7 +366,7 @@ class ShowWidgetResponse(SdkResponse):
     def create_time(self, create_time):
         r"""Sets the create_time of this ShowWidgetResponse.
 
-        **参数解释** 监控看板创建时间 **取值范围** 最小值为1111111111111，最大值为9999999999999 
+        **参数解释**： 监控看板创建时间。 **取值范围**： 最小值为1111111111111，最大值为9999999999999。 
 
         :param create_time: The create_time of this ShowWidgetResponse.
         :type create_time: int

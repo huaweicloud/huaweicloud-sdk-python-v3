@@ -34,7 +34,7 @@ class ListResolverRulesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param resolver_rules: 解析器转发规则列表。
+        :param resolver_rules: **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
         :type resolver_rules: list[:class:`huaweicloudsdkdns.v2.ListResolverRuleParam`]
         :param links: 
         :type links: :class:`huaweicloudsdkdns.v2.PageLink`
@@ -65,7 +65,7 @@ class ListResolverRulesResponse(SdkResponse):
     def resolver_rules(self):
         r"""Gets the resolver_rules of this ListResolverRulesResponse.
 
-        解析器转发规则列表。
+        **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
 
         :return: The resolver_rules of this ListResolverRulesResponse.
         :rtype: list[:class:`huaweicloudsdkdns.v2.ListResolverRuleParam`]
@@ -76,7 +76,7 @@ class ListResolverRulesResponse(SdkResponse):
     def resolver_rules(self, resolver_rules):
         r"""Sets the resolver_rules of this ListResolverRulesResponse.
 
-        解析器转发规则列表。
+        **参数解释：** 解析器转发规则列表。 该字段为数组，每个元素包含转发规则ID、名称、域名及状态等。
 
         :param resolver_rules: The resolver_rules of this ListResolverRulesResponse.
         :type resolver_rules: list[:class:`huaweicloudsdkdns.v2.ListResolverRuleParam`]
