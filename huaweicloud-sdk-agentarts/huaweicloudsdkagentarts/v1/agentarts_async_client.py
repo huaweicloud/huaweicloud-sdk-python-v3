@@ -2072,6 +2072,204 @@ class AgentArtsAsyncClient(Client):
 
         return http_info
 
+    def create_core_knowledge_base_async(self, request):
+        r"""创建知识库
+
+        创建知识库。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateCoreKnowledgeBase
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseResponse`
+        """
+        http_info = self._create_core_knowledge_base_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_knowledge_base_async_invoker(self, request):
+        http_info = self._create_core_knowledge_base_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_core_knowledge_base_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/knowledge-bases",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreKnowledgeBaseResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_knowledge_base_doc_async(self, request):
+        r"""上传知识库文档
+
+        上传知识库文档，支持本地上传和OBS导入两种方式。本地上传需先调用"获取知识库文档本地上传地址"接口获取obs_path后上传文件，再调用本接口传入obs_path；OBS导入需配置OBS地址和委托。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateCoreKnowledgeBaseDoc
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseDocRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseDocResponse`
+        """
+        http_info = self._create_core_knowledge_base_doc_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_knowledge_base_doc_async_invoker(self, request):
+        http_info = self._create_core_knowledge_base_doc_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_core_knowledge_base_doc_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreKnowledgeBaseDocResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_core_knowledge_base_doc_chunk_async(self, request):
+        r"""新增知识文件的切片
+
+        新增知识文件的切片。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateCoreKnowledgeBaseDocChunk
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseDocChunkRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreKnowledgeBaseDocChunkResponse`
+        """
+        http_info = self._create_core_knowledge_base_doc_chunk_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_knowledge_base_doc_chunk_async_invoker(self, request):
+        http_info = self._create_core_knowledge_base_doc_chunk_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_core_knowledge_base_doc_chunk_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs/{doc_id}/chunks",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreKnowledgeBaseDocChunkResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'doc_id' in local_var_params:
+            path_params['doc_id'] = local_var_params['doc_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_core_runtime_async(self, request):
         r"""创建runtime
 
@@ -3336,6 +3534,207 @@ class AgentArtsAsyncClient(Client):
 
         return http_info
 
+    def delete_core_knowledge_base_async(self, request):
+        r"""删除知识库
+
+        删除知识库。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for DeleteCoreKnowledgeBase
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseResponse`
+        """
+        http_info = self._delete_core_knowledge_base_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_knowledge_base_async_invoker(self, request):
+        http_info = self._delete_core_knowledge_base_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _delete_core_knowledge_base_http_info(self, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreKnowledgeBaseResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_knowledge_base_doc_async(self, request):
+        r"""删除知识库文档
+
+        删除知识库文档。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for DeleteCoreKnowledgeBaseDoc
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseDocRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseDocResponse`
+        """
+        http_info = self._delete_core_knowledge_base_doc_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_knowledge_base_doc_async_invoker(self, request):
+        http_info = self._delete_core_knowledge_base_doc_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _delete_core_knowledge_base_doc_http_info(self, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs/{doc_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreKnowledgeBaseDocResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'doc_id' in local_var_params:
+            path_params['doc_id'] = local_var_params['doc_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_core_knowledge_base_doc_chunk_async(self, request):
+        r"""删除知识文件的切片
+
+        删除知识文件的切片。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for DeleteCoreKnowledgeBaseDocChunk
+        :type request: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseDocChunkRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.DeleteCoreKnowledgeBaseDocChunkResponse`
+        """
+        http_info = self._delete_core_knowledge_base_doc_chunk_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_core_knowledge_base_doc_chunk_async_invoker(self, request):
+        http_info = self._delete_core_knowledge_base_doc_chunk_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _delete_core_knowledge_base_doc_chunk_http_info(self, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs/{doc_id}/chunks/{chunk_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteCoreKnowledgeBaseDocChunkResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'doc_id' in local_var_params:
+            path_params['doc_id'] = local_var_params['doc_id']
+
+        if 'chunk_id' in local_var_params:
+            path_params['chunk_id'] = local_var_params['chunk_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def delete_core_runtime_async(self, request):
         r"""删除runtime
 
@@ -3789,6 +4188,72 @@ class AgentArtsAsyncClient(Client):
             ['application/json'])
 
         auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def generate_core_knowledge_base_doc_upload_address_async(self, request):
+        r"""获取知识库文档本地上传地址
+
+        获取知识库文档本地上传地址，返回OBS预签地址用于客户端直接上传文件。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for GenerateCoreKnowledgeBaseDocUploadAddress
+        :type request: :class:`huaweicloudsdkagentarts.v1.GenerateCoreKnowledgeBaseDocUploadAddressRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.GenerateCoreKnowledgeBaseDocUploadAddressResponse`
+        """
+        http_info = self._generate_core_knowledge_base_doc_upload_address_http_info(request)
+        return self._call_api(**http_info)
+
+    def generate_core_knowledge_base_doc_upload_address_async_invoker(self, request):
+        http_info = self._generate_core_knowledge_base_doc_upload_address_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _generate_core_knowledge_base_doc_upload_address_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/doc-upload-url",
+            "request_type": request.__class__.__name__,
+            "response_type": "GenerateCoreKnowledgeBaseDocUploadAddressResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -6227,6 +6692,246 @@ class AgentArtsAsyncClient(Client):
 
         return http_info
 
+    def list_core_knowledge_base_doc_chunks_async(self, request):
+        r"""获取知识库文档切片列表
+
+        获取知识文档的切片列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ListCoreKnowledgeBaseDocChunks
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBaseDocChunksRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBaseDocChunksResponse`
+        """
+        http_info = self._list_core_knowledge_base_doc_chunks_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_knowledge_base_doc_chunks_async_invoker(self, request):
+        http_info = self._list_core_knowledge_base_doc_chunks_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _list_core_knowledge_base_doc_chunks_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/chunks",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreKnowledgeBaseDocChunksResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        if 'doc_id' in local_var_params:
+            query_params.append(('doc_id', local_var_params['doc_id']))
+
+        if 'chunk_text' in local_var_params:
+            query_params.append(('chunk_text', local_var_params['chunk_text']))
+
+        if 'chunk_title' in local_var_params:
+            query_params.append(('chunk_title', local_var_params['chunk_title']))
+
+        if 'chunk_id' in local_var_params:
+            query_params.append(('chunk_id', local_var_params['chunk_id']))
+
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_knowledge_base_docs_async(self, request):
+        r"""获取知识库文档列表
+
+        获取知识库文档列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ListCoreKnowledgeBaseDocs
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBaseDocsRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBaseDocsResponse`
+        """
+        http_info = self._list_core_knowledge_base_docs_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_knowledge_base_docs_async_invoker(self, request):
+        http_info = self._list_core_knowledge_base_docs_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _list_core_knowledge_base_docs_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreKnowledgeBaseDocsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        if 'id' in local_var_params:
+            query_params.append(('id', local_var_params['id']))
+
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+
+        if 'doc_type' in local_var_params:
+            query_params.append(('doc_type', local_var_params['doc_type']))
+
+        if 'status' in local_var_params:
+            query_params.append(('status', local_var_params['status']))
+
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_core_knowledge_bases_async(self, request):
+        r"""获取知识库列表
+
+        查询知识库列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ListCoreKnowledgeBases
+        :type request: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBasesRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ListCoreKnowledgeBasesResponse`
+        """
+        http_info = self._list_core_knowledge_bases_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_core_knowledge_bases_async_invoker(self, request):
+        http_info = self._list_core_knowledge_bases_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _list_core_knowledge_bases_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListCoreKnowledgeBasesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        query_params = []
+        if 'id' in local_var_params:
+            query_params.append(('id', local_var_params['id']))
+
+        if 'name' in local_var_params:
+            query_params.append(('name', local_var_params['name']))
+
+        if 'status' in local_var_params:
+            query_params.append(('status', local_var_params['status']))
+
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_core_managed_agent_by_tags_async(self, request):
         r"""查询ManagedAgent资源实例列表
 
@@ -7899,6 +8604,72 @@ class AgentArtsAsyncClient(Client):
 
         return http_info
 
+    def search_core_knowledge_base_async(self, request):
+        r"""检索知识库
+
+        检索知识库。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for SearchCoreKnowledgeBase
+        :type request: :class:`huaweicloudsdkagentarts.v1.SearchCoreKnowledgeBaseRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.SearchCoreKnowledgeBaseResponse`
+        """
+        http_info = self._search_core_knowledge_base_http_info(request)
+        return self._call_api(**http_info)
+
+    def search_core_knowledge_base_async_invoker(self, request):
+        http_info = self._search_core_knowledge_base_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _search_core_knowledge_base_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/search",
+            "request_type": request.__class__.__name__,
+            "response_type": "SearchCoreKnowledgeBaseResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def search_core_space_memories_async(self, request):
         r"""搜索记忆
 
@@ -9012,6 +9783,204 @@ class AgentArtsAsyncClient(Client):
             ['application/json'])
 
         auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_knowledge_base_async(self, request):
+        r"""查询知识库详情
+
+        查询知识库详情。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ShowCoreKnowledgeBase
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseResponse`
+        """
+        http_info = self._show_core_knowledge_base_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_knowledge_base_async_invoker(self, request):
+        http_info = self._show_core_knowledge_base_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _show_core_knowledge_base_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreKnowledgeBaseResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_knowledge_base_doc_chunk_async(self, request):
+        r"""查询知识库文档切片详情
+
+        查询知识库文档切片的详细信息。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ShowCoreKnowledgeBaseDocChunk
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseDocChunkRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseDocChunkResponse`
+        """
+        http_info = self._show_core_knowledge_base_doc_chunk_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_knowledge_base_doc_chunk_async_invoker(self, request):
+        http_info = self._show_core_knowledge_base_doc_chunk_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _show_core_knowledge_base_doc_chunk_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/chunks/{chunk_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreKnowledgeBaseDocChunkResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'chunk_id' in local_var_params:
+            path_params['chunk_id'] = local_var_params['chunk_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_knowledge_base_doc_job_async(self, request):
+        r"""查询文件导入任务状态
+
+        查询文件导入任务状态，上传知识库文档接口返回job_id后，通过本接口轮询任务处理进度。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for ShowCoreKnowledgeBaseDocJob
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseDocJobRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreKnowledgeBaseDocJobResponse`
+        """
+        http_info = self._show_core_knowledge_base_doc_job_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_knowledge_base_doc_job_async_invoker(self, request):
+        http_info = self._show_core_knowledge_base_doc_job_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _show_core_knowledge_base_doc_job_http_info(self, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs/job/{job_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreKnowledgeBaseDocJobResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'job_id' in local_var_params:
+            path_params['job_id'] = local_var_params['job_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
@@ -10363,6 +11332,144 @@ class AgentArtsAsyncClient(Client):
             ['application/json'])
 
         auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_knowledge_base_async(self, request):
+        r"""修改知识库
+
+        修改知识库，仅支持修改知识库描述。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateCoreKnowledgeBase
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreKnowledgeBaseRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreKnowledgeBaseResponse`
+        """
+        http_info = self._update_core_knowledge_base_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_knowledge_base_async_invoker(self, request):
+        http_info = self._update_core_knowledge_base_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_core_knowledge_base_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreKnowledgeBaseResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_knowledge_base_doc_chunk_async(self, request):
+        r"""修改知识文件的切片
+
+        修改知识文件的切片。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateCoreKnowledgeBaseDocChunk
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreKnowledgeBaseDocChunkRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreKnowledgeBaseDocChunkResponse`
+        """
+        http_info = self._update_core_knowledge_base_doc_chunk_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_knowledge_base_doc_chunk_async_invoker(self, request):
+        http_info = self._update_core_knowledge_base_doc_chunk_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_core_knowledge_base_doc_chunk_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/knowledge-bases/{knowledge_base_id}/docs/{doc_id}/chunks/{chunk_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreKnowledgeBaseDocChunkResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'knowledge_base_id' in local_var_params:
+            path_params['knowledge_base_id'] = local_var_params['knowledge_base_id']
+
+        if 'doc_id' in local_var_params:
+            path_params['doc_id'] = local_var_params['doc_id']
+
+        if 'chunk_id' in local_var_params:
+            path_params['chunk_id'] = local_var_params['chunk_id']
+
+        query_params = []
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
 
         http_info["cname"] = cname
         http_info["collection_formats"] = collection_formats
