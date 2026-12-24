@@ -31,11 +31,11 @@ class EipNode:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：不涉及EIP id。  **取值范围**：不涉及
+        :param id: **参数解释**： EIP ID。  **取值范围**： 不涉及
         :type id: str
-        :param ip_address: **参数解释**：EIP地址。  **取值范围**：不涉及
+        :param ip_address: **参数解释**： EIP地址。  **取值范围**： 不涉及
         :type ip_address: str
-        :param ip_version: **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+        :param ip_version: **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
         :type ip_version: int
         """
         
@@ -54,7 +54,7 @@ class EipNode:
     def id(self):
         r"""Gets the id of this EipNode.
 
-        **参数解释**：不涉及EIP id。  **取值范围**：不涉及
+        **参数解释**： EIP ID。  **取值范围**： 不涉及
 
         :return: The id of this EipNode.
         :rtype: str
@@ -65,7 +65,7 @@ class EipNode:
     def id(self, id):
         r"""Sets the id of this EipNode.
 
-        **参数解释**：不涉及EIP id。  **取值范围**：不涉及
+        **参数解释**： EIP ID。  **取值范围**： 不涉及
 
         :param id: The id of this EipNode.
         :type id: str
@@ -76,7 +76,7 @@ class EipNode:
     def ip_address(self):
         r"""Gets the ip_address of this EipNode.
 
-        **参数解释**：EIP地址。  **取值范围**：不涉及
+        **参数解释**： EIP地址。  **取值范围**： 不涉及
 
         :return: The ip_address of this EipNode.
         :rtype: str
@@ -87,7 +87,7 @@ class EipNode:
     def ip_address(self, ip_address):
         r"""Sets the ip_address of this EipNode.
 
-        **参数解释**：EIP地址。  **取值范围**：不涉及
+        **参数解释**： EIP地址。  **取值范围**： 不涉及
 
         :param ip_address: The ip_address of this EipNode.
         :type ip_address: str
@@ -98,7 +98,7 @@ class EipNode:
     def ip_version(self):
         r"""Gets the ip_version of this EipNode.
 
-        **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+        **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
 
         :return: The ip_version of this EipNode.
         :rtype: int
@@ -109,7 +109,7 @@ class EipNode:
     def ip_version(self, ip_version):
         r"""Sets the ip_version of this EipNode.
 
-        **参数解释**：EIP 地址类型。  **取值范围**：不涉及 - 4：ipv4。 - 6：ipv6
+        **参数解释**： EIP 地址类型。  **取值范围**： - 4：IPv4。 - 6：IPv6。
 
         :param ip_version: The ip_version of this EipNode.
         :type ip_version: int

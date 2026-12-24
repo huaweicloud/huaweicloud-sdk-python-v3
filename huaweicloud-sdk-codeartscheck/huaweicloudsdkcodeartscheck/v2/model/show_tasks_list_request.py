@@ -15,6 +15,7 @@ class ShowTasksListRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'page': 'int',
         'page_size': 'int',
         'search': 'str',
@@ -34,6 +35,7 @@ class ShowTasksListRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'page': 'page',
         'page_size': 'page_size',
         'search': 'search',
@@ -52,11 +54,13 @@ class ShowTasksListRequest:
         'repo_url_full_match': 'repo_url_full_match'
     }
 
-    def __init__(self, page=None, page_size=None, search=None, project_id=None, review_result_types=None, job_status_types=None, order_by_execute_time=None, task_classification_id=None, offset=None, limit=None, sort_field=None, sort_order=None, operator=None, repo_url=None, branch=None, repo_url_full_match=None):
+    def __init__(self, x_language=None, page=None, page_size=None, search=None, project_id=None, review_result_types=None, job_status_types=None, order_by_execute_time=None, task_classification_id=None, offset=None, limit=None, sort_field=None, sort_order=None, operator=None, repo_url=None, branch=None, repo_url_full_match=None):
         r"""ShowTasksListRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param page: **参数解释：** 分页页码。 **约束限制：** 分页页码≥1。 **取值范围:** 1-2147483647 **默认取值：**  不涉及。
         :type page: int
         :param page_size: **参数解释：** 分页大小。 **约束限制：** 数字1-200之间。 **取值范围:** 1-200 **默认取值：** 不涉及。
@@ -93,6 +97,7 @@ class ShowTasksListRequest:
         
         
 
+        self._x_language = None
         self._page = None
         self._page_size = None
         self._search = None
@@ -111,6 +116,8 @@ class ShowTasksListRequest:
         self._repo_url_full_match = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         if page is not None:
             self.page = page
         if page_size is not None:
@@ -143,6 +150,28 @@ class ShowTasksListRequest:
             self.branch = branch
         if repo_url_full_match is not None:
             self.repo_url_full_match = repo_url_full_match
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ShowTasksListRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ShowTasksListRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ShowTasksListRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ShowTasksListRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def page(self):

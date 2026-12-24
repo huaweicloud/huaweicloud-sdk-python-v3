@@ -15,6 +15,7 @@ class ListRulesetsRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'project_id': 'str',
         'category': 'str',
         'offset': 'int',
@@ -22,17 +23,20 @@ class ListRulesetsRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'project_id': 'project_id',
         'category': 'category',
         'offset': 'offset',
         'limit': 'limit'
     }
 
-    def __init__(self, project_id=None, category=None, offset=None, limit=None):
+    def __init__(self, x_language=None, project_id=None, category=None, offset=None, limit=None):
         r"""ListRulesetsRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param project_id: 项目ID
         :type project_id: str
         :param category: 规则集类别  &#39;0只查询系统规则集，1只查询当前用户自定义规则集，2只查询其他用户自定义规则集，&#39;0,1,2&#39;或&#39;&#39;查所有&#39;
@@ -45,12 +49,15 @@ class ListRulesetsRequest:
         
         
 
+        self._x_language = None
         self._project_id = None
         self._category = None
         self._offset = None
         self._limit = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.project_id = project_id
         if category is not None:
             self.category = category
@@ -58,6 +65,28 @@ class ListRulesetsRequest:
             self.offset = offset
         if limit is not None:
             self.limit = limit
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ListRulesetsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ListRulesetsRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ListRulesetsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ListRulesetsRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def project_id(self):

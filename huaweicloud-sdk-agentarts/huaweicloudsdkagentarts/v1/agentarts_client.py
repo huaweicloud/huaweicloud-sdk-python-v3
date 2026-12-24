@@ -1532,6 +1532,73 @@ class AgentArtsClient(Client):
 
         return http_info
 
+    def create_core_agent_project_task(self, request):
+        r"""创建项目任务
+
+        在项目下创建任务，初始状态 RUNNING。name 与 description 均必填；description 为下发给 Coordinator 的任务指令。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for CreateCoreAgentProjectTask
+        :type request: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentProjectTaskRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.CreateCoreAgentProjectTaskResponse`
+        """
+        http_info = self._create_core_agent_project_task_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_core_agent_project_task_invoker(self, request):
+        http_info = self._create_core_agent_project_task_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _create_core_agent_project_task_http_info(cls, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/core/workspaces/default/agent-projects/{agent_project_id}/tasks",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateCoreAgentProjectTaskResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_project_id' in local_var_params:
+            path_params['agent_project_id'] = local_var_params['agent_project_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_core_browser(self, request):
         r"""创建浏览器
 
@@ -8033,6 +8100,140 @@ class AgentArtsClient(Client):
 
         return http_info
 
+    def show_core_agent_project(self, request):
+        r"""查询项目详情
+
+        该接口用于查询指定项目的详情，返回项目基本信息、用户标签、已绑定智能体详情，以及关联的知识库和记忆库ID。项目不存在或不属于当前租户时返回404。
+        **适用场景：**
+        项目详情页展示项目基本信息、已绑定智能体详情（含is_coordinator主智能体标识，字段与已绑定智能体列表接口一致）以及关联的知识库和记忆库ID。知识库和记忆库的名称等信息请调用对应的知识库、记忆库查询接口获取。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreAgentProject
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentProjectRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentProjectResponse`
+        """
+        http_info = self._show_core_agent_project_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_agent_project_invoker(self, request):
+        http_info = self._show_core_agent_project_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_agent_project_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/workspaces/default/agent-projects/{agent_project_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreAgentProjectResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_project_id' in local_var_params:
+            path_params['agent_project_id'] = local_var_params['agent_project_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def show_core_agent_project_task(self, request):
+        r"""查询任务详情
+
+        查询指定项目任务的详情。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ShowCoreAgentProjectTask
+        :type request: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentProjectTaskRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.ShowCoreAgentProjectTaskResponse`
+        """
+        http_info = self._show_core_agent_project_task_http_info(request)
+        return self._call_api(**http_info)
+
+    def show_core_agent_project_task_invoker(self, request):
+        http_info = self._show_core_agent_project_task_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _show_core_agent_project_task_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v1/core/workspaces/default/agent-projects/{agent_project_id}/tasks/{task_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "ShowCoreAgentProjectTaskResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_project_id' in local_var_params:
+            path_params['agent_project_id'] = local_var_params['agent_project_id']
+        if 'task_id' in local_var_params:
+            path_params['task_id'] = local_var_params['task_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def show_core_agent_version(self, request):
         r"""获取智能体版本详情
 
@@ -9935,6 +10136,144 @@ class AgentArtsClient(Client):
         path_params = {}
         if 'agent_id' in local_var_params:
             path_params['agent_id'] = local_var_params['agent_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_agent_project_task(self, request):
+        r"""更新任务基础信息
+
+        仅更新任务基础信息（名称、描述），不改变任务状态，也不修改创建时写入的 metadata；任务描述为派发时的原始输入。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCoreAgentProjectTask
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentProjectTaskRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentProjectTaskResponse`
+        """
+        http_info = self._update_core_agent_project_task_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_agent_project_task_invoker(self, request):
+        http_info = self._update_core_agent_project_task_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_core_agent_project_task_http_info(cls, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v1/core/workspaces/default/agent-projects/{agent_project_id}/tasks/{task_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreAgentProjectTaskResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_project_id' in local_var_params:
+            path_params['agent_project_id'] = local_var_params['agent_project_id']
+        if 'task_id' in local_var_params:
+            path_params['task_id'] = local_var_params['task_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = ['BearerAuth', 'IAMToken']
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_core_agent_project_task_status(self, request):
+        r"""上报任务状态与子任务
+
+        数据面 Agent 与 Console 共用的任务状态上报接口。主 Agent 按 A2A 协议采集子任务状态后，统一上报主任务状态与子任务列表快照。 仅更新状态、异常原因与子任务列表，不修改名称、描述等基础信息与 metadata。 状态迁移必须符合状态机：RUNNING 与 ABNORMAL 可互转；RUNNING/ABNORMAL 可迁移到 COMPLETED/FAILED/STOPPED；终态不可再变更；同状态重复上报幂等成功（ABNORMAL 重复上报可刷新 abnormal_reason）。非法迁移返回 409。 字段为空语义：不传或 null 表示不修改；空数组/空字符串表示清空。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for UpdateCoreAgentProjectTaskStatus
+        :type request: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentProjectTaskStatusRequest`
+        :rtype: :class:`huaweicloudsdkagentarts.v1.UpdateCoreAgentProjectTaskStatusResponse`
+        """
+        http_info = self._update_core_agent_project_task_status_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_core_agent_project_task_status_invoker(self, request):
+        http_info = self._update_core_agent_project_task_status_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _update_core_agent_project_task_status_http_info(cls, request):
+        http_info = {
+            "method": "PATCH",
+            "resource_path": "/v1/core/workspaces/default/agent-projects/{agent_project_id}/tasks/{task_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateCoreAgentProjectTaskStatusResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'agent_project_id' in local_var_params:
+            path_params['agent_project_id'] = local_var_params['agent_project_id']
+        if 'task_id' in local_var_params:
+            path_params['task_id'] = local_var_params['task_id']
 
         query_params = []
 

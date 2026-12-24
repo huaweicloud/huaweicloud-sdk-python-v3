@@ -41,21 +41,21 @@ class LoadBalancerNode:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：负载均衡器id。  **取值范围**：不涉及
+        :param id: **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
         :type id: str
-        :param name: **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        :param name: **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
         :type name: str
-        :param guaranteed: **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+        :param guaranteed: **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
         :type guaranteed: bool
-        :param l4_flavor_id: **参数解释**：网络型规格ID。  **取值范围**：不涉及
+        :param l4_flavor_id: **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
         :type l4_flavor_id: str
-        :param l7_flavor_id: **参数解释**：应用型规格ID。  **取值范围**：不涉及
+        :param l7_flavor_id: **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
         :type l7_flavor_id: str
-        :param vip_address: **参数解释**：ipv4地址。  **取值范围**：不涉及
+        :param vip_address: **参数解释**： IPv4地址。  **取值范围**： 不涉及
         :type vip_address: str
-        :param ipv6_vip_address: **参数解释**：ipv6地址。  **取值范围**：不涉及
+        :param ipv6_vip_address: **参数解释**： IPv6地址。  **取值范围**： 不涉及
         :type ipv6_vip_address: str
-        :param availability_zone_list: **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+        :param availability_zone_list: **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
         :type availability_zone_list: list[str]
         """
         
@@ -89,7 +89,7 @@ class LoadBalancerNode:
     def id(self):
         r"""Gets the id of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器id。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
 
         :return: The id of this LoadBalancerNode.
         :rtype: str
@@ -100,7 +100,7 @@ class LoadBalancerNode:
     def id(self, id):
         r"""Sets the id of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器id。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
 
         :param id: The id of this LoadBalancerNode.
         :type id: str
@@ -111,7 +111,7 @@ class LoadBalancerNode:
     def name(self):
         r"""Gets the name of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
 
         :return: The name of this LoadBalancerNode.
         :rtype: str
@@ -122,7 +122,7 @@ class LoadBalancerNode:
     def name(self, name):
         r"""Sets the name of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
 
         :param name: The name of this LoadBalancerNode.
         :type name: str
@@ -133,7 +133,7 @@ class LoadBalancerNode:
     def guaranteed(self):
         r"""Gets the guaranteed of this LoadBalancerNode.
 
-        **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+        **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
 
         :return: The guaranteed of this LoadBalancerNode.
         :rtype: bool
@@ -144,7 +144,7 @@ class LoadBalancerNode:
     def guaranteed(self, guaranteed):
         r"""Sets the guaranteed of this LoadBalancerNode.
 
-        **参数解释**：是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
+        **参数解释**： 是否独享型LB。  **取值范围**： - false：共享型。 - true：独享型。
 
         :param guaranteed: The guaranteed of this LoadBalancerNode.
         :type guaranteed: bool
@@ -155,7 +155,7 @@ class LoadBalancerNode:
     def l4_flavor_id(self):
         r"""Gets the l4_flavor_id of this LoadBalancerNode.
 
-        **参数解释**：网络型规格ID。  **取值范围**：不涉及
+        **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
 
         :return: The l4_flavor_id of this LoadBalancerNode.
         :rtype: str
@@ -166,7 +166,7 @@ class LoadBalancerNode:
     def l4_flavor_id(self, l4_flavor_id):
         r"""Sets the l4_flavor_id of this LoadBalancerNode.
 
-        **参数解释**：网络型规格ID。  **取值范围**：不涉及
+        **参数解释**： 网络型规格ID。  **取值范围**： 不涉及
 
         :param l4_flavor_id: The l4_flavor_id of this LoadBalancerNode.
         :type l4_flavor_id: str
@@ -177,7 +177,7 @@ class LoadBalancerNode:
     def l7_flavor_id(self):
         r"""Gets the l7_flavor_id of this LoadBalancerNode.
 
-        **参数解释**：应用型规格ID。  **取值范围**：不涉及
+        **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
 
         :return: The l7_flavor_id of this LoadBalancerNode.
         :rtype: str
@@ -188,7 +188,7 @@ class LoadBalancerNode:
     def l7_flavor_id(self, l7_flavor_id):
         r"""Sets the l7_flavor_id of this LoadBalancerNode.
 
-        **参数解释**：应用型规格ID。  **取值范围**：不涉及
+        **参数解释**： 应用型规格ID。  **取值范围**： 不涉及
 
         :param l7_flavor_id: The l7_flavor_id of this LoadBalancerNode.
         :type l7_flavor_id: str
@@ -199,7 +199,7 @@ class LoadBalancerNode:
     def vip_address(self):
         r"""Gets the vip_address of this LoadBalancerNode.
 
-        **参数解释**：ipv4地址。  **取值范围**：不涉及
+        **参数解释**： IPv4地址。  **取值范围**： 不涉及
 
         :return: The vip_address of this LoadBalancerNode.
         :rtype: str
@@ -210,7 +210,7 @@ class LoadBalancerNode:
     def vip_address(self, vip_address):
         r"""Sets the vip_address of this LoadBalancerNode.
 
-        **参数解释**：ipv4地址。  **取值范围**：不涉及
+        **参数解释**： IPv4地址。  **取值范围**： 不涉及
 
         :param vip_address: The vip_address of this LoadBalancerNode.
         :type vip_address: str
@@ -221,7 +221,7 @@ class LoadBalancerNode:
     def ipv6_vip_address(self):
         r"""Gets the ipv6_vip_address of this LoadBalancerNode.
 
-        **参数解释**：ipv6地址。  **取值范围**：不涉及
+        **参数解释**： IPv6地址。  **取值范围**： 不涉及
 
         :return: The ipv6_vip_address of this LoadBalancerNode.
         :rtype: str
@@ -232,7 +232,7 @@ class LoadBalancerNode:
     def ipv6_vip_address(self, ipv6_vip_address):
         r"""Sets the ipv6_vip_address of this LoadBalancerNode.
 
-        **参数解释**：ipv6地址。  **取值范围**：不涉及
+        **参数解释**： IPv6地址。  **取值范围**： 不涉及
 
         :param ipv6_vip_address: The ipv6_vip_address of this LoadBalancerNode.
         :type ipv6_vip_address: str
@@ -243,7 +243,7 @@ class LoadBalancerNode:
     def availability_zone_list(self):
         r"""Gets the availability_zone_list of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
 
         :return: The availability_zone_list of this LoadBalancerNode.
         :rtype: list[str]
@@ -254,7 +254,7 @@ class LoadBalancerNode:
     def availability_zone_list(self, availability_zone_list):
         r"""Sets the availability_zone_list of this LoadBalancerNode.
 
-        **参数解释**：负载均衡器所在的可用区列表。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器所在的可用区列表。  **取值范围**： 不涉及
 
         :param availability_zone_list: The availability_zone_list of this LoadBalancerNode.
         :type availability_zone_list: list[str]

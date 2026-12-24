@@ -29,7 +29,8 @@ class PrePaidServerExtendParam:
         'spot_duration_hours': 'int',
         'interruption_policy': 'str',
         'cb_csbs_backup': 'str',
-        'spot_duration_count': 'int'
+        'spot_duration_count': 'int',
+        'fee_install_mode': 'str'
     }
 
     attribute_map = {
@@ -47,10 +48,11 @@ class PrePaidServerExtendParam:
         'spot_duration_hours': 'spot_duration_hours',
         'interruption_policy': 'interruption_policy',
         'cb_csbs_backup': 'CB_CSBS_BACKUP',
-        'spot_duration_count': 'spot_duration_count'
+        'spot_duration_count': 'spot_duration_count',
+        'fee_install_mode': 'fee_install_mode'
     }
 
-    def __init__(self, charging_mode=None, region_id=None, period_type=None, period_num=None, is_auto_renew=None, is_auto_pay=None, enterprise_project_id=None, support_auto_recovery=None, market_type=None, spot_price=None, disk_prior=None, spot_duration_hours=None, interruption_policy=None, cb_csbs_backup=None, spot_duration_count=None):
+    def __init__(self, charging_mode=None, region_id=None, period_type=None, period_num=None, is_auto_renew=None, is_auto_pay=None, enterprise_project_id=None, support_auto_recovery=None, market_type=None, spot_price=None, disk_prior=None, spot_duration_hours=None, interruption_policy=None, cb_csbs_backup=None, spot_duration_count=None, fee_install_mode=None):
         r"""PrePaidServerExtendParam
 
         The model defined in huaweicloud sdk
@@ -85,6 +87,8 @@ class PrePaidServerExtendParam:
         :type cb_csbs_backup: str
         :param spot_duration_count: 表示购买的“竞价实例时长”的个数。  - 仅spot_duration_hours&gt;0 时该字段有效。 - spot_duration_hours小于6时，spot_duration_count值必须为1。 - spot_duration_hours等于6时，spot_duration_count大于等于1。  spot_duration_count的最大值由预测系统给出可以从flavor的extra_specs的cond:spot_block:operation:longest_duration_count字段中查询。  
         :type spot_duration_count: int
+        :param fee_install_mode: 费用分期模式。
+        :type fee_install_mode: str
         """
         
         
@@ -104,6 +108,7 @@ class PrePaidServerExtendParam:
         self._interruption_policy = None
         self._cb_csbs_backup = None
         self._spot_duration_count = None
+        self._fee_install_mode = None
         self.discriminator = None
 
         if charging_mode is not None:
@@ -136,6 +141,8 @@ class PrePaidServerExtendParam:
             self.cb_csbs_backup = cb_csbs_backup
         if spot_duration_count is not None:
             self.spot_duration_count = spot_duration_count
+        if fee_install_mode is not None:
+            self.fee_install_mode = fee_install_mode
 
     @property
     def charging_mode(self):
@@ -466,6 +473,28 @@ class PrePaidServerExtendParam:
         :type spot_duration_count: int
         """
         self._spot_duration_count = spot_duration_count
+
+    @property
+    def fee_install_mode(self):
+        r"""Gets the fee_install_mode of this PrePaidServerExtendParam.
+
+        费用分期模式。
+
+        :return: The fee_install_mode of this PrePaidServerExtendParam.
+        :rtype: str
+        """
+        return self._fee_install_mode
+
+    @fee_install_mode.setter
+    def fee_install_mode(self, fee_install_mode):
+        r"""Sets the fee_install_mode of this PrePaidServerExtendParam.
+
+        费用分期模式。
+
+        :param fee_install_mode: The fee_install_mode of this PrePaidServerExtendParam.
+        :type fee_install_mode: str
+        """
+        self._fee_install_mode = fee_install_mode
 
     def to_dict(self):
         result = {}

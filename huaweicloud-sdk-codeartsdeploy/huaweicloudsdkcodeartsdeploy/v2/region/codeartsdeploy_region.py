@@ -24,6 +24,14 @@ class CodeArtsDeployRegion:
                         "https://codearts-deploy.la-north-2.myhuaweicloud.com")
     TR_WEST_1 = Region("tr-west-1",
                         "https://codearts-deploy.tr-west-1.myhuaweicloud.com")
+    LA_SOUTH_2 = Region("la-south-2",
+                        "https://codearts-deploy.la-south-2.myhuaweicloud.com")
+    AF_NORTH_1 = Region("af-north-1",
+                        "https://codearts-deploy.af-north-1.myhuaweicloud.com")
+    AF_SOUTH_1 = Region("af-south-1",
+                        "https://codearts-deploy.af-south-1.myhuaweicloud.com")
+    ME_EAST_1 = Region("me-east-1",
+                        "https://codearts-deploy.me-east-1.myhuaweicloud.com")
 
     static_fields = {
         "ap-southeast-3": AP_SOUTHEAST_3,
@@ -35,6 +43,10 @@ class CodeArtsDeployRegion:
         "sa-brazil-1": SA_BRAZIL_1,
         "la-north-2": LA_NORTH_2,
         "tr-west-1": TR_WEST_1,
+        "la-south-2": LA_SOUTH_2,
+        "af-north-1": AF_NORTH_1,
+        "af-south-1": AF_SOUTH_1,
+        "me-east-1": ME_EAST_1,
     }
 
     @classmethod

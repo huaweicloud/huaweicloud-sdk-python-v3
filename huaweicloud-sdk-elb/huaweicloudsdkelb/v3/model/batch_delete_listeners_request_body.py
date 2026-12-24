@@ -27,7 +27,7 @@ class BatchDeleteListenersRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param listener_ids: **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+        :param listener_ids: **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
         :type listener_ids: list[str]
         """
         
@@ -42,7 +42,7 @@ class BatchDeleteListenersRequestBody:
     def listener_ids(self):
         r"""Gets the listener_ids of this BatchDeleteListenersRequestBody.
 
-        **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+        **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
 
         :return: The listener_ids of this BatchDeleteListenersRequestBody.
         :rtype: list[str]
@@ -53,7 +53,7 @@ class BatchDeleteListenersRequestBody:
     def listener_ids(self, listener_ids):
         r"""Sets the listener_ids of this BatchDeleteListenersRequestBody.
 
-        **参数解释**：待删除的监听器id列表。 **约束限制**：一次最多删除10个监听器。 **取值范围**：不涉及 **默认取值**：不涉及
+        **参数解释**： 待删除的监听器ID列表。 **约束限制**： 一次最多删除10个监听器。 **取值范围**： 不涉及 **默认取值**： 不涉及
 
         :param listener_ids: The listener_ids of this BatchDeleteListenersRequestBody.
         :type listener_ids: list[str]

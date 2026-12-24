@@ -31,9 +31,9 @@ class ChangeLoadbalancerChargeModeRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param loadbalancer_ids: **参数解释**：需要修改计费类型的负载均衡器ID列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param loadbalancer_ids: **参数解释**： 需要修改计费类型的负载均衡器ID列表。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)，或在控制台负载均衡器列表中查看。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type loadbalancer_ids: list[str]
-        :param charge_mode: **参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**：不涉及
+        :param charge_mode: **参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为&#39;prepaid&#39;-包周期计费。  **默认取值**： 不涉及
         :type charge_mode: str
         :param prepaid_options: 
         :type prepaid_options: :class:`huaweicloudsdkelb.v3.PrepaidChangeChargeModeOption`
@@ -55,7 +55,7 @@ class ChangeLoadbalancerChargeModeRequestBody:
     def loadbalancer_ids(self):
         r"""Gets the loadbalancer_ids of this ChangeLoadbalancerChargeModeRequestBody.
 
-        **参数解释**：需要修改计费类型的负载均衡器ID列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 需要修改计费类型的负载均衡器ID列表。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)，或在控制台负载均衡器列表中查看。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The loadbalancer_ids of this ChangeLoadbalancerChargeModeRequestBody.
         :rtype: list[str]
@@ -66,7 +66,7 @@ class ChangeLoadbalancerChargeModeRequestBody:
     def loadbalancer_ids(self, loadbalancer_ids):
         r"""Sets the loadbalancer_ids of this ChangeLoadbalancerChargeModeRequestBody.
 
-        **参数解释**：需要修改计费类型的负载均衡器ID列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 需要修改计费类型的负载均衡器ID列表。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)，或在控制台负载均衡器列表中查看。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param loadbalancer_ids: The loadbalancer_ids of this ChangeLoadbalancerChargeModeRequestBody.
         :type loadbalancer_ids: list[str]
@@ -77,7 +77,7 @@ class ChangeLoadbalancerChargeModeRequestBody:
     def charge_mode(self):
         r"""Gets the charge_mode of this ChangeLoadbalancerChargeModeRequestBody.
 
-        **参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为'prepaid'-包周期计费。  **默认取值**：不涉及
+        **参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为'prepaid'-包周期计费。  **默认取值**： 不涉及
 
         :return: The charge_mode of this ChangeLoadbalancerChargeModeRequestBody.
         :rtype: str
@@ -88,7 +88,7 @@ class ChangeLoadbalancerChargeModeRequestBody:
     def charge_mode(self, charge_mode):
         r"""Sets the charge_mode of this ChangeLoadbalancerChargeModeRequestBody.
 
-        **参数解释**：计费模式。  **约束限制**：不涉及  **取值范围**：仅支持设置为'prepaid'-包周期计费。  **默认取值**：不涉及
+        **参数解释**： 计费模式。  **约束限制**： 不涉及  **取值范围**： 仅支持设置为'prepaid'-包周期计费。  **默认取值**： 不涉及
 
         :param charge_mode: The charge_mode of this ChangeLoadbalancerChargeModeRequestBody.
         :type charge_mode: str

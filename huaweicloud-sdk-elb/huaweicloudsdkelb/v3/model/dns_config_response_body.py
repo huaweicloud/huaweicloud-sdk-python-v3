@@ -53,31 +53,31 @@ class DnsConfigResponseBody:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：自定义域名解析配置ID。
+        :param id: **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
         :type id: str
-        :param vip_address: **参数解释**：负载均衡器的IPv4虚拟IP地址。
+        :param vip_address: **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
         :type vip_address: str
-        :param ipv6_vip_address: **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
+        :param ipv6_vip_address: **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
         :type ipv6_vip_address: str
-        :param eips: **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+        :param eips: **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
         :type eips: list[:class:`huaweicloudsdkelb.v3.EipInfo`]
         :param global_eips: **参数解释**：负载均衡器绑定的GEIP。
         :type global_eips: list[:class:`huaweicloudsdkelb.v3.GlobalEipInfo`]
-        :param public_domain_name_enable: **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+        :param public_domain_name_enable: **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
         :type public_domain_name_enable: bool
-        :param public_dns_zone_name: **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+        :param public_dns_zone_name: **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
         :type public_dns_zone_name: str
-        :param public_domain_name: **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+        :param public_domain_name: **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
         :type public_domain_name: str
         :param public_dns_record_set_ttl: 参数解释:   公网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
         :type public_dns_record_set_ttl: int
         :param private_domain_name_enable: **参数解释**：   是否配置私网域名。 **取值范围**：   true：开启私网域名   false：关闭私网域名
         :type private_domain_name_enable: bool
-        :param private_dns_zone_name: **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
+        :param private_dns_zone_name: **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
         :type private_dns_zone_name: str
-        :param private_domain_name: **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
+        :param private_domain_name: **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
         :type private_domain_name: str
-        :param private_dns_zone_type: **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+        :param private_dns_zone_type: **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
         :type private_dns_zone_type: str
         :param private_dns_record_set_ttl: **参数解释**：   私网解析记录集超时时间。   解析记录在本地DNS服务器的缓存时间，缓存时间越长更新生效越慢，以秒为单位。   如果您的服务地址经常更换，建议TTL值设置相对小些，反之，建议设置相对大些。 **取值范围**：   1-2147483647 **默认取值**：   300
         :type private_dns_record_set_ttl: int
@@ -134,7 +134,7 @@ class DnsConfigResponseBody:
     def id(self):
         r"""Gets the id of this DnsConfigResponseBody.
 
-        **参数解释**：自定义域名解析配置ID。
+        **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
 
         :return: The id of this DnsConfigResponseBody.
         :rtype: str
@@ -145,7 +145,7 @@ class DnsConfigResponseBody:
     def id(self, id):
         r"""Sets the id of this DnsConfigResponseBody.
 
-        **参数解释**：自定义域名解析配置ID。
+        **参数解释**： 自定义域名解析配置ID。  **取值范围**： 不涉及。
 
         :param id: The id of this DnsConfigResponseBody.
         :type id: str
@@ -156,7 +156,7 @@ class DnsConfigResponseBody:
     def vip_address(self):
         r"""Gets the vip_address of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡器的IPv4虚拟IP地址。
+        **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
 
         :return: The vip_address of this DnsConfigResponseBody.
         :rtype: str
@@ -167,7 +167,7 @@ class DnsConfigResponseBody:
     def vip_address(self, vip_address):
         r"""Sets the vip_address of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡器的IPv4虚拟IP地址。
+        **参数解释**： 负载均衡器的IPv4虚拟IP地址。  **取值范围**： 不涉及。
 
         :param vip_address: The vip_address of this DnsConfigResponseBody.
         :type vip_address: str
@@ -178,7 +178,7 @@ class DnsConfigResponseBody:
     def ipv6_vip_address(self):
         r"""Gets the ipv6_vip_address of this DnsConfigResponseBody.
 
-        **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
+        **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
 
         :return: The ipv6_vip_address of this DnsConfigResponseBody.
         :rtype: str
@@ -189,7 +189,7 @@ class DnsConfigResponseBody:
     def ipv6_vip_address(self, ipv6_vip_address):
         r"""Sets the ipv6_vip_address of this DnsConfigResponseBody.
 
-        **参数解释**：双栈类型负载均衡器的IPv6地址。  **约束限制**：[不支持IPv6，请勿使用。](tag:dt)
+        **参数解释**： 双栈类型负载均衡器的IPv6地址。  **取值范围**： 不涉及  **约束限制**： [不支持IPv6，请勿使用。](tag:dt)
 
         :param ipv6_vip_address: The ipv6_vip_address of this DnsConfigResponseBody.
         :type ipv6_vip_address: str
@@ -200,7 +200,7 @@ class DnsConfigResponseBody:
     def eips(self):
         r"""Gets the eips of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+        **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
 
         :return: The eips of this DnsConfigResponseBody.
         :rtype: list[:class:`huaweicloudsdkelb.v3.EipInfo`]
@@ -211,7 +211,7 @@ class DnsConfigResponseBody:
     def eips(self, eips):
         r"""Sets the eips of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡器绑定的EIP。  注：该字段与publicips一致。
+        **参数解释**： 负载均衡器绑定的EIP。  注：该字段与publicips一致。  **取值范围**： 不涉及。
 
         :param eips: The eips of this DnsConfigResponseBody.
         :type eips: list[:class:`huaweicloudsdkelb.v3.EipInfo`]
@@ -244,7 +244,7 @@ class DnsConfigResponseBody:
     def public_domain_name_enable(self):
         r"""Gets the public_domain_name_enable of this DnsConfigResponseBody.
 
-        **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+        **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
 
         :return: The public_domain_name_enable of this DnsConfigResponseBody.
         :rtype: bool
@@ -255,7 +255,7 @@ class DnsConfigResponseBody:
     def public_domain_name_enable(self, public_domain_name_enable):
         r"""Sets the public_domain_name_enable of this DnsConfigResponseBody.
 
-        **参数解释**：是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
+        **参数解释**： 是否配置公网域名。 **取值范围**：   true：开启公网域名   false：关闭公网域名
 
         :param public_domain_name_enable: The public_domain_name_enable of this DnsConfigResponseBody.
         :type public_domain_name_enable: bool
@@ -266,7 +266,7 @@ class DnsConfigResponseBody:
     def public_dns_zone_name(self):
         r"""Gets the public_dns_zone_name of this DnsConfigResponseBody.
 
-        **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+        **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
 
         :return: The public_dns_zone_name of this DnsConfigResponseBody.
         :rtype: str
@@ -277,7 +277,7 @@ class DnsConfigResponseBody:
     def public_dns_zone_name(self, public_dns_zone_name):
         r"""Sets the public_dns_zone_name of this DnsConfigResponseBody.
 
-        **参数解释**：公网域名所使用的zone名称。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
+        **参数解释**： 公网域名所使用的zone名称。 **取值范围**： 不涉及。 **约束限制**：   公网域名只能使用公网类型的zone。   当配置公网域名开关打开时，该字段不能置空。   所填的公网zone必须在云解析服务已注册过。
 
         :param public_dns_zone_name: The public_dns_zone_name of this DnsConfigResponseBody.
         :type public_dns_zone_name: str
@@ -288,7 +288,7 @@ class DnsConfigResponseBody:
     def public_domain_name(self):
         r"""Gets the public_domain_name of this DnsConfigResponseBody.
 
-        **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+        **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
 
         :return: The public_domain_name of this DnsConfigResponseBody.
         :rtype: str
@@ -299,7 +299,7 @@ class DnsConfigResponseBody:
     def public_domain_name(self, public_domain_name):
         r"""Sets the public_domain_name of this DnsConfigResponseBody.
 
-        **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name}
+        **参数解释**：   负载均衡实例的公网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
 
         :param public_domain_name: The public_domain_name of this DnsConfigResponseBody.
         :type public_domain_name: str
@@ -354,7 +354,7 @@ class DnsConfigResponseBody:
     def private_dns_zone_name(self):
         r"""Gets the private_dns_zone_name of this DnsConfigResponseBody.
 
-        **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
+        **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
 
         :return: The private_dns_zone_name of this DnsConfigResponseBody.
         :rtype: str
@@ -365,7 +365,7 @@ class DnsConfigResponseBody:
     def private_dns_zone_name(self, private_dns_zone_name):
         r"""Sets the private_dns_zone_name of this DnsConfigResponseBody.
 
-        **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。
+        **参数解释**：   私网域名所使用的zone的名称。 **约束限制**：   私网域名既能使用公网zone，也能使用私网zone，zone的类型在private_dns_zone_type字段中指定。   当配置私网域名开关打开时，该字段不能置空。   所填的私网zone必须在云解析服务已注册过。 **取值范围**： 不涉及。
 
         :param private_dns_zone_name: The private_dns_zone_name of this DnsConfigResponseBody.
         :type private_dns_zone_name: str
@@ -376,7 +376,7 @@ class DnsConfigResponseBody:
     def private_domain_name(self):
         r"""Gets the private_domain_name of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
+        **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
 
         :return: The private_domain_name of this DnsConfigResponseBody.
         :rtype: str
@@ -387,7 +387,7 @@ class DnsConfigResponseBody:
     def private_domain_name(self, private_domain_name):
         r"""Sets the private_domain_name of this DnsConfigResponseBody.
 
-        **参数解释**：负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name}
+        **参数解释**： 负载均衡实例的私网域名。 **约束限制**：   根据负载均衡实例id，局点id和zone信息以如下格式生成：   {lb_id}-internal.elb.{region_id}.{zone_name} **取值范围**： 不涉及。
 
         :param private_domain_name: The private_domain_name of this DnsConfigResponseBody.
         :type private_domain_name: str
@@ -398,7 +398,7 @@ class DnsConfigResponseBody:
     def private_dns_zone_type(self):
         r"""Gets the private_dns_zone_type of this DnsConfigResponseBody.
 
-        **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+        **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
 
         :return: The private_dns_zone_type of this DnsConfigResponseBody.
         :rtype: str
@@ -409,7 +409,7 @@ class DnsConfigResponseBody:
     def private_dns_zone_type(self, private_dns_zone_type):
         r"""Sets the private_dns_zone_type of this DnsConfigResponseBody.
 
-        **参数解释**：私网域名所使用的zone的类型。 **约束限制**：不涉及 **取值范围**：private public **默认取值**：private
+        **参数解释**： 私网域名所使用的zone的类型。 **约束限制**： 不涉及 **取值范围**：   private：私网域名    public：公网域名 **默认取值**： private
 
         :param private_dns_zone_type: The private_dns_zone_type of this DnsConfigResponseBody.
         :type private_dns_zone_type: str

@@ -29,9 +29,9 @@ class ResourceTag:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。
+        :param key: **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。
         :type key: str
-        :param value: **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。
+        :param value: **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。
         :type value: str
         """
         
@@ -48,7 +48,7 @@ class ResourceTag:
     def key(self):
         r"""Gets the key of this ResourceTag.
 
-        **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+        **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
 
         :return: The key of this ResourceTag.
         :rtype: str
@@ -59,7 +59,7 @@ class ResourceTag:
     def key(self, key):
         r"""Sets the key of this ResourceTag.
 
-        **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+        **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
 
         :param key: The key of this ResourceTag.
         :type key: str
@@ -70,7 +70,7 @@ class ResourceTag:
     def value(self):
         r"""Gets the value of this ResourceTag.
 
-        **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+        **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
 
         :return: The value of this ResourceTag.
         :rtype: str
@@ -81,7 +81,7 @@ class ResourceTag:
     def value(self, value):
         r"""Sets the value of this ResourceTag.
 
-        **参数解释**：标签的值。  **取值范围**：最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
+        **参数解释**： 标签的值。  **取值范围**： 最大长度255个unicode字符。不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。
 
         :param value: The value of this ResourceTag.
         :type value: str

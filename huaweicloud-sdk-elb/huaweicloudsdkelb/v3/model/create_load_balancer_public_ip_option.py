@@ -35,13 +35,13 @@ class CreateLoadBalancerPublicIpOption:
 
         The model defined in huaweicloud sdk
 
-        :param ip_version: **参数解释**：IP版本。  **约束限制**：不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**：4  [不支持IPv6，请勿设置为6。](tag:dt)
+        :param ip_version: **参数解释**： IP版本。  **约束限制**： 不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**： 4  [不支持IPv6，请勿设置为6。](tag:dt)
         :type ip_version: int
-        :param network_type: **参数解释**：弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**：5_bgp - 全动态BGP。  **默认取值**：5_bgp
+        :param network_type: **参数解释**： 弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**： - 5_bgp：全动态BGP。 - 5_gray：华南-深圳局点独有取值。  **默认取值**： 5_bgp
         :type network_type: str
-        :param billing_info: **参数解释**：计费订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
+        :param billing_info: **参数解释**： 计费订单信息。取值为空表示按需计费；取值非空表示包周期（包年/包月）资源的账单订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
         :type billing_info: str
-        :param description: **参数解释**：弹性公网IP的描述信息。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param description: **参数解释**： 弹性公网IP的描述信息。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type description: str
         :param bandwidth: 
         :type bandwidth: :class:`huaweicloudsdkelb.v3.CreateLoadBalancerBandwidthOption`
@@ -69,7 +69,7 @@ class CreateLoadBalancerPublicIpOption:
     def ip_version(self):
         r"""Gets the ip_version of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：IP版本。  **约束限制**：不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**：4  [不支持IPv6，请勿设置为6。](tag:dt)
+        **参数解释**： IP版本。  **约束限制**： 不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**： 4  [不支持IPv6，请勿设置为6。](tag:dt)
 
         :return: The ip_version of this CreateLoadBalancerPublicIpOption.
         :rtype: int
@@ -80,7 +80,7 @@ class CreateLoadBalancerPublicIpOption:
     def ip_version(self, ip_version):
         r"""Sets the ip_version of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：IP版本。  **约束限制**：不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**：4  [不支持IPv6，请勿设置为6。](tag:dt)
+        **参数解释**： IP版本。  **约束限制**： 不涉及  **取值范围**：  - 4：表示IPv4。  - 6：表示IPv6。  **默认取值**： 4  [不支持IPv6，请勿设置为6。](tag:dt)
 
         :param ip_version: The ip_version of this CreateLoadBalancerPublicIpOption.
         :type ip_version: int
@@ -91,7 +91,7 @@ class CreateLoadBalancerPublicIpOption:
     def network_type(self):
         r"""Gets the network_type of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**：5_bgp - 全动态BGP。  **默认取值**：5_bgp
+        **参数解释**： 弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**： - 5_bgp：全动态BGP。 - 5_gray：华南-深圳局点独有取值。  **默认取值**： 5_bgp
 
         :return: The network_type of this CreateLoadBalancerPublicIpOption.
         :rtype: str
@@ -102,7 +102,7 @@ class CreateLoadBalancerPublicIpOption:
     def network_type(self, network_type):
         r"""Sets the network_type of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**：5_bgp - 全动态BGP。  **默认取值**：5_bgp
+        **参数解释**： 弹性公网IP的网络类型，默认5_bgp，更多请参考弹性公网ip创建。  [**约束限制**：华南-深圳局点该参数取值只能为5_gray。](tag:hws) [**约束限制**：只支持设置为5_gray。](tag:dt)  **取值范围**： - 5_bgp：全动态BGP。 - 5_gray：华南-深圳局点独有取值。  **默认取值**： 5_bgp
 
         :param network_type: The network_type of this CreateLoadBalancerPublicIpOption.
         :type network_type: str
@@ -113,7 +113,7 @@ class CreateLoadBalancerPublicIpOption:
     def billing_info(self):
         r"""Gets the billing_info of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：计费订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
+        **参数解释**： 计费订单信息。取值为空表示按需计费；取值非空表示包周期（包年/包月）资源的账单订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
 
         :return: The billing_info of this CreateLoadBalancerPublicIpOption.
         :rtype: str
@@ -124,7 +124,7 @@ class CreateLoadBalancerPublicIpOption:
     def billing_info(self, billing_info):
         r"""Sets the billing_info of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：计费订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
+        **参数解释**： 计费订单信息。取值为空表示按需计费；取值非空表示包周期（包年/包月）资源的账单订单信息。  **约束限制**： - 空：按需计费。 [- 非空：包周期计费。格式：order_id:product_id:region_id:project_id](tag:hws)  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:hws_hk,hws_eu,hws_eu_wb,hws_test,srg,fcs,fcs_vm,dt,ctc,cmcc,tm,sbc,hk_sbc,hk_tm,hk_vdf,ct)
 
         :param billing_info: The billing_info of this CreateLoadBalancerPublicIpOption.
         :type billing_info: str
@@ -135,7 +135,7 @@ class CreateLoadBalancerPublicIpOption:
     def description(self):
         r"""Gets the description of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：弹性公网IP的描述信息。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 弹性公网IP的描述信息。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The description of this CreateLoadBalancerPublicIpOption.
         :rtype: str
@@ -146,7 +146,7 @@ class CreateLoadBalancerPublicIpOption:
     def description(self, description):
         r"""Sets the description of this CreateLoadBalancerPublicIpOption.
 
-        **参数解释**：弹性公网IP的描述信息。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 弹性公网IP的描述信息。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param description: The description of this CreateLoadBalancerPublicIpOption.
         :type description: str

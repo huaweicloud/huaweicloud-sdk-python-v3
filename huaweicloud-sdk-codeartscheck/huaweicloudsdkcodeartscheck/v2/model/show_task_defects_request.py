@@ -15,6 +15,7 @@ class ShowTaskDefectsRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'task_id': 'str',
         'offset': 'int',
         'limit': 'int',
@@ -23,6 +24,7 @@ class ShowTaskDefectsRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'task_id': 'task_id',
         'offset': 'offset',
         'limit': 'limit',
@@ -30,11 +32,13 @@ class ShowTaskDefectsRequest:
         'severity': 'severity'
     }
 
-    def __init__(self, task_id=None, offset=None, limit=None, status_ids=None, severity=None):
+    def __init__(self, x_language=None, task_id=None, offset=None, limit=None, status_ids=None, severity=None):
         r"""ShowTaskDefectsRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param task_id: 任务ID
         :type task_id: str
         :param offset: 分页索引，偏移量
@@ -49,6 +53,7 @@ class ShowTaskDefectsRequest:
         
         
 
+        self._x_language = None
         self._task_id = None
         self._offset = None
         self._limit = None
@@ -56,6 +61,8 @@ class ShowTaskDefectsRequest:
         self._severity = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.task_id = task_id
         if offset is not None:
             self.offset = offset
@@ -65,6 +72,28 @@ class ShowTaskDefectsRequest:
             self.status_ids = status_ids
         if severity is not None:
             self.severity = severity
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ShowTaskDefectsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ShowTaskDefectsRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ShowTaskDefectsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ShowTaskDefectsRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def task_id(self):

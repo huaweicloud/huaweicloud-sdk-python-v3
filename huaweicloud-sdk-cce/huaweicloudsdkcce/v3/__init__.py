@@ -108,6 +108,7 @@ from huaweicloudsdkcce.v3.model.cluster_node_information_metadata import Cluster
 from huaweicloudsdkcce.v3.model.cluster_ops import ClusterOps
 from huaweicloudsdkcce.v3.model.cluster_quota_resource import ClusterQuotaResource
 from huaweicloudsdkcce.v3.model.cluster_spec import ClusterSpec
+from huaweicloudsdkcce.v3.model.cluster_spec_oidc_provider import ClusterSpecOidcProvider
 from huaweicloudsdkcce.v3.model.cluster_status import ClusterStatus
 from huaweicloudsdkcce.v3.model.cluster_upgrade_action import ClusterUpgradeAction
 from huaweicloudsdkcce.v3.model.cluster_upgrade_response_action import ClusterUpgradeResponseAction
@@ -385,6 +386,7 @@ from huaweicloudsdkcce.v3.model.node_pool_update import NodePoolUpdate
 from huaweicloudsdkcce.v3.model.node_pool_update_extend_param import NodePoolUpdateExtendParam
 from huaweicloudsdkcce.v3.model.node_pool_upgrade_spec import NodePoolUpgradeSpec
 from huaweicloudsdkcce.v3.model.node_priority import NodePriority
+from huaweicloudsdkcce.v3.model.node_provision_options import NodeProvisionOptions
 from huaweicloudsdkcce.v3.model.node_public_ip import NodePublicIP
 from huaweicloudsdkcce.v3.model.node_risks import NodeRisks
 from huaweicloudsdkcce.v3.model.node_selector import NodeSelector

@@ -34,9 +34,9 @@ class CloneListenerResponse(SdkResponse):
 
         :param listener_list: **参数解释**：新监听器相关信息。
         :type listener_list: list[:class:`huaweicloudsdkelb.v3.CloneListenerResp`]
-        :param request_id: **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        :param request_id: **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         :type request_id: str
-        :param job_id: **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+        :param job_id: **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
         :type job_id: str
         """
         
@@ -80,7 +80,7 @@ class CloneListenerResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this CloneListenerResponse.
 
-        **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :return: The request_id of this CloneListenerResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class CloneListenerResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this CloneListenerResponse.
 
-        **参数解释**：请求的ID 。 **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求的ID 。 **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :param request_id: The request_id of this CloneListenerResponse.
         :type request_id: str
@@ -102,7 +102,7 @@ class CloneListenerResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this CloneListenerResponse.
 
-        **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :return: The job_id of this CloneListenerResponse.
         :rtype: str
@@ -113,7 +113,7 @@ class CloneListenerResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this CloneListenerResponse.
 
-        **参数解释**：监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 监听器复制任务的ID，任务详情可通过GET /v3/{project_id}/elb/jobs/{job_id}进行查询。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :param job_id: The job_id of this CloneListenerResponse.
         :type job_id: str

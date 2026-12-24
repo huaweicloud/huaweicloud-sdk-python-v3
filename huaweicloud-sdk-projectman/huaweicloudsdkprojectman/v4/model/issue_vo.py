@@ -71,7 +71,7 @@ class IssueVO:
         'category': 'str',
         'collaborative_status': 'list[str]',
         'project': 'DomainVO',
-        'child_issues': 'dict(str, IssueVO)',
+        'child_issues': 'list[IssueVO]',
         'activate_times': 'str',
         'baseline': 'OptionVO',
         'business_domain': 'OptionVO',
@@ -346,7 +346,7 @@ class IssueVO:
         :param project: 
         :type project: :class:`huaweicloudsdkprojectman.v4.DomainVO`
         :param child_issues: **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
-        :type child_issues: dict(str, IssueVO)
+        :type child_issues: list[:class:`huaweicloudsdkprojectman.v4.IssueVO`]
         :param activate_times: **参数解释：**  激活次数。Bug激活时自动赋值。 **取值范围：**  不涉及。
         :type activate_times: str
         :param baseline: 
@@ -1943,7 +1943,7 @@ class IssueVO:
         **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
 
         :return: The child_issues of this IssueVO.
-        :rtype: dict(str, IssueVO)
+        :rtype: list[:class:`huaweicloudsdkprojectman.v4.IssueVO`]
         """
         return self._child_issues
 
@@ -1954,7 +1954,7 @@ class IssueVO:
         **参数解释：**  子工作项列表。 **取值范围：**  不涉及。
 
         :param child_issues: The child_issues of this IssueVO.
-        :type child_issues: dict(str, IssueVO)
+        :type child_issues: list[:class:`huaweicloudsdkprojectman.v4.IssueVO`]
         """
         self._child_issues = child_issues
 

@@ -69,37 +69,37 @@ class L7Policy:
 
         The model defined in huaweicloud sdk
 
-        :param action: **参数解释**：转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
+        :param action: **参数解释**： 转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
         :type action: str
-        :param admin_state_up: **参数解释**：转发策略的管理状态。  **取值范围**：只支持设置为true。
+        :param admin_state_up: **参数解释**： 转发策略的管理状态，当前只支持设置为true。  **取值范围**： - true：启用管理状态。 - false：关闭管理状态。
         :type admin_state_up: bool
-        :param description: **参数解释**：转发策略描述信息。  **取值范围**：不涉及
+        :param description: **参数解释**： 转发策略描述信息。  **取值范围**： 不涉及
         :type description: str
-        :param id: **参数解释**：转发策略ID。  **取值范围**：不涉及
+        :param id: **参数解释**： 转发策略ID。  **取值范围**： 不涉及
         :type id: str
-        :param listener_id: **参数解释**：转发策略所属的监听器ID。  **取值范围**：不涉及
+        :param listener_id: **参数解释**： 转发策略所属的监听器ID。  **取值范围**： 不涉及
         :type listener_id: str
-        :param name: **参数解释**：转发策略名称  **取值范围**：不涉及
+        :param name: **参数解释**： 转发策略名称  **取值范围**： 不涉及
         :type name: str
-        :param position: **参数解释**：转发策略的优先级，不支持更新。  不支持该字段，请勿使用。
+        :param position: **参数解释**： 转发策略的优先级，不支持更新。  **取值范围**： 不涉及。  不支持该字段，请勿使用。
         :type position: int
-        :param priority: **参数解释**：转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
+        :param priority: **参数解释**： 转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
         :type priority: int
-        :param project_id: **参数解释**：转发策略所在的项目ID。  **取值范围**：不涉及
+        :param project_id: **参数解释**： 转发策略所在的项目ID。  **取值范围**： 不涉及
         :type project_id: str
-        :param provisioning_status: **参数解释**：转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
+        :param provisioning_status: **参数解释**： 转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
         :type provisioning_status: str
-        :param redirect_pool_id: **参数解释**：转发到pool的ID。  **取值范围**：不涉及
+        :param redirect_pool_id: **参数解释**： 转发到的后端服务器组ID。  **取值范围**： 不涉及
         :type redirect_pool_id: str
-        :param redirect_listener_id: **参数解释**：转发到的listener的ID。  **取值范围**：不涉及
+        :param redirect_listener_id: **参数解释**： 转发到的监听器ID。  **取值范围**： 不涉及
         :type redirect_listener_id: str
-        :param redirect_url: **参数解释**：转发到的url。  **取值范围**：必须满足格式: protocol://host:port/path?query。  不支持该字段，请勿使用。
+        :param redirect_url: **参数解释**： 转发到的url，不支持该字段，请勿使用。  **取值范围**： 必须满足格式: protocol://host:port/path?query。
         :type redirect_url: str
         :param rules: **参数解释**：转发策略关联的转发规则列表。
         :type rules: list[:class:`huaweicloudsdkelb.v3.RuleRef`]
         :param redirect_url_config: 
         :type redirect_url_config: :class:`huaweicloudsdkelb.v3.RedirectUrlConfig`
-        :param redirect_pools_config: **参数解释**：转发策略服务器组的权重配置。当监听器的高级转发策略功能（enhance_l7policy_enable）开启后才会生效，未开启传入该字段会报错。
+        :param redirect_pools_config: **参数解释**：转发策略服务器组的权重配置。
         :type redirect_pools_config: list[:class:`huaweicloudsdkelb.v3.RedirectPoolsConfig`]
         :param redirect_pools_sticky_session_config: 
         :type redirect_pools_sticky_session_config: :class:`huaweicloudsdkelb.v3.RedirectPoolsStickySessionConfig`
@@ -107,11 +107,11 @@ class L7Policy:
         :type redirect_pools_extend_config: :class:`huaweicloudsdkelb.v3.RedirectPoolsExtendConfig`
         :param fixed_response_config: 
         :type fixed_response_config: :class:`huaweicloudsdkelb.v3.FixtedResponseConfig`
-        :param created_at: **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        :param created_at: **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
         :type created_at: str
-        :param updated_at: **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        :param updated_at: **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss&#39;Z&#39;，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
         :type updated_at: str
-        :param enterprise_project_id: **参数解释**：企业项目ID。  **取值范围**：不涉及
+        :param enterprise_project_id: **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
         :type enterprise_project_id: str
         """
         
@@ -175,7 +175,7 @@ class L7Policy:
     def action(self):
         r"""Gets the action of this L7Policy.
 
-        **参数解释**：转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
+        **参数解释**： 转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
 
         :return: The action of this L7Policy.
         :rtype: str
@@ -186,7 +186,7 @@ class L7Policy:
     def action(self, action):
         r"""Sets the action of this L7Policy.
 
-        **参数解释**：转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
+        **参数解释**： 转发策略的转发动作。  **取值范围**： - REDIRECT_TO_POOL：转发到后端服务器组； - REDIRECT_TO_LISTENER：重定向到监听器； - REDIRECT_TO_URL：重定向到URL； - FIXED_RESPONSE：返回固定响应体。  [不支持REDIRECT_TO_URL和FIXED_RESPONSE](tag:hcso_dt)
 
         :param action: The action of this L7Policy.
         :type action: str
@@ -197,7 +197,7 @@ class L7Policy:
     def admin_state_up(self):
         r"""Gets the admin_state_up of this L7Policy.
 
-        **参数解释**：转发策略的管理状态。  **取值范围**：只支持设置为true。
+        **参数解释**： 转发策略的管理状态，当前只支持设置为true。  **取值范围**： - true：启用管理状态。 - false：关闭管理状态。
 
         :return: The admin_state_up of this L7Policy.
         :rtype: bool
@@ -208,7 +208,7 @@ class L7Policy:
     def admin_state_up(self, admin_state_up):
         r"""Sets the admin_state_up of this L7Policy.
 
-        **参数解释**：转发策略的管理状态。  **取值范围**：只支持设置为true。
+        **参数解释**： 转发策略的管理状态，当前只支持设置为true。  **取值范围**： - true：启用管理状态。 - false：关闭管理状态。
 
         :param admin_state_up: The admin_state_up of this L7Policy.
         :type admin_state_up: bool
@@ -219,7 +219,7 @@ class L7Policy:
     def description(self):
         r"""Gets the description of this L7Policy.
 
-        **参数解释**：转发策略描述信息。  **取值范围**：不涉及
+        **参数解释**： 转发策略描述信息。  **取值范围**： 不涉及
 
         :return: The description of this L7Policy.
         :rtype: str
@@ -230,7 +230,7 @@ class L7Policy:
     def description(self, description):
         r"""Sets the description of this L7Policy.
 
-        **参数解释**：转发策略描述信息。  **取值范围**：不涉及
+        **参数解释**： 转发策略描述信息。  **取值范围**： 不涉及
 
         :param description: The description of this L7Policy.
         :type description: str
@@ -241,7 +241,7 @@ class L7Policy:
     def id(self):
         r"""Gets the id of this L7Policy.
 
-        **参数解释**：转发策略ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略ID。  **取值范围**： 不涉及
 
         :return: The id of this L7Policy.
         :rtype: str
@@ -252,7 +252,7 @@ class L7Policy:
     def id(self, id):
         r"""Sets the id of this L7Policy.
 
-        **参数解释**：转发策略ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略ID。  **取值范围**： 不涉及
 
         :param id: The id of this L7Policy.
         :type id: str
@@ -263,7 +263,7 @@ class L7Policy:
     def listener_id(self):
         r"""Gets the listener_id of this L7Policy.
 
-        **参数解释**：转发策略所属的监听器ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略所属的监听器ID。  **取值范围**： 不涉及
 
         :return: The listener_id of this L7Policy.
         :rtype: str
@@ -274,7 +274,7 @@ class L7Policy:
     def listener_id(self, listener_id):
         r"""Sets the listener_id of this L7Policy.
 
-        **参数解释**：转发策略所属的监听器ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略所属的监听器ID。  **取值范围**： 不涉及
 
         :param listener_id: The listener_id of this L7Policy.
         :type listener_id: str
@@ -285,7 +285,7 @@ class L7Policy:
     def name(self):
         r"""Gets the name of this L7Policy.
 
-        **参数解释**：转发策略名称  **取值范围**：不涉及
+        **参数解释**： 转发策略名称  **取值范围**： 不涉及
 
         :return: The name of this L7Policy.
         :rtype: str
@@ -296,7 +296,7 @@ class L7Policy:
     def name(self, name):
         r"""Sets the name of this L7Policy.
 
-        **参数解释**：转发策略名称  **取值范围**：不涉及
+        **参数解释**： 转发策略名称  **取值范围**： 不涉及
 
         :param name: The name of this L7Policy.
         :type name: str
@@ -307,7 +307,7 @@ class L7Policy:
     def position(self):
         r"""Gets the position of this L7Policy.
 
-        **参数解释**：转发策略的优先级，不支持更新。  不支持该字段，请勿使用。
+        **参数解释**： 转发策略的优先级，不支持更新。  **取值范围**： 不涉及。  不支持该字段，请勿使用。
 
         :return: The position of this L7Policy.
         :rtype: int
@@ -318,7 +318,7 @@ class L7Policy:
     def position(self, position):
         r"""Sets the position of this L7Policy.
 
-        **参数解释**：转发策略的优先级，不支持更新。  不支持该字段，请勿使用。
+        **参数解释**： 转发策略的优先级，不支持更新。  **取值范围**： 不涉及。  不支持该字段，请勿使用。
 
         :param position: The position of this L7Policy.
         :type position: int
@@ -329,7 +329,7 @@ class L7Policy:
     def priority(self):
         r"""Gets the priority of this L7Policy.
 
-        **参数解释**：转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
+        **参数解释**： 转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
 
         :return: The priority of this L7Policy.
         :rtype: int
@@ -340,7 +340,7 @@ class L7Policy:
     def priority(self, priority):
         r"""Sets the priority of this L7Policy.
 
-        **参数解释**：转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
+        **参数解释**： 转发策略的优先级。数字越小表示优先级越高。  **取值范围**： - 当action为REDIRECT_TO_LISTENER时，支持指定为0-10000。 - 其它action取值，支持指定为1-10000。  [不支持该字段，请勿使用。](tag:hcso_dt)  [荷兰region不支持该字段，请勿使用。](tag:dt)
 
         :param priority: The priority of this L7Policy.
         :type priority: int
@@ -351,7 +351,7 @@ class L7Policy:
     def project_id(self):
         r"""Gets the project_id of this L7Policy.
 
-        **参数解释**：转发策略所在的项目ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略所在的项目ID。  **取值范围**： 不涉及
 
         :return: The project_id of this L7Policy.
         :rtype: str
@@ -362,7 +362,7 @@ class L7Policy:
     def project_id(self, project_id):
         r"""Sets the project_id of this L7Policy.
 
-        **参数解释**：转发策略所在的项目ID。  **取值范围**：不涉及
+        **参数解释**： 转发策略所在的项目ID。  **取值范围**： 不涉及
 
         :param project_id: The project_id of this L7Policy.
         :type project_id: str
@@ -373,7 +373,7 @@ class L7Policy:
     def provisioning_status(self):
         r"""Gets the provisioning_status of this L7Policy.
 
-        **参数解释**：转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
+        **参数解释**： 转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
 
         :return: The provisioning_status of this L7Policy.
         :rtype: str
@@ -384,7 +384,7 @@ class L7Policy:
     def provisioning_status(self, provisioning_status):
         r"""Sets the provisioning_status of this L7Policy.
 
-        **参数解释**：转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
+        **参数解释**： 转发策略的配置状态。  **取值范围**： - ACTIVE: 默认值，表示正常。 [- ERROR: 表示当前策略与同一监听器下的其他策略存在相同的规则配置。](tag:hws,hws_hk,ocb,ctc,hcs,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs)
 
         :param provisioning_status: The provisioning_status of this L7Policy.
         :type provisioning_status: str
@@ -395,7 +395,7 @@ class L7Policy:
     def redirect_pool_id(self):
         r"""Gets the redirect_pool_id of this L7Policy.
 
-        **参数解释**：转发到pool的ID。  **取值范围**：不涉及
+        **参数解释**： 转发到的后端服务器组ID。  **取值范围**： 不涉及
 
         :return: The redirect_pool_id of this L7Policy.
         :rtype: str
@@ -406,7 +406,7 @@ class L7Policy:
     def redirect_pool_id(self, redirect_pool_id):
         r"""Sets the redirect_pool_id of this L7Policy.
 
-        **参数解释**：转发到pool的ID。  **取值范围**：不涉及
+        **参数解释**： 转发到的后端服务器组ID。  **取值范围**： 不涉及
 
         :param redirect_pool_id: The redirect_pool_id of this L7Policy.
         :type redirect_pool_id: str
@@ -417,7 +417,7 @@ class L7Policy:
     def redirect_listener_id(self):
         r"""Gets the redirect_listener_id of this L7Policy.
 
-        **参数解释**：转发到的listener的ID。  **取值范围**：不涉及
+        **参数解释**： 转发到的监听器ID。  **取值范围**： 不涉及
 
         :return: The redirect_listener_id of this L7Policy.
         :rtype: str
@@ -428,7 +428,7 @@ class L7Policy:
     def redirect_listener_id(self, redirect_listener_id):
         r"""Sets the redirect_listener_id of this L7Policy.
 
-        **参数解释**：转发到的listener的ID。  **取值范围**：不涉及
+        **参数解释**： 转发到的监听器ID。  **取值范围**： 不涉及
 
         :param redirect_listener_id: The redirect_listener_id of this L7Policy.
         :type redirect_listener_id: str
@@ -439,7 +439,7 @@ class L7Policy:
     def redirect_url(self):
         r"""Gets the redirect_url of this L7Policy.
 
-        **参数解释**：转发到的url。  **取值范围**：必须满足格式: protocol://host:port/path?query。  不支持该字段，请勿使用。
+        **参数解释**： 转发到的url，不支持该字段，请勿使用。  **取值范围**： 必须满足格式: protocol://host:port/path?query。
 
         :return: The redirect_url of this L7Policy.
         :rtype: str
@@ -450,7 +450,7 @@ class L7Policy:
     def redirect_url(self, redirect_url):
         r"""Sets the redirect_url of this L7Policy.
 
-        **参数解释**：转发到的url。  **取值范围**：必须满足格式: protocol://host:port/path?query。  不支持该字段，请勿使用。
+        **参数解释**： 转发到的url，不支持该字段，请勿使用。  **取值范围**： 必须满足格式: protocol://host:port/path?query。
 
         :param redirect_url: The redirect_url of this L7Policy.
         :type redirect_url: str
@@ -501,7 +501,7 @@ class L7Policy:
     def redirect_pools_config(self):
         r"""Gets the redirect_pools_config of this L7Policy.
 
-        **参数解释**：转发策略服务器组的权重配置。当监听器的高级转发策略功能（enhance_l7policy_enable）开启后才会生效，未开启传入该字段会报错。
+        **参数解释**：转发策略服务器组的权重配置。
 
         :return: The redirect_pools_config of this L7Policy.
         :rtype: list[:class:`huaweicloudsdkelb.v3.RedirectPoolsConfig`]
@@ -512,7 +512,7 @@ class L7Policy:
     def redirect_pools_config(self, redirect_pools_config):
         r"""Sets the redirect_pools_config of this L7Policy.
 
-        **参数解释**：转发策略服务器组的权重配置。当监听器的高级转发策略功能（enhance_l7policy_enable）开启后才会生效，未开启传入该字段会报错。
+        **参数解释**：转发策略服务器组的权重配置。
 
         :param redirect_pools_config: The redirect_pools_config of this L7Policy.
         :type redirect_pools_config: list[:class:`huaweicloudsdkelb.v3.RedirectPoolsConfig`]
@@ -577,7 +577,7 @@ class L7Policy:
     def created_at(self):
         r"""Gets the created_at of this L7Policy.
 
-        **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
 
         :return: The created_at of this L7Policy.
         :rtype: str
@@ -588,7 +588,7 @@ class L7Policy:
     def created_at(self, created_at):
         r"""Sets the created_at of this L7Policy.
 
-        **参数解释**：创建时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        **参数解释**： 创建时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
 
         :param created_at: The created_at of this L7Policy.
         :type created_at: str
@@ -599,7 +599,7 @@ class L7Policy:
     def updated_at(self):
         r"""Gets the updated_at of this L7Policy.
 
-        **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
 
         :return: The updated_at of this L7Policy.
         :rtype: str
@@ -610,7 +610,7 @@ class L7Policy:
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this L7Policy.
 
-        **参数解释**：更新时间。  **取值范围**：格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
+        **参数解释**： 更新时间。  **取值范围**： 格式：yyyy-MM-dd'T'HH:mm:ss'Z'，UTC时区。  [注意：独享型实例的历史数据以及共享型实例下的资源，不返回该字段。 ](tag:hws,hws_hk,ocb,ctc,g42,tm,cmcc,hk_g42,hws_ocb,hk_vdf,srg,fcs,dt,hk_tm)
 
         :param updated_at: The updated_at of this L7Policy.
         :type updated_at: str
@@ -621,7 +621,7 @@ class L7Policy:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this L7Policy.
 
-        **参数解释**：企业项目ID。  **取值范围**：不涉及
+        **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
 
         :return: The enterprise_project_id of this L7Policy.
         :rtype: str
@@ -632,7 +632,7 @@ class L7Policy:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this L7Policy.
 
-        **参数解释**：企业项目ID。  **取值范围**：不涉及
+        **参数解释**： 企业项目ID。获取方式请参见[获取企业项目ID](elb_fl_0008.xml)。  **取值范围**： 不涉及
 
         :param enterprise_project_id: The enterprise_project_id of this L7Policy.
         :type enterprise_project_id: str

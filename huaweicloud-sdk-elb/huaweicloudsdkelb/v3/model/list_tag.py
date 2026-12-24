@@ -29,9 +29,9 @@ class ListTag:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
+        :param key: **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
         :type key: str
-        :param values: **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+        :param values: **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
         :type values: list[str]
         """
         
@@ -48,7 +48,7 @@ class ListTag:
     def key(self):
         r"""Gets the key of this ListTag.
 
-        **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
+        **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
 
         :return: The key of this ListTag.
         :rtype: str
@@ -59,7 +59,7 @@ class ListTag:
     def key(self, key):
         r"""Sets the key of this ListTag.
 
-        **参数解释**：标签的键。  **取值范围**：最大长度36个unicode字符。
+        **参数解释**： 标签的键。  **取值范围**： 最大长度36个unicode字符。
 
         :param key: The key of this ListTag.
         :type key: str
@@ -70,7 +70,7 @@ class ListTag:
     def values(self):
         r"""Gets the values of this ListTag.
 
-        **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+        **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
 
         :return: The values of this ListTag.
         :rtype: list[str]
@@ -81,7 +81,7 @@ class ListTag:
     def values(self, values):
         r"""Sets the values of this ListTag.
 
-        **参数解释**：标签的值列表。  **取值范围**：列表中的每个值最大长度43个unicode字符，可以为空字符串。
+        **参数解释**： 标签的值列表。  **取值范围**： 列表中的每个值最大长度43个unicode字符，可以为空字符串。
 
         :param values: The values of this ListTag.
         :type values: list[str]

@@ -18,17 +18,19 @@ class CustomerModifyAutoEnlargePolicyReq:
         'switch_option': 'bool',
         'limit_size': 'int',
         'trigger_threshold': 'int',
-        'step_percent': 'int'
+        'step_percent': 'int',
+        'consider_standby_disk': 'bool'
     }
 
     attribute_map = {
         'switch_option': 'switch_option',
         'limit_size': 'limit_size',
         'trigger_threshold': 'trigger_threshold',
-        'step_percent': 'step_percent'
+        'step_percent': 'step_percent',
+        'consider_standby_disk': 'consider_standby_disk'
     }
 
-    def __init__(self, switch_option=None, limit_size=None, trigger_threshold=None, step_percent=None):
+    def __init__(self, switch_option=None, limit_size=None, trigger_threshold=None, step_percent=None, consider_standby_disk=None):
         r"""CustomerModifyAutoEnlargePolicyReq
 
         The model defined in huaweicloud sdk
@@ -41,6 +43,8 @@ class CustomerModifyAutoEnlargePolicyReq:
         :type trigger_threshold: int
         :param step_percent: 每次自动扩容的百分比步长，取值范围5~50，开启自定义步长功能时必填
         :type step_percent: int
+        :param consider_standby_disk: 备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+        :type consider_standby_disk: bool
         """
         
         
@@ -49,6 +53,7 @@ class CustomerModifyAutoEnlargePolicyReq:
         self._limit_size = None
         self._trigger_threshold = None
         self._step_percent = None
+        self._consider_standby_disk = None
         self.discriminator = None
 
         self.switch_option = switch_option
@@ -58,6 +63,8 @@ class CustomerModifyAutoEnlargePolicyReq:
             self.trigger_threshold = trigger_threshold
         if step_percent is not None:
             self.step_percent = step_percent
+        if consider_standby_disk is not None:
+            self.consider_standby_disk = consider_standby_disk
 
     @property
     def switch_option(self):
@@ -146,6 +153,28 @@ class CustomerModifyAutoEnlargePolicyReq:
         :type step_percent: int
         """
         self._step_percent = step_percent
+
+    @property
+    def consider_standby_disk(self):
+        r"""Gets the consider_standby_disk of this CustomerModifyAutoEnlargePolicyReq.
+
+        备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+
+        :return: The consider_standby_disk of this CustomerModifyAutoEnlargePolicyReq.
+        :rtype: bool
+        """
+        return self._consider_standby_disk
+
+    @consider_standby_disk.setter
+    def consider_standby_disk(self, consider_standby_disk):
+        r"""Sets the consider_standby_disk of this CustomerModifyAutoEnlargePolicyReq.
+
+        备机磁盘使用率达到trigger_threshold字段配置的阈值时，是否触发实例扩容，仅RDS for MySQL的主备实例支持。
+
+        :param consider_standby_disk: The consider_standby_disk of this CustomerModifyAutoEnlargePolicyReq.
+        :type consider_standby_disk: bool
+        """
+        self._consider_standby_disk = consider_standby_disk
 
     def to_dict(self):
         result = {}

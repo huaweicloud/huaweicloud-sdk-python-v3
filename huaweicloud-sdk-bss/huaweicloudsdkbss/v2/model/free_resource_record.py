@@ -29,7 +29,10 @@ class FreeResourceRecord:
         'used_amount': 'str',
         'measure_id': 'int',
         'effective_time': 'str',
-        'expire_time': 'str'
+        'expire_time': 'str',
+        'common_package_exchange_ratio': 'str',
+        'deduct_usage_amount': 'str',
+        'usage_measure_id': 'int'
     }
 
     attribute_map = {
@@ -47,10 +50,13 @@ class FreeResourceRecord:
         'used_amount': 'used_amount',
         'measure_id': 'measure_id',
         'effective_time': 'effective_time',
-        'expire_time': 'expire_time'
+        'expire_time': 'expire_time',
+        'common_package_exchange_ratio': 'common_package_exchange_ratio',
+        'deduct_usage_amount': 'deduct_usage_amount',
+        'usage_measure_id': 'usage_measure_id'
     }
 
-    def __init__(self, deduct_time=None, free_resource_id=None, resource_id=None, resource_type_code=None, resource_type_name=None, resource_tag=None, product_id=None, product_name=None, usage_type_code=None, available_amount=None, remaining_amount=None, used_amount=None, measure_id=None, effective_time=None, expire_time=None):
+    def __init__(self, deduct_time=None, free_resource_id=None, resource_id=None, resource_type_code=None, resource_type_name=None, resource_tag=None, product_id=None, product_name=None, usage_type_code=None, available_amount=None, remaining_amount=None, used_amount=None, measure_id=None, effective_time=None, expire_time=None, common_package_exchange_ratio=None, deduct_usage_amount=None, usage_measure_id=None):
         r"""FreeResourceRecord
 
         The model defined in huaweicloud sdk
@@ -85,6 +91,12 @@ class FreeResourceRecord:
         :type effective_time: str
         :param expire_time: 资源使用的结束时间，UTC时间。
         :type expire_time: str
+        :param common_package_exchange_ratio: 抵扣系数
+        :type common_package_exchange_ratio: str
+        :param deduct_usage_amount: 资源实例原始用量
+        :type deduct_usage_amount: str
+        :param usage_measure_id: 资源实例原始用量度量单位
+        :type usage_measure_id: int
         """
         
         
@@ -104,6 +116,9 @@ class FreeResourceRecord:
         self._measure_id = None
         self._effective_time = None
         self._expire_time = None
+        self._common_package_exchange_ratio = None
+        self._deduct_usage_amount = None
+        self._usage_measure_id = None
         self.discriminator = None
 
         if deduct_time is not None:
@@ -136,6 +151,12 @@ class FreeResourceRecord:
             self.effective_time = effective_time
         if expire_time is not None:
             self.expire_time = expire_time
+        if common_package_exchange_ratio is not None:
+            self.common_package_exchange_ratio = common_package_exchange_ratio
+        if deduct_usage_amount is not None:
+            self.deduct_usage_amount = deduct_usage_amount
+        if usage_measure_id is not None:
+            self.usage_measure_id = usage_measure_id
 
     @property
     def deduct_time(self):
@@ -466,6 +487,72 @@ class FreeResourceRecord:
         :type expire_time: str
         """
         self._expire_time = expire_time
+
+    @property
+    def common_package_exchange_ratio(self):
+        r"""Gets the common_package_exchange_ratio of this FreeResourceRecord.
+
+        抵扣系数
+
+        :return: The common_package_exchange_ratio of this FreeResourceRecord.
+        :rtype: str
+        """
+        return self._common_package_exchange_ratio
+
+    @common_package_exchange_ratio.setter
+    def common_package_exchange_ratio(self, common_package_exchange_ratio):
+        r"""Sets the common_package_exchange_ratio of this FreeResourceRecord.
+
+        抵扣系数
+
+        :param common_package_exchange_ratio: The common_package_exchange_ratio of this FreeResourceRecord.
+        :type common_package_exchange_ratio: str
+        """
+        self._common_package_exchange_ratio = common_package_exchange_ratio
+
+    @property
+    def deduct_usage_amount(self):
+        r"""Gets the deduct_usage_amount of this FreeResourceRecord.
+
+        资源实例原始用量
+
+        :return: The deduct_usage_amount of this FreeResourceRecord.
+        :rtype: str
+        """
+        return self._deduct_usage_amount
+
+    @deduct_usage_amount.setter
+    def deduct_usage_amount(self, deduct_usage_amount):
+        r"""Sets the deduct_usage_amount of this FreeResourceRecord.
+
+        资源实例原始用量
+
+        :param deduct_usage_amount: The deduct_usage_amount of this FreeResourceRecord.
+        :type deduct_usage_amount: str
+        """
+        self._deduct_usage_amount = deduct_usage_amount
+
+    @property
+    def usage_measure_id(self):
+        r"""Gets the usage_measure_id of this FreeResourceRecord.
+
+        资源实例原始用量度量单位
+
+        :return: The usage_measure_id of this FreeResourceRecord.
+        :rtype: int
+        """
+        return self._usage_measure_id
+
+    @usage_measure_id.setter
+    def usage_measure_id(self, usage_measure_id):
+        r"""Sets the usage_measure_id of this FreeResourceRecord.
+
+        资源实例原始用量度量单位
+
+        :param usage_measure_id: The usage_measure_id of this FreeResourceRecord.
+        :type usage_measure_id: int
+        """
+        self._usage_measure_id = usage_measure_id
 
     def to_dict(self):
         result = {}

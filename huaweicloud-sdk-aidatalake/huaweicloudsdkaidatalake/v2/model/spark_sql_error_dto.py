@@ -15,6 +15,7 @@ class SparkSqlErrorDto:
     sensitive_list = []
 
     openapi_types = {
+        'code': 'str',
         'message': 'str',
         'sql_state': 'str',
         'error_class': 'str',
@@ -23,6 +24,7 @@ class SparkSqlErrorDto:
     }
 
     attribute_map = {
+        'code': 'code',
         'message': 'message',
         'sql_state': 'sql_state',
         'error_class': 'error_class',
@@ -30,11 +32,13 @@ class SparkSqlErrorDto:
         'start_position': 'start_position'
     }
 
-    def __init__(self, message=None, sql_state=None, error_class=None, line=None, start_position=None):
+    def __init__(self, code=None, message=None, sql_state=None, error_class=None, line=None, start_position=None):
         r"""SparkSqlErrorDto
 
         The model defined in huaweicloud sdk
 
+        :param code: **参数解释**：作业失败错误码，格式为AIDataLake.&lt;8位码&gt;。 **取值范围**：长度不超过32个字符。
+        :type code: str
         :param message: **参数解释**：SparkSql错误描述，用于说明错误的具体原因。 **取值范围**：长度为1~1024个字符，例如：表不存在。 
         :type message: str
         :param sql_state: **参数解释**：SparkSql错误码，用于标识错误的类型。 **取值范围**：采用标准SQL错误码格式，例如：42P01。 
@@ -49,6 +53,7 @@ class SparkSqlErrorDto:
         
         
 
+        self._code = None
         self._message = None
         self._sql_state = None
         self._error_class = None
@@ -56,6 +61,8 @@ class SparkSqlErrorDto:
         self._start_position = None
         self.discriminator = None
 
+        if code is not None:
+            self.code = code
         if message is not None:
             self.message = message
         if sql_state is not None:
@@ -66,6 +73,28 @@ class SparkSqlErrorDto:
             self.line = line
         if start_position is not None:
             self.start_position = start_position
+
+    @property
+    def code(self):
+        r"""Gets the code of this SparkSqlErrorDto.
+
+        **参数解释**：作业失败错误码，格式为AIDataLake.<8位码>。 **取值范围**：长度不超过32个字符。
+
+        :return: The code of this SparkSqlErrorDto.
+        :rtype: str
+        """
+        return self._code
+
+    @code.setter
+    def code(self, code):
+        r"""Sets the code of this SparkSqlErrorDto.
+
+        **参数解释**：作业失败错误码，格式为AIDataLake.<8位码>。 **取值范围**：长度不超过32个字符。
+
+        :param code: The code of this SparkSqlErrorDto.
+        :type code: str
+        """
+        self._code = code
 
     @property
     def message(self):

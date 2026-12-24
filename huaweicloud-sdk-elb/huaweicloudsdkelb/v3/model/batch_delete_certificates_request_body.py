@@ -27,7 +27,7 @@ class BatchDeleteCertificatesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param certificates: 待删除的证书id列表。
+        :param certificates: 待删除的证书ID列表。
         :type certificates: list[str]
         """
         
@@ -43,7 +43,7 @@ class BatchDeleteCertificatesRequestBody:
     def certificates(self):
         r"""Gets the certificates of this BatchDeleteCertificatesRequestBody.
 
-        待删除的证书id列表。
+        待删除的证书ID列表。
 
         :return: The certificates of this BatchDeleteCertificatesRequestBody.
         :rtype: list[str]
@@ -54,7 +54,7 @@ class BatchDeleteCertificatesRequestBody:
     def certificates(self, certificates):
         r"""Sets the certificates of this BatchDeleteCertificatesRequestBody.
 
-        待删除的证书id列表。
+        待删除的证书ID列表。
 
         :param certificates: The certificates of this BatchDeleteCertificatesRequestBody.
         :type certificates: list[str]

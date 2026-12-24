@@ -19,7 +19,8 @@ class PoolResourceFlavor:
         'count': 'int',
         'max_count': 'int',
         'extend_params': 'PoolResourceFlavorExtendParams',
-        'os': 'Os'
+        'os': 'Os',
+        'driver': 'NodeDriver'
     }
 
     attribute_map = {
@@ -27,10 +28,11 @@ class PoolResourceFlavor:
         'count': 'count',
         'max_count': 'maxCount',
         'extend_params': 'extendParams',
-        'os': 'os'
+        'os': 'os',
+        'driver': 'driver'
     }
 
-    def __init__(self, flavor=None, count=None, max_count=None, extend_params=None, os=None):
+    def __init__(self, flavor=None, count=None, max_count=None, extend_params=None, os=None, driver=None):
         r"""PoolResourceFlavor
 
         The model defined in huaweicloud sdk
@@ -45,6 +47,8 @@ class PoolResourceFlavor:
         :type extend_params: :class:`huaweicloudsdkmodelarts.v1.PoolResourceFlavorExtendParams`
         :param os: 
         :type os: :class:`huaweicloudsdkmodelarts.v1.Os`
+        :param driver: 
+        :type driver: :class:`huaweicloudsdkmodelarts.v1.NodeDriver`
         """
         
         
@@ -54,6 +58,7 @@ class PoolResourceFlavor:
         self._max_count = None
         self._extend_params = None
         self._os = None
+        self._driver = None
         self.discriminator = None
 
         self.flavor = flavor
@@ -64,6 +69,8 @@ class PoolResourceFlavor:
             self.extend_params = extend_params
         if os is not None:
             self.os = os
+        if driver is not None:
+            self.driver = driver
 
     @property
     def flavor(self):
@@ -166,6 +173,24 @@ class PoolResourceFlavor:
         :type os: :class:`huaweicloudsdkmodelarts.v1.Os`
         """
         self._os = os
+
+    @property
+    def driver(self):
+        r"""Gets the driver of this PoolResourceFlavor.
+
+        :return: The driver of this PoolResourceFlavor.
+        :rtype: :class:`huaweicloudsdkmodelarts.v1.NodeDriver`
+        """
+        return self._driver
+
+    @driver.setter
+    def driver(self, driver):
+        r"""Sets the driver of this PoolResourceFlavor.
+
+        :param driver: The driver of this PoolResourceFlavor.
+        :type driver: :class:`huaweicloudsdkmodelarts.v1.NodeDriver`
+        """
+        self._driver = driver
 
     def to_dict(self):
         result = {}

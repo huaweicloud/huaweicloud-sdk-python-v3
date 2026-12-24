@@ -26,7 +26,7 @@ class ServerResponse:
         'order_id': 'str',
         'status': 'str',
         'vpc_id': 'str',
-        'endpoints': 'list[EndpointsRes]',
+        'endpoints': 'list[ServerEndpoint]',
         'volumes': 'list[ServerVolume]',
         'image': 'ServerImageResponse',
         'category': 'str',
@@ -82,7 +82,7 @@ class ServerResponse:
         :param vpc_id: **参数解释**：实例所在虚拟私有云ID。 **取值范围**：^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$。
         :type vpc_id: str
         :param endpoints: **参数解释**：服务器私有IP信息。
-        :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
+        :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.ServerEndpoint`]
         :param volumes: **参数解释**：挂载硬盘信息。
         :type volumes: list[:class:`huaweicloudsdkmodelarts.v1.ServerVolume`]
         :param image: 
@@ -396,7 +396,7 @@ class ServerResponse:
         **参数解释**：服务器私有IP信息。
 
         :return: The endpoints of this ServerResponse.
-        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
+        :rtype: list[:class:`huaweicloudsdkmodelarts.v1.ServerEndpoint`]
         """
         return self._endpoints
 
@@ -407,7 +407,7 @@ class ServerResponse:
         **参数解释**：服务器私有IP信息。
 
         :param endpoints: The endpoints of this ServerResponse.
-        :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.EndpointsRes`]
+        :type endpoints: list[:class:`huaweicloudsdkmodelarts.v1.ServerEndpoint`]
         """
         self._endpoints = endpoints
 

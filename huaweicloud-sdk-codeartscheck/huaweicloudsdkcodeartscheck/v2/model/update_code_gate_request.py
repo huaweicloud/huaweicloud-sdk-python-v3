@@ -15,20 +15,24 @@ class UpdateCodeGateRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'operator': 'str',
         'body': 'UpdateCodeGateRequestBody'
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'operator': 'operator',
         'body': 'body'
     }
 
-    def __init__(self, operator=None, body=None):
+    def __init__(self, x_language=None, operator=None, body=None):
         r"""UpdateCodeGateRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param operator: **参数解释：** 操作者。 **约束限制：** 不涉及。 **取值范围：** 不涉及。 **默认取值：** 不涉及。
         :type operator: str
         :param body: Body of the UpdateCodeGateRequest
@@ -37,14 +41,39 @@ class UpdateCodeGateRequest:
         
         
 
+        self._x_language = None
         self._operator = None
         self._body = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         if operator is not None:
             self.operator = operator
         if body is not None:
             self.body = body
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this UpdateCodeGateRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this UpdateCodeGateRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this UpdateCodeGateRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this UpdateCodeGateRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def operator(self):

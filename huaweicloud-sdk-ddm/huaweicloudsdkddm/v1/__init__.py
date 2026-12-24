@@ -25,6 +25,9 @@ from huaweicloudsdkddm.v1.model.cancel_migration_request import CancelMigrationR
 from huaweicloudsdkddm.v1.model.cancel_migration_response import CancelMigrationResponse
 from huaweicloudsdkddm.v1.model.change_database_version_request import ChangeDatabaseVersionRequest
 from huaweicloudsdkddm.v1.model.change_database_version_response import ChangeDatabaseVersionResponse
+from huaweicloudsdkddm.v1.model.change_related_dns_req import ChangeRelatedDnsReq
+from huaweicloudsdkddm.v1.model.change_related_dns_request import ChangeRelatedDnsRequest
+from huaweicloudsdkddm.v1.model.change_related_dns_response import ChangeRelatedDnsResponse
 from huaweicloudsdkddm.v1.model.change_strategy_request import ChangeStrategyRequest
 from huaweicloudsdkddm.v1.model.change_strategy_response import ChangeStrategyResponse
 from huaweicloudsdkddm.v1.model.charge_info import ChargeInfo

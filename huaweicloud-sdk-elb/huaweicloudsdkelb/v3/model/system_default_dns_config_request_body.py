@@ -33,13 +33,13 @@ class SystemDefaultDnsConfigRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param private_domain_name_enable: **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
+        :param private_domain_name_enable: **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
         :type private_domain_name_enable: bool
-        :param private_dns_record_set_ttl: **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        :param private_dns_record_set_ttl: **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
         :type private_dns_record_set_ttl: int
-        :param public_domain_name_enable: **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+        :param public_domain_name_enable: **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
         :type public_domain_name_enable: bool
-        :param public_dns_record_set_ttl: **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        :param public_dns_record_set_ttl: **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
         :type public_dns_record_set_ttl: int
         """
         
@@ -64,7 +64,7 @@ class SystemDefaultDnsConfigRequestBody:
     def private_domain_name_enable(self):
         r"""Gets the private_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
+        **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
 
         :return: The private_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
         :rtype: bool
@@ -75,7 +75,7 @@ class SystemDefaultDnsConfigRequestBody:
     def private_domain_name_enable(self, private_domain_name_enable):
         r"""Sets the private_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：是否启用私网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**：false
+        **参数解释**： 是否启用私网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启私网域名解析。 - false：关闭私网域名解析。  **默认取值**： false
 
         :param private_domain_name_enable: The private_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
         :type private_domain_name_enable: bool
@@ -86,7 +86,7 @@ class SystemDefaultDnsConfigRequestBody:
     def private_dns_record_set_ttl(self):
         r"""Gets the private_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
 
         :return: The private_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
         :rtype: int
@@ -97,7 +97,7 @@ class SystemDefaultDnsConfigRequestBody:
     def private_dns_record_set_ttl(self, private_dns_record_set_ttl):
         r"""Sets the private_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        **参数解释**： 私网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
 
         :param private_dns_record_set_ttl: The private_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
         :type private_dns_record_set_ttl: int
@@ -108,7 +108,7 @@ class SystemDefaultDnsConfigRequestBody:
     def public_domain_name_enable(self):
         r"""Gets the public_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+        **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
 
         :return: The public_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
         :rtype: bool
@@ -119,7 +119,7 @@ class SystemDefaultDnsConfigRequestBody:
     def public_domain_name_enable(self, public_domain_name_enable):
         r"""Sets the public_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：是否启用公网域名解析。  **约束限制**：不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**：false
+        **参数解释**： 是否启用公网域名解析。  **约束限制**： 不涉及  **取值范围**： - true：开启公网域名解析。 - false：关闭公网域名解析。  **默认取值**： false
 
         :param public_domain_name_enable: The public_domain_name_enable of this SystemDefaultDnsConfigRequestBody.
         :type public_domain_name_enable: bool
@@ -130,7 +130,7 @@ class SystemDefaultDnsConfigRequestBody:
     def public_dns_record_set_ttl(self):
         r"""Gets the public_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
 
         :return: The public_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
         :rtype: int
@@ -141,7 +141,7 @@ class SystemDefaultDnsConfigRequestBody:
     def public_dns_record_set_ttl(self, public_dns_record_set_ttl):
         r"""Sets the public_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
 
-        **参数解释**：公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**：不涉及  **取值范围**：1-2147483647  **默认取值**：300
+        **参数解释**： 公网域名解析记录在本地DNS服务器的缓存超时时间，单位：秒。域名解析信息更新后，需要等待DNS服务器上的缓存超时才会生效。如果您的域名解析信息经常变更，建议TTL值设置相对小些，反之建议设置相对大些。  **约束限制**： 不涉及  **取值范围**： 1-2147483647  **默认取值**： 300
 
         :param public_dns_record_set_ttl: The public_dns_record_set_ttl of this SystemDefaultDnsConfigRequestBody.
         :type public_dns_record_set_ttl: int

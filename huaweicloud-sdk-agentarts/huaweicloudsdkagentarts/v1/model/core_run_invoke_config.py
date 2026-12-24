@@ -17,16 +17,18 @@ class CoreRunInvokeConfig:
     openapi_types = {
         'port': 'int',
         'protocol': 'str',
-        'file_transfer_config': 'CoreRunFileTransferConfig'
+        'file_transfer_config': 'CoreRunFileTransferConfig',
+        'url_match_type': 'str'
     }
 
     attribute_map = {
         'port': 'port',
         'protocol': 'protocol',
-        'file_transfer_config': 'file_transfer_config'
+        'file_transfer_config': 'file_transfer_config',
+        'url_match_type': 'url_match_type'
     }
 
-    def __init__(self, port=None, protocol=None, file_transfer_config=None):
+    def __init__(self, port=None, protocol=None, file_transfer_config=None, url_match_type=None):
         r"""CoreRunInvokeConfig
 
         The model defined in huaweicloud sdk
@@ -37,6 +39,8 @@ class CoreRunInvokeConfig:
         :type protocol: str
         :param file_transfer_config: 
         :type file_transfer_config: :class:`huaweicloudsdkagentarts.v1.CoreRunFileTransferConfig`
+        :param url_match_type: **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
+        :type url_match_type: str
         """
         
         
@@ -44,6 +48,7 @@ class CoreRunInvokeConfig:
         self._port = None
         self._protocol = None
         self._file_transfer_config = None
+        self._url_match_type = None
         self.discriminator = None
 
         if port is not None:
@@ -52,6 +57,8 @@ class CoreRunInvokeConfig:
             self.protocol = protocol
         if file_transfer_config is not None:
             self.file_transfer_config = file_transfer_config
+        if url_match_type is not None:
+            self.url_match_type = url_match_type
 
     @property
     def port(self):
@@ -114,6 +121,28 @@ class CoreRunInvokeConfig:
         :type file_transfer_config: :class:`huaweicloudsdkagentarts.v1.CoreRunFileTransferConfig`
         """
         self._file_transfer_config = file_transfer_config
+
+    @property
+    def url_match_type(self):
+        r"""Gets the url_match_type of this CoreRunInvokeConfig.
+
+        **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
+
+        :return: The url_match_type of this CoreRunInvokeConfig.
+        :rtype: str
+        """
+        return self._url_match_type
+
+    @url_match_type.setter
+    def url_match_type(self, url_match_type):
+        r"""Sets the url_match_type of this CoreRunInvokeConfig.
+
+        **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
+
+        :param url_match_type: The url_match_type of this CoreRunInvokeConfig.
+        :type url_match_type: str
+        """
+        self._url_match_type = url_match_type
 
     def to_dict(self):
         result = {}

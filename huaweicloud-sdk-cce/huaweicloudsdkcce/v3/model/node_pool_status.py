@@ -22,6 +22,8 @@ class NodePoolStatus:
         'repairing_node': 'int',
         'repair_failed_node': 'int',
         'configuration_synced_node_count': 'int',
+        'post_paid_node_count': 'int',
+        'pre_paid_node_count': 'int',
         'phase': 'str',
         'job_id': 'str',
         'conditions': 'list[NodePoolCondition]',
@@ -36,13 +38,15 @@ class NodePoolStatus:
         'repairing_node': 'repairingNode',
         'repair_failed_node': 'repairFailedNode',
         'configuration_synced_node_count': 'configurationSyncedNodeCount',
+        'post_paid_node_count': 'postPaidNodeCount',
+        'pre_paid_node_count': 'prePaidNodeCount',
         'phase': 'phase',
         'job_id': 'jobId',
         'conditions': 'conditions',
         'scale_group_statuses': 'scaleGroupStatuses'
     }
 
-    def __init__(self, current_node=None, creating_node=None, deleting_node=None, active_node=None, repairing_node=None, repair_failed_node=None, configuration_synced_node_count=None, phase=None, job_id=None, conditions=None, scale_group_statuses=None):
+    def __init__(self, current_node=None, creating_node=None, deleting_node=None, active_node=None, repairing_node=None, repair_failed_node=None, configuration_synced_node_count=None, post_paid_node_count=None, pre_paid_node_count=None, phase=None, job_id=None, conditions=None, scale_group_statuses=None):
         r"""NodePoolStatus
 
         The model defined in huaweicloud sdk
@@ -61,6 +65,10 @@ class NodePoolStatus:
         :type repair_failed_node: int
         :param configuration_synced_node_count: **参数解释** 当前节点池中已经同步了节点池配置参数的节点数量。 **约束限制**： 不涉及 **取值范围**： 不涉及 **默认取值**： 不涉及
         :type configuration_synced_node_count: int
+        :param post_paid_node_count: **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+        :type post_paid_node_count: int
+        :param pre_paid_node_count: **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+        :type pre_paid_node_count: int
         :param phase: 节点池状态。 - 空值：可用（节点池当前节点数已达到预期，且无伸缩中的节点） - Synchronizing：伸缩中（节点池当前节点数未达到预期，且无伸缩中的节点） - Synchronized：伸缩等待中（节点池当前节点数未达到预期，或者存在伸缩中的节点） - SoldOut：节点池当前不可扩容（兼容字段，标记节点池资源售罄、资源配额不足等不可扩容状态） &gt; 上述节点池状态已废弃，仅兼容保留，不建议使用，替代感知方式如下： &gt; - 节点池扩缩状态：可通过currentNode/creatingNode/deletingNode节点状态统计信息，精确感知当前节点池扩缩状态。 &gt; - 节点池可扩容状态：可通过conditions感知节点池详细状态，其中\&quot;Scalable\&quot;可替代SoldOut语义。 - Deleting：删除中 - Error：错误 
         :type phase: str
         :param job_id: 对节点池执行操作时的 JobID。
@@ -80,6 +88,8 @@ class NodePoolStatus:
         self._repairing_node = None
         self._repair_failed_node = None
         self._configuration_synced_node_count = None
+        self._post_paid_node_count = None
+        self._pre_paid_node_count = None
         self._phase = None
         self._job_id = None
         self._conditions = None
@@ -100,6 +110,10 @@ class NodePoolStatus:
             self.repair_failed_node = repair_failed_node
         if configuration_synced_node_count is not None:
             self.configuration_synced_node_count = configuration_synced_node_count
+        if post_paid_node_count is not None:
+            self.post_paid_node_count = post_paid_node_count
+        if pre_paid_node_count is not None:
+            self.pre_paid_node_count = pre_paid_node_count
         if phase is not None:
             self.phase = phase
         if job_id is not None:
@@ -262,6 +276,50 @@ class NodePoolStatus:
         :type configuration_synced_node_count: int
         """
         self._configuration_synced_node_count = configuration_synced_node_count
+
+    @property
+    def post_paid_node_count(self):
+        r"""Gets the post_paid_node_count of this NodePoolStatus.
+
+        **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+
+        :return: The post_paid_node_count of this NodePoolStatus.
+        :rtype: int
+        """
+        return self._post_paid_node_count
+
+    @post_paid_node_count.setter
+    def post_paid_node_count(self, post_paid_node_count):
+        r"""Sets the post_paid_node_count of this NodePoolStatus.
+
+        **参数解释**： 节点池中按需计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+
+        :param post_paid_node_count: The post_paid_node_count of this NodePoolStatus.
+        :type post_paid_node_count: int
+        """
+        self._post_paid_node_count = post_paid_node_count
+
+    @property
+    def pre_paid_node_count(self):
+        r"""Gets the pre_paid_node_count of this NodePoolStatus.
+
+        **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+
+        :return: The pre_paid_node_count of this NodePoolStatus.
+        :rtype: int
+        """
+        return self._pre_paid_node_count
+
+    @pre_paid_node_count.setter
+    def pre_paid_node_count(self, pre_paid_node_count):
+        r"""Sets the pre_paid_node_count of this NodePoolStatus.
+
+        **参数解释**： 节点池中包周期计费模式的节点数量。 **约束限制**： 删除中的节点不计入该统计。 **取值范围**： 不涉及 **默认取值**： 不涉及
+
+        :param pre_paid_node_count: The pre_paid_node_count of this NodePoolStatus.
+        :type pre_paid_node_count: int
+        """
+        self._pre_paid_node_count = pre_paid_node_count
 
     @property
     def phase(self):

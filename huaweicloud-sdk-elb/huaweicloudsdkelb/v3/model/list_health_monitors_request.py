@@ -59,39 +59,39 @@ class ListHealthMonitorsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param marker: **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        :param marker: **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type marker: str
-        :param limit: **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        :param limit: **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
         :type limit: int
-        :param page_reverse: **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse&#x3D;true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        :param page_reverse: **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse&#x3D;true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
         :type page_reverse: bool
-        :param id: **参数解释**：健康检查ID。 支持多值查询，查询条件格式：*id&#x3D;xxx&amp;id&#x3D;xxx****。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param id: **参数解释**： 健康检查ID。获取方式请参见[查询健康检查列表](ListHealthMonitors.xml)。 支持多值查询，查询条件格式：*id&#x3D;xxx&amp;id&#x3D;xxx****。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type id: list[str]
-        :param monitor_port: **参数解释**：健康检查端口号。 支持多值查询，查询条件格式：***monitor_port&#x3D;xxx&amp;monitor_port&#x3D;xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param monitor_port: **参数解释**： 健康检查端口号。 支持多值查询，查询条件格式：*monitor_port&#x3D;xxx&amp;monitor_port&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type monitor_port: list[int]
-        :param domain_name: **参数解释**：发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name&#x3D;xxx&amp;domain_name&#x3D;xxx**。  **约束限制**：不涉及  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**：不涉及
+        :param domain_name: **参数解释**： 发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name&#x3D;xxx&amp;domain_name&#x3D;xxx**。  **约束限制**： 不涉及  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**： 不涉及
         :type domain_name: list[str]
-        :param name: **参数解释**：健康检查名称。 支持多值查询，查询条件格式：*name&#x3D;xxx&amp;name&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param name: **参数解释**： 健康检查名称。 支持多值查询，查询条件格式：*name&#x3D;xxx&amp;name&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type name: list[str]
-        :param delay: **参数解释**：健康检查间隔。 支持多值查询，查询条件格式：*delay&#x3D;xxx&amp;delay&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**：1-50，单位：秒。  **默认取值**：不涉及
+        :param delay: **参数解释**： 健康检查间隔。 支持多值查询，查询条件格式：*delay&#x3D;xxx&amp;delay&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 1-50，单位：秒。  **默认取值**： 不涉及
         :type delay: list[int]
-        :param max_retries: **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*******max_retries&#x3D;xxx&amp;max_retries&#x3D;xxx*******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        :param max_retries: **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*max_retries&#x3D;xxx&amp;max_retries&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
         :type max_retries: list[int]
-        :param admin_state_up: **参数解释**：健康检查的管理状态。  **约束限制**：不涉及  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。  **默认取值**：不涉及
+        :param admin_state_up: **参数解释**： 健康检查的管理状态。  **约束限制**： 不涉及  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。  **默认取值**： 不涉及
         :type admin_state_up: bool
-        :param max_retries_down: **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：******max_retries_down&#x3D;xxx&amp;max_retries_down&#x3D;xxx******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        :param max_retries_down: **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：*max_retries_down&#x3D;xxx&amp;max_retries_down&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
         :type max_retries_down: list[int]
-        :param timeout: **参数解释**：一次健康检查请求的超时时间。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param timeout: **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type timeout: int
-        :param type: **参数解释**：健康检查请求协议。 支持多值查询，查询条件格式：*****type&#x3D;xxx&amp;type&#x3D;xxx*****。  **约束限制**：不涉及  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**：不涉及
+        :param type: **参数解释**： 健康检查请求协议。 支持多值查询，查询条件格式：*type&#x3D;xxx&amp;type&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**： 不涉及
         :type type: list[str]
-        :param expected_codes: **参数解释**：期望响应状态码。 支持多值查询，查询条件格式：****expected_codes&#x3D;xxx&amp;expected_codes&#x3D;xxx****。  **约束限制**：不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**：不涉及
+        :param expected_codes: **参数解释**： 期望响应状态码。 支持多值查询，查询条件格式：*expected_codes&#x3D;xxx&amp;expected_codes&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**： 不涉及
         :type expected_codes: list[str]
-        :param url_path: **参数解释**：健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：***url_path&#x3D;xxx&amp;url_path&#x3D;xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param url_path: **参数解释**： 健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：*url_path&#x3D;xxx&amp;url_path&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type url_path: list[str]
-        :param http_method: **参数解释**：HTTP请求方法。 支持多值查询，查询条件格式：**http_method&#x3D;xxx&amp;http_method&#x3D;xxx**。  **约束限制**：不涉及  **取值范围**：GET、HEAD、POST  **默认取值**：不涉及
+        :param http_method: **参数解释**： HTTP请求方法。 支持多值查询，查询条件格式：**http_method&#x3D;xxx&amp;http_method&#x3D;xxx**。  **约束限制**： 不涉及  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。  **默认取值**： 不涉及
         :type http_method: list[str]
-        :param enterprise_project_id: **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id&#x3D;xxx&amp;enterprise_project_id&#x3D;xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        :param enterprise_project_id: **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id&#x3D;xxx&amp;enterprise_project_id&#x3D;xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
         :type enterprise_project_id: list[str]
         """
         
@@ -155,7 +155,7 @@ class ListHealthMonitorsRequest:
     def marker(self):
         r"""Gets the marker of this ListHealthMonitorsRequest.
 
-        **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The marker of this ListHealthMonitorsRequest.
         :rtype: str
@@ -166,7 +166,7 @@ class ListHealthMonitorsRequest:
     def marker(self, marker):
         r"""Sets the marker of this ListHealthMonitorsRequest.
 
-        **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param marker: The marker of this ListHealthMonitorsRequest.
         :type marker: str
@@ -177,7 +177,7 @@ class ListHealthMonitorsRequest:
     def limit(self):
         r"""Gets the limit of this ListHealthMonitorsRequest.
 
-        **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
 
         :return: The limit of this ListHealthMonitorsRequest.
         :rtype: int
@@ -188,7 +188,7 @@ class ListHealthMonitorsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListHealthMonitorsRequest.
 
-        **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
 
         :param limit: The limit of this ListHealthMonitorsRequest.
         :type limit: int
@@ -199,7 +199,7 @@ class ListHealthMonitorsRequest:
     def page_reverse(self):
         r"""Gets the page_reverse of this ListHealthMonitorsRequest.
 
-        **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
 
         :return: The page_reverse of this ListHealthMonitorsRequest.
         :rtype: bool
@@ -210,7 +210,7 @@ class ListHealthMonitorsRequest:
     def page_reverse(self, page_reverse):
         r"""Sets the page_reverse of this ListHealthMonitorsRequest.
 
-        **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
 
         :param page_reverse: The page_reverse of this ListHealthMonitorsRequest.
         :type page_reverse: bool
@@ -221,7 +221,7 @@ class ListHealthMonitorsRequest:
     def id(self):
         r"""Gets the id of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx****。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查ID。获取方式请参见[查询健康检查列表](ListHealthMonitors.xml)。 支持多值查询，查询条件格式：*id=xxx&id=xxx****。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The id of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -232,7 +232,7 @@ class ListHealthMonitorsRequest:
     def id(self, id):
         r"""Sets the id of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx****。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查ID。获取方式请参见[查询健康检查列表](ListHealthMonitors.xml)。 支持多值查询，查询条件格式：*id=xxx&id=xxx****。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param id: The id of this ListHealthMonitorsRequest.
         :type id: list[str]
@@ -243,7 +243,7 @@ class ListHealthMonitorsRequest:
     def monitor_port(self):
         r"""Gets the monitor_port of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查端口号。 支持多值查询，查询条件格式：***monitor_port=xxx&monitor_port=xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查端口号。 支持多值查询，查询条件格式：*monitor_port=xxx&monitor_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The monitor_port of this ListHealthMonitorsRequest.
         :rtype: list[int]
@@ -254,7 +254,7 @@ class ListHealthMonitorsRequest:
     def monitor_port(self, monitor_port):
         r"""Sets the monitor_port of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查端口号。 支持多值查询，查询条件格式：***monitor_port=xxx&monitor_port=xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查端口号。 支持多值查询，查询条件格式：*monitor_port=xxx&monitor_port=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param monitor_port: The monitor_port of this ListHealthMonitorsRequest.
         :type monitor_port: list[int]
@@ -265,7 +265,7 @@ class ListHealthMonitorsRequest:
     def domain_name(self):
         r"""Gets the domain_name of this ListHealthMonitorsRequest.
 
-        **参数解释**：发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name=xxx&domain_name=xxx**。  **约束限制**：不涉及  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**：不涉及
+        **参数解释**： 发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name=xxx&domain_name=xxx**。  **约束限制**： 不涉及  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**： 不涉及
 
         :return: The domain_name of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -276,7 +276,7 @@ class ListHealthMonitorsRequest:
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this ListHealthMonitorsRequest.
 
-        **参数解释**：发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name=xxx&domain_name=xxx**。  **约束限制**：不涉及  **取值范围**：以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**：不涉及
+        **参数解释**： 发送健康检查请求的域名。 支持多值查询，查询条件格式：**domain_name=xxx&domain_name=xxx**。  **约束限制**： 不涉及  **取值范围**： 以数字或字母开头，只能包含数字、字母、’-’、’.’。  **默认取值**： 不涉及
 
         :param domain_name: The domain_name of this ListHealthMonitorsRequest.
         :type domain_name: list[str]
@@ -287,7 +287,7 @@ class ListHealthMonitorsRequest:
     def name(self):
         r"""Gets the name of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查名称。 支持多值查询，查询条件格式：*name=xxx&name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查名称。 支持多值查询，查询条件格式：*name=xxx&name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The name of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -298,7 +298,7 @@ class ListHealthMonitorsRequest:
     def name(self, name):
         r"""Sets the name of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查名称。 支持多值查询，查询条件格式：*name=xxx&name=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查名称。 支持多值查询，查询条件格式：*name=xxx&name=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param name: The name of this ListHealthMonitorsRequest.
         :type name: list[str]
@@ -309,7 +309,7 @@ class ListHealthMonitorsRequest:
     def delay(self):
         r"""Gets the delay of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查间隔。 支持多值查询，查询条件格式：*delay=xxx&delay=xxx*。  **约束限制**：不涉及  **取值范围**：1-50，单位：秒。  **默认取值**：不涉及
+        **参数解释**： 健康检查间隔。 支持多值查询，查询条件格式：*delay=xxx&delay=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-50，单位：秒。  **默认取值**： 不涉及
 
         :return: The delay of this ListHealthMonitorsRequest.
         :rtype: list[int]
@@ -320,7 +320,7 @@ class ListHealthMonitorsRequest:
     def delay(self, delay):
         r"""Sets the delay of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查间隔。 支持多值查询，查询条件格式：*delay=xxx&delay=xxx*。  **约束限制**：不涉及  **取值范围**：1-50，单位：秒。  **默认取值**：不涉及
+        **参数解释**： 健康检查间隔。 支持多值查询，查询条件格式：*delay=xxx&delay=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-50，单位：秒。  **默认取值**： 不涉及
 
         :param delay: The delay of this ListHealthMonitorsRequest.
         :type delay: list[int]
@@ -331,7 +331,7 @@ class ListHealthMonitorsRequest:
     def max_retries(self):
         r"""Gets the max_retries of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*******max_retries=xxx&max_retries=xxx*******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*max_retries=xxx&max_retries=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
 
         :return: The max_retries of this ListHealthMonitorsRequest.
         :rtype: list[int]
@@ -342,7 +342,7 @@ class ListHealthMonitorsRequest:
     def max_retries(self, max_retries):
         r"""Sets the max_retries of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*******max_retries=xxx&max_retries=xxx*******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        **参数解释**： 健康检查连续成功多少次后，将后端服务器的健康检查状态由OFFLINE判定为ONLINE。 支持多值查询，查询条件格式：*max_retries=xxx&max_retries=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
 
         :param max_retries: The max_retries of this ListHealthMonitorsRequest.
         :type max_retries: list[int]
@@ -353,7 +353,7 @@ class ListHealthMonitorsRequest:
     def admin_state_up(self):
         r"""Gets the admin_state_up of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查的管理状态。  **约束限制**：不涉及  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。  **默认取值**：不涉及
+        **参数解释**： 健康检查的管理状态。  **约束限制**： 不涉及  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。  **默认取值**： 不涉及
 
         :return: The admin_state_up of this ListHealthMonitorsRequest.
         :rtype: bool
@@ -364,7 +364,7 @@ class ListHealthMonitorsRequest:
     def admin_state_up(self, admin_state_up):
         r"""Sets the admin_state_up of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查的管理状态。  **约束限制**：不涉及  **取值范围**： - true：表示开启健康检查。 - false表示关闭健康检查。  **默认取值**：不涉及
+        **参数解释**： 健康检查的管理状态。  **约束限制**： 不涉及  **取值范围**： - true：表示开启健康检查。 - false：表示关闭健康检查。  **默认取值**： 不涉及
 
         :param admin_state_up: The admin_state_up of this ListHealthMonitorsRequest.
         :type admin_state_up: bool
@@ -375,7 +375,7 @@ class ListHealthMonitorsRequest:
     def max_retries_down(self):
         r"""Gets the max_retries_down of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：******max_retries_down=xxx&max_retries_down=xxx******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：*max_retries_down=xxx&max_retries_down=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
 
         :return: The max_retries_down of this ListHealthMonitorsRequest.
         :rtype: list[int]
@@ -386,7 +386,7 @@ class ListHealthMonitorsRequest:
     def max_retries_down(self, max_retries_down):
         r"""Sets the max_retries_down of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：******max_retries_down=xxx&max_retries_down=xxx******。  **约束限制**：不涉及  **取值范围**：1-10  **默认取值**：不涉及
+        **参数解释**： 健康检查连续失败多少次后，将后端服务器的健康检查状态由ONLINE判定为OFFLINE。 支持多值查询，查询条件格式：*max_retries_down=xxx&max_retries_down=xxx*。  **约束限制**： 不涉及  **取值范围**： 1-10  **默认取值**： 不涉及
 
         :param max_retries_down: The max_retries_down of this ListHealthMonitorsRequest.
         :type max_retries_down: list[int]
@@ -397,7 +397,7 @@ class ListHealthMonitorsRequest:
     def timeout(self):
         r"""Gets the timeout of this ListHealthMonitorsRequest.
 
-        **参数解释**：一次健康检查请求的超时时间。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The timeout of this ListHealthMonitorsRequest.
         :rtype: int
@@ -408,7 +408,7 @@ class ListHealthMonitorsRequest:
     def timeout(self, timeout):
         r"""Sets the timeout of this ListHealthMonitorsRequest.
 
-        **参数解释**：一次健康检查请求的超时时间。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 一次健康检查请求的超时时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param timeout: The timeout of this ListHealthMonitorsRequest.
         :type timeout: int
@@ -419,7 +419,7 @@ class ListHealthMonitorsRequest:
     def type(self):
         r"""Gets the type of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查请求协议。 支持多值查询，查询条件格式：*****type=xxx&type=xxx*****。  **约束限制**：不涉及  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**：不涉及
+        **参数解释**： 健康检查请求协议。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**： 不涉及  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**： 不涉及
 
         :return: The type of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -430,7 +430,7 @@ class ListHealthMonitorsRequest:
     def type(self, type):
         r"""Sets the type of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查请求协议。 支持多值查询，查询条件格式：*****type=xxx&type=xxx*****。  **约束限制**：不涉及  **取值范围**：TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**：不涉及
+        **参数解释**： 健康检查请求协议。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**： 不涉及  **取值范围**： TCP、UDP_CONNECT、HTTP、HTTPS、TLS、GRPC[和GRPCS](tag:not_open)。  **默认取值**： 不涉及
 
         :param type: The type of this ListHealthMonitorsRequest.
         :type type: list[str]
@@ -441,7 +441,7 @@ class ListHealthMonitorsRequest:
     def expected_codes(self):
         r"""Gets the expected_codes of this ListHealthMonitorsRequest.
 
-        **参数解释**：期望响应状态码。 支持多值查询，查询条件格式：****expected_codes=xxx&expected_codes=xxx****。  **约束限制**：不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**：不涉及
+        **参数解释**： 期望响应状态码。 支持多值查询，查询条件格式：*expected_codes=xxx&expected_codes=xxx*。  **约束限制**： 不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**： 不涉及
 
         :return: The expected_codes of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -452,7 +452,7 @@ class ListHealthMonitorsRequest:
     def expected_codes(self, expected_codes):
         r"""Sets the expected_codes of this ListHealthMonitorsRequest.
 
-        **参数解释**：期望响应状态码。 支持多值查询，查询条件格式：****expected_codes=xxx&expected_codes=xxx****。  **约束限制**：不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**：不涉及
+        **参数解释**： 期望响应状态码。 支持多值查询，查询条件格式：*expected_codes=xxx&expected_codes=xxx*。  **约束限制**： 不涉及  **取值范围**： - 单值：单个返回码，例如200。 - 列表：多个特定返回码，例如200，202。 - 区间：一个返回码区间，例如200-204。  **默认取值**： 不涉及
 
         :param expected_codes: The expected_codes of this ListHealthMonitorsRequest.
         :type expected_codes: list[str]
@@ -463,7 +463,7 @@ class ListHealthMonitorsRequest:
     def url_path(self):
         r"""Gets the url_path of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：***url_path=xxx&url_path=xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：*url_path=xxx&url_path=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The url_path of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -474,7 +474,7 @@ class ListHealthMonitorsRequest:
     def url_path(self, url_path):
         r"""Sets the url_path of this ListHealthMonitorsRequest.
 
-        **参数解释**：健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：***url_path=xxx&url_path=xxx***。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 健康检查测试member健康时发送的http请求路径。 支持多值查询，查询条件格式：*url_path=xxx&url_path=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param url_path: The url_path of this ListHealthMonitorsRequest.
         :type url_path: list[str]
@@ -485,7 +485,7 @@ class ListHealthMonitorsRequest:
     def http_method(self):
         r"""Gets the http_method of this ListHealthMonitorsRequest.
 
-        **参数解释**：HTTP请求方法。 支持多值查询，查询条件格式：**http_method=xxx&http_method=xxx**。  **约束限制**：不涉及  **取值范围**：GET、HEAD、POST  **默认取值**：不涉及
+        **参数解释**： HTTP请求方法。 支持多值查询，查询条件格式：**http_method=xxx&http_method=xxx**。  **约束限制**： 不涉及  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。  **默认取值**： 不涉及
 
         :return: The http_method of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -496,7 +496,7 @@ class ListHealthMonitorsRequest:
     def http_method(self, http_method):
         r"""Sets the http_method of this ListHealthMonitorsRequest.
 
-        **参数解释**：HTTP请求方法。 支持多值查询，查询条件格式：**http_method=xxx&http_method=xxx**。  **约束限制**：不涉及  **取值范围**：GET、HEAD、POST  **默认取值**：不涉及
+        **参数解释**： HTTP请求方法。 支持多值查询，查询条件格式：**http_method=xxx&http_method=xxx**。  **约束限制**： 不涉及  **取值范围**： - GET：从服务器获取数据。 - HEAD：只获取响应头，不返回响应体。 - POST：向服务器提交数据。  **默认取值**： 不涉及
 
         :param http_method: The http_method of this ListHealthMonitorsRequest.
         :type http_method: list[str]
@@ -507,7 +507,7 @@ class ListHealthMonitorsRequest:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this ListHealthMonitorsRequest.
 
-        **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
 
         :return: The enterprise_project_id of this ListHealthMonitorsRequest.
         :rtype: list[str]
@@ -518,7 +518,7 @@ class ListHealthMonitorsRequest:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this ListHealthMonitorsRequest.
 
-        **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:healthmonitors:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
 
         :param enterprise_project_id: The enterprise_project_id of this ListHealthMonitorsRequest.
         :type enterprise_project_id: list[str]

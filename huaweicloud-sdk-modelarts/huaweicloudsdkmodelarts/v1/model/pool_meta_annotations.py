@@ -28,6 +28,7 @@ class PoolMetaAnnotations:
         'os_modelarts_pool_scheduler_queue_strategy': 'str',
         'os_modelarts_pool_scheduler_queue_strategy_config': 'str',
         'os_modelarts_pool_subpools_count': 'str',
+        'os_modelarts_io_pool_elastic_quota': 'str',
         'os_modelarts_tenant_domain_name': 'str',
         'os_modelarts_pool_scope_external_dependency_train': 'str'
     }
@@ -46,11 +47,12 @@ class PoolMetaAnnotations:
         'os_modelarts_pool_scheduler_queue_strategy': 'os.modelarts.pool/scheduler.queue.strategy',
         'os_modelarts_pool_scheduler_queue_strategy_config': 'os.modelarts.pool/scheduler.queue.strategy.config',
         'os_modelarts_pool_subpools_count': 'os.modelarts.pool/subpools.count',
+        'os_modelarts_io_pool_elastic_quota': 'os.modelarts.io/pool.elastic.quota',
         'os_modelarts_tenant_domain_name': 'os.modelarts/tenant.domain.name',
         'os_modelarts_pool_scope_external_dependency_train': 'os.modelarts.pool/scope.external.dependency.train'
     }
 
-    def __init__(self, os_modelarts_description=None, os_modelarts_billing_mode=None, os_modelarts_period_num=None, os_modelarts_period_type=None, os_modelarts_auto_renew=None, os_modelarts_promotion_info=None, os_modelarts_service_console_url=None, os_modelarts_order_id=None, os_modelarts_flavor_resource_ids=None, os_modelarts_tms_tags=None, os_modelarts_pool_scheduler_queue_strategy=None, os_modelarts_pool_scheduler_queue_strategy_config=None, os_modelarts_pool_subpools_count=None, os_modelarts_tenant_domain_name=None, os_modelarts_pool_scope_external_dependency_train=None):
+    def __init__(self, os_modelarts_description=None, os_modelarts_billing_mode=None, os_modelarts_period_num=None, os_modelarts_period_type=None, os_modelarts_auto_renew=None, os_modelarts_promotion_info=None, os_modelarts_service_console_url=None, os_modelarts_order_id=None, os_modelarts_flavor_resource_ids=None, os_modelarts_tms_tags=None, os_modelarts_pool_scheduler_queue_strategy=None, os_modelarts_pool_scheduler_queue_strategy_config=None, os_modelarts_pool_subpools_count=None, os_modelarts_io_pool_elastic_quota=None, os_modelarts_tenant_domain_name=None, os_modelarts_pool_scope_external_dependency_train=None):
         r"""PoolMetaAnnotations
 
         The model defined in huaweicloud sdk
@@ -81,6 +83,8 @@ class PoolMetaAnnotations:
         :type os_modelarts_pool_scheduler_queue_strategy_config: str
         :param os_modelarts_pool_subpools_count: **参数解释**：资源池包含的逻辑子池的数量。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
         :type os_modelarts_pool_subpools_count: str
+        :param os_modelarts_io_pool_elastic_quota: **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :type os_modelarts_io_pool_elastic_quota: str
         :param os_modelarts_tenant_domain_name: **参数解释**：资源池的租户账号 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
         :type os_modelarts_tenant_domain_name: str
         :param os_modelarts_pool_scope_external_dependency_train: **参数解释**：训练外部依赖标识 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。
@@ -102,6 +106,7 @@ class PoolMetaAnnotations:
         self._os_modelarts_pool_scheduler_queue_strategy = None
         self._os_modelarts_pool_scheduler_queue_strategy_config = None
         self._os_modelarts_pool_subpools_count = None
+        self._os_modelarts_io_pool_elastic_quota = None
         self._os_modelarts_tenant_domain_name = None
         self._os_modelarts_pool_scope_external_dependency_train = None
         self.discriminator = None
@@ -132,6 +137,8 @@ class PoolMetaAnnotations:
             self.os_modelarts_pool_scheduler_queue_strategy_config = os_modelarts_pool_scheduler_queue_strategy_config
         if os_modelarts_pool_subpools_count is not None:
             self.os_modelarts_pool_subpools_count = os_modelarts_pool_subpools_count
+        if os_modelarts_io_pool_elastic_quota is not None:
+            self.os_modelarts_io_pool_elastic_quota = os_modelarts_io_pool_elastic_quota
         if os_modelarts_tenant_domain_name is not None:
             self.os_modelarts_tenant_domain_name = os_modelarts_tenant_domain_name
         if os_modelarts_pool_scope_external_dependency_train is not None:
@@ -422,6 +429,28 @@ class PoolMetaAnnotations:
         :type os_modelarts_pool_subpools_count: str
         """
         self._os_modelarts_pool_subpools_count = os_modelarts_pool_subpools_count
+
+    @property
+    def os_modelarts_io_pool_elastic_quota(self):
+        r"""Gets the os_modelarts_io_pool_elastic_quota of this PoolMetaAnnotations.
+
+        **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :return: The os_modelarts_io_pool_elastic_quota of this PoolMetaAnnotations.
+        :rtype: str
+        """
+        return self._os_modelarts_io_pool_elastic_quota
+
+    @os_modelarts_io_pool_elastic_quota.setter
+    def os_modelarts_io_pool_elastic_quota(self, os_modelarts_io_pool_elastic_quota):
+        r"""Sets the os_modelarts_io_pool_elastic_quota of this PoolMetaAnnotations.
+
+        **参数解释**：资源池的弹性配额，值为 JSON 字符串（与同名注解同义）。其中 flavors[].name 已映射为规格展示名，与 spec.resources[].flavor 口径一致。 **约束限制**：仅配置了弹性配额的父池返回；子池或未配置弹性配额的资源池不返回该字段。配额注解非法时返回注解原文。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :param os_modelarts_io_pool_elastic_quota: The os_modelarts_io_pool_elastic_quota of this PoolMetaAnnotations.
+        :type os_modelarts_io_pool_elastic_quota: str
+        """
+        self._os_modelarts_io_pool_elastic_quota = os_modelarts_io_pool_elastic_quota
 
     @property
     def os_modelarts_tenant_domain_name(self):

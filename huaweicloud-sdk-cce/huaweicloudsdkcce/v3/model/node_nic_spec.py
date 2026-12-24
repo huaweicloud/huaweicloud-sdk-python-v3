@@ -31,7 +31,7 @@ class NodeNicSpec:
 
         :param primary_nic: 
         :type primary_nic: :class:`huaweicloudsdkcce.v3.NicSpec`
-        :param ext_nics: 扩展网卡 &gt;创建节点池添加节点时不支持该参数。
+        :param ext_nics: 扩展网卡 &gt;创建节点池添加节点时不支持该参数。 &gt;若已配置spec.provisionOptions参数，则该参数不允许配置。
         :type ext_nics: list[:class:`huaweicloudsdkcce.v3.NicSpec`]
         """
         
@@ -68,7 +68,7 @@ class NodeNicSpec:
     def ext_nics(self):
         r"""Gets the ext_nics of this NodeNicSpec.
 
-        扩展网卡 >创建节点池添加节点时不支持该参数。
+        扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
 
         :return: The ext_nics of this NodeNicSpec.
         :rtype: list[:class:`huaweicloudsdkcce.v3.NicSpec`]
@@ -79,7 +79,7 @@ class NodeNicSpec:
     def ext_nics(self, ext_nics):
         r"""Sets the ext_nics of this NodeNicSpec.
 
-        扩展网卡 >创建节点池添加节点时不支持该参数。
+        扩展网卡 >创建节点池添加节点时不支持该参数。 >若已配置spec.provisionOptions参数，则该参数不允许配置。
 
         :param ext_nics: The ext_nics of this NodeNicSpec.
         :type ext_nics: list[:class:`huaweicloudsdkcce.v3.NicSpec`]

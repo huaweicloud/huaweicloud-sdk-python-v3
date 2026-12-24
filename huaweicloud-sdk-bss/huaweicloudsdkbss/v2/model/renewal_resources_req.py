@@ -37,7 +37,7 @@ class RenewalResourcesReq:
         :type resource_ids: list[str]
         :param period_type: 周期类型： 2：月3：年
         :type period_type: int
-        :param period_num: 周期数目： 如果是月，目前支持1-11如果是年，目前支持1-3
+        :param period_num: 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
         :type period_num: int
         :param is_auto_pay: 是否自动支付。 0：否1：是 此参数不携带或携带值为null时，默认值为“0：否”，即不自动支付。
         :type is_auto_pay: int
@@ -105,7 +105,7 @@ class RenewalResourcesReq:
     def period_num(self):
         r"""Gets the period_num of this RenewalResourcesReq.
 
-        周期数目： 如果是月，目前支持1-11如果是年，目前支持1-3
+        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
 
         :return: The period_num of this RenewalResourcesReq.
         :rtype: int
@@ -116,7 +116,7 @@ class RenewalResourcesReq:
     def period_num(self, period_num):
         r"""Sets the period_num of this RenewalResourcesReq.
 
-        周期数目： 如果是月，目前支持1-11如果是年，目前支持1-3
+        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
 
         :param period_num: The period_num of this RenewalResourcesReq.
         :type period_num: int

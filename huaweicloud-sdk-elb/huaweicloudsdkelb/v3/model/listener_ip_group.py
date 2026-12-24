@@ -31,11 +31,11 @@ class ListenerIpGroup:
 
         The model defined in huaweicloud sdk
 
-        :param ipgroup_id: **参数解释**：监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**：不涉及
+        :param ipgroup_id: **参数解释**： 监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**： 不涉及
         :type ipgroup_id: str
-        :param enable_ipgroup: **参数解释**：访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
+        :param enable_ipgroup: **参数解释**： 访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
         :type enable_ipgroup: bool
-        :param type: **参数解释**：访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
+        :param type: **参数解释**： 访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
         :type type: str
         """
         
@@ -54,7 +54,7 @@ class ListenerIpGroup:
     def ipgroup_id(self):
         r"""Gets the ipgroup_id of this ListenerIpGroup.
 
-        **参数解释**：监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**：不涉及
+        **参数解释**： 监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**： 不涉及
 
         :return: The ipgroup_id of this ListenerIpGroup.
         :rtype: str
@@ -65,7 +65,7 @@ class ListenerIpGroup:
     def ipgroup_id(self, ipgroup_id):
         r"""Sets the ipgroup_id of this ListenerIpGroup.
 
-        **参数解释**：监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**：不涉及
+        **参数解释**： 监听器关联的访问控制组的ID。 关联多个IP地址组时ID使用逗号分隔。  **取值范围**： 不涉及
 
         :param ipgroup_id: The ipgroup_id of this ListenerIpGroup.
         :type ipgroup_id: str
@@ -76,7 +76,7 @@ class ListenerIpGroup:
     def enable_ipgroup(self):
         r"""Gets the enable_ipgroup of this ListenerIpGroup.
 
-        **参数解释**：访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
+        **参数解释**： 访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
 
         :return: The enable_ipgroup of this ListenerIpGroup.
         :rtype: bool
@@ -87,7 +87,7 @@ class ListenerIpGroup:
     def enable_ipgroup(self, enable_ipgroup):
         r"""Sets the enable_ipgroup of this ListenerIpGroup.
 
-        **参数解释**：访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
+        **参数解释**： 访问控制组的状态。 开启访问控制的监听器，允许直接删除。  **取值范围**： - true:开启访问控制。 - false：关闭访问控制。
 
         :param enable_ipgroup: The enable_ipgroup of this ListenerIpGroup.
         :type enable_ipgroup: bool
@@ -98,7 +98,7 @@ class ListenerIpGroup:
     def type(self):
         r"""Gets the type of this ListenerIpGroup.
 
-        **参数解释**：访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
+        **参数解释**： 访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
 
         :return: The type of this ListenerIpGroup.
         :rtype: str
@@ -109,7 +109,7 @@ class ListenerIpGroup:
     def type(self, type):
         r"""Sets the type of this ListenerIpGroup.
 
-        **参数解释**：访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
+        **参数解释**： 访问控制组的类型。  **取值范围**： - white:白名单，只允许指定ip访问。 - black:黑名单，不允许指定ip访问。
 
         :param type: The type of this ListenerIpGroup.
         :type type: str

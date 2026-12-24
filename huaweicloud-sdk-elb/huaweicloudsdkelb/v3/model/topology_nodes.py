@@ -33,13 +33,13 @@ class TopologyNodes:
 
         The model defined in huaweicloud sdk
 
-        :param loadbalancers: **取值范围**：拓扑LB节点信息。
+        :param loadbalancers: **参数解释**：拓扑LB节点信息。
         :type loadbalancers: list[:class:`huaweicloudsdkelb.v3.LoadBalancerNode`]
-        :param eips: **取值范围**：拓扑EIP节点信息。
+        :param eips: **参数解释**：拓扑EIP节点信息。
         :type eips: list[:class:`huaweicloudsdkelb.v3.EipNode`]
-        :param listeners: **取值范围**：拓扑监听器节点信息。
+        :param listeners: **参数解释**：拓扑监听器节点信息。
         :type listeners: list[:class:`huaweicloudsdkelb.v3.ListenerNode`]
-        :param pools: **取值范围**：拓扑后端服务器组节点信息。
+        :param pools: **参数解释**：拓扑后端服务器组节点信息。
         :type pools: list[:class:`huaweicloudsdkelb.v3.PoolNode`]
         """
         
@@ -60,7 +60,7 @@ class TopologyNodes:
     def loadbalancers(self):
         r"""Gets the loadbalancers of this TopologyNodes.
 
-        **取值范围**：拓扑LB节点信息。
+        **参数解释**：拓扑LB节点信息。
 
         :return: The loadbalancers of this TopologyNodes.
         :rtype: list[:class:`huaweicloudsdkelb.v3.LoadBalancerNode`]
@@ -71,7 +71,7 @@ class TopologyNodes:
     def loadbalancers(self, loadbalancers):
         r"""Sets the loadbalancers of this TopologyNodes.
 
-        **取值范围**：拓扑LB节点信息。
+        **参数解释**：拓扑LB节点信息。
 
         :param loadbalancers: The loadbalancers of this TopologyNodes.
         :type loadbalancers: list[:class:`huaweicloudsdkelb.v3.LoadBalancerNode`]
@@ -82,7 +82,7 @@ class TopologyNodes:
     def eips(self):
         r"""Gets the eips of this TopologyNodes.
 
-        **取值范围**：拓扑EIP节点信息。
+        **参数解释**：拓扑EIP节点信息。
 
         :return: The eips of this TopologyNodes.
         :rtype: list[:class:`huaweicloudsdkelb.v3.EipNode`]
@@ -93,7 +93,7 @@ class TopologyNodes:
     def eips(self, eips):
         r"""Sets the eips of this TopologyNodes.
 
-        **取值范围**：拓扑EIP节点信息。
+        **参数解释**：拓扑EIP节点信息。
 
         :param eips: The eips of this TopologyNodes.
         :type eips: list[:class:`huaweicloudsdkelb.v3.EipNode`]
@@ -104,7 +104,7 @@ class TopologyNodes:
     def listeners(self):
         r"""Gets the listeners of this TopologyNodes.
 
-        **取值范围**：拓扑监听器节点信息。
+        **参数解释**：拓扑监听器节点信息。
 
         :return: The listeners of this TopologyNodes.
         :rtype: list[:class:`huaweicloudsdkelb.v3.ListenerNode`]
@@ -115,7 +115,7 @@ class TopologyNodes:
     def listeners(self, listeners):
         r"""Sets the listeners of this TopologyNodes.
 
-        **取值范围**：拓扑监听器节点信息。
+        **参数解释**：拓扑监听器节点信息。
 
         :param listeners: The listeners of this TopologyNodes.
         :type listeners: list[:class:`huaweicloudsdkelb.v3.ListenerNode`]
@@ -126,7 +126,7 @@ class TopologyNodes:
     def pools(self):
         r"""Gets the pools of this TopologyNodes.
 
-        **取值范围**：拓扑后端服务器组节点信息。
+        **参数解释**：拓扑后端服务器组节点信息。
 
         :return: The pools of this TopologyNodes.
         :rtype: list[:class:`huaweicloudsdkelb.v3.PoolNode`]
@@ -137,7 +137,7 @@ class TopologyNodes:
     def pools(self, pools):
         r"""Sets the pools of this TopologyNodes.
 
-        **取值范围**：拓扑后端服务器组节点信息。
+        **参数解释**：拓扑后端服务器组节点信息。
 
         :param pools: The pools of this TopologyNodes.
         :type pools: list[:class:`huaweicloudsdkelb.v3.PoolNode`]

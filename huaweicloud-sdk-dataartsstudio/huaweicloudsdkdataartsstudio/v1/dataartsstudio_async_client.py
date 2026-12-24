@@ -655,6 +655,73 @@ class DataArtsStudioAsyncClient(Client):
 
         return http_info
 
+    def batch_approve_approval_open_api_async(self, request):
+        r"""批量审批通过工单
+
+        第三方审批系统批量回调接口。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for BatchApproveApprovalOpenApi
+        :type request: :class:`huaweicloudsdkdataartsstudio.v1.BatchApproveApprovalOpenApiRequest`
+        :rtype: :class:`huaweicloudsdkdataartsstudio.v1.BatchApproveApprovalOpenApiResponse`
+        """
+        http_info = self._batch_approve_approval_open_api_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_approve_approval_open_api_async_invoker(self, request):
+        http_info = self._batch_approve_approval_open_api_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _batch_approve_approval_open_api_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/{project_id}/datamap/approval/batch-approve",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchApproveApprovalOpenApiResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'instance' in local_var_params:
+            header_params['instance'] = local_var_params['instance']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def batch_approve_security_applications_async(self, request):
         r"""批量审批通过工单
 
@@ -1869,6 +1936,73 @@ class DataArtsStudioAsyncClient(Client):
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json;charset=UTF-8'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def batch_reject_approval_open_api_async(self, request):
+        r"""批量审批拒绝工单
+
+        第三方审批系统批量回调接口。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for BatchRejectApprovalOpenApi
+        :type request: :class:`huaweicloudsdkdataartsstudio.v1.BatchRejectApprovalOpenApiRequest`
+        :rtype: :class:`huaweicloudsdkdataartsstudio.v1.BatchRejectApprovalOpenApiResponse`
+        """
+        http_info = self._batch_reject_approval_open_api_http_info(request)
+        return self._call_api(**http_info)
+
+    def batch_reject_approval_open_api_async_invoker(self, request):
+        http_info = self._batch_reject_approval_open_api_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _batch_reject_approval_open_api_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v1/{project_id}/datamap/approval/batch-reject",
+            "request_type": request.__class__.__name__,
+            "response_type": "BatchRejectApprovalOpenApiResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+        if 'instance' in local_var_params:
+            header_params['instance'] = local_var_params['instance']
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
 
         auth_settings = []
 

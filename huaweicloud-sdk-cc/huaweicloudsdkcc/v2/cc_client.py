@@ -44,10 +44,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.BatchCreateDeleteTagsRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.BatchCreateDeleteTagsResponse`
         """
+        warnings.warn("Method 'batch_create_delete_tags' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_create_delete_tags_http_info(request)
         return self._call_api(**http_info)
 
     def batch_create_delete_tags_invoker(self, request):
+        warnings.warn("Method 'batch_create_delete_tags_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_create_delete_tags_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -113,10 +115,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.CreateTagRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.CreateTagResponse`
         """
+        warnings.warn("Method 'create_tag' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._create_tag_http_info(request)
         return self._call_api(**http_info)
 
     def create_tag_invoker(self, request):
+        warnings.warn("Method 'create_tag_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._create_tag_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -182,10 +186,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.DeleteTagRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.DeleteTagResponse`
         """
+        warnings.warn("Method 'delete_tag' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._delete_tag_http_info(request)
         return self._call_api(**http_info)
 
     def delete_tag_invoker(self, request):
+        warnings.warn("Method 'delete_tag_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._delete_tag_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -251,10 +257,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.ListDomainTagsRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.ListDomainTagsResponse`
         """
+        warnings.warn("Method 'list_domain_tags' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_domain_tags_http_info(request)
         return self._call_api(**http_info)
 
     def list_domain_tags_invoker(self, request):
+        warnings.warn("Method 'list_domain_tags_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_domain_tags_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -316,10 +324,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.ListResourceByFilterTagRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.ListResourceByFilterTagResponse`
         """
+        warnings.warn("Method 'list_resource_by_filter_tag' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_resource_by_filter_tag_http_info(request)
         return self._call_api(**http_info)
 
     def list_resource_by_filter_tag_invoker(self, request):
+        warnings.warn("Method 'list_resource_by_filter_tag_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_resource_by_filter_tag_http_info(request)
         return SyncInvoker(self, http_info)
 
@@ -383,10 +393,12 @@ class CcClient(Client):
         :type request: :class:`huaweicloudsdkcc.v2.ListTagsRequest`
         :rtype: :class:`huaweicloudsdkcc.v2.ListTagsResponse`
         """
+        warnings.warn("Method 'list_tags' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_tags_http_info(request)
         return self._call_api(**http_info)
 
     def list_tags_invoker(self, request):
+        warnings.warn("Method 'list_tags_invoker' of CcClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._list_tags_http_info(request)
         return SyncInvoker(self, http_info)
 

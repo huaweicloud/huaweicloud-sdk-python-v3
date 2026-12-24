@@ -27,7 +27,7 @@ class BatchDisableDomainIPsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param ips: **参数解释**：需要从负载均衡器域名解析中移除的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param ips: **参数解释**： 需要从负载均衡器域名解析中移除的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type ips: list[:class:`huaweicloudsdkelb.v3.DnsIp`]
         """
         
@@ -42,7 +42,7 @@ class BatchDisableDomainIPsRequestBody:
     def ips(self):
         r"""Gets the ips of this BatchDisableDomainIPsRequestBody.
 
-        **参数解释**：需要从负载均衡器域名解析中移除的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 需要从负载均衡器域名解析中移除的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The ips of this BatchDisableDomainIPsRequestBody.
         :rtype: list[:class:`huaweicloudsdkelb.v3.DnsIp`]
@@ -53,7 +53,7 @@ class BatchDisableDomainIPsRequestBody:
     def ips(self, ips):
         r"""Sets the ips of this BatchDisableDomainIPsRequestBody.
 
-        **参数解释**：需要从负载均衡器域名解析中移除的IP列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 需要从负载均衡器域名解析中移除的IP列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param ips: The ips of this BatchDisableDomainIPsRequestBody.
         :type ips: list[:class:`huaweicloudsdkelb.v3.DnsIp`]

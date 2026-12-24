@@ -32,11 +32,11 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param request_id: **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        :param request_id: **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         :type request_id: str
-        :param job_id: 批量删除任务id
+        :param job_id: **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
         :type job_id: str
-        :param loadbalancer_ids: 待删除的负载均衡器id列表。
+        :param loadbalancer_ids: **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
         :type loadbalancer_ids: list[str]
         """
         
@@ -58,7 +58,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this BatchDeleteLoadbalancersResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :return: The request_id of this BatchDeleteLoadbalancersResponse.
         :rtype: str
@@ -69,7 +69,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this BatchDeleteLoadbalancersResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :param request_id: The request_id of this BatchDeleteLoadbalancersResponse.
         :type request_id: str
@@ -80,7 +80,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this BatchDeleteLoadbalancersResponse.
 
-        批量删除任务id
+        **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
 
         :return: The job_id of this BatchDeleteLoadbalancersResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this BatchDeleteLoadbalancersResponse.
 
-        批量删除任务id
+        **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
 
         :param job_id: The job_id of this BatchDeleteLoadbalancersResponse.
         :type job_id: str
@@ -102,7 +102,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def loadbalancer_ids(self):
         r"""Gets the loadbalancer_ids of this BatchDeleteLoadbalancersResponse.
 
-        待删除的负载均衡器id列表。
+        **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
 
         :return: The loadbalancer_ids of this BatchDeleteLoadbalancersResponse.
         :rtype: list[str]
@@ -113,7 +113,7 @@ class BatchDeleteLoadbalancersResponse(SdkResponse):
     def loadbalancer_ids(self, loadbalancer_ids):
         r"""Sets the loadbalancer_ids of this BatchDeleteLoadbalancersResponse.
 
-        待删除的负载均衡器id列表。
+        **参数解释**： 待删除的负载均衡器id列表。  **取值范围**： 不涉及。
 
         :param loadbalancer_ids: The loadbalancer_ids of this BatchDeleteLoadbalancersResponse.
         :type loadbalancer_ids: list[str]

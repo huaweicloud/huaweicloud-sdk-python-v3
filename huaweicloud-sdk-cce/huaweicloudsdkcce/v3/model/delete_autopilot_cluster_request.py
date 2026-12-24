@@ -21,7 +21,8 @@ class DeleteAutopilotClusterRequest:
         'delete_net': 'str',
         'delete_obs': 'str',
         'delete_sfs30': 'str',
-        'lts_reclaim_policy': 'str'
+        'lts_reclaim_policy': 'str',
+        'delete_backups': 'str'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class DeleteAutopilotClusterRequest:
         'delete_net': 'delete_net',
         'delete_obs': 'delete_obs',
         'delete_sfs30': 'delete_sfs30',
-        'lts_reclaim_policy': 'lts_reclaim_policy'
+        'lts_reclaim_policy': 'lts_reclaim_policy',
+        'delete_backups': 'delete_backups'
     }
 
-    def __init__(self, cluster_id=None, delete_efs=None, delete_eni=None, delete_net=None, delete_obs=None, delete_sfs30=None, lts_reclaim_policy=None):
+    def __init__(self, cluster_id=None, delete_efs=None, delete_eni=None, delete_net=None, delete_obs=None, delete_sfs30=None, lts_reclaim_policy=None, delete_backups=None):
         r"""DeleteAutopilotClusterRequest
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class DeleteAutopilotClusterRequest:
         :type delete_sfs30: str
         :param lts_reclaim_policy: 是否删除LTS资源（日志组/日志流）。 枚举取值： - Delete_Log_Group：删除日志组，失败则忽略，并继续执行后续流程。 - Delete_Master_Log_Stream：删除Master接入日志流，失败则忽略，并继续执行后续流程，默认选项。 - Retain：跳过删除流程。
         :type lts_reclaim_policy: str
+        :param delete_backups: **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+        :type delete_backups: str
         """
         
         
@@ -64,6 +68,7 @@ class DeleteAutopilotClusterRequest:
         self._delete_obs = None
         self._delete_sfs30 = None
         self._lts_reclaim_policy = None
+        self._delete_backups = None
         self.discriminator = None
 
         self.cluster_id = cluster_id
@@ -79,6 +84,8 @@ class DeleteAutopilotClusterRequest:
             self.delete_sfs30 = delete_sfs30
         if lts_reclaim_policy is not None:
             self.lts_reclaim_policy = lts_reclaim_policy
+        if delete_backups is not None:
+            self.delete_backups = delete_backups
 
     @property
     def cluster_id(self):
@@ -233,6 +240,28 @@ class DeleteAutopilotClusterRequest:
         :type lts_reclaim_policy: str
         """
         self._lts_reclaim_policy = lts_reclaim_policy
+
+    @property
+    def delete_backups(self):
+        r"""Gets the delete_backups of this DeleteAutopilotClusterRequest.
+
+        **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+
+        :return: The delete_backups of this DeleteAutopilotClusterRequest.
+        :rtype: str
+        """
+        return self._delete_backups
+
+    @delete_backups.setter
+    def delete_backups(self, delete_backups):
+        r"""Sets the delete_backups of this DeleteAutopilotClusterRequest.
+
+        **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+
+        :param delete_backups: The delete_backups of this DeleteAutopilotClusterRequest.
+        :type delete_backups: str
+        """
+        self._delete_backups = delete_backups
 
     def to_dict(self):
         result = {}

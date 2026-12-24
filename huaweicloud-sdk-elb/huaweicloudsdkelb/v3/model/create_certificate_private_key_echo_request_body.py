@@ -27,7 +27,7 @@ class CreateCertificatePrivateKeyEchoRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param private_key_echo: **参数解释**：ELB证书的私钥回显开关。  **约束限制**：不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显私钥内容，使用脱敏内容（*****）代替。  **默认取值**：不涉及
+        :param private_key_echo: **参数解释**： ELB证书的私钥回显开关。  **约束限制**： 不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显示私钥内容，使用脱敏内容（*****）代替。  **默认取值**： 不涉及
         :type private_key_echo: bool
         """
         
@@ -42,7 +42,7 @@ class CreateCertificatePrivateKeyEchoRequestBody:
     def private_key_echo(self):
         r"""Gets the private_key_echo of this CreateCertificatePrivateKeyEchoRequestBody.
 
-        **参数解释**：ELB证书的私钥回显开关。  **约束限制**：不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显私钥内容，使用脱敏内容（*****）代替。  **默认取值**：不涉及
+        **参数解释**： ELB证书的私钥回显开关。  **约束限制**： 不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显示私钥内容，使用脱敏内容（*****）代替。  **默认取值**： 不涉及
 
         :return: The private_key_echo of this CreateCertificatePrivateKeyEchoRequestBody.
         :rtype: bool
@@ -53,7 +53,7 @@ class CreateCertificatePrivateKeyEchoRequestBody:
     def private_key_echo(self, private_key_echo):
         r"""Sets the private_key_echo of this CreateCertificatePrivateKeyEchoRequestBody.
 
-        **参数解释**：ELB证书的私钥回显开关。  **约束限制**：不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显私钥内容，使用脱敏内容（*****）代替。  **默认取值**：不涉及
+        **参数解释**： ELB证书的私钥回显开关。  **约束限制**： 不涉及  **取值范围**： - true：开启回显，证书的列表、详情、创建和更新接口响应字段将会显示私钥内容。 - false：关闭回显，证书的所有接口响应不显示私钥内容，使用脱敏内容（*****）代替。  **默认取值**： 不涉及
 
         :param private_key_echo: The private_key_echo of this CreateCertificatePrivateKeyEchoRequestBody.
         :type private_key_echo: bool

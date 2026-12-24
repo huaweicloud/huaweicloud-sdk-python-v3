@@ -29,7 +29,7 @@ class BatchEnableDomainIPsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param loadbalancer_id: **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param loadbalancer_id: **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type loadbalancer_id: str
         :param body: Body of the BatchEnableDomainIPsRequest
         :type body: :class:`huaweicloudsdkelb.v3.BatchEnableDomainIPsRequestBody`
@@ -49,7 +49,7 @@ class BatchEnableDomainIPsRequest:
     def loadbalancer_id(self):
         r"""Gets the loadbalancer_id of this BatchEnableDomainIPsRequest.
 
-        **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The loadbalancer_id of this BatchEnableDomainIPsRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class BatchEnableDomainIPsRequest:
     def loadbalancer_id(self, loadbalancer_id):
         r"""Sets the loadbalancer_id of this BatchEnableDomainIPsRequest.
 
-        **参数解释**：负载均衡器ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 负载均衡器ID。获取方式请参见[查询负载均衡器列表](ListLoadBalancers.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param loadbalancer_id: The loadbalancer_id of this BatchEnableDomainIPsRequest.
         :type loadbalancer_id: str

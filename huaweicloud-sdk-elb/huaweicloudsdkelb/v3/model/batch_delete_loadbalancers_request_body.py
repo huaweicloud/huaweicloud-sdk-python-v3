@@ -31,11 +31,11 @@ class BatchDeleteLoadbalancersRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param unbounded_pool: 解绑后的游离pool是否被删除
+        :param unbounded_pool: **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
         :type unbounded_pool: bool
-        :param public_ip: 是否删除公网IP
+        :param public_ip: **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
         :type public_ip: bool
-        :param loadbalancer_ids: 待删除的负载均衡器id列表。
+        :param loadbalancer_ids: **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
         :type loadbalancer_ids: list[str]
         """
         
@@ -56,7 +56,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def unbounded_pool(self):
         r"""Gets the unbounded_pool of this BatchDeleteLoadbalancersRequestBody.
 
-        解绑后的游离pool是否被删除
+        **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
 
         :return: The unbounded_pool of this BatchDeleteLoadbalancersRequestBody.
         :rtype: bool
@@ -67,7 +67,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def unbounded_pool(self, unbounded_pool):
         r"""Sets the unbounded_pool of this BatchDeleteLoadbalancersRequestBody.
 
-        解绑后的游离pool是否被删除
+        **参数解释**： 解绑后的游离pool是否被删除。 **约束限制**： 不涉及。 **取值范围**： - true：删除游离pool。 - false：不删除游离pool。 **默认取值**： false。
 
         :param unbounded_pool: The unbounded_pool of this BatchDeleteLoadbalancersRequestBody.
         :type unbounded_pool: bool
@@ -78,7 +78,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def public_ip(self):
         r"""Gets the public_ip of this BatchDeleteLoadbalancersRequestBody.
 
-        是否删除公网IP
+        **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
 
         :return: The public_ip of this BatchDeleteLoadbalancersRequestBody.
         :rtype: bool
@@ -89,7 +89,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def public_ip(self, public_ip):
         r"""Sets the public_ip of this BatchDeleteLoadbalancersRequestBody.
 
-        是否删除公网IP
+        **参数解释**： 是否删除公网IP。 **约束限制**： 不涉及。 **取值范围**： - true：删除公网IP。 - false：不删除公网IP。 **默认取值**： false。
 
         :param public_ip: The public_ip of this BatchDeleteLoadbalancersRequestBody.
         :type public_ip: bool
@@ -100,7 +100,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def loadbalancer_ids(self):
         r"""Gets the loadbalancer_ids of this BatchDeleteLoadbalancersRequestBody.
 
-        待删除的负载均衡器id列表。
+        **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
 
         :return: The loadbalancer_ids of this BatchDeleteLoadbalancersRequestBody.
         :rtype: list[str]
@@ -111,7 +111,7 @@ class BatchDeleteLoadbalancersRequestBody:
     def loadbalancer_ids(self, loadbalancer_ids):
         r"""Sets the loadbalancer_ids of this BatchDeleteLoadbalancersRequestBody.
 
-        待删除的负载均衡器id列表。
+        **参数解释**： 待删除的负载均衡器id列表。 **约束限制**： 不涉及。 **取值范围**： 不涉及。 **默认取值**： 不涉及。
 
         :param loadbalancer_ids: The loadbalancer_ids of this BatchDeleteLoadbalancersRequestBody.
         :type loadbalancer_ids: list[str]

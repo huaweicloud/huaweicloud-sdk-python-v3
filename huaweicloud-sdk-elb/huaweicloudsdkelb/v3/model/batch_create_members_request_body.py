@@ -27,7 +27,7 @@ class BatchCreateMembersRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param members: **参数解释**：批量添加member请求参数。  **约束限制**：不涉及
+        :param members: **参数解释**： 批量添加的后端服务器对象列表。  **约束限制**： 不涉及
         :type members: list[:class:`huaweicloudsdkelb.v3.BatchCreateMembersOption`]
         """
         
@@ -42,7 +42,7 @@ class BatchCreateMembersRequestBody:
     def members(self):
         r"""Gets the members of this BatchCreateMembersRequestBody.
 
-        **参数解释**：批量添加member请求参数。  **约束限制**：不涉及
+        **参数解释**： 批量添加的后端服务器对象列表。  **约束限制**： 不涉及
 
         :return: The members of this BatchCreateMembersRequestBody.
         :rtype: list[:class:`huaweicloudsdkelb.v3.BatchCreateMembersOption`]
@@ -53,7 +53,7 @@ class BatchCreateMembersRequestBody:
     def members(self, members):
         r"""Sets the members of this BatchCreateMembersRequestBody.
 
-        **参数解释**：批量添加member请求参数。  **约束限制**：不涉及
+        **参数解释**： 批量添加的后端服务器对象列表。  **约束限制**： 不涉及
 
         :param members: The members of this BatchCreateMembersRequestBody.
         :type members: list[:class:`huaweicloudsdkelb.v3.BatchCreateMembersOption`]

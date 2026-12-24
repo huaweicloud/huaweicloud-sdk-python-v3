@@ -79,6 +79,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('language', local_var_params['language']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -154,6 +156,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('end_time', local_var_params['end_time']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -229,6 +233,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -292,6 +298,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -359,6 +367,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -428,6 +438,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -493,6 +505,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -568,6 +582,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('is_reliable', local_var_params['is_reliable']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -639,6 +655,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -710,6 +728,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -777,6 +797,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -846,6 +868,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -923,6 +947,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -988,6 +1014,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1059,6 +1087,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1124,6 +1154,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1191,6 +1223,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1264,6 +1298,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('severity', local_var_params['severity']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1329,6 +1365,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1394,6 +1432,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1463,6 +1503,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('job_id', local_var_params['job_id']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
         if 'operator' in local_var_params:
             header_params['operator'] = local_var_params['operator']
 
@@ -1534,6 +1576,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1607,6 +1651,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1678,6 +1724,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1747,6 +1795,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('execute_id', local_var_params['execute_id']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1840,6 +1890,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('repo_url_full_match', local_var_params['repo_url_full_match']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
         if 'operator' in local_var_params:
             header_params['operator'] = local_var_params['operator']
 
@@ -1913,6 +1965,8 @@ class CodeArtsCheckClient(Client):
             query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -1978,6 +2032,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -2041,6 +2097,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
         if 'operator' in local_var_params:
             header_params['operator'] = local_var_params['operator']
 
@@ -2110,6 +2168,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -2179,6 +2239,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -2246,6 +2308,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 
@@ -2315,6 +2379,8 @@ class CodeArtsCheckClient(Client):
         query_params = []
 
         header_params = {}
+        if 'x_language' in local_var_params:
+            header_params['X-Language'] = local_var_params['x_language']
 
         form_params = {}
 

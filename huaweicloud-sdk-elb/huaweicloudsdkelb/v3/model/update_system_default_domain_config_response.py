@@ -32,7 +32,7 @@ class UpdateSystemDefaultDomainConfigResponse(SdkResponse):
 
         :param loadbalancer: 
         :type loadbalancer: :class:`huaweicloudsdkelb.v3.DnsConfigResponseBody`
-        :param request_id: **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        :param request_id: **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         :type request_id: str
         """
         
@@ -69,7 +69,7 @@ class UpdateSystemDefaultDomainConfigResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this UpdateSystemDefaultDomainConfigResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :return: The request_id of this UpdateSystemDefaultDomainConfigResponse.
         :rtype: str
@@ -80,7 +80,7 @@ class UpdateSystemDefaultDomainConfigResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this UpdateSystemDefaultDomainConfigResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :param request_id: The request_id of this UpdateSystemDefaultDomainConfigResponse.
         :type request_id: str

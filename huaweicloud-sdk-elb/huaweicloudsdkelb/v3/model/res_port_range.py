@@ -29,9 +29,9 @@ class ResPortRange:
 
         The model defined in huaweicloud sdk
 
-        :param start_port: **参数解释**：起始端口。 **取值范围**：1-65535
+        :param start_port: **参数解释**： 起始端口。 **取值范围**： 1-65535
         :type start_port: int
-        :param end_port: **参数解释**：结束端口。 **取值范围**：1-65535
+        :param end_port: **参数解释**： 结束端口。 **取值范围**： 1-65535
         :type end_port: int
         """
         
@@ -48,7 +48,7 @@ class ResPortRange:
     def start_port(self):
         r"""Gets the start_port of this ResPortRange.
 
-        **参数解释**：起始端口。 **取值范围**：1-65535
+        **参数解释**： 起始端口。 **取值范围**： 1-65535
 
         :return: The start_port of this ResPortRange.
         :rtype: int
@@ -59,7 +59,7 @@ class ResPortRange:
     def start_port(self, start_port):
         r"""Sets the start_port of this ResPortRange.
 
-        **参数解释**：起始端口。 **取值范围**：1-65535
+        **参数解释**： 起始端口。 **取值范围**： 1-65535
 
         :param start_port: The start_port of this ResPortRange.
         :type start_port: int
@@ -70,7 +70,7 @@ class ResPortRange:
     def end_port(self):
         r"""Gets the end_port of this ResPortRange.
 
-        **参数解释**：结束端口。 **取值范围**：1-65535
+        **参数解释**： 结束端口。 **取值范围**： 1-65535
 
         :return: The end_port of this ResPortRange.
         :rtype: int
@@ -81,7 +81,7 @@ class ResPortRange:
     def end_port(self, end_port):
         r"""Sets the end_port of this ResPortRange.
 
-        **参数解释**：结束端口。 **取值范围**：1-65535
+        **参数解释**： 结束端口。 **取值范围**： 1-65535
 
         :param end_port: The end_port of this ResPortRange.
         :type end_port: int

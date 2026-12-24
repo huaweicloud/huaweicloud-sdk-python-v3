@@ -39,7 +39,7 @@ class NicSpec:
         :type fixed_ips: list[str]
         :param ip_block: **参数解释**： 主网卡的IP段的CIDR格式，创建的节点IP将属于该IP段内。 **约束限制**： - fixedIps或ipBlock同时只能指定一个。 - 创建节点池场景不支持该配置参数  **取值范围**： 不涉及 **默认取值**： 不涉及
         :type ip_block: str
-        :param subnet_list: 网卡所在子网的网络ID列表，支持节点池配置多个子网，最多支持配置20个子网。
+        :param subnet_list: **参数解释**： 网卡所在子网的网络ID列表，支持节点池配置多个子网。 **约束限制**： - 创建节点时，不支持传该参数，仅节点池支持配置多个子网。 - 最多支持配置20个子网。
         :type subnet_list: list[str]
         """
         
@@ -130,7 +130,7 @@ class NicSpec:
     def subnet_list(self):
         r"""Gets the subnet_list of this NicSpec.
 
-        网卡所在子网的网络ID列表，支持节点池配置多个子网，最多支持配置20个子网。
+        **参数解释**： 网卡所在子网的网络ID列表，支持节点池配置多个子网。 **约束限制**： - 创建节点时，不支持传该参数，仅节点池支持配置多个子网。 - 最多支持配置20个子网。
 
         :return: The subnet_list of this NicSpec.
         :rtype: list[str]
@@ -141,7 +141,7 @@ class NicSpec:
     def subnet_list(self, subnet_list):
         r"""Sets the subnet_list of this NicSpec.
 
-        网卡所在子网的网络ID列表，支持节点池配置多个子网，最多支持配置20个子网。
+        **参数解释**： 网卡所在子网的网络ID列表，支持节点池配置多个子网。 **约束限制**： - 创建节点时，不支持传该参数，仅节点池支持配置多个子网。 - 最多支持配置20个子网。
 
         :param subnet_list: The subnet_list of this NicSpec.
         :type subnet_list: list[str]

@@ -35,15 +35,15 @@ class ListenerNode:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：监听器id。  **取值范围**：不涉及
+        :param id: **参数解释**： 监听器ID。  **取值范围**： 不涉及
         :type id: str
-        :param name: **参数解释**：监听器名称。  **取值范围**：不涉及
+        :param name: **参数解释**： 监听器名称。  **取值范围**： 不涉及
         :type name: str
-        :param protocol: **参数解释**：监听器协议。  **取值范围**：不涉及
+        :param protocol: **参数解释**： 监听器协议。  **取值范围**： 不涉及
         :type protocol: str
-        :param protocol_port: **参数解释**：监听器监听端口。  **取值范围**：不涉及
+        :param protocol_port: **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
         :type protocol_port: int
-        :param port_ranges: **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 &gt;仅当protocol_port为0时可以传入。
+        :param port_ranges: **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 &gt;仅当protocol_port为0时返回该字段。
         :type port_ranges: list[:class:`huaweicloudsdkelb.v3.PortRange`]
         """
         
@@ -67,7 +67,7 @@ class ListenerNode:
     def id(self):
         r"""Gets the id of this ListenerNode.
 
-        **参数解释**：监听器id。  **取值范围**：不涉及
+        **参数解释**： 监听器ID。  **取值范围**： 不涉及
 
         :return: The id of this ListenerNode.
         :rtype: str
@@ -78,7 +78,7 @@ class ListenerNode:
     def id(self, id):
         r"""Sets the id of this ListenerNode.
 
-        **参数解释**：监听器id。  **取值范围**：不涉及
+        **参数解释**： 监听器ID。  **取值范围**： 不涉及
 
         :param id: The id of this ListenerNode.
         :type id: str
@@ -89,7 +89,7 @@ class ListenerNode:
     def name(self):
         r"""Gets the name of this ListenerNode.
 
-        **参数解释**：监听器名称。  **取值范围**：不涉及
+        **参数解释**： 监听器名称。  **取值范围**： 不涉及
 
         :return: The name of this ListenerNode.
         :rtype: str
@@ -100,7 +100,7 @@ class ListenerNode:
     def name(self, name):
         r"""Sets the name of this ListenerNode.
 
-        **参数解释**：监听器名称。  **取值范围**：不涉及
+        **参数解释**： 监听器名称。  **取值范围**： 不涉及
 
         :param name: The name of this ListenerNode.
         :type name: str
@@ -111,7 +111,7 @@ class ListenerNode:
     def protocol(self):
         r"""Gets the protocol of this ListenerNode.
 
-        **参数解释**：监听器协议。  **取值范围**：不涉及
+        **参数解释**： 监听器协议。  **取值范围**： 不涉及
 
         :return: The protocol of this ListenerNode.
         :rtype: str
@@ -122,7 +122,7 @@ class ListenerNode:
     def protocol(self, protocol):
         r"""Sets the protocol of this ListenerNode.
 
-        **参数解释**：监听器协议。  **取值范围**：不涉及
+        **参数解释**： 监听器协议。  **取值范围**： 不涉及
 
         :param protocol: The protocol of this ListenerNode.
         :type protocol: str
@@ -133,7 +133,7 @@ class ListenerNode:
     def protocol_port(self):
         r"""Gets the protocol_port of this ListenerNode.
 
-        **参数解释**：监听器监听端口。  **取值范围**：不涉及
+        **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
 
         :return: The protocol_port of this ListenerNode.
         :rtype: int
@@ -144,7 +144,7 @@ class ListenerNode:
     def protocol_port(self, protocol_port):
         r"""Sets the protocol_port of this ListenerNode.
 
-        **参数解释**：监听器监听端口。  **取值范围**：不涉及
+        **参数解释**： 监听器监听端口。  **取值范围**： 不涉及
 
         :param protocol_port: The protocol_port of this ListenerNode.
         :type protocol_port: int
@@ -155,7 +155,7 @@ class ListenerNode:
     def port_ranges(self):
         r"""Gets the port_ranges of this ListenerNode.
 
-        **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+        **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
 
         :return: The port_ranges of this ListenerNode.
         :rtype: list[:class:`huaweicloudsdkelb.v3.PortRange`]
@@ -166,7 +166,7 @@ class ListenerNode:
     def port_ranges(self, port_ranges):
         r"""Sets the port_ranges of this ListenerNode.
 
-        **参数解释**：全端口监听，指定端口监听范围（闭区间)，最多指定10个端口组，每个组范围不可有重叠部分 >仅当protocol_port为0时可以传入。
+        **参数解释**： 全端口监听，指定端口监听范围（闭区间），最多指定10个端口组，每个组范围不可有重叠部分。 >仅当protocol_port为0时返回该字段。
 
         :param port_ranges: The port_ranges of this ListenerNode.
         :type port_ranges: list[:class:`huaweicloudsdkelb.v3.PortRange`]

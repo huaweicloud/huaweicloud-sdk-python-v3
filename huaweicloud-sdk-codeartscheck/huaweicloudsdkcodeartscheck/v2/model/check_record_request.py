@@ -15,6 +15,7 @@ class CheckRecordRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'project_id': 'str',
         'task_id': 'str',
         'offset': 'int',
@@ -24,6 +25,7 @@ class CheckRecordRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'project_id': 'project_id',
         'task_id': 'task_id',
         'offset': 'offset',
@@ -32,11 +34,13 @@ class CheckRecordRequest:
         'end_time': 'end_time'
     }
 
-    def __init__(self, project_id=None, task_id=None, offset=None, limit=None, start_time=None, end_time=None):
+    def __init__(self, x_language=None, project_id=None, task_id=None, offset=None, limit=None, start_time=None, end_time=None):
         r"""CheckRecordRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param project_id: 项目ID
         :type project_id: str
         :param task_id: 任务ID
@@ -53,6 +57,7 @@ class CheckRecordRequest:
         
         
 
+        self._x_language = None
         self._project_id = None
         self._task_id = None
         self._offset = None
@@ -61,6 +66,8 @@ class CheckRecordRequest:
         self._end_time = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.project_id = project_id
         self.task_id = task_id
         if offset is not None:
@@ -71,6 +78,28 @@ class CheckRecordRequest:
             self.start_time = start_time
         if end_time is not None:
             self.end_time = end_time
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this CheckRecordRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this CheckRecordRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this CheckRecordRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this CheckRecordRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def project_id(self):

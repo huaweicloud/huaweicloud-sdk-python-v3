@@ -65,7 +65,7 @@ class NodePoolSpecUpdate:
         :type taint_policy_on_existing_nodes: str
         :param label_policy_on_existing_nodes: **参数解释：** 是否同步K8S标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，K8S标签的改动将会被同步更新到存量节点上。 - 填写为ignore，K8S标签将不会同步更新到存量节点上。  **默认取值：** 无
         :type label_policy_on_existing_nodes: str
-        :param user_tags_policy_on_existing_nodes: **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+        :param user_tags_policy_on_existing_nodes: **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
         :type user_tags_policy_on_existing_nodes: str
         :param extension_scale_groups: 节点池扩展伸缩组配置列表，详情参见ExtensionScaleGroup类型定义
         :type extension_scale_groups: list[:class:`huaweicloudsdkcce.v3.ExtensionScaleGroup`]
@@ -294,7 +294,7 @@ class NodePoolSpecUpdate:
     def user_tags_policy_on_existing_nodes(self):
         r"""Gets the user_tags_policy_on_existing_nodes of this NodePoolSpecUpdate.
 
-        **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+        **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
 
         :return: The user_tags_policy_on_existing_nodes of this NodePoolSpecUpdate.
         :rtype: str
@@ -305,7 +305,7 @@ class NodePoolSpecUpdate:
     def user_tags_policy_on_existing_nodes(self, user_tags_policy_on_existing_nodes):
         r"""Sets the user_tags_policy_on_existing_nodes of this NodePoolSpecUpdate.
 
-        **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签标签将不会同步更新到存量节点上。  **默认取值：** 无
+        **参数解释：** 是否同步节点池资源标签。 **约束限制**： 不涉及 **取值范围：** - 填写为refresh，节点池资源标签的改动将会被同步更新到存量节点上。 - 填写为ignore，节点池资源标签将不会同步更新到存量节点上。  **默认取值：** 无
 
         :param user_tags_policy_on_existing_nodes: The user_tags_policy_on_existing_nodes of this NodePoolSpecUpdate.
         :type user_tags_policy_on_existing_nodes: str

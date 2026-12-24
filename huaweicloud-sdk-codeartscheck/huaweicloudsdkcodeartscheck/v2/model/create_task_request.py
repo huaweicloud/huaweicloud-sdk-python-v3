@@ -15,20 +15,24 @@ class CreateTaskRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'project_id': 'str',
         'body': 'CreateTaskRequestV2'
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'project_id': 'project_id',
         'body': 'body'
     }
 
-    def __init__(self, project_id=None, body=None):
+    def __init__(self, x_language=None, project_id=None, body=None):
         r"""CreateTaskRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param project_id: 项目ID
         :type project_id: str
         :param body: Body of the CreateTaskRequest
@@ -37,13 +41,38 @@ class CreateTaskRequest:
         
         
 
+        self._x_language = None
         self._project_id = None
         self._body = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.project_id = project_id
         if body is not None:
             self.body = body
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this CreateTaskRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this CreateTaskRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this CreateTaskRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this CreateTaskRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def project_id(self):

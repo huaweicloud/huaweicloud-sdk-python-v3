@@ -35,15 +35,15 @@ class PoolNode:
 
         The model defined in huaweicloud sdk
 
-        :param id: **取值范围**：后端服务器组id。  **取值范围**：不涉及
+        :param id: **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
         :type id: str
-        :param name: **取值范围**：后端服务器组名称。  **取值范围**：不涉及
+        :param name: **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
         :type name: str
-        :param protocol: **取值范围**：后端服务器组协议。  **取值范围**：不涉及
+        :param protocol: **参数解释**： 后端服务器组协议。  **取值范围**： 不涉及
         :type protocol: str
-        :param type: **取值范围**：后端服务器组类型。  **取值范围**：不涉及
+        :param type: **参数解释**： 后端服务器组类型。  **取值范围**： 不涉及
         :type type: str
-        :param lb_algorithm: **取值范围**：后端服务器组负载均衡算法。  **取值范围**：不涉及
+        :param lb_algorithm: **参数解释**： 后端服务器组负载均衡算法。  **取值范围**： 不涉及
         :type lb_algorithm: str
         """
         
@@ -66,7 +66,7 @@ class PoolNode:
     def id(self):
         r"""Gets the id of this PoolNode.
 
-        **取值范围**：后端服务器组id。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
 
         :return: The id of this PoolNode.
         :rtype: str
@@ -77,7 +77,7 @@ class PoolNode:
     def id(self, id):
         r"""Sets the id of this PoolNode.
 
-        **取值范围**：后端服务器组id。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组ID。  **取值范围**： 不涉及
 
         :param id: The id of this PoolNode.
         :type id: str
@@ -88,7 +88,7 @@ class PoolNode:
     def name(self):
         r"""Gets the name of this PoolNode.
 
-        **取值范围**：后端服务器组名称。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
 
         :return: The name of this PoolNode.
         :rtype: str
@@ -99,7 +99,7 @@ class PoolNode:
     def name(self, name):
         r"""Sets the name of this PoolNode.
 
-        **取值范围**：后端服务器组名称。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组名称。  **取值范围**： 不涉及
 
         :param name: The name of this PoolNode.
         :type name: str
@@ -110,7 +110,7 @@ class PoolNode:
     def protocol(self):
         r"""Gets the protocol of this PoolNode.
 
-        **取值范围**：后端服务器组协议。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组协议。  **取值范围**： 不涉及
 
         :return: The protocol of this PoolNode.
         :rtype: str
@@ -121,7 +121,7 @@ class PoolNode:
     def protocol(self, protocol):
         r"""Sets the protocol of this PoolNode.
 
-        **取值范围**：后端服务器组协议。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组协议。  **取值范围**： 不涉及
 
         :param protocol: The protocol of this PoolNode.
         :type protocol: str
@@ -132,7 +132,7 @@ class PoolNode:
     def type(self):
         r"""Gets the type of this PoolNode.
 
-        **取值范围**：后端服务器组类型。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组类型。  **取值范围**： 不涉及
 
         :return: The type of this PoolNode.
         :rtype: str
@@ -143,7 +143,7 @@ class PoolNode:
     def type(self, type):
         r"""Sets the type of this PoolNode.
 
-        **取值范围**：后端服务器组类型。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组类型。  **取值范围**： 不涉及
 
         :param type: The type of this PoolNode.
         :type type: str
@@ -154,7 +154,7 @@ class PoolNode:
     def lb_algorithm(self):
         r"""Gets the lb_algorithm of this PoolNode.
 
-        **取值范围**：后端服务器组负载均衡算法。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组负载均衡算法。  **取值范围**： 不涉及
 
         :return: The lb_algorithm of this PoolNode.
         :rtype: str
@@ -165,7 +165,7 @@ class PoolNode:
     def lb_algorithm(self, lb_algorithm):
         r"""Sets the lb_algorithm of this PoolNode.
 
-        **取值范围**：后端服务器组负载均衡算法。  **取值范围**：不涉及
+        **参数解释**： 后端服务器组负载均衡算法。  **取值范围**： 不涉及
 
         :param lb_algorithm: The lb_algorithm of this PoolNode.
         :type lb_algorithm: str

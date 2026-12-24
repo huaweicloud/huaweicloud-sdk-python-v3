@@ -29,9 +29,9 @@ class RedirectPoolsStickySessionConfig:
 
         The model defined in huaweicloud sdk
 
-        :param enable: **参数解释**：转发策略服务器组会话保持开启的开关。  **默认取值**：false，表示关闭服务器组会话保持。
+        :param enable: **参数解释**： 转发策略服务器组会话保持开启的开关。  **取值范围**： - true：开启服务器组会话保持。 - false：关闭服务器组会话保持。  **默认取值**： false。
         :type enable: bool
-        :param timeout: **参数解释**：会话保持的时间。  **取值范围**：1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
+        :param timeout: **参数解释**： 会话保持的时间。  **取值范围**： 1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
         :type timeout: int
         """
         
@@ -50,7 +50,7 @@ class RedirectPoolsStickySessionConfig:
     def enable(self):
         r"""Gets the enable of this RedirectPoolsStickySessionConfig.
 
-        **参数解释**：转发策略服务器组会话保持开启的开关。  **默认取值**：false，表示关闭服务器组会话保持。
+        **参数解释**： 转发策略服务器组会话保持开启的开关。  **取值范围**： - true：开启服务器组会话保持。 - false：关闭服务器组会话保持。  **默认取值**： false。
 
         :return: The enable of this RedirectPoolsStickySessionConfig.
         :rtype: bool
@@ -61,7 +61,7 @@ class RedirectPoolsStickySessionConfig:
     def enable(self, enable):
         r"""Sets the enable of this RedirectPoolsStickySessionConfig.
 
-        **参数解释**：转发策略服务器组会话保持开启的开关。  **默认取值**：false，表示关闭服务器组会话保持。
+        **参数解释**： 转发策略服务器组会话保持开启的开关。  **取值范围**： - true：开启服务器组会话保持。 - false：关闭服务器组会话保持。  **默认取值**： false。
 
         :param enable: The enable of this RedirectPoolsStickySessionConfig.
         :type enable: bool
@@ -72,7 +72,7 @@ class RedirectPoolsStickySessionConfig:
     def timeout(self):
         r"""Gets the timeout of this RedirectPoolsStickySessionConfig.
 
-        **参数解释**：会话保持的时间。  **取值范围**：1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
+        **参数解释**： 会话保持的时间。  **取值范围**： 1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
 
         :return: The timeout of this RedirectPoolsStickySessionConfig.
         :rtype: int
@@ -83,7 +83,7 @@ class RedirectPoolsStickySessionConfig:
     def timeout(self, timeout):
         r"""Sets the timeout of this RedirectPoolsStickySessionConfig.
 
-        **参数解释**：会话保持的时间。  **取值范围**：1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
+        **参数解释**： 会话保持的时间。  **取值范围**： 1-1440（分钟）  [荷兰region不支持QUIC。](tag:dt)
 
         :param timeout: The timeout of this RedirectPoolsStickySessionConfig.
         :type timeout: int

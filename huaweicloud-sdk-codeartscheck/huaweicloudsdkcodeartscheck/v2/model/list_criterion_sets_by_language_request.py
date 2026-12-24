@@ -15,6 +15,7 @@ class ListCriterionSetsByLanguageRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'language': 'str',
         'search': 'str',
         'page_size': 'int',
@@ -24,6 +25,7 @@ class ListCriterionSetsByLanguageRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'language': 'language',
         'search': 'search',
         'page_size': 'page_size',
@@ -32,11 +34,13 @@ class ListCriterionSetsByLanguageRequest:
         'is_reliable': 'is_reliable'
     }
 
-    def __init__(self, language=None, search=None, page_size=None, page=None, project_id=None, is_reliable=None):
+    def __init__(self, x_language=None, language=None, search=None, page_size=None, page=None, project_id=None, is_reliable=None):
         r"""ListCriterionSetsByLanguageRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param language: **参数解释:** 规则集语言。 **约束限制:** 不涉及。 **取值范围:** 当前支持的语言有： - ARKTS - C# - CANGJIE - C++ - CSS - GO - HTML - JAVA - JAVASCRIPT - KOTLIN - LUA - PHP - PYTHON - RUST - SCALA - SHELL - SQL - TERRAFORM - TYPESCRIPT - AZURERESOURCEMANAGER - DOCKER - KUBERNETES **默认取值：** 不涉及。
         :type language: str
         :param search: **参数解释:** 搜索关键字。 **约束限制:** 不涉及。 **取值范围:** 不涉及。 **默认取值：** 不涉及。
@@ -53,6 +57,7 @@ class ListCriterionSetsByLanguageRequest:
         
         
 
+        self._x_language = None
         self._language = None
         self._search = None
         self._page_size = None
@@ -61,6 +66,8 @@ class ListCriterionSetsByLanguageRequest:
         self._is_reliable = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.language = language
         if search is not None:
             self.search = search
@@ -71,6 +78,28 @@ class ListCriterionSetsByLanguageRequest:
         self.project_id = project_id
         if is_reliable is not None:
             self.is_reliable = is_reliable
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ListCriterionSetsByLanguageRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ListCriterionSetsByLanguageRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ListCriterionSetsByLanguageRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ListCriterionSetsByLanguageRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def language(self):

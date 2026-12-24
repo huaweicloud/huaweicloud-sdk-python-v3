@@ -37,7 +37,7 @@ class ListRenewRateOnPeriodReq:
         :type resource_ids: list[str]
         :param period_type: 周期类型。2：月 3：年
         :type period_type: int
-        :param period_num: 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+        :param period_num: 周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
         :type period_num: int
         :param include_relative_resources: 是否包含关联资源一起续费询价。true:包含。false:不包含。此参数不携带或携带值为空串时，默认值为“false”。
         :type include_relative_resources: bool
@@ -105,7 +105,7 @@ class ListRenewRateOnPeriodReq:
     def period_num(self):
         r"""Gets the period_num of this ListRenewRateOnPeriodReq.
 
-        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
 
         :return: The period_num of this ListRenewRateOnPeriodReq.
         :rtype: int
@@ -116,7 +116,7 @@ class ListRenewRateOnPeriodReq:
     def period_num(self, period_num):
         r"""Sets the period_num of this ListRenewRateOnPeriodReq.
 
-        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-3
+        周期数目。如果是月，目前支持1-11 如果是年，目前支持1-5
 
         :param period_num: The period_num of this ListRenewRateOnPeriodReq.
         :type period_num: int

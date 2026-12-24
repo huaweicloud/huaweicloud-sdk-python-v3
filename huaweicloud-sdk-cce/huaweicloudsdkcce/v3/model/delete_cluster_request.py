@@ -26,7 +26,8 @@ class DeleteClusterRequest:
         'lts_reclaim_policy': 'str',
         'tobedeleted': 'str',
         'ondemand_node_policy': 'str',
-        'periodic_node_policy': 'str'
+        'periodic_node_policy': 'str',
+        'delete_backups': 'str'
     }
 
     attribute_map = {
@@ -41,10 +42,11 @@ class DeleteClusterRequest:
         'lts_reclaim_policy': 'lts_reclaim_policy',
         'tobedeleted': 'tobedeleted',
         'ondemand_node_policy': 'ondemand_node_policy',
-        'periodic_node_policy': 'periodic_node_policy'
+        'periodic_node_policy': 'periodic_node_policy',
+        'delete_backups': 'delete_backups'
     }
 
-    def __init__(self, cluster_id=None, delete_efs=None, delete_eni=None, delete_evs=None, delete_net=None, delete_obs=None, delete_sfs=None, delete_sfs30=None, lts_reclaim_policy=None, tobedeleted=None, ondemand_node_policy=None, periodic_node_policy=None):
+    def __init__(self, cluster_id=None, delete_efs=None, delete_eni=None, delete_evs=None, delete_net=None, delete_obs=None, delete_sfs=None, delete_sfs30=None, lts_reclaim_policy=None, tobedeleted=None, ondemand_node_policy=None, periodic_node_policy=None, delete_backups=None):
         r"""DeleteClusterRequest
 
         The model defined in huaweicloud sdk
@@ -73,6 +75,8 @@ class DeleteClusterRequest:
         :type ondemand_node_policy: str
         :param periodic_node_policy: 集群下所有包周期节点处理策略， 枚举取值： - reset (保留服务器并重置服务器，数据不保留) - retain （保留服务器不重置服务器，数据保留）
         :type periodic_node_policy: str
+        :param delete_backups: **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+        :type delete_backups: str
         """
         
         
@@ -89,6 +93,7 @@ class DeleteClusterRequest:
         self._tobedeleted = None
         self._ondemand_node_policy = None
         self._periodic_node_policy = None
+        self._delete_backups = None
         self.discriminator = None
 
         self.cluster_id = cluster_id
@@ -114,6 +119,8 @@ class DeleteClusterRequest:
             self.ondemand_node_policy = ondemand_node_policy
         if periodic_node_policy is not None:
             self.periodic_node_policy = periodic_node_policy
+        if delete_backups is not None:
+            self.delete_backups = delete_backups
 
     @property
     def cluster_id(self):
@@ -378,6 +385,28 @@ class DeleteClusterRequest:
         :type periodic_node_policy: str
         """
         self._periodic_node_policy = periodic_node_policy
+
+    @property
+    def delete_backups(self):
+        r"""Gets the delete_backups of this DeleteClusterRequest.
+
+        **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+
+        :return: The delete_backups of this DeleteClusterRequest.
+        :rtype: str
+        """
+        return self._delete_backups
+
+    @delete_backups.setter
+    def delete_backups(self, delete_backups):
+        r"""Sets the delete_backups of this DeleteClusterRequest.
+
+        **参数解释：** 是否删除集群备份仓库中存储的备份数据。 **约束限制：** 不涉及 **取值范围：** - true或block：执行删除流程，失败则阻塞后续流程。 - try：执行删除流程，失败则忽略，并继续执行后续流程。 - false或skip：跳过删除流程，默认选项。  **默认取值：** false
+
+        :param delete_backups: The delete_backups of this DeleteClusterRequest.
+        :type delete_backups: str
+        """
+        self._delete_backups = delete_backups
 
     def to_dict(self):
         result = {}

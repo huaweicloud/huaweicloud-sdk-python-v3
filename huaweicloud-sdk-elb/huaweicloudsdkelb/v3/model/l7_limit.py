@@ -29,9 +29,9 @@ class L7Limit:
 
         The model defined in huaweicloud sdk
 
-        :param connection: **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+        :param connection: **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
         :type connection: int
-        :param cps: **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+        :param cps: **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
         :type cps: int
         """
         
@@ -50,7 +50,7 @@ class L7Limit:
     def connection(self):
         r"""Gets the connection of this L7Limit.
 
-        **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+        **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
 
         :return: The connection of this L7Limit.
         :rtype: int
@@ -61,7 +61,7 @@ class L7Limit:
     def connection(self, connection):
         r"""Sets the connection of this L7Limit.
 
-        **参数解释**：负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**：不涉及
+        **参数解释**： 负载均衡实例的七层规格的最大并发连接数限速值。  **取值范围**： 不涉及
 
         :param connection: The connection of this L7Limit.
         :type connection: int
@@ -72,7 +72,7 @@ class L7Limit:
     def cps(self):
         r"""Gets the cps of this L7Limit.
 
-        **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+        **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
 
         :return: The cps of this L7Limit.
         :rtype: int
@@ -83,7 +83,7 @@ class L7Limit:
     def cps(self, cps):
         r"""Sets the cps of this L7Limit.
 
-        **参数解释**：负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**：不涉及
+        **参数解释**： 负载均衡实例的七层规格的每秒新建连接数限速值。  **取值范围**： 不涉及
 
         :param cps: The cps of this L7Limit.
         :type cps: int

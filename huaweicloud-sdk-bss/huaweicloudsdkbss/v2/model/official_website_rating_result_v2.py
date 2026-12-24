@@ -17,26 +17,30 @@ class OfficialWebsiteRatingResultV2:
     openapi_types = {
         'official_website_amount': 'str',
         'installment_official_website_amount': 'str',
-        'installment_period_type': 'int'
+        'installment_period_type': 'int',
+        'segment_installment_official_website_amounts': 'list[SegmentInstallmentOfficialWebsiteAmount]'
     }
 
     attribute_map = {
         'official_website_amount': 'official_website_amount',
         'installment_official_website_amount': 'installment_official_website_amount',
-        'installment_period_type': 'installment_period_type'
+        'installment_period_type': 'installment_period_type',
+        'segment_installment_official_website_amounts': 'segment_installment_official_website_amounts'
     }
 
-    def __init__(self, official_website_amount=None, installment_official_website_amount=None, installment_period_type=None):
+    def __init__(self, official_website_amount=None, installment_official_website_amount=None, installment_period_type=None, segment_installment_official_website_amounts=None):
         r"""OfficialWebsiteRatingResultV2
 
         The model defined in huaweicloud sdk
 
         :param official_website_amount: 官网价格。单位为元
         :type official_website_amount: str
-        :param installment_official_website_amount: 分期金额的官网价。单位为元
+        :param installment_official_website_amount: 固定分期价格场景下，分期金额的官网价。
         :type installment_official_website_amount: str
         :param installment_period_type: 分期付款的周期类型。2：月
         :type installment_period_type: int
+        :param segment_installment_official_website_amounts: 不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+        :type segment_installment_official_website_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
         """
         
         
@@ -44,6 +48,7 @@ class OfficialWebsiteRatingResultV2:
         self._official_website_amount = None
         self._installment_official_website_amount = None
         self._installment_period_type = None
+        self._segment_installment_official_website_amounts = None
         self.discriminator = None
 
         if official_website_amount is not None:
@@ -52,6 +57,8 @@ class OfficialWebsiteRatingResultV2:
             self.installment_official_website_amount = installment_official_website_amount
         if installment_period_type is not None:
             self.installment_period_type = installment_period_type
+        if segment_installment_official_website_amounts is not None:
+            self.segment_installment_official_website_amounts = segment_installment_official_website_amounts
 
     @property
     def official_website_amount(self):
@@ -79,7 +86,7 @@ class OfficialWebsiteRatingResultV2:
     def installment_official_website_amount(self):
         r"""Gets the installment_official_website_amount of this OfficialWebsiteRatingResultV2.
 
-        分期金额的官网价。单位为元
+        固定分期价格场景下，分期金额的官网价。
 
         :return: The installment_official_website_amount of this OfficialWebsiteRatingResultV2.
         :rtype: str
@@ -90,7 +97,7 @@ class OfficialWebsiteRatingResultV2:
     def installment_official_website_amount(self, installment_official_website_amount):
         r"""Sets the installment_official_website_amount of this OfficialWebsiteRatingResultV2.
 
-        分期金额的官网价。单位为元
+        固定分期价格场景下，分期金额的官网价。
 
         :param installment_official_website_amount: The installment_official_website_amount of this OfficialWebsiteRatingResultV2.
         :type installment_official_website_amount: str
@@ -118,6 +125,28 @@ class OfficialWebsiteRatingResultV2:
         :type installment_period_type: int
         """
         self._installment_period_type = installment_period_type
+
+    @property
+    def segment_installment_official_website_amounts(self):
+        r"""Gets the segment_installment_official_website_amounts of this OfficialWebsiteRatingResultV2.
+
+        不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+
+        :return: The segment_installment_official_website_amounts of this OfficialWebsiteRatingResultV2.
+        :rtype: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
+        """
+        return self._segment_installment_official_website_amounts
+
+    @segment_installment_official_website_amounts.setter
+    def segment_installment_official_website_amounts(self, segment_installment_official_website_amounts):
+        r"""Sets the segment_installment_official_website_amounts of this OfficialWebsiteRatingResultV2.
+
+        不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+
+        :param segment_installment_official_website_amounts: The segment_installment_official_website_amounts of this OfficialWebsiteRatingResultV2.
+        :type segment_installment_official_website_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
+        """
+        self._segment_installment_official_website_amounts = segment_installment_official_website_amounts
 
     def to_dict(self):
         result = {}

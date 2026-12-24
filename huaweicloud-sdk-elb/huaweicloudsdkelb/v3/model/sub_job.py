@@ -45,25 +45,25 @@ class SubJob:
 
         The model defined in huaweicloud sdk
 
-        :param status: 任务状态
+        :param status: **参数解释**：任务状态
         :type status: str
-        :param begin_time: 任务开始时间
+        :param begin_time: **参数解释**： 任务开始时间。格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
         :type begin_time: str
-        :param end_time: 任务结束时间
+        :param end_time: **参数解释**： 任务结束时间。格式：yyyy-MM-dd&#39;T&#39;HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
         :type end_time: str
-        :param job_id: 任务ID
+        :param job_id: **参数解释**： 任务ID。 **取值范围**： 不涉及。
         :type job_id: str
-        :param job_type: 任务类型
+        :param job_type: **参数解释**： 任务类型。 **取值范围**： 不涉及。
         :type job_type: str
-        :param error_code: 任务的错误码
+        :param error_code: **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
         :type error_code: str
-        :param error_msg: 任务的错误信息
+        :param error_msg: **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
         :type error_msg: str
-        :param project_id: 项目ID
+        :param project_id: **参数解释**： 项目ID。 **取值范围**： 不涉及。
         :type project_id: str
-        :param resource_id: **参数解释**：资源ID。
+        :param resource_id: **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
         :type resource_id: str
-        :param entities: **参数解释**：任务关联的资源列表。
+        :param entities: **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
         :type entities: list[:class:`huaweicloudsdkelb.v3.JobEntities`]
         """
         
@@ -106,7 +106,7 @@ class SubJob:
     def status(self):
         r"""Gets the status of this SubJob.
 
-        任务状态
+        **参数解释**：任务状态
 
         :return: The status of this SubJob.
         :rtype: str
@@ -117,7 +117,7 @@ class SubJob:
     def status(self, status):
         r"""Sets the status of this SubJob.
 
-        任务状态
+        **参数解释**：任务状态
 
         :param status: The status of this SubJob.
         :type status: str
@@ -128,7 +128,7 @@ class SubJob:
     def begin_time(self):
         r"""Gets the begin_time of this SubJob.
 
-        任务开始时间
+        **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
 
         :return: The begin_time of this SubJob.
         :rtype: str
@@ -139,7 +139,7 @@ class SubJob:
     def begin_time(self, begin_time):
         r"""Sets the begin_time of this SubJob.
 
-        任务开始时间
+        **参数解释**： 任务开始时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
 
         :param begin_time: The begin_time of this SubJob.
         :type begin_time: str
@@ -150,7 +150,7 @@ class SubJob:
     def end_time(self):
         r"""Gets the end_time of this SubJob.
 
-        任务结束时间
+        **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
 
         :return: The end_time of this SubJob.
         :rtype: str
@@ -161,7 +161,7 @@ class SubJob:
     def end_time(self, end_time):
         r"""Sets the end_time of this SubJob.
 
-        任务结束时间
+        **参数解释**： 任务结束时间。格式：yyyy-MM-dd'T'HH:mm:ss，UTC时间。 **取值范围**： 不涉及。
 
         :param end_time: The end_time of this SubJob.
         :type end_time: str
@@ -172,7 +172,7 @@ class SubJob:
     def job_id(self):
         r"""Gets the job_id of this SubJob.
 
-        任务ID
+        **参数解释**： 任务ID。 **取值范围**： 不涉及。
 
         :return: The job_id of this SubJob.
         :rtype: str
@@ -183,7 +183,7 @@ class SubJob:
     def job_id(self, job_id):
         r"""Sets the job_id of this SubJob.
 
-        任务ID
+        **参数解释**： 任务ID。 **取值范围**： 不涉及。
 
         :param job_id: The job_id of this SubJob.
         :type job_id: str
@@ -194,7 +194,7 @@ class SubJob:
     def job_type(self):
         r"""Gets the job_type of this SubJob.
 
-        任务类型
+        **参数解释**： 任务类型。 **取值范围**： 不涉及。
 
         :return: The job_type of this SubJob.
         :rtype: str
@@ -205,7 +205,7 @@ class SubJob:
     def job_type(self, job_type):
         r"""Sets the job_type of this SubJob.
 
-        任务类型
+        **参数解释**： 任务类型。 **取值范围**： 不涉及。
 
         :param job_type: The job_type of this SubJob.
         :type job_type: str
@@ -216,7 +216,7 @@ class SubJob:
     def error_code(self):
         r"""Gets the error_code of this SubJob.
 
-        任务的错误码
+        **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
 
         :return: The error_code of this SubJob.
         :rtype: str
@@ -227,7 +227,7 @@ class SubJob:
     def error_code(self, error_code):
         r"""Sets the error_code of this SubJob.
 
-        任务的错误码
+        **参数解释**： 任务的错误码。 **取值范围**： 不涉及。
 
         :param error_code: The error_code of this SubJob.
         :type error_code: str
@@ -238,7 +238,7 @@ class SubJob:
     def error_msg(self):
         r"""Gets the error_msg of this SubJob.
 
-        任务的错误信息
+        **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
 
         :return: The error_msg of this SubJob.
         :rtype: str
@@ -249,7 +249,7 @@ class SubJob:
     def error_msg(self, error_msg):
         r"""Sets the error_msg of this SubJob.
 
-        任务的错误信息
+        **参数解释**： 任务的错误信息。 **取值范围**： 不涉及。
 
         :param error_msg: The error_msg of this SubJob.
         :type error_msg: str
@@ -260,7 +260,7 @@ class SubJob:
     def project_id(self):
         r"""Gets the project_id of this SubJob.
 
-        项目ID
+        **参数解释**： 项目ID。 **取值范围**： 不涉及。
 
         :return: The project_id of this SubJob.
         :rtype: str
@@ -271,7 +271,7 @@ class SubJob:
     def project_id(self, project_id):
         r"""Sets the project_id of this SubJob.
 
-        项目ID
+        **参数解释**： 项目ID。 **取值范围**： 不涉及。
 
         :param project_id: The project_id of this SubJob.
         :type project_id: str
@@ -282,7 +282,7 @@ class SubJob:
     def resource_id(self):
         r"""Gets the resource_id of this SubJob.
 
-        **参数解释**：资源ID。
+        **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
 
         :return: The resource_id of this SubJob.
         :rtype: str
@@ -293,7 +293,7 @@ class SubJob:
     def resource_id(self, resource_id):
         r"""Sets the resource_id of this SubJob.
 
-        **参数解释**：资源ID。
+        **参数解释**： 资源ID，资源类型包括负载均衡器、监听器等。负载均衡器ID可从查询负载均衡器接口的响应中获取，监听器ID可从查询监听器接口的响应中获取。 **取值范围**： 不涉及。
 
         :param resource_id: The resource_id of this SubJob.
         :type resource_id: str
@@ -304,7 +304,7 @@ class SubJob:
     def entities(self):
         r"""Gets the entities of this SubJob.
 
-        **参数解释**：任务关联的资源列表。
+        **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
 
         :return: The entities of this SubJob.
         :rtype: list[:class:`huaweicloudsdkelb.v3.JobEntities`]
@@ -315,7 +315,7 @@ class SubJob:
     def entities(self, entities):
         r"""Sets the entities of this SubJob.
 
-        **参数解释**：任务关联的资源列表。
+        **参数解释**： 任务关联的资源列表。 **取值范围**： 不涉及
 
         :param entities: The entities of this SubJob.
         :type entities: list[:class:`huaweicloudsdkelb.v3.JobEntities`]

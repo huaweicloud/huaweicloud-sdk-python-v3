@@ -37,17 +37,17 @@ class CorsConfig:
 
         The model defined in huaweicloud sdk
 
-        :param allow_origin: **参数解释**：允许的访问来源列表。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
+        :param allow_origin: **参数解释**： 允许的访问来源列表。  **取值范围**： 单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
         :type allow_origin: list[str]
-        :param allow_methods: **参数解释**：选择跨域访问时允许的 HTTP 方法。  **取值范围**：不涉及
+        :param allow_methods: **参数解释**： 选择跨域访问时允许的 HTTP 方法。  **取值范围**： 不涉及
         :type allow_methods: list[str]
-        :param allow_headers: **参数解释**：允许跨域的 Header 列表。  **取值范围**：不涉及
+        :param allow_headers: **参数解释**： 允许跨域的 Header 列表。  **取值范围**： 不涉及
         :type allow_headers: list[str]
-        :param expose_headers: **参数解释**：允许暴露的Header列表。  **取值范围**：不涉及
+        :param expose_headers: **参数解释**： 允许暴露的Header列表。  **取值范围**： 不涉及
         :type expose_headers: list[str]
-        :param allow_credentials: **参数解释**：是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
+        :param allow_credentials: **参数解释**： 是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
         :type allow_credentials: bool
-        :param max_age: **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**：-1~172800
+        :param max_age: **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**： -1~172800
         :type max_age: int
         """
         
@@ -78,7 +78,7 @@ class CorsConfig:
     def allow_origin(self):
         r"""Gets the allow_origin of this CorsConfig.
 
-        **参数解释**：允许的访问来源列表。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
+        **参数解释**： 允许的访问来源列表。  **取值范围**： 单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
 
         :return: The allow_origin of this CorsConfig.
         :rtype: list[str]
@@ -89,7 +89,7 @@ class CorsConfig:
     def allow_origin(self, allow_origin):
         r"""Sets the allow_origin of this CorsConfig.
 
-        **参数解释**：允许的访问来源列表。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
+        **参数解释**： 允许的访问来源列表。  **取值范围**： 单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80
 
         :param allow_origin: The allow_origin of this CorsConfig.
         :type allow_origin: list[str]
@@ -100,7 +100,7 @@ class CorsConfig:
     def allow_methods(self):
         r"""Gets the allow_methods of this CorsConfig.
 
-        **参数解释**：选择跨域访问时允许的 HTTP 方法。  **取值范围**：不涉及
+        **参数解释**： 选择跨域访问时允许的 HTTP 方法。  **取值范围**： 不涉及
 
         :return: The allow_methods of this CorsConfig.
         :rtype: list[str]
@@ -111,7 +111,7 @@ class CorsConfig:
     def allow_methods(self, allow_methods):
         r"""Sets the allow_methods of this CorsConfig.
 
-        **参数解释**：选择跨域访问时允许的 HTTP 方法。  **取值范围**：不涉及
+        **参数解释**： 选择跨域访问时允许的 HTTP 方法。  **取值范围**： 不涉及
 
         :param allow_methods: The allow_methods of this CorsConfig.
         :type allow_methods: list[str]
@@ -122,7 +122,7 @@ class CorsConfig:
     def allow_headers(self):
         r"""Gets the allow_headers of this CorsConfig.
 
-        **参数解释**：允许跨域的 Header 列表。  **取值范围**：不涉及
+        **参数解释**： 允许跨域的 Header 列表。  **取值范围**： 不涉及
 
         :return: The allow_headers of this CorsConfig.
         :rtype: list[str]
@@ -133,7 +133,7 @@ class CorsConfig:
     def allow_headers(self, allow_headers):
         r"""Sets the allow_headers of this CorsConfig.
 
-        **参数解释**：允许跨域的 Header 列表。  **取值范围**：不涉及
+        **参数解释**： 允许跨域的 Header 列表。  **取值范围**： 不涉及
 
         :param allow_headers: The allow_headers of this CorsConfig.
         :type allow_headers: list[str]
@@ -144,7 +144,7 @@ class CorsConfig:
     def expose_headers(self):
         r"""Gets the expose_headers of this CorsConfig.
 
-        **参数解释**：允许暴露的Header列表。  **取值范围**：不涉及
+        **参数解释**： 允许暴露的Header列表。  **取值范围**： 不涉及
 
         :return: The expose_headers of this CorsConfig.
         :rtype: list[str]
@@ -155,7 +155,7 @@ class CorsConfig:
     def expose_headers(self, expose_headers):
         r"""Sets the expose_headers of this CorsConfig.
 
-        **参数解释**：允许暴露的Header列表。  **取值范围**：不涉及
+        **参数解释**： 允许暴露的Header列表。  **取值范围**： 不涉及
 
         :param expose_headers: The expose_headers of this CorsConfig.
         :type expose_headers: list[str]
@@ -166,7 +166,7 @@ class CorsConfig:
     def allow_credentials(self):
         r"""Gets the allow_credentials of this CorsConfig.
 
-        **参数解释**：是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
+        **参数解释**： 是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
 
         :return: The allow_credentials of this CorsConfig.
         :rtype: bool
@@ -177,7 +177,7 @@ class CorsConfig:
     def allow_credentials(self, allow_credentials):
         r"""Sets the allow_credentials of this CorsConfig.
 
-        **参数解释**：是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
+        **参数解释**： 是否允许携带凭证信息。  **取值范围**： - true：是。 - false：否。
 
         :param allow_credentials: The allow_credentials of this CorsConfig.
         :type allow_credentials: bool
@@ -188,7 +188,7 @@ class CorsConfig:
     def max_age(self):
         r"""Gets the max_age of this CorsConfig.
 
-        **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**：-1~172800
+        **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**： -1~172800
 
         :return: The max_age of this CorsConfig.
         :rtype: int
@@ -199,7 +199,7 @@ class CorsConfig:
     def max_age(self, max_age):
         r"""Sets the max_age of this CorsConfig.
 
-        **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**：-1~172800
+        **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **取值范围**： -1~172800
 
         :param max_age: The max_age of this CorsConfig.
         :type max_age: int

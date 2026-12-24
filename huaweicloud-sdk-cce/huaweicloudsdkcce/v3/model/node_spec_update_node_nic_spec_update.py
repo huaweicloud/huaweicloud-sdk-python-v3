@@ -15,29 +15,36 @@ class NodeSpecUpdateNodeNicSpecUpdate:
     sensitive_list = []
 
     openapi_types = {
-        'primary_nic': 'NodeSpecUpdateNodeNicSpecUpdatePrimaryNic'
+        'primary_nic': 'NodeSpecUpdateNodeNicSpecUpdatePrimaryNic',
+        'ext_nics': 'list[NicSpec]'
     }
 
     attribute_map = {
-        'primary_nic': 'primaryNic'
+        'primary_nic': 'primaryNic',
+        'ext_nics': 'extNics'
     }
 
-    def __init__(self, primary_nic=None):
+    def __init__(self, primary_nic=None, ext_nics=None):
         r"""NodeSpecUpdateNodeNicSpecUpdate
 
         The model defined in huaweicloud sdk
 
         :param primary_nic: 
         :type primary_nic: :class:`huaweicloudsdkcce.v3.NodeSpecUpdateNodeNicSpecUpdatePrimaryNic`
+        :param ext_nics: **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+        :type ext_nics: list[:class:`huaweicloudsdkcce.v3.NicSpec`]
         """
         
         
 
         self._primary_nic = None
+        self._ext_nics = None
         self.discriminator = None
 
         if primary_nic is not None:
             self.primary_nic = primary_nic
+        if ext_nics is not None:
+            self.ext_nics = ext_nics
 
     @property
     def primary_nic(self):
@@ -56,6 +63,28 @@ class NodeSpecUpdateNodeNicSpecUpdate:
         :type primary_nic: :class:`huaweicloudsdkcce.v3.NodeSpecUpdateNodeNicSpecUpdatePrimaryNic`
         """
         self._primary_nic = primary_nic
+
+    @property
+    def ext_nics(self):
+        r"""Gets the ext_nics of this NodeSpecUpdateNodeNicSpecUpdate.
+
+        **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+
+        :return: The ext_nics of this NodeSpecUpdateNodeNicSpecUpdate.
+        :rtype: list[:class:`huaweicloudsdkcce.v3.NicSpec`]
+        """
+        return self._ext_nics
+
+    @ext_nics.setter
+    def ext_nics(self, ext_nics):
+        r"""Sets the ext_nics of this NodeSpecUpdateNodeNicSpecUpdate.
+
+        **参数解释**： 扩展网卡。 **约束限制**： 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
+
+        :param ext_nics: The ext_nics of this NodeSpecUpdateNodeNicSpecUpdate.
+        :type ext_nics: list[:class:`huaweicloudsdkcce.v3.NicSpec`]
+        """
+        self._ext_nics = ext_nics
 
     def to_dict(self):
         result = {}

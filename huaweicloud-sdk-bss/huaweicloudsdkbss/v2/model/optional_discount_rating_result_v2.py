@@ -25,7 +25,8 @@ class OptionalDiscountRatingResultV2:
         'installment_official_website_amount': 'str',
         'installment_official_discount_amount': 'str',
         'installment_amount': 'str',
-        'installment_period_type': 'int'
+        'installment_period_type': 'int',
+        'segment_installment_amounts': 'list[SegmentInstallmentAmount]'
     }
 
     attribute_map = {
@@ -39,10 +40,11 @@ class OptionalDiscountRatingResultV2:
         'installment_official_website_amount': 'installment_official_website_amount',
         'installment_official_discount_amount': 'installment_official_discount_amount',
         'installment_amount': 'installment_amount',
-        'installment_period_type': 'installment_period_type'
+        'installment_period_type': 'installment_period_type',
+        'segment_installment_amounts': 'segment_installment_amounts'
     }
 
-    def __init__(self, discount_id=None, amount=None, official_website_amount=None, discount_amount=None, discount_type=None, discount_name=None, best_offer=None, installment_official_website_amount=None, installment_official_discount_amount=None, installment_amount=None, installment_period_type=None):
+    def __init__(self, discount_id=None, amount=None, official_website_amount=None, discount_amount=None, discount_type=None, discount_name=None, best_offer=None, installment_official_website_amount=None, installment_official_discount_amount=None, installment_amount=None, installment_period_type=None, segment_installment_amounts=None):
         r"""OptionalDiscountRatingResultV2
 
         The model defined in huaweicloud sdk
@@ -61,14 +63,16 @@ class OptionalDiscountRatingResultV2:
         :type discount_name: str
         :param best_offer: 是否为最优折扣。0：不是最优折扣，为缺省值。1：是最优折扣最优折扣：在商务折扣、伙伴折扣中选择（优惠金额最大的折扣为最优，优惠金额相等则按此顺序排优先级），促销折扣，折扣券不参与最优折扣的计算
         :type best_offer: int
-        :param installment_official_website_amount: 分期金额的官网价。单位为元
+        :param installment_official_website_amount: 固定分期价格场景下，分期金额的官网价。
         :type installment_official_website_amount: str
-        :param installment_official_discount_amount: 分期金额的折扣价。单位为元
+        :param installment_official_discount_amount: 固定分期价格场景下，分期金额的折扣价。
         :type installment_official_discount_amount: str
-        :param installment_amount: 分期金额的成交价。单位为元
+        :param installment_amount: 固定分期价格场景下，分期金额的成交价。
         :type installment_amount: str
         :param installment_period_type: 分期付款的周期类型。2：月
         :type installment_period_type: int
+        :param segment_installment_amounts: 不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+        :type segment_installment_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentAmount`]
         """
         
         
@@ -84,6 +88,7 @@ class OptionalDiscountRatingResultV2:
         self._installment_official_discount_amount = None
         self._installment_amount = None
         self._installment_period_type = None
+        self._segment_installment_amounts = None
         self.discriminator = None
 
         if discount_id is not None:
@@ -108,6 +113,8 @@ class OptionalDiscountRatingResultV2:
             self.installment_amount = installment_amount
         if installment_period_type is not None:
             self.installment_period_type = installment_period_type
+        if segment_installment_amounts is not None:
+            self.segment_installment_amounts = segment_installment_amounts
 
     @property
     def discount_id(self):
@@ -267,7 +274,7 @@ class OptionalDiscountRatingResultV2:
     def installment_official_website_amount(self):
         r"""Gets the installment_official_website_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的官网价。单位为元
+        固定分期价格场景下，分期金额的官网价。
 
         :return: The installment_official_website_amount of this OptionalDiscountRatingResultV2.
         :rtype: str
@@ -278,7 +285,7 @@ class OptionalDiscountRatingResultV2:
     def installment_official_website_amount(self, installment_official_website_amount):
         r"""Sets the installment_official_website_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的官网价。单位为元
+        固定分期价格场景下，分期金额的官网价。
 
         :param installment_official_website_amount: The installment_official_website_amount of this OptionalDiscountRatingResultV2.
         :type installment_official_website_amount: str
@@ -289,7 +296,7 @@ class OptionalDiscountRatingResultV2:
     def installment_official_discount_amount(self):
         r"""Gets the installment_official_discount_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的折扣价。单位为元
+        固定分期价格场景下，分期金额的折扣价。
 
         :return: The installment_official_discount_amount of this OptionalDiscountRatingResultV2.
         :rtype: str
@@ -300,7 +307,7 @@ class OptionalDiscountRatingResultV2:
     def installment_official_discount_amount(self, installment_official_discount_amount):
         r"""Sets the installment_official_discount_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的折扣价。单位为元
+        固定分期价格场景下，分期金额的折扣价。
 
         :param installment_official_discount_amount: The installment_official_discount_amount of this OptionalDiscountRatingResultV2.
         :type installment_official_discount_amount: str
@@ -311,7 +318,7 @@ class OptionalDiscountRatingResultV2:
     def installment_amount(self):
         r"""Gets the installment_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的成交价。单位为元
+        固定分期价格场景下，分期金额的成交价。
 
         :return: The installment_amount of this OptionalDiscountRatingResultV2.
         :rtype: str
@@ -322,7 +329,7 @@ class OptionalDiscountRatingResultV2:
     def installment_amount(self, installment_amount):
         r"""Sets the installment_amount of this OptionalDiscountRatingResultV2.
 
-        分期金额的成交价。单位为元
+        固定分期价格场景下，分期金额的成交价。
 
         :param installment_amount: The installment_amount of this OptionalDiscountRatingResultV2.
         :type installment_amount: str
@@ -350,6 +357,28 @@ class OptionalDiscountRatingResultV2:
         :type installment_period_type: int
         """
         self._installment_period_type = installment_period_type
+
+    @property
+    def segment_installment_amounts(self):
+        r"""Gets the segment_installment_amounts of this OptionalDiscountRatingResultV2.
+
+        不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+
+        :return: The segment_installment_amounts of this OptionalDiscountRatingResultV2.
+        :rtype: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentAmount`]
+        """
+        return self._segment_installment_amounts
+
+    @segment_installment_amounts.setter
+    def segment_installment_amounts(self, segment_installment_amounts):
+        r"""Sets the segment_installment_amounts of this OptionalDiscountRatingResultV2.
+
+        不固定分期价格场景下，分期金额信息，具体参见表SegmentInstallmentAmount。
+
+        :param segment_installment_amounts: The segment_installment_amounts of this OptionalDiscountRatingResultV2.
+        :type segment_installment_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentAmount`]
+        """
+        self._segment_installment_amounts = segment_installment_amounts
 
     def to_dict(self):
         result = {}

@@ -29,9 +29,9 @@ class ChangeLoadbalancerTagsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param action: **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+        :param action: **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
         :type action: str
-        :param tags: **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+        :param tags: **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
         :type tags: list[:class:`huaweicloudsdkelb.v3.ChangeResourceTagOption`]
         """
         
@@ -48,7 +48,7 @@ class ChangeLoadbalancerTagsRequestBody:
     def action(self):
         r"""Gets the action of this ChangeLoadbalancerTagsRequestBody.
 
-        **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+        **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
 
         :return: The action of this ChangeLoadbalancerTagsRequestBody.
         :rtype: str
@@ -59,7 +59,7 @@ class ChangeLoadbalancerTagsRequestBody:
     def action(self, action):
         r"""Sets the action of this ChangeLoadbalancerTagsRequestBody.
 
-        **参数解释**：操作类型。  **约束限制**：不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。
+        **参数解释**： 操作类型。  **约束限制**： 不涉及  **取值范围**： - create：创建标签。 - delete：删除标签。  **默认取值**： 不涉及。
 
         :param action: The action of this ChangeLoadbalancerTagsRequestBody.
         :type action: str
@@ -70,7 +70,7 @@ class ChangeLoadbalancerTagsRequestBody:
     def tags(self):
         r"""Gets the tags of this ChangeLoadbalancerTagsRequestBody.
 
-        **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+        **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
 
         :return: The tags of this ChangeLoadbalancerTagsRequestBody.
         :rtype: list[:class:`huaweicloudsdkelb.v3.ChangeResourceTagOption`]
@@ -81,7 +81,7 @@ class ChangeLoadbalancerTagsRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this ChangeLoadbalancerTagsRequestBody.
 
-        **参数解释**：要操作的标签列表。  **约束限制**：不涉及
+        **参数解释**： 要操作的标签列表。  **约束限制**： 不涉及
 
         :param tags: The tags of this ChangeLoadbalancerTagsRequestBody.
         :type tags: list[:class:`huaweicloudsdkelb.v3.ChangeResourceTagOption`]

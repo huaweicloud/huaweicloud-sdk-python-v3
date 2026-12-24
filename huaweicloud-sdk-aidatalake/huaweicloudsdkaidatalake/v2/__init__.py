@@ -389,6 +389,7 @@ from huaweicloudsdkaidatalake.v2.model.spark_driver_resource_spec import SparkDr
 from huaweicloudsdkaidatalake.v2.model.spark_executor_resource_spec import SparkExecutorResourceSpec
 from huaweicloudsdkaidatalake.v2.model.spark_jar_parameter import SparkJarParameter
 from huaweicloudsdkaidatalake.v2.model.spark_job_artifact import SparkJobArtifact
+from huaweicloudsdkaidatalake.v2.model.spark_job_error import SparkJobError
 from huaweicloudsdkaidatalake.v2.model.spark_job_image_config import SparkJobImageConfig
 from huaweicloudsdkaidatalake.v2.model.spark_job_label import SparkJobLabel
 from huaweicloudsdkaidatalake.v2.model.spark_job_metric_statistics import SparkJobMetricStatistics

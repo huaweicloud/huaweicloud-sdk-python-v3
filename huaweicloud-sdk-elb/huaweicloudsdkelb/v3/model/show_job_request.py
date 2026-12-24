@@ -27,7 +27,7 @@ class ShowJobRequest:
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：任务ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param job_id: **参数解释**： 任务ID。获取方式：调用创建异步任务（如复制负载均衡器、监听器等）接口后，从响应消息中获取。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type job_id: str
         """
         
@@ -42,7 +42,7 @@ class ShowJobRequest:
     def job_id(self):
         r"""Gets the job_id of this ShowJobRequest.
 
-        **参数解释**：任务ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 任务ID。获取方式：调用创建异步任务（如复制负载均衡器、监听器等）接口后，从响应消息中获取。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The job_id of this ShowJobRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class ShowJobRequest:
     def job_id(self, job_id):
         r"""Sets the job_id of this ShowJobRequest.
 
-        **参数解释**：任务ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 任务ID。获取方式：调用创建异步任务（如复制负载均衡器、监听器等）接口后，从响应消息中获取。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param job_id: The job_id of this ShowJobRequest.
         :type job_id: str

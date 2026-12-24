@@ -15,6 +15,7 @@ class ShowTaskInfoByIdRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'task_id': 'str',
         'merge_id': 'str',
         'job_id': 'str',
@@ -22,17 +23,20 @@ class ShowTaskInfoByIdRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'task_id': 'task_id',
         'merge_id': 'merge_id',
         'job_id': 'job_id',
         'operator': 'operator'
     }
 
-    def __init__(self, task_id=None, merge_id=None, job_id=None, operator=None):
+    def __init__(self, x_language=None, task_id=None, merge_id=None, job_id=None, operator=None):
         r"""ShowTaskInfoByIdRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param task_id: **参数解释：** 任务ID，即新建检查任务接口的返回值，每个代码检查任务及其下的分支任务、通过API创建的增量任务都有唯一的任务ID。即[[查询任务列表](https://support.huaweicloud.com/api-codecheck/ShowTasksList.html)](tag:hws)[[查询任务列表](https://support.huaweicloud.com/intl/zh-cn/api-codecheck/ShowTasksList.html)](tag:hws_hk)[查询任务列表](tag:hcs,hcs_sm)接口响应中的id字段。 **约束限制：** 不涉及。 **取值范围：** 长度为[1~32]个字符。 **默认取值：** 不涉及。
         :type task_id: str
         :param merge_id: **参数解释：** 合并请求ID。 **约束限制：** 不涉及。 **取值范围：** 长度为[1~128]个字符。 **默认取值：** 不涉及。
@@ -45,12 +49,15 @@ class ShowTaskInfoByIdRequest:
         
         
 
+        self._x_language = None
         self._task_id = None
         self._merge_id = None
         self._job_id = None
         self._operator = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.task_id = task_id
         if merge_id is not None:
             self.merge_id = merge_id
@@ -58,6 +65,28 @@ class ShowTaskInfoByIdRequest:
             self.job_id = job_id
         if operator is not None:
             self.operator = operator
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ShowTaskInfoByIdRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ShowTaskInfoByIdRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ShowTaskInfoByIdRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ShowTaskInfoByIdRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def task_id(self):

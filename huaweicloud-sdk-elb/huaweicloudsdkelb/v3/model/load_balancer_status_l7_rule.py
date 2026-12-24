@@ -31,11 +31,11 @@ class LoadBalancerStatusL7Rule:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：L7转发规则ID。  **取值范围**：不涉及
+        :param id: **参数解释**： L7转发规则ID。  **取值范围**： 不涉及
         :type id: str
-        :param type: **参数解释**：匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
+        :param type: **参数解释**： 匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
         :type type: str
-        :param provisioning_status: **参数解释**：转发规则的配置状态。  **取值范围**： - ACTIVE：使用中，默认值。 - ERROR：当前规则所属策略与同一监听器下的其他策略存在相同的规则配置。
+        :param provisioning_status: **参数解释**： 转发规则的配置状态。该字段已无效，返回值固定为ACTIVE。  **取值范围**： - ACTIVE：使用中，默认值。
         :type provisioning_status: str
         """
         
@@ -54,7 +54,7 @@ class LoadBalancerStatusL7Rule:
     def id(self):
         r"""Gets the id of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：L7转发规则ID。  **取值范围**：不涉及
+        **参数解释**： L7转发规则ID。  **取值范围**： 不涉及
 
         :return: The id of this LoadBalancerStatusL7Rule.
         :rtype: str
@@ -65,7 +65,7 @@ class LoadBalancerStatusL7Rule:
     def id(self, id):
         r"""Sets the id of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：L7转发规则ID。  **取值范围**：不涉及
+        **参数解释**： L7转发规则ID。  **取值范围**： 不涉及
 
         :param id: The id of this LoadBalancerStatusL7Rule.
         :type id: str
@@ -76,7 +76,7 @@ class LoadBalancerStatusL7Rule:
     def type(self):
         r"""Gets the type of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
+        **参数解释**： 匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
 
         :return: The type of this LoadBalancerStatusL7Rule.
         :rtype: str
@@ -87,7 +87,7 @@ class LoadBalancerStatusL7Rule:
     def type(self, type):
         r"""Sets the type of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
+        **参数解释**： 匹配内容类型。  **取值范围**： - HOST_NAME：域名匹配。 - PATH：URL路径匹配。
 
         :param type: The type of this LoadBalancerStatusL7Rule.
         :type type: str
@@ -98,7 +98,7 @@ class LoadBalancerStatusL7Rule:
     def provisioning_status(self):
         r"""Gets the provisioning_status of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：转发规则的配置状态。  **取值范围**： - ACTIVE：使用中，默认值。 - ERROR：当前规则所属策略与同一监听器下的其他策略存在相同的规则配置。
+        **参数解释**： 转发规则的配置状态。该字段已无效，返回值固定为ACTIVE。  **取值范围**： - ACTIVE：使用中，默认值。
 
         :return: The provisioning_status of this LoadBalancerStatusL7Rule.
         :rtype: str
@@ -109,7 +109,7 @@ class LoadBalancerStatusL7Rule:
     def provisioning_status(self, provisioning_status):
         r"""Sets the provisioning_status of this LoadBalancerStatusL7Rule.
 
-        **参数解释**：转发规则的配置状态。  **取值范围**： - ACTIVE：使用中，默认值。 - ERROR：当前规则所属策略与同一监听器下的其他策略存在相同的规则配置。
+        **参数解释**： 转发规则的配置状态。该字段已无效，返回值固定为ACTIVE。  **取值范围**： - ACTIVE：使用中，默认值。
 
         :param provisioning_status: The provisioning_status of this LoadBalancerStatusL7Rule.
         :type provisioning_status: str

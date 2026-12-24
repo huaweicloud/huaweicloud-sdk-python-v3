@@ -27,7 +27,7 @@ class DeleteIpGroupRequest:
 
         The model defined in huaweicloud sdk
 
-        :param ipgroup_id: **参数解释**：IP地址组的ID。
+        :param ipgroup_id: **参数解释**： IP地址组的ID。  **约束限制**： 不涉及。  **取值范围**： 不涉及。  **默认取值**： 不涉及。
         :type ipgroup_id: str
         """
         
@@ -42,7 +42,7 @@ class DeleteIpGroupRequest:
     def ipgroup_id(self):
         r"""Gets the ipgroup_id of this DeleteIpGroupRequest.
 
-        **参数解释**：IP地址组的ID。
+        **参数解释**： IP地址组的ID。  **约束限制**： 不涉及。  **取值范围**： 不涉及。  **默认取值**： 不涉及。
 
         :return: The ipgroup_id of this DeleteIpGroupRequest.
         :rtype: str
@@ -53,7 +53,7 @@ class DeleteIpGroupRequest:
     def ipgroup_id(self, ipgroup_id):
         r"""Sets the ipgroup_id of this DeleteIpGroupRequest.
 
-        **参数解释**：IP地址组的ID。
+        **参数解释**： IP地址组的ID。  **约束限制**： 不涉及。  **取值范围**： 不涉及。  **默认取值**： 不涉及。
 
         :param ipgroup_id: The ipgroup_id of this DeleteIpGroupRequest.
         :type ipgroup_id: str

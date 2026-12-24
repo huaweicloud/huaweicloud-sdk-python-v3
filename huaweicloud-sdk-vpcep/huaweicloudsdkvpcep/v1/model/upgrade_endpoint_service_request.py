@@ -15,28 +15,35 @@ class UpgradeEndpointServiceRequest:
     sensitive_list = []
 
     openapi_types = {
-        'vpc_endpoint_service_id': 'str'
+        'vpc_endpoint_service_id': 'str',
+        'body': 'UpgradeEndpointServiceRequestBody'
     }
 
     attribute_map = {
-        'vpc_endpoint_service_id': 'vpc_endpoint_service_id'
+        'vpc_endpoint_service_id': 'vpc_endpoint_service_id',
+        'body': 'body'
     }
 
-    def __init__(self, vpc_endpoint_service_id=None):
+    def __init__(self, vpc_endpoint_service_id=None, body=None):
         r"""UpgradeEndpointServiceRequest
 
         The model defined in huaweicloud sdk
 
         :param vpc_endpoint_service_id: 终端节点服务的ID。
         :type vpc_endpoint_service_id: str
+        :param body: Body of the UpgradeEndpointServiceRequest
+        :type body: :class:`huaweicloudsdkvpcep.v1.UpgradeEndpointServiceRequestBody`
         """
         
         
 
         self._vpc_endpoint_service_id = None
+        self._body = None
         self.discriminator = None
 
         self.vpc_endpoint_service_id = vpc_endpoint_service_id
+        if body is not None:
+            self.body = body
 
     @property
     def vpc_endpoint_service_id(self):
@@ -59,6 +66,24 @@ class UpgradeEndpointServiceRequest:
         :type vpc_endpoint_service_id: str
         """
         self._vpc_endpoint_service_id = vpc_endpoint_service_id
+
+    @property
+    def body(self):
+        r"""Gets the body of this UpgradeEndpointServiceRequest.
+
+        :return: The body of this UpgradeEndpointServiceRequest.
+        :rtype: :class:`huaweicloudsdkvpcep.v1.UpgradeEndpointServiceRequestBody`
+        """
+        return self._body
+
+    @body.setter
+    def body(self, body):
+        r"""Sets the body of this UpgradeEndpointServiceRequest.
+
+        :param body: The body of this UpgradeEndpointServiceRequest.
+        :type body: :class:`huaweicloudsdkvpcep.v1.UpgradeEndpointServiceRequestBody`
+        """
+        self._body = body
 
     def to_dict(self):
         result = {}

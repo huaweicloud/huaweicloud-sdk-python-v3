@@ -37,17 +37,17 @@ class LoadBalancerStatus:
 
         The model defined in huaweicloud sdk
 
-        :param name: **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        :param name: **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
         :type name: str
-        :param provisioning_status: **参数解释**：负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
+        :param provisioning_status: **参数解释**： 负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
         :type provisioning_status: str
         :param listeners: **参数解释**：负载均衡器关联的所有监听器的状态信息。
         :type listeners: list[:class:`huaweicloudsdkelb.v3.LoadBalancerStatusListener`]
         :param pools: **参数解释**：负载均衡器关联的所有后端服务器组的状态信息。
         :type pools: list[:class:`huaweicloudsdkelb.v3.LoadBalancerStatusPool`]
-        :param id: **参数解释**：负载均衡器ID。  **取值范围**：不涉及
+        :param id: **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
         :type id: str
-        :param operating_status: **参数解释**：负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  &gt; DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
+        :param operating_status: **参数解释**： 负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  &gt; DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
         :type operating_status: str
         """
         
@@ -72,7 +72,7 @@ class LoadBalancerStatus:
     def name(self):
         r"""Gets the name of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
 
         :return: The name of this LoadBalancerStatus.
         :rtype: str
@@ -83,7 +83,7 @@ class LoadBalancerStatus:
     def name(self, name):
         r"""Sets the name of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器名称。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器名称。  **取值范围**： 不涉及
 
         :param name: The name of this LoadBalancerStatus.
         :type name: str
@@ -94,7 +94,7 @@ class LoadBalancerStatus:
     def provisioning_status(self):
         r"""Gets the provisioning_status of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
+        **参数解释**： 负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
 
         :return: The provisioning_status of this LoadBalancerStatus.
         :rtype: str
@@ -105,7 +105,7 @@ class LoadBalancerStatus:
     def provisioning_status(self, provisioning_status):
         r"""Sets the provisioning_status of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
+        **参数解释**： 负载均衡器的配置状态。  **取值范围**： - ACTIVE：使用中。 - PENDING_DELETE：删除中。
 
         :param provisioning_status: The provisioning_status of this LoadBalancerStatus.
         :type provisioning_status: str
@@ -160,7 +160,7 @@ class LoadBalancerStatus:
     def id(self):
         r"""Gets the id of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器ID。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
 
         :return: The id of this LoadBalancerStatus.
         :rtype: str
@@ -171,7 +171,7 @@ class LoadBalancerStatus:
     def id(self, id):
         r"""Sets the id of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器ID。  **取值范围**：不涉及
+        **参数解释**： 负载均衡器ID。  **取值范围**： 不涉及
 
         :param id: The id of this LoadBalancerStatus.
         :type id: str
@@ -182,7 +182,7 @@ class LoadBalancerStatus:
     def operating_status(self):
         r"""Gets the operating_status of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  > DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
+        **参数解释**： 负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  > DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
 
         :return: The operating_status of this LoadBalancerStatus.
         :rtype: str
@@ -193,7 +193,7 @@ class LoadBalancerStatus:
     def operating_status(self, operating_status):
         r"""Sets the operating_status of this LoadBalancerStatus.
 
-        **参数解释**：负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  > DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
+        **参数解释**： 负载均衡器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示负载均衡器正常运行。 - FROZEN：已冻结。 - DEGRADED：负载均衡器下存在member的operating_status为OFFLINE时返回这个状态。 - DISABLED：负载均衡器的admin_state_up属性值为false。  > DEGRADED和DISABLED状态仅在当前接口中返回，查询负载均衡器详情等其他接口不会返回这两个状态值。
 
         :param operating_status: The operating_status of this LoadBalancerStatus.
         :type operating_status: str

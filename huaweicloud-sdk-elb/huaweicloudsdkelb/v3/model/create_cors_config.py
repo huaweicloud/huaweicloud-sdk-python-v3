@@ -37,17 +37,17 @@ class CreateCorsConfig:
 
         The model defined in huaweicloud sdk
 
-        :param allow_origin: **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **默认取值**：不涉及
+        :param allow_origin: **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
         :type allow_origin: list[str]
-        :param allow_methods: **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param allow_methods: **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
         :type allow_methods: list[str]
-        :param allow_headers: **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param allow_headers: **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
         :type allow_headers: list[str]
-        :param expose_headers: **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param expose_headers: **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
         :type expose_headers: list[str]
-        :param allow_credentials: **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
+        :param allow_credentials: **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
         :type allow_credentials: bool
-        :param max_age: **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+        :param max_age: **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
         :type max_age: int
         """
         
@@ -78,7 +78,7 @@ class CreateCorsConfig:
     def allow_origin(self):
         r"""Gets the allow_origin of this CreateCorsConfig.
 
-        **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **默认取值**：不涉及
+        **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
 
         :return: The allow_origin of this CreateCorsConfig.
         :rtype: list[str]
@@ -89,7 +89,7 @@ class CreateCorsConfig:
     def allow_origin(self, allow_origin):
         r"""Sets the allow_origin of this CreateCorsConfig.
 
-        **参数解释**：允许的访问来源列表。  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**：单个列表项的取值 - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **默认取值**：不涉及
+        **参数解释**： 允许的访问来源列表。单个列表项的取值： - 通配符（*），表示匹配所有来源。 - 除通配符外，其他值只能是以http://或者https://开头（小写），后面加域名。可以是具体域名或一级泛域名，可以包含端口或不包含端口。例：http://*.test.abc.example.com:80  **约束限制**： - 若配置了通配符（*），则不能配其他值。 - 不支持IP地址。 - 不能配置重复的值。  **取值范围**： 不涉及。  **默认取值**： 不涉及
 
         :param allow_origin: The allow_origin of this CreateCorsConfig.
         :type allow_origin: list[str]
@@ -100,7 +100,7 @@ class CreateCorsConfig:
     def allow_methods(self):
         r"""Gets the allow_methods of this CreateCorsConfig.
 
-        **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
 
         :return: The allow_methods of this CreateCorsConfig.
         :rtype: list[str]
@@ -111,7 +111,7 @@ class CreateCorsConfig:
     def allow_methods(self, allow_methods):
         r"""Sets the allow_methods of this CreateCorsConfig.
 
-        **参数解释**：选择跨域访问时允许的 HTTP 方法。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 选择跨域访问时允许的 HTTP 方法。数组元素为HTTP方法。  **约束限制**： 元素不允许重复，不能为空。  **取值范围**： GET、POST、PUT、DELETE、HEAD、OPTIONS、PATCH。  **默认取值**： 不涉及
 
         :param allow_methods: The allow_methods of this CreateCorsConfig.
         :type allow_methods: list[str]
@@ -122,7 +122,7 @@ class CreateCorsConfig:
     def allow_headers(self):
         r"""Gets the allow_headers of this CreateCorsConfig.
 
-        **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
 
         :return: The allow_headers of this CreateCorsConfig.
         :rtype: list[str]
@@ -133,7 +133,7 @@ class CreateCorsConfig:
     def allow_headers(self, allow_headers):
         r"""Sets the allow_headers of this CreateCorsConfig.
 
-        **参数解释**：允许跨域的 Header 列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 允许跨域的 Header 列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
 
         :param allow_headers: The allow_headers of this CreateCorsConfig.
         :type allow_headers: list[str]
@@ -144,7 +144,7 @@ class CreateCorsConfig:
     def expose_headers(self):
         r"""Gets the expose_headers of this CreateCorsConfig.
 
-        **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
 
         :return: The expose_headers of this CreateCorsConfig.
         :rtype: list[str]
@@ -155,7 +155,7 @@ class CreateCorsConfig:
     def expose_headers(self, expose_headers):
         r"""Sets the expose_headers of this CreateCorsConfig.
 
-        **参数解释**：允许暴露的Header列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 允许暴露的Header列表。数组元素为Header名称。  **约束限制**： 元素不允许重复，通配符（*）不能与其他Header名称同时传入。数组元素个数不超过32个。  **取值范围**： 仅支持通配符（*）或单个Header名称；单个Header名称只能包含大小写字母、数字、下划线（_）和中划线（-），不能以下划线或中划线开头或结尾，最大长度限制为128个字符。  **默认取值**： 不涉及
 
         :param expose_headers: The expose_headers of this CreateCorsConfig.
         :type expose_headers: list[str]
@@ -166,7 +166,7 @@ class CreateCorsConfig:
     def allow_credentials(self):
         r"""Gets the allow_credentials of this CreateCorsConfig.
 
-        **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
+        **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
 
         :return: The allow_credentials of this CreateCorsConfig.
         :rtype: bool
@@ -177,7 +177,7 @@ class CreateCorsConfig:
     def allow_credentials(self, allow_credentials):
         r"""Sets the allow_credentials of this CreateCorsConfig.
 
-        **参数解释**：是否允许携带凭证信息。  **约束限制**：不涉及  **取值范围**：true 是，false 否。  **默认取值**：不涉及
+        **参数解释**： 是否允许携带凭证信息。  **约束限制**： 不涉及  **取值范围**： true 是，false 否。  **默认取值**： 不涉及
 
         :param allow_credentials: The allow_credentials of this CreateCorsConfig.
         :type allow_credentials: bool
@@ -188,7 +188,7 @@ class CreateCorsConfig:
     def max_age(self):
         r"""Gets the max_age of this CreateCorsConfig.
 
-        **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+        **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
 
         :return: The max_age of this CreateCorsConfig.
         :rtype: int
@@ -199,7 +199,7 @@ class CreateCorsConfig:
     def max_age(self, max_age):
         r"""Sets the max_age of this CreateCorsConfig.
 
-        **参数解释**：预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**：不涉及  **取值范围**：-1~172800  **默认取值**：不涉及
+        **参数解释**： 预检请求在浏览器的最大缓存时间，单位：秒。  **约束限制**： 不涉及  **取值范围**： -1~172800  **默认取值**： 不涉及
 
         :param max_age: The max_age of this CreateCorsConfig.
         :type max_age: int

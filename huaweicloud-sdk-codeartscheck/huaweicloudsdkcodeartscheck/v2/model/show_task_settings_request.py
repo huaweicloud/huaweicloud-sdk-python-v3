@@ -15,6 +15,7 @@ class ShowTaskSettingsRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'project_id': 'str',
         'task_id': 'str',
         'offset': 'int',
@@ -22,17 +23,20 @@ class ShowTaskSettingsRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'project_id': 'project_id',
         'task_id': 'task_id',
         'offset': 'offset',
         'limit': 'limit'
     }
 
-    def __init__(self, project_id=None, task_id=None, offset=None, limit=None):
+    def __init__(self, x_language=None, project_id=None, task_id=None, offset=None, limit=None):
         r"""ShowTaskSettingsRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param project_id: 项目ID
         :type project_id: str
         :param task_id: 任务ID
@@ -45,18 +49,43 @@ class ShowTaskSettingsRequest:
         
         
 
+        self._x_language = None
         self._project_id = None
         self._task_id = None
         self._offset = None
         self._limit = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         self.project_id = project_id
         self.task_id = task_id
         if offset is not None:
             self.offset = offset
         if limit is not None:
             self.limit = limit
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ShowTaskSettingsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ShowTaskSettingsRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ShowTaskSettingsRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ShowTaskSettingsRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def project_id(self):

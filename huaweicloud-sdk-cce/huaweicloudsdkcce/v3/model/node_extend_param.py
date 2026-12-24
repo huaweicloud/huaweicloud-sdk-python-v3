@@ -30,6 +30,7 @@ class NodeExtendParam:
         'alpha_cce_pre_install': 'str',
         'alpha_cce_post_install': 'str',
         'alpha_cce_node_image_id': 'str',
+        'enabled_ces_monitoring': 'bool',
         'charging_mode': 'int',
         'market_type': 'str',
         'spot_price': 'str',
@@ -63,6 +64,7 @@ class NodeExtendParam:
         'alpha_cce_pre_install': 'alpha.cce/preInstall',
         'alpha_cce_post_install': 'alpha.cce/postInstall',
         'alpha_cce_node_image_id': 'alpha.cce/NodeImageID',
+        'enabled_ces_monitoring': 'enabledCESMonitoring',
         'charging_mode': 'chargingMode',
         'market_type': 'marketType',
         'spot_price': 'spotPrice',
@@ -80,7 +82,7 @@ class NodeExtendParam:
         'server_metadata_http_tokens': 'serverMetadataHttpTokens'
     }
 
-    def __init__(self, ecsperformancetype=None, order_id=None, product_id=None, max_pods=None, period_type=None, period_num=None, is_auto_renew=None, is_auto_pay=None, docker_lvm_config_override=None, docker_base_size=None, container_base_size=None, public_key=None, alpha_cce_pre_install=None, alpha_cce_post_install=None, alpha_cce_node_image_id=None, charging_mode=None, market_type=None, spot_price=None, agency_name=None, kube_reserved_mem=None, system_reserved_mem=None, kube_reserved_cpu=None, system_reserved_cpu=None, kube_reserved_pid=None, system_reserved_pid=None, kube_reserved_storage=None, system_reserved_storage=None, init_node_password=None, security_reinforcement_type=None, server_metadata_http_tokens=None):
+    def __init__(self, ecsperformancetype=None, order_id=None, product_id=None, max_pods=None, period_type=None, period_num=None, is_auto_renew=None, is_auto_pay=None, docker_lvm_config_override=None, docker_base_size=None, container_base_size=None, public_key=None, alpha_cce_pre_install=None, alpha_cce_post_install=None, alpha_cce_node_image_id=None, enabled_ces_monitoring=None, charging_mode=None, market_type=None, spot_price=None, agency_name=None, kube_reserved_mem=None, system_reserved_mem=None, kube_reserved_cpu=None, system_reserved_cpu=None, kube_reserved_pid=None, system_reserved_pid=None, kube_reserved_storage=None, system_reserved_storage=None, init_node_password=None, security_reinforcement_type=None, server_metadata_http_tokens=None):
         r"""NodeExtendParam
 
         The model defined in huaweicloud sdk
@@ -115,6 +117,8 @@ class NodeExtendParam:
         :type alpha_cce_post_install: str
         :param alpha_cce_node_image_id: **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时使用此参数。 **约束限制**： 不涉及 [&gt; - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
         :type alpha_cce_node_image_id: str
+        :param enabled_ces_monitoring: **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+        :type enabled_ces_monitoring: bool
         :param charging_mode: 节点的计费模式。已废弃，请使用NodeSpec中的billingMode字段。 
         :type charging_mode: int
         :param market_type: **参数解释**： 创建竞价实例时，需指定该参数的值为“spot”。 **约束限制**： 仅当billingMode&#x3D;0时此参数生效 **取值范围**： 不涉及 **默认取值**： 不涉及
@@ -164,6 +168,7 @@ class NodeExtendParam:
         self._alpha_cce_pre_install = None
         self._alpha_cce_post_install = None
         self._alpha_cce_node_image_id = None
+        self._enabled_ces_monitoring = None
         self._charging_mode = None
         self._market_type = None
         self._spot_price = None
@@ -211,6 +216,8 @@ class NodeExtendParam:
             self.alpha_cce_post_install = alpha_cce_post_install
         if alpha_cce_node_image_id is not None:
             self.alpha_cce_node_image_id = alpha_cce_node_image_id
+        if enabled_ces_monitoring is not None:
+            self.enabled_ces_monitoring = enabled_ces_monitoring
         if charging_mode is not None:
             self.charging_mode = charging_mode
         if market_type is not None:
@@ -571,6 +578,28 @@ class NodeExtendParam:
         :type alpha_cce_node_image_id: str
         """
         self._alpha_cce_node_image_id = alpha_cce_node_image_id
+
+    @property
+    def enabled_ces_monitoring(self):
+        r"""Gets the enabled_ces_monitoring of this NodeExtendParam.
+
+        **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+
+        :return: The enabled_ces_monitoring of this NodeExtendParam.
+        :rtype: bool
+        """
+        return self._enabled_ces_monitoring
+
+    @enabled_ces_monitoring.setter
+    def enabled_ces_monitoring(self, enabled_ces_monitoring):
+        r"""Sets the enabled_ces_monitoring of this NodeExtendParam.
+
+        **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+
+        :param enabled_ces_monitoring: The enabled_ces_monitoring of this NodeExtendParam.
+        :type enabled_ces_monitoring: bool
+        """
+        self._enabled_ces_monitoring = enabled_ces_monitoring
 
     @property
     def charging_mode(self):

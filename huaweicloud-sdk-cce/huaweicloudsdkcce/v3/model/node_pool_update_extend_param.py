@@ -20,7 +20,8 @@ class NodePoolUpdateExtendParam:
         'alpha_cce_post_install': 'str',
         'spot_price': 'str',
         'security_reinforcement_type': 'str',
-        'alpha_cce_node_image_id': 'str'
+        'alpha_cce_node_image_id': 'str',
+        'enabled_ces_monitoring': 'bool'
     }
 
     attribute_map = {
@@ -29,10 +30,11 @@ class NodePoolUpdateExtendParam:
         'alpha_cce_post_install': 'alpha.cce/postInstall',
         'spot_price': 'spotPrice',
         'security_reinforcement_type': 'securityReinforcementType',
-        'alpha_cce_node_image_id': 'alpha.cce/NodeImageID'
+        'alpha_cce_node_image_id': 'alpha.cce/NodeImageID',
+        'enabled_ces_monitoring': 'enabledCESMonitoring'
     }
 
-    def __init__(self, agency_name=None, alpha_cce_pre_install=None, alpha_cce_post_install=None, spot_price=None, security_reinforcement_type=None, alpha_cce_node_image_id=None):
+    def __init__(self, agency_name=None, alpha_cce_pre_install=None, alpha_cce_post_install=None, spot_price=None, security_reinforcement_type=None, alpha_cce_node_image_id=None, enabled_ces_monitoring=None):
         r"""NodePoolUpdateExtendParam
 
         The model defined in huaweicloud sdk
@@ -49,6 +51,8 @@ class NodePoolUpdateExtendParam:
         :type security_reinforcement_type: str
         :param alpha_cce_node_image_id: **参数解释**： 节点自定义镜像ID，从IMS控制台获取，需要使用自定义镜像时用此参数。 **约束限制**： 不涉及 [&gt; - 若指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
         :type alpha_cce_node_image_id: str
+        :param enabled_ces_monitoring: **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+        :type enabled_ces_monitoring: bool
         """
         
         
@@ -59,6 +63,7 @@ class NodePoolUpdateExtendParam:
         self._spot_price = None
         self._security_reinforcement_type = None
         self._alpha_cce_node_image_id = None
+        self._enabled_ces_monitoring = None
         self.discriminator = None
 
         if agency_name is not None:
@@ -73,6 +78,8 @@ class NodePoolUpdateExtendParam:
             self.security_reinforcement_type = security_reinforcement_type
         if alpha_cce_node_image_id is not None:
             self.alpha_cce_node_image_id = alpha_cce_node_image_id
+        if enabled_ces_monitoring is not None:
+            self.enabled_ces_monitoring = enabled_ces_monitoring
 
     @property
     def agency_name(self):
@@ -205,6 +212,28 @@ class NodePoolUpdateExtendParam:
         :type alpha_cce_node_image_id: str
         """
         self._alpha_cce_node_image_id = alpha_cce_node_image_id
+
+    @property
+    def enabled_ces_monitoring(self):
+        r"""Gets the enabled_ces_monitoring of this NodePoolUpdateExtendParam.
+
+        **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+
+        :return: The enabled_ces_monitoring of this NodePoolUpdateExtendParam.
+        :rtype: bool
+        """
+        return self._enabled_ces_monitoring
+
+    @enabled_ces_monitoring.setter
+    def enabled_ces_monitoring(self, enabled_ces_monitoring):
+        r"""Sets the enabled_ces_monitoring of this NodePoolUpdateExtendParam.
+
+        **参数解释**： 是否开启云监控（CES）。开启后，节点安装完成时将自动安装 CES Agent，用户可在 CES 控制台查看主机监控指标和告警。  **约束限制**： - 该配置仅在镜像已内置 UniAgent 时生效。部分公共镜像已内置，[例如 Huawei Cloud EulerOS 2.0、Ubuntu 22.04 等，](tag:hws,hws_hk)私有镜像需用户自行内置。 - 更新节点池时，该配置仅对新扩容的节点生效；存量节点需通过重置或滚动升级方式生效。  **取值范围**： - true：开启 CES 监控 - false：关闭 CES 监控  **默认取值**： false
+
+        :param enabled_ces_monitoring: The enabled_ces_monitoring of this NodePoolUpdateExtendParam.
+        :type enabled_ces_monitoring: bool
+        """
+        self._enabled_ces_monitoring = enabled_ces_monitoring
 
     def to_dict(self):
         result = {}

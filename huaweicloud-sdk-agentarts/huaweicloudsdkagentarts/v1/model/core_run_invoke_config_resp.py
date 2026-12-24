@@ -39,7 +39,7 @@ class CoreRunInvokeConfigResp:
         :type protocol: str
         :param file_transfer_config: 
         :type file_transfer_config: :class:`huaweicloudsdkagentarts.v1.CoreRunFileTransferConfig`
-        :param url_match_type: **参数解释**: 智能体运行时调用URL的匹配模式。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH 
+        :param url_match_type: **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
         :type url_match_type: str
         """
         
@@ -126,7 +126,7 @@ class CoreRunInvokeConfigResp:
     def url_match_type(self):
         r"""Gets the url_match_type of this CoreRunInvokeConfigResp.
 
-        **参数解释**: 智能体运行时调用URL的匹配模式。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH 
+        **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
 
         :return: The url_match_type of this CoreRunInvokeConfigResp.
         :rtype: str
@@ -137,7 +137,7 @@ class CoreRunInvokeConfigResp:
     def url_match_type(self, url_match_type):
         r"""Sets the url_match_type of this CoreRunInvokeConfigResp.
 
-        **参数解释**: 智能体运行时调用URL的匹配模式。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH 
+        **参数解释**: 智能体运行时调用URL的匹配模式。 **约束限制**: 不涉及。 **取值范围**: - ACCURATE_MATCH - PREFIX_MATCH **默认值**: ACCURATE_MATCH 
 
         :param url_match_type: The url_match_type of this CoreRunInvokeConfigResp.
         :type url_match_type: str

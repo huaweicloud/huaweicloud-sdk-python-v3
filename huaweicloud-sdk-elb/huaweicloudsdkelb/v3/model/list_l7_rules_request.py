@@ -51,31 +51,31 @@ class ListL7RulesRequest:
 
         The model defined in huaweicloud sdk
 
-        :param l7policy_id: **参数解释**：策略ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param l7policy_id: **参数解释**： 七层转发策略ID，用于唯一标识一个L7转发策略。获取方式请参见[查询转发策略列表](ListL7Policies.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type l7policy_id: str
-        :param limit: **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        :param limit: **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
         :type limit: int
-        :param marker: **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        :param marker: **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type marker: str
-        :param page_reverse: **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse&#x3D;true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        :param page_reverse: **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse&#x3D;true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
         :type page_reverse: bool
-        :param id: **参数解释**：转发规则ID。 支持多值查询，查询条件格式：*id&#x3D;xxx&amp;id&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param id: **参数解释**： 转发规则ID。 支持多值查询，查询条件格式：*id&#x3D;xxx&amp;id&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type id: list[str]
-        :param compare_type: **参数解释**：转发匹配方式。 支持多值查询，查询条件格式：*compare_type&#x3D;xxx&amp;compare_type&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**：不涉及
+        :param compare_type: **参数解释**： 转发匹配方式。 支持多值查询，查询条件格式：*compare_type&#x3D;xxx&amp;compare_type&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**： 不涉及
         :type compare_type: list[str]
-        :param provisioning_status: **参数解释**：转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status&#x3D;xxx&amp;provisioning_status&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**：不涉及
+        :param provisioning_status: **参数解释**： 转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status&#x3D;xxx&amp;provisioning_status&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**： 不涉及
         :type provisioning_status: list[str]
-        :param invert: **参数解释**：是否反向匹配。  **约束限制**：不涉及  **取值范围**：false  **默认取值**：不涉及
+        :param invert: **参数解释**： 是否反向匹配。当前仅支持false。  **约束限制**： 不涉及  **取值范围**： true：反向匹配；false：不反向匹配  **默认取值**： 不涉及
         :type invert: bool
-        :param admin_state_up: **参数解释**：转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param admin_state_up: **参数解释**： 转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type admin_state_up: bool
-        :param value: **参数解释**：匹配内容的值。 支持多值查询，查询条件格式：*value&#x3D;xxx&amp;value&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param value: **参数解释**： 匹配内容的值。 支持多值查询，查询条件格式：*value&#x3D;xxx&amp;value&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type value: list[str]
-        :param key: **参数解释**：匹配内容的键值，用于标识规则。 支持多值查询，查询条件格式：*key&#x3D;xxx&amp;key&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param key: **参数解释**： 匹配内容的键，用于标识规则。 支持多值查询，查询条件格式：*key&#x3D;xxx&amp;key&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type key: list[str]
-        :param type: **参数解释**：匹配类别。 支持多值查询，查询条件格式：*type&#x3D;xxx&amp;type&#x3D;xxx*。  **约束限制**：不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**：不涉及
+        :param type: **参数解释**： 匹配类别。 支持多值查询，查询条件格式：*type&#x3D;xxx&amp;type&#x3D;xxx*。  **约束限制**： 不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**： 不涉及
         :type type: list[str]
-        :param enterprise_project_id: **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id&#x3D;xxx&amp;enterprise_project_id&#x3D;xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        :param enterprise_project_id: **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id&#x3D;xxx&amp;enterprise_project_id&#x3D;xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
         :type enterprise_project_id: list[str]
         """
         
@@ -126,7 +126,7 @@ class ListL7RulesRequest:
     def l7policy_id(self):
         r"""Gets the l7policy_id of this ListL7RulesRequest.
 
-        **参数解释**：策略ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 七层转发策略ID，用于唯一标识一个L7转发策略。获取方式请参见[查询转发策略列表](ListL7Policies.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The l7policy_id of this ListL7RulesRequest.
         :rtype: str
@@ -137,7 +137,7 @@ class ListL7RulesRequest:
     def l7policy_id(self, l7policy_id):
         r"""Sets the l7policy_id of this ListL7RulesRequest.
 
-        **参数解释**：策略ID。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 七层转发策略ID，用于唯一标识一个L7转发策略。获取方式请参见[查询转发策略列表](ListL7Policies.xml)。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param l7policy_id: The l7policy_id of this ListL7RulesRequest.
         :type l7policy_id: str
@@ -148,7 +148,7 @@ class ListL7RulesRequest:
     def limit(self):
         r"""Gets the limit of this ListL7RulesRequest.
 
-        **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
 
         :return: The limit of this ListL7RulesRequest.
         :rtype: int
@@ -159,7 +159,7 @@ class ListL7RulesRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListL7RulesRequest.
 
-        **参数解释**：每页返回的个数。  **约束限制**：不涉及  **取值范围**：0-2000  **默认取值**：2000
+        **参数解释**： 每页返回的个数。  **约束限制**： 不涉及  **取值范围**： 0-2000  **默认取值**： 2000
 
         :param limit: The limit of this ListL7RulesRequest.
         :type limit: int
@@ -170,7 +170,7 @@ class ListL7RulesRequest:
     def marker(self):
         r"""Gets the marker of this ListL7RulesRequest.
 
-        **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The marker of this ListL7RulesRequest.
         :rtype: str
@@ -181,7 +181,7 @@ class ListL7RulesRequest:
     def marker(self, marker):
         r"""Sets the marker of this ListL7RulesRequest.
 
-        **参数解释**：上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 上一页最后一条记录的ID。  **约束限制**： - 必须与limit一起使用。 - 不指定时表示查询第一页。 - 该字段不允许为空或无效的ID。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param marker: The marker of this ListL7RulesRequest.
         :type marker: str
@@ -192,7 +192,7 @@ class ListL7RulesRequest:
     def page_reverse(self):
         r"""Gets the page_reverse of this ListL7RulesRequest.
 
-        **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
 
         :return: The page_reverse of this ListL7RulesRequest.
         :rtype: bool
@@ -203,7 +203,7 @@ class ListL7RulesRequest:
     def page_reverse(self, page_reverse):
         r"""Sets the page_reverse of this ListL7RulesRequest.
 
-        **参数解释**：是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**：false
+        **参数解释**： 是否反向查询。  **约束限制**： - 必须与limit一起使用。 - 当page_reverse=true时，若要查询上一页，marker取值为当前页返回值的previous_marker。  **取值范围**： - true：查询上一页。 - false：查询下一页。  **默认取值**： false
 
         :param page_reverse: The page_reverse of this ListL7RulesRequest.
         :type page_reverse: bool
@@ -214,7 +214,7 @@ class ListL7RulesRequest:
     def id(self):
         r"""Gets the id of this ListL7RulesRequest.
 
-        **参数解释**：转发规则ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 转发规则ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The id of this ListL7RulesRequest.
         :rtype: list[str]
@@ -225,7 +225,7 @@ class ListL7RulesRequest:
     def id(self, id):
         r"""Sets the id of this ListL7RulesRequest.
 
-        **参数解释**：转发规则ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 转发规则ID。 支持多值查询，查询条件格式：*id=xxx&id=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param id: The id of this ListL7RulesRequest.
         :type id: list[str]
@@ -236,7 +236,7 @@ class ListL7RulesRequest:
     def compare_type(self):
         r"""Gets the compare_type of this ListL7RulesRequest.
 
-        **参数解释**：转发匹配方式。 支持多值查询，查询条件格式：*compare_type=xxx&compare_type=xxx*。  **约束限制**：不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**：不涉及
+        **参数解释**： 转发匹配方式。 支持多值查询，查询条件格式：*compare_type=xxx&compare_type=xxx*。  **约束限制**： 不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**： 不涉及
 
         :return: The compare_type of this ListL7RulesRequest.
         :rtype: list[str]
@@ -247,7 +247,7 @@ class ListL7RulesRequest:
     def compare_type(self, compare_type):
         r"""Sets the compare_type of this ListL7RulesRequest.
 
-        **参数解释**：转发匹配方式。 支持多值查询，查询条件格式：*compare_type=xxx&compare_type=xxx*。  **约束限制**：不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**：不涉及
+        **参数解释**： 转发匹配方式。 支持多值查询，查询条件格式：*compare_type=xxx&compare_type=xxx*。  **约束限制**： 不涉及  **取值范围**： - EQUAL_TO 表示精确匹配。 - REGEX 表示正则匹配。 - STARTS_WITH 表示前缀匹配。  **默认取值**： 不涉及
 
         :param compare_type: The compare_type of this ListL7RulesRequest.
         :type compare_type: list[str]
@@ -258,7 +258,7 @@ class ListL7RulesRequest:
     def provisioning_status(self):
         r"""Gets the provisioning_status of this ListL7RulesRequest.
 
-        **参数解释**：转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status=xxx&provisioning_status=xxx*。  **约束限制**：不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**：不涉及
+        **参数解释**： 转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status=xxx&provisioning_status=xxx*。  **约束限制**： 不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**： 不涉及
 
         :return: The provisioning_status of this ListL7RulesRequest.
         :rtype: list[str]
@@ -269,7 +269,7 @@ class ListL7RulesRequest:
     def provisioning_status(self, provisioning_status):
         r"""Sets the provisioning_status of this ListL7RulesRequest.
 
-        **参数解释**：转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status=xxx&provisioning_status=xxx*。  **约束限制**：不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**：不涉及
+        **参数解释**： 转发规则的配置状态。 支持多值查询，查询条件格式：*provisioning_status=xxx&provisioning_status=xxx*。  **约束限制**： 不涉及  **取值范围**： - ACTIVE：已生效。 - PENDING_CREATE：创建中。 - ERROR：当前配置有误。  **默认取值**： 不涉及
 
         :param provisioning_status: The provisioning_status of this ListL7RulesRequest.
         :type provisioning_status: list[str]
@@ -280,7 +280,7 @@ class ListL7RulesRequest:
     def invert(self):
         r"""Gets the invert of this ListL7RulesRequest.
 
-        **参数解释**：是否反向匹配。  **约束限制**：不涉及  **取值范围**：false  **默认取值**：不涉及
+        **参数解释**： 是否反向匹配。当前仅支持false。  **约束限制**： 不涉及  **取值范围**： true：反向匹配；false：不反向匹配  **默认取值**： 不涉及
 
         :return: The invert of this ListL7RulesRequest.
         :rtype: bool
@@ -291,7 +291,7 @@ class ListL7RulesRequest:
     def invert(self, invert):
         r"""Sets the invert of this ListL7RulesRequest.
 
-        **参数解释**：是否反向匹配。  **约束限制**：不涉及  **取值范围**：false  **默认取值**：不涉及
+        **参数解释**： 是否反向匹配。当前仅支持false。  **约束限制**： 不涉及  **取值范围**： true：反向匹配；false：不反向匹配  **默认取值**： 不涉及
 
         :param invert: The invert of this ListL7RulesRequest.
         :type invert: bool
@@ -302,7 +302,7 @@ class ListL7RulesRequest:
     def admin_state_up(self):
         r"""Gets the admin_state_up of this ListL7RulesRequest.
 
-        **参数解释**：转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The admin_state_up of this ListL7RulesRequest.
         :rtype: bool
@@ -313,7 +313,7 @@ class ListL7RulesRequest:
     def admin_state_up(self, admin_state_up):
         r"""Sets the admin_state_up of this ListL7RulesRequest.
 
-        **参数解释**：转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 转发规则的管理状态。 不支持该字段，请勿使用。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param admin_state_up: The admin_state_up of this ListL7RulesRequest.
         :type admin_state_up: bool
@@ -324,7 +324,7 @@ class ListL7RulesRequest:
     def value(self):
         r"""Gets the value of this ListL7RulesRequest.
 
-        **参数解释**：匹配内容的值。 支持多值查询，查询条件格式：*value=xxx&value=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 匹配内容的值。 支持多值查询，查询条件格式：*value=xxx&value=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The value of this ListL7RulesRequest.
         :rtype: list[str]
@@ -335,7 +335,7 @@ class ListL7RulesRequest:
     def value(self, value):
         r"""Sets the value of this ListL7RulesRequest.
 
-        **参数解释**：匹配内容的值。 支持多值查询，查询条件格式：*value=xxx&value=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 匹配内容的值。 支持多值查询，查询条件格式：*value=xxx&value=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param value: The value of this ListL7RulesRequest.
         :type value: list[str]
@@ -346,7 +346,7 @@ class ListL7RulesRequest:
     def key(self):
         r"""Gets the key of this ListL7RulesRequest.
 
-        **参数解释**：匹配内容的键值，用于标识规则。 支持多值查询，查询条件格式：*key=xxx&key=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 匹配内容的键，用于标识规则。 支持多值查询，查询条件格式：*key=xxx&key=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The key of this ListL7RulesRequest.
         :rtype: list[str]
@@ -357,7 +357,7 @@ class ListL7RulesRequest:
     def key(self, key):
         r"""Sets the key of this ListL7RulesRequest.
 
-        **参数解释**：匹配内容的键值，用于标识规则。 支持多值查询，查询条件格式：*key=xxx&key=xxx*。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 匹配内容的键，用于标识规则。 支持多值查询，查询条件格式：*key=xxx&key=xxx*。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param key: The key of this ListL7RulesRequest.
         :type key: list[str]
@@ -368,7 +368,7 @@ class ListL7RulesRequest:
     def type(self):
         r"""Gets the type of this ListL7RulesRequest.
 
-        **参数解释**：匹配类别。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**：不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**：不涉及
+        **参数解释**： 匹配类别。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**： 不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**： 不涉及
 
         :return: The type of this ListL7RulesRequest.
         :rtype: list[str]
@@ -379,7 +379,7 @@ class ListL7RulesRequest:
     def type(self, type):
         r"""Sets the type of this ListL7RulesRequest.
 
-        **参数解释**：匹配类别。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**：不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**：不涉及
+        **参数解释**： 匹配类别。 支持多值查询，查询条件格式：*type=xxx&type=xxx*。  **约束限制**： 不涉及  **取值范围**： - HOST_NAME：匹配域名。 - PATH：匹配请求路径。  **默认取值**： 不涉及
 
         :param type: The type of this ListL7RulesRequest.
         :type type: list[str]
@@ -390,7 +390,7 @@ class ListL7RulesRequest:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this ListL7RulesRequest.
 
-        **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
 
         :return: The enterprise_project_id of this ListL7RulesRequest.
         :rtype: list[str]
@@ -401,7 +401,7 @@ class ListL7RulesRequest:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this ListL7RulesRequest.
 
-        **参数解释**：资源所属的企业项目ID。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**：不涉及  **默认取值**：不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
+        **参数解释**： 资源所属的企业项目ID。通过企业项目管理控制台获取。 支持多值查询，查询条件格式：*enterprise_project_id=xxx&enterprise_project_id=xxx*。  **约束限制**： - 如果enterprise_project_id不传值，默认查询所有企业项目下的资源，鉴权按照细粒度权限鉴权，必须在用户组下分配elb:l7rules:list权限。 - 如果enterprise_project_id传值，鉴权按照企业项目权限鉴权，分为传入具体eps_id和all_granted_eps两种场景，前者查询指定eps_id的eps下的资源，后者查询的是所有有list权限的eps下的资源。  **取值范围**： 不涉及  **默认取值**： 不涉及  [不支持该字段，请勿使用。](tag:dt,hcso_dt)
 
         :param enterprise_project_id: The enterprise_project_id of this ListL7RulesRequest.
         :type enterprise_project_id: list[str]

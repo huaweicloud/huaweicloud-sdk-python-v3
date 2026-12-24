@@ -15,6 +15,7 @@ class ListRulesRequest:
     sensitive_list = []
 
     openapi_types = {
+        'x_language': 'str',
         'rule_languages': 'str',
         'rule_severity': 'str',
         'offset': 'int',
@@ -22,17 +23,20 @@ class ListRulesRequest:
     }
 
     attribute_map = {
+        'x_language': 'X-Language',
         'rule_languages': 'rule_languages',
         'rule_severity': 'rule_severity',
         'offset': 'offset',
         'limit': 'limit'
     }
 
-    def __init__(self, rule_languages=None, rule_severity=None, offset=None, limit=None):
+    def __init__(self, x_language=None, rule_languages=None, rule_severity=None, offset=None, limit=None):
         r"""ListRulesRequest
 
         The model defined in huaweicloud sdk
 
+        :param x_language: **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+        :type x_language: str
         :param rule_languages: 规则对应的语言
         :type rule_languages: str
         :param rule_severity: 缺陷等级，0致命，1严重，2一般，3提示
@@ -45,12 +49,15 @@ class ListRulesRequest:
         
         
 
+        self._x_language = None
         self._rule_languages = None
         self._rule_severity = None
         self._offset = None
         self._limit = None
         self.discriminator = None
 
+        if x_language is not None:
+            self.x_language = x_language
         if rule_languages is not None:
             self.rule_languages = rule_languages
         if rule_severity is not None:
@@ -59,6 +66,28 @@ class ListRulesRequest:
             self.offset = offset
         if limit is not None:
             self.limit = limit
+
+    @property
+    def x_language(self):
+        r"""Gets the x_language of this ListRulesRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :return: The x_language of this ListRulesRequest.
+        :rtype: str
+        """
+        return self._x_language
+
+    @x_language.setter
+    def x_language(self, x_language):
+        r"""Sets the x_language of this ListRulesRequest.
+
+        **参数解释：** 语言，决定响应以哪种语言返回。 **约束限制：** 不涉及。 **取值范围：** - zh-cn：中文。 - en-us：英文。 **默认取值：** zh-cn。
+
+        :param x_language: The x_language of this ListRulesRequest.
+        :type x_language: str
+        """
+        self._x_language = x_language
 
     @property
     def rule_languages(self):

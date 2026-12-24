@@ -33,9 +33,9 @@ class BatchDeleteCertificatesResp:
 
         :param id: 证书ID。
         :type id: str
-        :param ret_status: 对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
+        :param ret_status: **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
         :type ret_status: str
-        :param ret_code: 错误码，删除失败时返回此字段
+        :param ret_code: **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
         :type ret_code: str
         """
         
@@ -77,7 +77,7 @@ class BatchDeleteCertificatesResp:
     def ret_status(self):
         r"""Gets the ret_status of this BatchDeleteCertificatesResp.
 
-        对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
+        **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
 
         :return: The ret_status of this BatchDeleteCertificatesResp.
         :rtype: str
@@ -88,7 +88,7 @@ class BatchDeleteCertificatesResp:
     def ret_status(self, ret_status):
         r"""Sets the ret_status of this BatchDeleteCertificatesResp.
 
-        对应id的证书删除后的结果，not found表示证书不存在，successful表示删除成功
+        **参数解释**： 对应id的证书删除后的结果。 **取值范围**： - not found：证书不存在。 - successful：删除成功。
 
         :param ret_status: The ret_status of this BatchDeleteCertificatesResp.
         :type ret_status: str
@@ -99,7 +99,7 @@ class BatchDeleteCertificatesResp:
     def ret_code(self):
         r"""Gets the ret_code of this BatchDeleteCertificatesResp.
 
-        错误码，删除失败时返回此字段
+        **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
 
         :return: The ret_code of this BatchDeleteCertificatesResp.
         :rtype: str
@@ -110,7 +110,7 @@ class BatchDeleteCertificatesResp:
     def ret_code(self, ret_code):
         r"""Sets the ret_code of this BatchDeleteCertificatesResp.
 
-        错误码，删除失败时返回此字段
+        **参数解释**： 错误码，删除失败时返回此字段。 **取值范围**： 不涉及。
 
         :param ret_code: The ret_code of this BatchDeleteCertificatesResp.
         :type ret_code: str

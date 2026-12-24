@@ -30,9 +30,9 @@ class BatchDisableDomainIPsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param ips: **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
+        :param ips: **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type ips: list[:class:`huaweicloudsdkelb.v3.DnsIpResponse`]
-        :param request_id: **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        :param request_id: **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         :type request_id: str
         """
         
@@ -51,7 +51,7 @@ class BatchDisableDomainIPsResponse(SdkResponse):
     def ips(self):
         r"""Gets the ips of this BatchDisableDomainIPsResponse.
 
-        **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The ips of this BatchDisableDomainIPsResponse.
         :rtype: list[:class:`huaweicloudsdkelb.v3.DnsIpResponse`]
@@ -62,7 +62,7 @@ class BatchDisableDomainIPsResponse(SdkResponse):
     def ips(self, ips):
         r"""Sets the ips of this BatchDisableDomainIPsResponse.
 
-        **参数解释**：负载均衡器域名解析的IP地址列表。  **约束限制**：如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 负载均衡器域名解析的IP地址列表。  **约束限制**： 如果负载均衡器的公网域名和私网域名域名解析开关都没有打开，则为空列表。  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param ips: The ips of this BatchDisableDomainIPsResponse.
         :type ips: list[:class:`huaweicloudsdkelb.v3.DnsIpResponse`]
@@ -73,7 +73,7 @@ class BatchDisableDomainIPsResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this BatchDisableDomainIPsResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :return: The request_id of this BatchDisableDomainIPsResponse.
         :rtype: str
@@ -84,7 +84,7 @@ class BatchDisableDomainIPsResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this BatchDisableDomainIPsResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :param request_id: The request_id of this BatchDisableDomainIPsResponse.
         :type request_id: str

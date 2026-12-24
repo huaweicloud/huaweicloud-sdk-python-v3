@@ -37,17 +37,17 @@ class TopologyEdge:
 
         The model defined in huaweicloud sdk
 
-        :param source: **参数解释**：边起点id。  **取值范围**：不涉及
+        :param source: **参数解释**： 边起点ID。  **取值范围**： 不涉及
         :type source: str
-        :param target: **参数解释**：边终点id。  **取值范围**：不涉及
+        :param target: **参数解释**： 边终点ID。  **取值范围**： 不涉及
         :type target: str
-        :param source_type: **参数解释**：边起点类型。  **取值范围**：不涉及
+        :param source_type: **参数解释**： 边起点类型。  **取值范围**： 不涉及
         :type source_type: str
-        :param target_type: **参数解释**：边终点类型。  **取值范围**：不涉及
+        :param target_type: **参数解释**： 边终点类型。  **取值范围**： 不涉及
         :type target_type: str
-        :param label: **参数解释**：边label信息。  **取值范围**：不涉及
+        :param label: **参数解释**： 边标签信息。  **取值范围**： 不涉及
         :type label: str
-        :param label_id: **参数解释**：label id。  **取值范围**：不涉及
+        :param label_id: **参数解释**： 标签ID。  **取值范围**： 不涉及
         :type label_id: str
         """
         
@@ -74,7 +74,7 @@ class TopologyEdge:
     def source(self):
         r"""Gets the source of this TopologyEdge.
 
-        **参数解释**：边起点id。  **取值范围**：不涉及
+        **参数解释**： 边起点ID。  **取值范围**： 不涉及
 
         :return: The source of this TopologyEdge.
         :rtype: str
@@ -85,7 +85,7 @@ class TopologyEdge:
     def source(self, source):
         r"""Sets the source of this TopologyEdge.
 
-        **参数解释**：边起点id。  **取值范围**：不涉及
+        **参数解释**： 边起点ID。  **取值范围**： 不涉及
 
         :param source: The source of this TopologyEdge.
         :type source: str
@@ -96,7 +96,7 @@ class TopologyEdge:
     def target(self):
         r"""Gets the target of this TopologyEdge.
 
-        **参数解释**：边终点id。  **取值范围**：不涉及
+        **参数解释**： 边终点ID。  **取值范围**： 不涉及
 
         :return: The target of this TopologyEdge.
         :rtype: str
@@ -107,7 +107,7 @@ class TopologyEdge:
     def target(self, target):
         r"""Sets the target of this TopologyEdge.
 
-        **参数解释**：边终点id。  **取值范围**：不涉及
+        **参数解释**： 边终点ID。  **取值范围**： 不涉及
 
         :param target: The target of this TopologyEdge.
         :type target: str
@@ -118,7 +118,7 @@ class TopologyEdge:
     def source_type(self):
         r"""Gets the source_type of this TopologyEdge.
 
-        **参数解释**：边起点类型。  **取值范围**：不涉及
+        **参数解释**： 边起点类型。  **取值范围**： 不涉及
 
         :return: The source_type of this TopologyEdge.
         :rtype: str
@@ -129,7 +129,7 @@ class TopologyEdge:
     def source_type(self, source_type):
         r"""Sets the source_type of this TopologyEdge.
 
-        **参数解释**：边起点类型。  **取值范围**：不涉及
+        **参数解释**： 边起点类型。  **取值范围**： 不涉及
 
         :param source_type: The source_type of this TopologyEdge.
         :type source_type: str
@@ -140,7 +140,7 @@ class TopologyEdge:
     def target_type(self):
         r"""Gets the target_type of this TopologyEdge.
 
-        **参数解释**：边终点类型。  **取值范围**：不涉及
+        **参数解释**： 边终点类型。  **取值范围**： 不涉及
 
         :return: The target_type of this TopologyEdge.
         :rtype: str
@@ -151,7 +151,7 @@ class TopologyEdge:
     def target_type(self, target_type):
         r"""Sets the target_type of this TopologyEdge.
 
-        **参数解释**：边终点类型。  **取值范围**：不涉及
+        **参数解释**： 边终点类型。  **取值范围**： 不涉及
 
         :param target_type: The target_type of this TopologyEdge.
         :type target_type: str
@@ -162,7 +162,7 @@ class TopologyEdge:
     def label(self):
         r"""Gets the label of this TopologyEdge.
 
-        **参数解释**：边label信息。  **取值范围**：不涉及
+        **参数解释**： 边标签信息。  **取值范围**： 不涉及
 
         :return: The label of this TopologyEdge.
         :rtype: str
@@ -173,7 +173,7 @@ class TopologyEdge:
     def label(self, label):
         r"""Sets the label of this TopologyEdge.
 
-        **参数解释**：边label信息。  **取值范围**：不涉及
+        **参数解释**： 边标签信息。  **取值范围**： 不涉及
 
         :param label: The label of this TopologyEdge.
         :type label: str
@@ -184,7 +184,7 @@ class TopologyEdge:
     def label_id(self):
         r"""Gets the label_id of this TopologyEdge.
 
-        **参数解释**：label id。  **取值范围**：不涉及
+        **参数解释**： 标签ID。  **取值范围**： 不涉及
 
         :return: The label_id of this TopologyEdge.
         :rtype: str
@@ -195,7 +195,7 @@ class TopologyEdge:
     def label_id(self, label_id):
         r"""Sets the label_id of this TopologyEdge.
 
-        **参数解释**：label id。  **取值范围**：不涉及
+        **参数解释**： 标签ID。  **取值范围**： 不涉及
 
         :param label_id: The label_id of this TopologyEdge.
         :type label_id: str

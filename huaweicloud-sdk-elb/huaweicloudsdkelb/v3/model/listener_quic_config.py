@@ -29,9 +29,9 @@ class ListenerQuicConfig:
 
         The model defined in huaweicloud sdk
 
-        :param quic_listener_id: **参数解释**：监听器关联的QUIC监听器ID。  **取值范围**：不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        :param quic_listener_id: **参数解释**： 监听器关联的QUIC监听器ID。  **取值范围**： 不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
         :type quic_listener_id: str
-        :param enable_quic_upgrade: **参数解释**：QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        :param enable_quic_upgrade: **参数解释**： QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
         :type enable_quic_upgrade: bool
         """
         
@@ -50,7 +50,7 @@ class ListenerQuicConfig:
     def quic_listener_id(self):
         r"""Gets the quic_listener_id of this ListenerQuicConfig.
 
-        **参数解释**：监听器关联的QUIC监听器ID。  **取值范围**：不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        **参数解释**： 监听器关联的QUIC监听器ID。  **取值范围**： 不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
 
         :return: The quic_listener_id of this ListenerQuicConfig.
         :rtype: str
@@ -61,7 +61,7 @@ class ListenerQuicConfig:
     def quic_listener_id(self, quic_listener_id):
         r"""Sets the quic_listener_id of this ListenerQuicConfig.
 
-        **参数解释**：监听器关联的QUIC监听器ID。  **取值范围**：不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        **参数解释**： 监听器关联的QUIC监听器ID。  **取值范围**： 不涉及  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
 
         :param quic_listener_id: The quic_listener_id of this ListenerQuicConfig.
         :type quic_listener_id: str
@@ -72,7 +72,7 @@ class ListenerQuicConfig:
     def enable_quic_upgrade(self):
         r"""Gets the enable_quic_upgrade of this ListenerQuicConfig.
 
-        **参数解释**：QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        **参数解释**： QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
 
         :return: The enable_quic_upgrade of this ListenerQuicConfig.
         :rtype: bool
@@ -83,7 +83,7 @@ class ListenerQuicConfig:
     def enable_quic_upgrade(self, enable_quic_upgrade):
         r"""Sets the enable_quic_upgrade of this ListenerQuicConfig.
 
-        **参数解释**：QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
+        **参数解释**： QUIC升级的开启状态。开启HTTPS监听器升级QUIC监听器能力。  **取值范围**： - true:开启QUIC升级。 - false：关闭QUIC升级。  [不支持QUIC。](tag:tm,hws_eu,g42,hk_g42,hcso_dt,dt)
 
         :param enable_quic_upgrade: The enable_quic_upgrade of this ListenerQuicConfig.
         :type enable_quic_upgrade: bool

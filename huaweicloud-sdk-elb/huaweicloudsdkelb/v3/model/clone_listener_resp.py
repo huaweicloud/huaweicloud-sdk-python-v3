@@ -33,13 +33,13 @@ class CloneListenerResp:
 
         The model defined in huaweicloud sdk
 
-        :param id: **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        :param id: **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
         :type id: str
-        :param loadbalancer_id: **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        :param loadbalancer_id: **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
         :type loadbalancer_id: str
-        :param protocol_port: **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+        :param protocol_port: **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
         :type protocol_port: int
-        :param port_ranges: **参数解释**：端口监听范围（闭区间)。
+        :param port_ranges: **参数解释**：端口监听范围（闭区间）。
         :type port_ranges: list[:class:`huaweicloudsdkelb.v3.ResPortRange`]
         """
         
@@ -64,7 +64,7 @@ class CloneListenerResp:
     def id(self):
         r"""Gets the id of this CloneListenerResp.
 
-        **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :return: The id of this CloneListenerResp.
         :rtype: str
@@ -75,7 +75,7 @@ class CloneListenerResp:
     def id(self, id):
         r"""Sets the id of this CloneListenerResp.
 
-        **参数解释**：新监听器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 新监听器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :param id: The id of this CloneListenerResp.
         :type id: str
@@ -86,7 +86,7 @@ class CloneListenerResp:
     def loadbalancer_id(self):
         r"""Gets the loadbalancer_id of this CloneListenerResp.
 
-        **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :return: The loadbalancer_id of this CloneListenerResp.
         :rtype: str
@@ -97,7 +97,7 @@ class CloneListenerResp:
     def loadbalancer_id(self, loadbalancer_id):
         r"""Sets the loadbalancer_id of this CloneListenerResp.
 
-        **参数解释**：目的负载均衡器ID。 **取值范围**：标准的UUID格式，长度为36个字符。
+        **参数解释**： 目的负载均衡器ID。 **取值范围**： 标准的UUID格式，长度为36个字符。
 
         :param loadbalancer_id: The loadbalancer_id of this CloneListenerResp.
         :type loadbalancer_id: str
@@ -108,7 +108,7 @@ class CloneListenerResp:
     def protocol_port(self):
         r"""Gets the protocol_port of this CloneListenerResp.
 
-        **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+        **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
 
         :return: The protocol_port of this CloneListenerResp.
         :rtype: int
@@ -119,7 +119,7 @@ class CloneListenerResp:
     def protocol_port(self, protocol_port):
         r"""Sets the protocol_port of this CloneListenerResp.
 
-        **参数解释**：新监听器监听端口。 **取值范围**：1-65535
+        **参数解释**： 新监听器监听端口。 **取值范围**： 1-65535
 
         :param protocol_port: The protocol_port of this CloneListenerResp.
         :type protocol_port: int
@@ -130,7 +130,7 @@ class CloneListenerResp:
     def port_ranges(self):
         r"""Gets the port_ranges of this CloneListenerResp.
 
-        **参数解释**：端口监听范围（闭区间)。
+        **参数解释**：端口监听范围（闭区间）。
 
         :return: The port_ranges of this CloneListenerResp.
         :rtype: list[:class:`huaweicloudsdkelb.v3.ResPortRange`]
@@ -141,7 +141,7 @@ class CloneListenerResp:
     def port_ranges(self, port_ranges):
         r"""Sets the port_ranges of this CloneListenerResp.
 
-        **参数解释**：端口监听范围（闭区间)。
+        **参数解释**：端口监听范围（闭区间）。
 
         :param port_ranges: The port_ranges of this CloneListenerResp.
         :type port_ranges: list[:class:`huaweicloudsdkelb.v3.ResPortRange`]

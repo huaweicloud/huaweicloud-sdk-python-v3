@@ -30,9 +30,9 @@ class BatchDeleteListenersResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param job_id: 批量删除任务id
+        :param job_id: **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
         :type job_id: str
-        :param listener_ids: 待删除的监听器id列表。
+        :param listener_ids: **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
         :type listener_ids: list[str]
         """
         
@@ -51,7 +51,7 @@ class BatchDeleteListenersResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this BatchDeleteListenersResponse.
 
-        批量删除任务id
+        **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
 
         :return: The job_id of this BatchDeleteListenersResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class BatchDeleteListenersResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this BatchDeleteListenersResponse.
 
-        批量删除任务id
+        **参数解释**： 批量删除任务ID。  **取值范围**： 不涉及。
 
         :param job_id: The job_id of this BatchDeleteListenersResponse.
         :type job_id: str
@@ -73,7 +73,7 @@ class BatchDeleteListenersResponse(SdkResponse):
     def listener_ids(self):
         r"""Gets the listener_ids of this BatchDeleteListenersResponse.
 
-        待删除的监听器id列表。
+        **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
 
         :return: The listener_ids of this BatchDeleteListenersResponse.
         :rtype: list[str]
@@ -84,7 +84,7 @@ class BatchDeleteListenersResponse(SdkResponse):
     def listener_ids(self, listener_ids):
         r"""Sets the listener_ids of this BatchDeleteListenersResponse.
 
-        待删除的监听器id列表。
+        **参数解释**： 待删除的监听器ID列表。  **取值范围**： 不涉及。
 
         :param listener_ids: The listener_ids of this BatchDeleteListenersResponse.
         :type listener_ids: list[str]

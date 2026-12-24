@@ -37,17 +37,17 @@ class DnsIpResponse:
 
         The model defined in huaweicloud sdk
 
-        :param enable: **参数解释**：IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
+        :param enable: **参数解释**： IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
         :type enable: bool
-        :param ip_address: **参数解释**：IPv4或IPv6地址。  **约束限制**：必须是当前负载均衡器绑定的私网地址或者公网地址。
+        :param ip_address: **参数解释**： IPv4或IPv6地址。  **约束限制**： 必须是当前负载均衡器绑定的私网地址或者公网地址。  **取值范围**： 不涉及
         :type ip_address: str
-        :param type: **参数解释**：IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
+        :param type: **参数解释**： IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
         :type type: str
-        :param domain_name: **参数解释**：当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
+        :param domain_name: **参数解释**： 当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
         :type domain_name: str
-        :param created_at: **参数解释**：创建时间。  **取值范围**：不涉及
+        :param created_at: **参数解释**： 创建时间。  **取值范围**： 不涉及
         :type created_at: str
-        :param updated_at: **参数解释**：更新时间。  **取值范围**：不涉及
+        :param updated_at: **参数解释**： 更新时间。  **取值范围**： 不涉及
         :type updated_at: str
         """
         
@@ -78,7 +78,7 @@ class DnsIpResponse:
     def enable(self):
         r"""Gets the enable of this DnsIpResponse.
 
-        **参数解释**：IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
+        **参数解释**： IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
 
         :return: The enable of this DnsIpResponse.
         :rtype: bool
@@ -89,7 +89,7 @@ class DnsIpResponse:
     def enable(self, enable):
         r"""Sets the enable of this DnsIpResponse.
 
-        **参数解释**：IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
+        **参数解释**： IP地址是否已加入到域名解析。  **取值范围**： - true：已加入域名解析。 - false：未加入域名解析。
 
         :param enable: The enable of this DnsIpResponse.
         :type enable: bool
@@ -100,7 +100,7 @@ class DnsIpResponse:
     def ip_address(self):
         r"""Gets the ip_address of this DnsIpResponse.
 
-        **参数解释**：IPv4或IPv6地址。  **约束限制**：必须是当前负载均衡器绑定的私网地址或者公网地址。
+        **参数解释**： IPv4或IPv6地址。  **约束限制**： 必须是当前负载均衡器绑定的私网地址或者公网地址。  **取值范围**： 不涉及
 
         :return: The ip_address of this DnsIpResponse.
         :rtype: str
@@ -111,7 +111,7 @@ class DnsIpResponse:
     def ip_address(self, ip_address):
         r"""Sets the ip_address of this DnsIpResponse.
 
-        **参数解释**：IPv4或IPv6地址。  **约束限制**：必须是当前负载均衡器绑定的私网地址或者公网地址。
+        **参数解释**： IPv4或IPv6地址。  **约束限制**： 必须是当前负载均衡器绑定的私网地址或者公网地址。  **取值范围**： 不涉及
 
         :param ip_address: The ip_address of this DnsIpResponse.
         :type ip_address: str
@@ -122,7 +122,7 @@ class DnsIpResponse:
     def type(self):
         r"""Gets the type of this DnsIpResponse.
 
-        **参数解释**：IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
+        **参数解释**： IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
 
         :return: The type of this DnsIpResponse.
         :rtype: str
@@ -133,7 +133,7 @@ class DnsIpResponse:
     def type(self, type):
         r"""Sets the type of this DnsIpResponse.
 
-        **参数解释**：IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
+        **参数解释**： IP地址类型。  **取值范围**： - vip：私网IP。 - eip：公网IP。
 
         :param type: The type of this DnsIpResponse.
         :type type: str
@@ -144,7 +144,7 @@ class DnsIpResponse:
     def domain_name(self):
         r"""Gets the domain_name of this DnsIpResponse.
 
-        **参数解释**：当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
+        **参数解释**： 当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
 
         :return: The domain_name of this DnsIpResponse.
         :rtype: str
@@ -155,7 +155,7 @@ class DnsIpResponse:
     def domain_name(self, domain_name):
         r"""Sets the domain_name of this DnsIpResponse.
 
-        **参数解释**：当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
+        **参数解释**： 当前IP地址关联的负载均衡实例域名。  **约束限制**： - 如果IP为私网类型，则这里为负载均衡实例的私网域名。 - 如果IP为公网类型，则这里为负载均衡实例的公网域名。
 
         :param domain_name: The domain_name of this DnsIpResponse.
         :type domain_name: str
@@ -166,7 +166,7 @@ class DnsIpResponse:
     def created_at(self):
         r"""Gets the created_at of this DnsIpResponse.
 
-        **参数解释**：创建时间。  **取值范围**：不涉及
+        **参数解释**： 创建时间。  **取值范围**： 不涉及
 
         :return: The created_at of this DnsIpResponse.
         :rtype: str
@@ -177,7 +177,7 @@ class DnsIpResponse:
     def created_at(self, created_at):
         r"""Sets the created_at of this DnsIpResponse.
 
-        **参数解释**：创建时间。  **取值范围**：不涉及
+        **参数解释**： 创建时间。  **取值范围**： 不涉及
 
         :param created_at: The created_at of this DnsIpResponse.
         :type created_at: str
@@ -188,7 +188,7 @@ class DnsIpResponse:
     def updated_at(self):
         r"""Gets the updated_at of this DnsIpResponse.
 
-        **参数解释**：更新时间。  **取值范围**：不涉及
+        **参数解释**： 更新时间。  **取值范围**： 不涉及
 
         :return: The updated_at of this DnsIpResponse.
         :rtype: str
@@ -199,7 +199,7 @@ class DnsIpResponse:
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this DnsIpResponse.
 
-        **参数解释**：更新时间。  **取值范围**：不涉及
+        **参数解释**： 更新时间。  **取值范围**： 不涉及
 
         :param updated_at: The updated_at of this DnsIpResponse.
         :type updated_at: str

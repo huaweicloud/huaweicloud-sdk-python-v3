@@ -21,7 +21,7 @@ class ListSparkJobResponseDto:
         'endpoint_name': 'str',
         'job_type': 'str',
         'state': 'str',
-        'state_message': 'str',
+        'error': 'SparkJobError',
         'metric_statistics': 'SparkJobMetricStatistics',
         'retry_times': 'int',
         'create_time': 'int',
@@ -40,7 +40,7 @@ class ListSparkJobResponseDto:
         'endpoint_name': 'endpoint_name',
         'job_type': 'job_type',
         'state': 'state',
-        'state_message': 'state_message',
+        'error': 'error',
         'metric_statistics': 'metric_statistics',
         'retry_times': 'retry_times',
         'create_time': 'create_time',
@@ -52,7 +52,7 @@ class ListSparkJobResponseDto:
         'labels': 'labels'
     }
 
-    def __init__(self, job_id=None, client_token=None, name=None, endpoint_name=None, job_type=None, state=None, state_message=None, metric_statistics=None, retry_times=None, create_time=None, start_time=None, end_time=None, create_user=None, log_url=None, spark_config=None, labels=None):
+    def __init__(self, job_id=None, client_token=None, name=None, endpoint_name=None, job_type=None, state=None, error=None, metric_statistics=None, retry_times=None, create_time=None, start_time=None, end_time=None, create_user=None, log_url=None, spark_config=None, labels=None):
         r"""ListSparkJobResponseDto
 
         The model defined in huaweicloud sdk
@@ -69,8 +69,8 @@ class ListSparkJobResponseDto:
         :type job_type: str
         :param state: **参数解释**：Spark作业状态，用于标识作业当前执行状态。 **取值范围**： - PENDING：启动中。 - QUEUED：排队中。 - RUNNING：运行中。 - CANCELING：取消中。 - CANCELED：已取消。 - FAILED：运行失败。 - SUCCEED：运行成功。 - QUEUED_TIMEOUT：排队超时。 - RUNNING_TIMEOUT：运行超时。
         :type state: str
-        :param state_message: **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-        :type state_message: str
+        :param error: 
+        :type error: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         :param metric_statistics: 
         :type metric_statistics: :class:`huaweicloudsdkaidatalake.v2.SparkJobMetricStatistics`
         :param retry_times: **参数解释**：作业重试次数，用于记录作业失败后的重试次数。 **取值范围**：最小值为0。
@@ -99,7 +99,7 @@ class ListSparkJobResponseDto:
         self._endpoint_name = None
         self._job_type = None
         self._state = None
-        self._state_message = None
+        self._error = None
         self._metric_statistics = None
         self._retry_times = None
         self._create_time = None
@@ -118,8 +118,8 @@ class ListSparkJobResponseDto:
         self.endpoint_name = endpoint_name
         self.job_type = job_type
         self.state = state
-        if state_message is not None:
-            self.state_message = state_message
+        if error is not None:
+            self.error = error
         if metric_statistics is not None:
             self.metric_statistics = metric_statistics
         if retry_times is not None:
@@ -270,26 +270,22 @@ class ListSparkJobResponseDto:
         self._state = state
 
     @property
-    def state_message(self):
-        r"""Gets the state_message of this ListSparkJobResponseDto.
+    def error(self):
+        r"""Gets the error of this ListSparkJobResponseDto.
 
-        **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-
-        :return: The state_message of this ListSparkJobResponseDto.
-        :rtype: str
+        :return: The error of this ListSparkJobResponseDto.
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         """
-        return self._state_message
+        return self._error
 
-    @state_message.setter
-    def state_message(self, state_message):
-        r"""Sets the state_message of this ListSparkJobResponseDto.
+    @error.setter
+    def error(self, error):
+        r"""Sets the error of this ListSparkJobResponseDto.
 
-        **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-
-        :param state_message: The state_message of this ListSparkJobResponseDto.
-        :type state_message: str
+        :param error: The error of this ListSparkJobResponseDto.
+        :type error: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         """
-        self._state_message = state_message
+        self._error = error
 
     @property
     def metric_statistics(self):

@@ -27,7 +27,7 @@ class BatchDeletePoolsRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param pools: 待删除的后端服务器组id列表。
+        :param pools: **参数解释**：待删除的后端服务器组id列表。
         :type pools: list[str]
         """
         
@@ -42,7 +42,7 @@ class BatchDeletePoolsRequestBody:
     def pools(self):
         r"""Gets the pools of this BatchDeletePoolsRequestBody.
 
-        待删除的后端服务器组id列表。
+        **参数解释**：待删除的后端服务器组id列表。
 
         :return: The pools of this BatchDeletePoolsRequestBody.
         :rtype: list[str]
@@ -53,7 +53,7 @@ class BatchDeletePoolsRequestBody:
     def pools(self, pools):
         r"""Sets the pools of this BatchDeletePoolsRequestBody.
 
-        待删除的后端服务器组id列表。
+        **参数解释**：待删除的后端服务器组id列表。
 
         :param pools: The pools of this BatchDeletePoolsRequestBody.
         :type pools: list[str]

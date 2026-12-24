@@ -22,6 +22,7 @@ class PoolSpecModelResources:
         'extend_params': 'PoolSpecModelExtendParams',
         'os': 'Os',
         'data_volumes': 'PoolSpecModelDataVolumes',
+        'variant': 'str',
         'volume_group_configs': 'PoolSpecModelVolumeGroupConfigs'
     }
 
@@ -33,10 +34,11 @@ class PoolSpecModelResources:
         'extend_params': 'extendParams',
         'os': 'os',
         'data_volumes': 'dataVolumes',
+        'variant': 'variant',
         'volume_group_configs': 'volumeGroupConfigs'
     }
 
-    def __init__(self, flavor=None, count=None, max_count=None, azs=None, extend_params=None, os=None, data_volumes=None, volume_group_configs=None):
+    def __init__(self, flavor=None, count=None, max_count=None, azs=None, extend_params=None, os=None, data_volumes=None, variant=None, volume_group_configs=None):
         r"""PoolSpecModelResources
 
         The model defined in huaweicloud sdk
@@ -55,6 +57,8 @@ class PoolSpecModelResources:
         :type os: :class:`huaweicloudsdkmodelarts.v1.Os`
         :param data_volumes: 
         :type data_volumes: :class:`huaweicloudsdkmodelarts.v1.PoolSpecModelDataVolumes`
+        :param variant: **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :type variant: str
         :param volume_group_configs: 
         :type volume_group_configs: :class:`huaweicloudsdkmodelarts.v1.PoolSpecModelVolumeGroupConfigs`
         """
@@ -68,6 +72,7 @@ class PoolSpecModelResources:
         self._extend_params = None
         self._os = None
         self._data_volumes = None
+        self._variant = None
         self._volume_group_configs = None
         self.discriminator = None
 
@@ -85,6 +90,8 @@ class PoolSpecModelResources:
             self.os = os
         if data_volumes is not None:
             self.data_volumes = data_volumes
+        if variant is not None:
+            self.variant = variant
         if volume_group_configs is not None:
             self.volume_group_configs = volume_group_configs
 
@@ -229,6 +236,28 @@ class PoolSpecModelResources:
         :type data_volumes: :class:`huaweicloudsdkmodelarts.v1.PoolSpecModelDataVolumes`
         """
         self._data_volumes = data_volumes
+
+    @property
+    def variant(self):
+        r"""Gets the variant of this PoolSpecModelResources.
+
+        **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :return: The variant of this PoolSpecModelResources.
+        :rtype: str
+        """
+        return self._variant
+
+    @variant.setter
+    def variant(self, variant):
+        r"""Sets the variant of this PoolSpecModelResources.
+
+        **参数解释**：资源规格对应芯片的版本（如 a5-e），取自 ResourceFlavor 的 XPU.Variant。 **约束限制**：仅用于接口返回展示，不落 CR；创建/更新请求中传入该字段会被忽略。纯 CPU 规格或规格查询失败时不返回。 **取值范围**：不涉及。 **默认取值**：不涉及。
+
+        :param variant: The variant of this PoolSpecModelResources.
+        :type variant: str
+        """
+        self._variant = variant
 
     @property
     def volume_group_configs(self):

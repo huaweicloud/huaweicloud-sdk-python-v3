@@ -29,9 +29,9 @@ class SubnetMappingList:
 
         The model defined in huaweicloud sdk
 
-        :param subnet_cidr_id: **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        :param subnet_cidr_id: **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
         :type subnet_cidr_id: str
-        :param dst_subnet_cidr_id: **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        :param dst_subnet_cidr_id: **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
         :type dst_subnet_cidr_id: str
         """
         
@@ -48,7 +48,7 @@ class SubnetMappingList:
     def subnet_cidr_id(self):
         r"""Gets the subnet_cidr_id of this SubnetMappingList.
 
-        **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
 
         :return: The subnet_cidr_id of this SubnetMappingList.
         :rtype: str
@@ -59,7 +59,7 @@ class SubnetMappingList:
     def subnet_cidr_id(self, subnet_cidr_id):
         r"""Sets the subnet_cidr_id of this SubnetMappingList.
 
-        **参数解释**：源监听器下后端服务器所在VPC的子网ID。  **约束限制**：不涉及  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        **参数解释**： 源监听器下后端服务器所在VPC的子网ID。  **约束限制**： 不涉及  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
 
         :param subnet_cidr_id: The subnet_cidr_id of this SubnetMappingList.
         :type subnet_cidr_id: str
@@ -70,7 +70,7 @@ class SubnetMappingList:
     def dst_subnet_cidr_id(self):
         r"""Gets the dst_subnet_cidr_id of this SubnetMappingList.
 
-        **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
 
         :return: The dst_subnet_cidr_id of this SubnetMappingList.
         :rtype: str
@@ -81,7 +81,7 @@ class SubnetMappingList:
     def dst_subnet_cidr_id(self, dst_subnet_cidr_id):
         r"""Sets the dst_subnet_cidr_id of this SubnetMappingList.
 
-        **参数解释**：新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**：该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**：标准的UUID格式，长度为36个字符。  **默认取值**：不涉及
+        **参数解释**： 新监听器下后端服务器需要绑定的VPC子网ID。  **约束限制**： 该VPC子网ID需要存在，且与源子网网段相同。  **取值范围**： 标准的UUID格式，长度为36个字符。  **默认取值**： 不涉及
 
         :param dst_subnet_cidr_id: The dst_subnet_cidr_id of this SubnetMappingList.
         :type dst_subnet_cidr_id: str

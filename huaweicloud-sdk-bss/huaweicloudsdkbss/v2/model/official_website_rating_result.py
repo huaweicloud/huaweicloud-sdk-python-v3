@@ -19,7 +19,8 @@ class OfficialWebsiteRatingResult:
         'installment_official_website_amount': 'str',
         'installment_period_type': 'int',
         'measure_id': 'int',
-        'product_rating_results': 'list[PeriodProductOfficialRatingResult]'
+        'product_rating_results': 'list[PeriodProductOfficialRatingResult]',
+        'segment_installment_official_website_amounts': 'list[SegmentInstallmentOfficialWebsiteAmount]'
     }
 
     attribute_map = {
@@ -27,24 +28,27 @@ class OfficialWebsiteRatingResult:
         'installment_official_website_amount': 'installment_official_website_amount',
         'installment_period_type': 'installment_period_type',
         'measure_id': 'measure_id',
-        'product_rating_results': 'product_rating_results'
+        'product_rating_results': 'product_rating_results',
+        'segment_installment_official_website_amounts': 'segment_installment_official_website_amounts'
     }
 
-    def __init__(self, official_website_amount=None, installment_official_website_amount=None, installment_period_type=None, measure_id=None, product_rating_results=None):
+    def __init__(self, official_website_amount=None, installment_official_website_amount=None, installment_period_type=None, measure_id=None, product_rating_results=None, segment_installment_official_website_amounts=None):
         r"""OfficialWebsiteRatingResult
 
         The model defined in huaweicloud sdk
 
         :param official_website_amount: 包年/包月产品的官网价。
         :type official_website_amount: :class:`huaweicloudsdkbss.v2.decimal.Decimal`
-        :param installment_official_website_amount: 分期金额的官网价。  说明： 暂只支持CloudPond产品。
+        :param installment_official_website_amount: 固定分期价格场景下，分期金额的官网价。
         :type installment_official_website_amount: str
-        :param installment_period_type: 分期付款的周期类型。 2：月 3：年  说明： 暂只支持CloudPond产品。
+        :param installment_period_type: 分期付款的周期类型。 2：月 3：年
         :type installment_period_type: int
         :param measure_id: 价格度量单位标识。 1：元
         :type measure_id: int
         :param product_rating_results: 产品询价结果，具体参见表5。
         :type product_rating_results: list[:class:`huaweicloudsdkbss.v2.PeriodProductOfficialRatingResult`]
+        :param segment_installment_official_website_amounts: 不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+        :type segment_installment_official_website_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
         """
         
         
@@ -54,6 +58,7 @@ class OfficialWebsiteRatingResult:
         self._installment_period_type = None
         self._measure_id = None
         self._product_rating_results = None
+        self._segment_installment_official_website_amounts = None
         self.discriminator = None
 
         if official_website_amount is not None:
@@ -66,6 +71,8 @@ class OfficialWebsiteRatingResult:
             self.measure_id = measure_id
         if product_rating_results is not None:
             self.product_rating_results = product_rating_results
+        if segment_installment_official_website_amounts is not None:
+            self.segment_installment_official_website_amounts = segment_installment_official_website_amounts
 
     @property
     def official_website_amount(self):
@@ -93,7 +100,7 @@ class OfficialWebsiteRatingResult:
     def installment_official_website_amount(self):
         r"""Gets the installment_official_website_amount of this OfficialWebsiteRatingResult.
 
-        分期金额的官网价。  说明： 暂只支持CloudPond产品。
+        固定分期价格场景下，分期金额的官网价。
 
         :return: The installment_official_website_amount of this OfficialWebsiteRatingResult.
         :rtype: str
@@ -104,7 +111,7 @@ class OfficialWebsiteRatingResult:
     def installment_official_website_amount(self, installment_official_website_amount):
         r"""Sets the installment_official_website_amount of this OfficialWebsiteRatingResult.
 
-        分期金额的官网价。  说明： 暂只支持CloudPond产品。
+        固定分期价格场景下，分期金额的官网价。
 
         :param installment_official_website_amount: The installment_official_website_amount of this OfficialWebsiteRatingResult.
         :type installment_official_website_amount: str
@@ -115,7 +122,7 @@ class OfficialWebsiteRatingResult:
     def installment_period_type(self):
         r"""Gets the installment_period_type of this OfficialWebsiteRatingResult.
 
-        分期付款的周期类型。 2：月 3：年  说明： 暂只支持CloudPond产品。
+        分期付款的周期类型。 2：月 3：年
 
         :return: The installment_period_type of this OfficialWebsiteRatingResult.
         :rtype: int
@@ -126,7 +133,7 @@ class OfficialWebsiteRatingResult:
     def installment_period_type(self, installment_period_type):
         r"""Sets the installment_period_type of this OfficialWebsiteRatingResult.
 
-        分期付款的周期类型。 2：月 3：年  说明： 暂只支持CloudPond产品。
+        分期付款的周期类型。 2：月 3：年
 
         :param installment_period_type: The installment_period_type of this OfficialWebsiteRatingResult.
         :type installment_period_type: int
@@ -176,6 +183,28 @@ class OfficialWebsiteRatingResult:
         :type product_rating_results: list[:class:`huaweicloudsdkbss.v2.PeriodProductOfficialRatingResult`]
         """
         self._product_rating_results = product_rating_results
+
+    @property
+    def segment_installment_official_website_amounts(self):
+        r"""Gets the segment_installment_official_website_amounts of this OfficialWebsiteRatingResult.
+
+        不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+
+        :return: The segment_installment_official_website_amounts of this OfficialWebsiteRatingResult.
+        :rtype: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
+        """
+        return self._segment_installment_official_website_amounts
+
+    @segment_installment_official_website_amounts.setter
+    def segment_installment_official_website_amounts(self, segment_installment_official_website_amounts):
+        r"""Sets the segment_installment_official_website_amounts of this OfficialWebsiteRatingResult.
+
+        不固定分期价格场景下，分期金额官网价信息，具体参见表SegmentInstallmentOfficialWebsiteAmount。
+
+        :param segment_installment_official_website_amounts: The segment_installment_official_website_amounts of this OfficialWebsiteRatingResult.
+        :type segment_installment_official_website_amounts: list[:class:`huaweicloudsdkbss.v2.SegmentInstallmentOfficialWebsiteAmount`]
+        """
+        self._segment_installment_official_website_amounts = segment_installment_official_website_amounts
 
     def to_dict(self):
         result = {}

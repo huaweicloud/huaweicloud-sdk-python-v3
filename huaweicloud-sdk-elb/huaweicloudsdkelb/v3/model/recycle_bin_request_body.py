@@ -27,7 +27,7 @@ class RecycleBinRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param enable: **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+        :param enable: **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
         :type enable: bool
         """
         
@@ -43,7 +43,7 @@ class RecycleBinRequestBody:
     def enable(self):
         r"""Gets the enable of this RecycleBinRequestBody.
 
-        **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+        **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
 
         :return: The enable of this RecycleBinRequestBody.
         :rtype: bool
@@ -54,7 +54,7 @@ class RecycleBinRequestBody:
     def enable(self, enable):
         r"""Sets the enable of this RecycleBinRequestBody.
 
-        **参数解释**：是否启用回收站。  **取值范围**： - true：启用回收站。 - false：不启用回收站。
+        **参数解释**： 是否启用回收站。 **约束限制**： 不涉及。 **取值范围**： - true：启用回收站。 - false：不启用回收站。 **默认取值**： false。
 
         :param enable: The enable of this RecycleBinRequestBody.
         :type enable: bool

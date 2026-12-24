@@ -29,9 +29,9 @@ class ChangeResourceTagOption:
 
         The model defined in huaweicloud sdk
 
-        :param key: **参数解释**：标签的键。  **约束限制**：不能传入空值。  **取值范围**：最大长度36个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**：不涉及
+        :param key: **参数解释**： 标签的键。  **约束限制**： 不能传入空值。  **取值范围**： 最大长度36个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**： 不涉及
         :type key: str
-        :param value: **参数解释**：标签的值，可以传入空字符串，表示任何值。  **约束限制**：注意删除标签也需要同时传入标签键值。  **取值范围**：最大长度255个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**：不涉及
+        :param value: **参数解释**： 标签的值，传入空字符串表示不限制标签值，即匹配任意标签值。  **约束限制**： 注意删除标签也需要同时传入标签键值。  **取值范围**： 最大长度255个unicode字符。 不能包含非打印字符\&quot;&#x3D;\&quot;，“*”，“&lt;”，“&gt;”，“\\”，“,”，\&quot;|\&quot;，“/”。  **默认取值**： 不涉及
         :type value: str
         """
         
@@ -48,7 +48,7 @@ class ChangeResourceTagOption:
     def key(self):
         r"""Gets the key of this ChangeResourceTagOption.
 
-        **参数解释**：标签的键。  **约束限制**：不能传入空值。  **取值范围**：最大长度36个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**：不涉及
+        **参数解释**： 标签的键。  **约束限制**： 不能传入空值。  **取值范围**： 最大长度36个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**： 不涉及
 
         :return: The key of this ChangeResourceTagOption.
         :rtype: str
@@ -59,7 +59,7 @@ class ChangeResourceTagOption:
     def key(self, key):
         r"""Sets the key of this ChangeResourceTagOption.
 
-        **参数解释**：标签的键。  **约束限制**：不能传入空值。  **取值范围**：最大长度36个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**：不涉及
+        **参数解释**： 标签的键。  **约束限制**： 不能传入空值。  **取值范围**： 最大长度36个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**： 不涉及
 
         :param key: The key of this ChangeResourceTagOption.
         :type key: str
@@ -70,7 +70,7 @@ class ChangeResourceTagOption:
     def value(self):
         r"""Gets the value of this ChangeResourceTagOption.
 
-        **参数解释**：标签的值，可以传入空字符串，表示任何值。  **约束限制**：注意删除标签也需要同时传入标签键值。  **取值范围**：最大长度255个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**：不涉及
+        **参数解释**： 标签的值，传入空字符串表示不限制标签值，即匹配任意标签值。  **约束限制**： 注意删除标签也需要同时传入标签键值。  **取值范围**： 最大长度255个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**： 不涉及
 
         :return: The value of this ChangeResourceTagOption.
         :rtype: str
@@ -81,7 +81,7 @@ class ChangeResourceTagOption:
     def value(self, value):
         r"""Sets the value of this ChangeResourceTagOption.
 
-        **参数解释**：标签的值，可以传入空字符串，表示任何值。  **约束限制**：注意删除标签也需要同时传入标签键值。  **取值范围**：最大长度255个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**：不涉及
+        **参数解释**： 标签的值，传入空字符串表示不限制标签值，即匹配任意标签值。  **约束限制**： 注意删除标签也需要同时传入标签键值。  **取值范围**： 最大长度255个unicode字符。 不能包含非打印字符\"=\"，“*”，“<”，“>”，“\\”，“,”，\"|\"，“/”。  **默认取值**： 不涉及
 
         :param value: The value of this ChangeResourceTagOption.
         :type value: str

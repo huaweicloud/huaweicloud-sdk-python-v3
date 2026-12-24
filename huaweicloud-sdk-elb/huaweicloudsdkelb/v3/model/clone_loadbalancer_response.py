@@ -34,9 +34,9 @@ class CloneLoadbalancerResponse(SdkResponse):
 
         :param loadbalancer_list: **参数解释**：新实例信息。
         :type loadbalancer_list: list[:class:`huaweicloudsdkelb.v3.CloneLoadbalancerResponseBodyLoadbalancerList`]
-        :param request_id: **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        :param request_id: **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
         :type request_id: str
-        :param job_id: **参数解释**：实例复制任务ID。  **取值范围**：不涉及
+        :param job_id: **参数解释**： 实例复制任务ID。  **取值范围**： 不涉及
         :type job_id: str
         """
         
@@ -80,7 +80,7 @@ class CloneLoadbalancerResponse(SdkResponse):
     def request_id(self):
         r"""Gets the request_id of this CloneLoadbalancerResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :return: The request_id of this CloneLoadbalancerResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class CloneLoadbalancerResponse(SdkResponse):
     def request_id(self, request_id):
         r"""Sets the request_id of this CloneLoadbalancerResponse.
 
-        **参数解释**：请求ID。  **取值范围**：由数字、小写字母和中划线（-）组成的字符串，自动生成。
+        **参数解释**： 请求ID。  **取值范围**： 由数字、小写字母和中划线（-）组成的字符串，自动生成。
 
         :param request_id: The request_id of this CloneLoadbalancerResponse.
         :type request_id: str
@@ -102,7 +102,7 @@ class CloneLoadbalancerResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this CloneLoadbalancerResponse.
 
-        **参数解释**：实例复制任务ID。  **取值范围**：不涉及
+        **参数解释**： 实例复制任务ID。  **取值范围**： 不涉及
 
         :return: The job_id of this CloneLoadbalancerResponse.
         :rtype: str
@@ -113,7 +113,7 @@ class CloneLoadbalancerResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this CloneLoadbalancerResponse.
 
-        **参数解释**：实例复制任务ID。  **取值范围**：不涉及
+        **参数解释**： 实例复制任务ID。  **取值范围**： 不涉及
 
         :param job_id: The job_id of this CloneLoadbalancerResponse.
         :type job_id: str

@@ -27,7 +27,7 @@ class CloneListenerRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param target_listener_params: **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+        :param target_listener_params: **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
         :type target_listener_params: list[:class:`huaweicloudsdkelb.v3.CloneListenerOption`]
         """
         
@@ -42,7 +42,7 @@ class CloneListenerRequestBody:
     def target_listener_params(self):
         r"""Gets the target_listener_params of this CloneListenerRequestBody.
 
-        **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+        **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
 
         :return: The target_listener_params of this CloneListenerRequestBody.
         :rtype: list[:class:`huaweicloudsdkelb.v3.CloneListenerOption`]
@@ -53,7 +53,7 @@ class CloneListenerRequestBody:
     def target_listener_params(self, target_listener_params):
         r"""Sets the target_listener_params of this CloneListenerRequestBody.
 
-        **参数解释**：复制后的新监听器相关配置。 **约束限制**：不涉及
+        **参数解释**： 复制后的新监听器相关配置。 **约束限制**： 不涉及
 
         :param target_listener_params: The target_listener_params of this CloneListenerRequestBody.
         :type target_listener_params: list[:class:`huaweicloudsdkelb.v3.CloneListenerOption`]

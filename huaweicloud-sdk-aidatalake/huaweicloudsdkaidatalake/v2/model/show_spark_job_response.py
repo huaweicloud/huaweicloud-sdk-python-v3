@@ -23,7 +23,7 @@ class ShowSparkJobResponse(SdkResponse):
         'catalog_name': 'str',
         'job_agency': 'str',
         'state': 'str',
-        'state_message': 'str',
+        'error': 'SparkJobError',
         'job_config': 'ShowSparkJobArtifactResponse',
         'resource_config': 'ShowSparkResourceConfigResponse',
         'restore_strategy': 'ShowSparkRestoreStrategyResponse',
@@ -50,7 +50,7 @@ class ShowSparkJobResponse(SdkResponse):
         'catalog_name': 'catalog_name',
         'job_agency': 'job_agency',
         'state': 'state',
-        'state_message': 'state_message',
+        'error': 'error',
         'job_config': 'job_config',
         'resource_config': 'resource_config',
         'restore_strategy': 'restore_strategy',
@@ -69,7 +69,7 @@ class ShowSparkJobResponse(SdkResponse):
         'shared_spark_ui': 'shared_spark_ui'
     }
 
-    def __init__(self, job_id=None, client_token=None, name=None, endpoint_name=None, catalog_name=None, job_agency=None, state=None, state_message=None, job_config=None, resource_config=None, restore_strategy=None, spark_config=None, metric_statistics=None, logging_config=None, image=None, retry_times=None, labels=None, create_time=None, start_time=None, end_time=None, create_user=None, log_url=None, description=None, shared_spark_ui=None):
+    def __init__(self, job_id=None, client_token=None, name=None, endpoint_name=None, catalog_name=None, job_agency=None, state=None, error=None, job_config=None, resource_config=None, restore_strategy=None, spark_config=None, metric_statistics=None, logging_config=None, image=None, retry_times=None, labels=None, create_time=None, start_time=None, end_time=None, create_user=None, log_url=None, description=None, shared_spark_ui=None):
         r"""ShowSparkJobResponse
 
         The model defined in huaweicloud sdk
@@ -88,8 +88,8 @@ class ShowSparkJobResponse(SdkResponse):
         :type job_agency: str
         :param state: **参数解释**：Spark作业状态，用于标识作业当前执行状态。 **取值范围**： - PENDING：启动中。 - QUEUED：排队中。 - RUNNING：运行中。 - CANCELING：取消中。 - CANCELED：已取消。 - FAILED：运行失败。 - QUEUED_TIMEOUT：排队超时。 - RUNNING_TIMEOUT：运行超时。 - SUCCEED：运行成功。
         :type state: str
-        :param state_message: **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-        :type state_message: str
+        :param error: 
+        :type error: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         :param job_config: 
         :type job_config: :class:`huaweicloudsdkaidatalake.v2.ShowSparkJobArtifactResponse`
         :param resource_config: 
@@ -133,7 +133,7 @@ class ShowSparkJobResponse(SdkResponse):
         self._catalog_name = None
         self._job_agency = None
         self._state = None
-        self._state_message = None
+        self._error = None
         self._job_config = None
         self._resource_config = None
         self._restore_strategy = None
@@ -166,8 +166,8 @@ class ShowSparkJobResponse(SdkResponse):
             self.job_agency = job_agency
         if state is not None:
             self.state = state
-        if state_message is not None:
-            self.state_message = state_message
+        if error is not None:
+            self.error = error
         if job_config is not None:
             self.job_config = job_config
         if resource_config is not None:
@@ -356,26 +356,22 @@ class ShowSparkJobResponse(SdkResponse):
         self._state = state
 
     @property
-    def state_message(self):
-        r"""Gets the state_message of this ShowSparkJobResponse.
+    def error(self):
+        r"""Gets the error of this ShowSparkJobResponse.
 
-        **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-
-        :return: The state_message of this ShowSparkJobResponse.
-        :rtype: str
+        :return: The error of this ShowSparkJobResponse.
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         """
-        return self._state_message
+        return self._error
 
-    @state_message.setter
-    def state_message(self, state_message):
-        r"""Sets the state_message of this ShowSparkJobResponse.
+    @error.setter
+    def error(self, error):
+        r"""Sets the error of this ShowSparkJobResponse.
 
-        **参数解释**：作业状态消息，当作业异常结束时显示相关信息。 **取值范围**：长度为0~512个字符。
-
-        :param state_message: The state_message of this ShowSparkJobResponse.
-        :type state_message: str
+        :param error: The error of this ShowSparkJobResponse.
+        :type error: :class:`huaweicloudsdkaidatalake.v2.SparkJobError`
         """
-        self._state_message = state_message
+        self._error = error
 
     @property
     def job_config(self):

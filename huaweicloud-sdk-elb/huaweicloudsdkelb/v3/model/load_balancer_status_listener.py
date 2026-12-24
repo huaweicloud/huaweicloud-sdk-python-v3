@@ -37,17 +37,17 @@ class LoadBalancerStatusListener:
 
         The model defined in huaweicloud sdk
 
-        :param name: **参数解释**：监听器的名称。  **取值范围**：不涉及
+        :param name: **参数解释**： 监听器的名称。  **取值范围**： 不涉及
         :type name: str
-        :param provisioning_status: **参数解释**：监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
+        :param provisioning_status: **参数解释**： 监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
         :type provisioning_status: str
         :param pools: **参数解释**：监听器下的所有后端服务器组的状态信息。
         :type pools: list[:class:`huaweicloudsdkelb.v3.LoadBalancerStatusPool`]
         :param l7policies: **参数解释**：监听器下的7层转发策略的状态信息。
         :type l7policies: list[:class:`huaweicloudsdkelb.v3.LoadBalancerStatusPolicy`]
-        :param id: **参数解释**：监听器ID。  **取值范围**：不涉及
+        :param id: **参数解释**： 监听器ID。  **取值范围**： 不涉及
         :type id: str
-        :param operating_status: **参数解释**：监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的Provisioning_status&#x3D;ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status&#x3D;OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up&#x3D;false。  &gt; DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
+        :param operating_status: **参数解释**： 监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的provisioning_status&#x3D;ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status&#x3D;OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up&#x3D;false。  &gt; DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
         :type operating_status: str
         """
         
@@ -78,7 +78,7 @@ class LoadBalancerStatusListener:
     def name(self):
         r"""Gets the name of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的名称。  **取值范围**：不涉及
+        **参数解释**： 监听器的名称。  **取值范围**： 不涉及
 
         :return: The name of this LoadBalancerStatusListener.
         :rtype: str
@@ -89,7 +89,7 @@ class LoadBalancerStatusListener:
     def name(self, name):
         r"""Sets the name of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的名称。  **取值范围**：不涉及
+        **参数解释**： 监听器的名称。  **取值范围**： 不涉及
 
         :param name: The name of this LoadBalancerStatusListener.
         :type name: str
@@ -100,7 +100,7 @@ class LoadBalancerStatusListener:
     def provisioning_status(self):
         r"""Gets the provisioning_status of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
+        **参数解释**： 监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
 
         :return: The provisioning_status of this LoadBalancerStatusListener.
         :rtype: str
@@ -111,7 +111,7 @@ class LoadBalancerStatusListener:
     def provisioning_status(self, provisioning_status):
         r"""Sets the provisioning_status of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
+        **参数解释**： 监听器的配置状态。  **取值范围**： - ACTIVE：使用中。
 
         :param provisioning_status: The provisioning_status of this LoadBalancerStatusListener.
         :type provisioning_status: str
@@ -166,7 +166,7 @@ class LoadBalancerStatusListener:
     def id(self):
         r"""Gets the id of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器ID。  **取值范围**：不涉及
+        **参数解释**： 监听器ID。  **取值范围**： 不涉及
 
         :return: The id of this LoadBalancerStatusListener.
         :rtype: str
@@ -177,7 +177,7 @@ class LoadBalancerStatusListener:
     def id(self, id):
         r"""Sets the id of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器ID。  **取值范围**：不涉及
+        **参数解释**： 监听器ID。  **取值范围**： 不涉及
 
         :param id: The id of this LoadBalancerStatusListener.
         :type id: str
@@ -188,7 +188,7 @@ class LoadBalancerStatusListener:
     def operating_status(self):
         r"""Gets the operating_status of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的Provisioning_status=ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up=false。  > DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
+        **参数解释**： 监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的provisioning_status=ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up=false。  > DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
 
         :return: The operating_status of this LoadBalancerStatusListener.
         :rtype: str
@@ -199,7 +199,7 @@ class LoadBalancerStatusListener:
     def operating_status(self, operating_status):
         r"""Sets the operating_status of this LoadBalancerStatusListener.
 
-        **参数解释**：监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的Provisioning_status=ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up=false。  > DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
+        **参数解释**： 监听器的操作状态。  **取值范围**： - ONLINE：创建时默认状态，表示监听器正常运行。 - DEGRADED：该监听器下存在l7policy或l7rule的provisioning_status=ERROR时返回这个状态。或者状态树该监听器下存在member的operating_status=OFFLINE。 - DISABLED：负载均衡器或监听器的admin_state_up=false。  > DEGRADED和DISABLED状态仅在当前接口返回，查询监听器详情等其他接口返回字段operating_status不存在这两个状态值。
 
         :param operating_status: The operating_status of this LoadBalancerStatusListener.
         :type operating_status: str

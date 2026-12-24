@@ -17,18 +17,18 @@ class ShowReleaseRequest:
     openapi_types = {
         'name': 'str',
         'namespace': 'str',
-        'show_resources': 'str',
-        'cluster_id': 'str'
+        'cluster_id': 'str',
+        'show_resources': 'str'
     }
 
     attribute_map = {
         'name': 'name',
         'namespace': 'namespace',
-        'show_resources': 'show_resources',
-        'cluster_id': 'cluster_id'
+        'cluster_id': 'cluster_id',
+        'show_resources': 'show_resources'
     }
 
-    def __init__(self, name=None, namespace=None, show_resources=None, cluster_id=None):
+    def __init__(self, name=None, namespace=None, cluster_id=None, show_resources=None):
         r"""ShowReleaseRequest
 
         The model defined in huaweicloud sdk
@@ -37,25 +37,25 @@ class ShowReleaseRequest:
         :type name: str
         :param namespace: **参数解释：** 模板实例所在的命名空间。 **约束限制：** 不涉及 **取值范围：** 不涉及 **默认取值：** 不涉及
         :type namespace: str
-        :param show_resources: **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
-        :type show_resources: str
         :param cluster_id: 集群ID，获取方式请参见[如何获取接口URI中参数](cce_02_0271.xml)。
         :type cluster_id: str
+        :param show_resources: **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
+        :type show_resources: str
         """
         
         
 
         self._name = None
         self._namespace = None
-        self._show_resources = None
         self._cluster_id = None
+        self._show_resources = None
         self.discriminator = None
 
         self.name = name
         self.namespace = namespace
+        self.cluster_id = cluster_id
         if show_resources is not None:
             self.show_resources = show_resources
-        self.cluster_id = cluster_id
 
     @property
     def name(self):
@@ -102,28 +102,6 @@ class ShowReleaseRequest:
         self._namespace = namespace
 
     @property
-    def show_resources(self):
-        r"""Gets the show_resources of this ShowReleaseRequest.
-
-        **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
-
-        :return: The show_resources of this ShowReleaseRequest.
-        :rtype: str
-        """
-        return self._show_resources
-
-    @show_resources.setter
-    def show_resources(self, show_resources):
-        r"""Sets the show_resources of this ShowReleaseRequest.
-
-        **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
-
-        :param show_resources: The show_resources of this ShowReleaseRequest.
-        :type show_resources: str
-        """
-        self._show_resources = show_resources
-
-    @property
     def cluster_id(self):
         r"""Gets the cluster_id of this ShowReleaseRequest.
 
@@ -144,6 +122,28 @@ class ShowReleaseRequest:
         :type cluster_id: str
         """
         self._cluster_id = cluster_id
+
+    @property
+    def show_resources(self):
+        r"""Gets the show_resources of this ShowReleaseRequest.
+
+        **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
+
+        :return: The show_resources of this ShowReleaseRequest.
+        :rtype: str
+        """
+        return self._show_resources
+
+    @show_resources.setter
+    def show_resources(self, show_resources):
+        r"""Sets the show_resources of this ShowReleaseRequest.
+
+        **参数解释：** 是否展示模板实例的资源信息。 **约束限制：** 不涉及 **取值范围：** 指定为“true”时展示模板实例的资源信息，不指定该参数时默认不展示。 **默认取值：** 无
+
+        :param show_resources: The show_resources of this ShowReleaseRequest.
+        :type show_resources: str
+        """
+        self._show_resources = show_resources
 
     def to_dict(self):
         result = {}

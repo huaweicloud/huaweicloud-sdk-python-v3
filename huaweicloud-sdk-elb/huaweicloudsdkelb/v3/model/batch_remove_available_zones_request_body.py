@@ -27,7 +27,7 @@ class BatchRemoveAvailableZonesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param availability_zone_list: **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param availability_zone_list: **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type availability_zone_list: list[str]
         """
         
@@ -42,7 +42,7 @@ class BatchRemoveAvailableZonesRequestBody:
     def availability_zone_list(self):
         r"""Gets the availability_zone_list of this BatchRemoveAvailableZonesRequestBody.
 
-        **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The availability_zone_list of this BatchRemoveAvailableZonesRequestBody.
         :rtype: list[str]
@@ -53,7 +53,7 @@ class BatchRemoveAvailableZonesRequestBody:
     def availability_zone_list(self, availability_zone_list):
         r"""Sets the availability_zone_list of this BatchRemoveAvailableZonesRequestBody.
 
-        **参数解释**：要移除的可用区列表。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 可用区编码，如az1、az2等，可通过查询负载均衡器详情接口获取当前负载均衡器所在的可用区列表。  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param availability_zone_list: The availability_zone_list of this BatchRemoveAvailableZonesRequestBody.
         :type availability_zone_list: list[str]

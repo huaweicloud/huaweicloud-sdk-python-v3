@@ -20,7 +20,8 @@ class ChangeServerChargeModePrepaidOption:
         'period_type': 'str',
         'period_num': 'str',
         'auto_pay': 'bool',
-        'auto_renew': 'bool'
+        'auto_renew': 'bool',
+        'fee_install_mode': 'str'
     }
 
     attribute_map = {
@@ -29,10 +30,11 @@ class ChangeServerChargeModePrepaidOption:
         'period_type': 'period_type',
         'period_num': 'period_num',
         'auto_pay': 'auto_pay',
-        'auto_renew': 'auto_renew'
+        'auto_renew': 'auto_renew',
+        'fee_install_mode': 'fee_install_mode'
     }
 
-    def __init__(self, include_data_disks=None, include_publicips=None, period_type=None, period_num=None, auto_pay=None, auto_renew=None):
+    def __init__(self, include_data_disks=None, include_publicips=None, period_type=None, period_num=None, auto_pay=None, auto_renew=None, fee_install_mode=None):
         r"""ChangeServerChargeModePrepaidOption
 
         The model defined in huaweicloud sdk
@@ -49,6 +51,8 @@ class ChangeServerChargeModePrepaidOption:
         :type auto_pay: bool
         :param auto_renew: 是否自动续费。默认值：false
         :type auto_renew: bool
+        :param fee_install_mode: 费用分期模式。
+        :type fee_install_mode: str
         """
         
         
@@ -59,6 +63,7 @@ class ChangeServerChargeModePrepaidOption:
         self._period_num = None
         self._auto_pay = None
         self._auto_renew = None
+        self._fee_install_mode = None
         self.discriminator = None
 
         if include_data_disks is not None:
@@ -71,6 +76,8 @@ class ChangeServerChargeModePrepaidOption:
             self.auto_pay = auto_pay
         if auto_renew is not None:
             self.auto_renew = auto_renew
+        if fee_install_mode is not None:
+            self.fee_install_mode = fee_install_mode
 
     @property
     def include_data_disks(self):
@@ -203,6 +210,28 @@ class ChangeServerChargeModePrepaidOption:
         :type auto_renew: bool
         """
         self._auto_renew = auto_renew
+
+    @property
+    def fee_install_mode(self):
+        r"""Gets the fee_install_mode of this ChangeServerChargeModePrepaidOption.
+
+        费用分期模式。
+
+        :return: The fee_install_mode of this ChangeServerChargeModePrepaidOption.
+        :rtype: str
+        """
+        return self._fee_install_mode
+
+    @fee_install_mode.setter
+    def fee_install_mode(self, fee_install_mode):
+        r"""Sets the fee_install_mode of this ChangeServerChargeModePrepaidOption.
+
+        费用分期模式。
+
+        :param fee_install_mode: The fee_install_mode of this ChangeServerChargeModePrepaidOption.
+        :type fee_install_mode: str
+        """
+        self._fee_install_mode = fee_install_mode
 
     def to_dict(self):
         result = {}

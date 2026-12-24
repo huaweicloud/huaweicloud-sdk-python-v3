@@ -17,6 +17,7 @@ class NodeSpec:
     openapi_types = {
         'flavor': 'str',
         'az': 'str',
+        'provision_options': 'NodeProvisionOptions',
         'os': 'str',
         'login': 'Login',
         'root_volume': 'Volume',
@@ -38,12 +39,14 @@ class NodeSpec:
         'hostname_config': 'HostnameConfig',
         'server_enterprise_project_id': 'str',
         'partition': 'str',
-        'node_name_template': 'NodeSpecNodeNameTemplate'
+        'node_name_template': 'NodeSpecNodeNameTemplate',
+        'custom_security_groups': 'list[str]'
     }
 
     attribute_map = {
         'flavor': 'flavor',
         'az': 'az',
+        'provision_options': 'provisionOptions',
         'os': 'os',
         'login': 'login',
         'root_volume': 'rootVolume',
@@ -65,18 +68,21 @@ class NodeSpec:
         'hostname_config': 'hostnameConfig',
         'server_enterprise_project_id': 'serverEnterpriseProjectID',
         'partition': 'partition',
-        'node_name_template': 'nodeNameTemplate'
+        'node_name_template': 'nodeNameTemplate',
+        'custom_security_groups': 'customSecurityGroups'
     }
 
-    def __init__(self, flavor=None, az=None, os=None, login=None, root_volume=None, data_volumes=None, storage=None, public_ip=None, node_nic_spec=None, count=None, billing_mode=None, taints=None, wait_post_install_finish=None, k8s_tags=None, ecs_group_id=None, dedicated_host_id=None, user_tags=None, runtime=None, initialized_conditions=None, extend_param=None, hostname_config=None, server_enterprise_project_id=None, partition=None, node_name_template=None):
+    def __init__(self, flavor=None, az=None, provision_options=None, os=None, login=None, root_volume=None, data_volumes=None, storage=None, public_ip=None, node_nic_spec=None, count=None, billing_mode=None, taints=None, wait_post_install_finish=None, k8s_tags=None, ecs_group_id=None, dedicated_host_id=None, user_tags=None, runtime=None, initialized_conditions=None, extend_param=None, hostname_config=None, server_enterprise_project_id=None, partition=None, node_name_template=None, custom_security_groups=None):
         r"""NodeSpec
 
         The model defined in huaweicloud sdk
 
-        :param flavor: 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 
+        :param flavor: **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type flavor: str
-        :param az: 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) 
+        :param az: **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
         :type az: str
+        :param provision_options: 
+        :type provision_options: :class:`huaweicloudsdkcce.v3.NodeProvisionOptions`
         :param os: **参数解释**： 节点的操作系统类型。具体支持的操作系统请参见[节点操作系统说明](node-os.xml)。 **约束限制**： - 若在创建节点时未指定该配置，CCE会根据集群版本自动选择支持的OS版本。 - 若当前集群版本不支持该OS类型，则会自动替换为当前集群版本支持的同系列OS类型。 - 若在创建节点时指定了extendParam中的alpha.cce/NodeImageID参数，节点将使用私有镜像，则该参数为非必选参数。 [- 若在创建节点时指定了extendParam中的securityReinforcementType参数为cybersecurity，节点将开启安全等保加固功能，则节点的操作系统类型必须使用HCE2.0。当用户未配置私有镜像时，该参数必须为“Huawei Cloud EulerOS 2.0”；当用户配置了私有镜像且私有镜像操作系统类型为HCE2.0，则该参数为非必选参数。](tag:hws)  **取值范围**： 不涉及 **默认取值**： 不涉及
         :type os: str
         :param login: 
@@ -121,12 +127,15 @@ class NodeSpec:
         :type partition: str
         :param node_name_template: 
         :type node_name_template: :class:`huaweicloudsdkcce.v3.NodeSpecNodeNameTemplate`
+        :param custom_security_groups: **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+        :type custom_security_groups: list[str]
         """
         
         
 
         self._flavor = None
         self._az = None
+        self._provision_options = None
         self._os = None
         self._login = None
         self._root_volume = None
@@ -149,10 +158,15 @@ class NodeSpec:
         self._server_enterprise_project_id = None
         self._partition = None
         self._node_name_template = None
+        self._custom_security_groups = None
         self.discriminator = None
 
-        self.flavor = flavor
-        self.az = az
+        if flavor is not None:
+            self.flavor = flavor
+        if az is not None:
+            self.az = az
+        if provision_options is not None:
+            self.provision_options = provision_options
         if os is not None:
             self.os = os
         if login is not None:
@@ -196,12 +210,14 @@ class NodeSpec:
             self.partition = partition
         if node_name_template is not None:
             self.node_name_template = node_name_template
+        if custom_security_groups is not None:
+            self.custom_security_groups = custom_security_groups
 
     @property
     def flavor(self):
         r"""Gets the flavor of this NodeSpec.
 
-        节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 
+        **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The flavor of this NodeSpec.
         :rtype: str
@@ -212,7 +228,7 @@ class NodeSpec:
     def flavor(self, flavor):
         r"""Sets the flavor of this NodeSpec.
 
-        节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 
+        **参数解释**： 节点的规格，CCE支持的节点规格请参考[节点规格说明](https://support.huaweicloud.com/api-cce/cce_02_0368.html)获取。 **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param flavor: The flavor of this NodeSpec.
         :type flavor: str
@@ -223,7 +239,7 @@ class NodeSpec:
     def az(self):
         r"""Gets the az of this NodeSpec.
 
-        待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) 
+        **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :return: The az of this NodeSpec.
         :rtype: str
@@ -234,12 +250,30 @@ class NodeSpec:
     def az(self, az):
         r"""Sets the az of this NodeSpec.
 
-        待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) 
+        **参数解释**： 待创建节点所在的可用区，需要指定可用区（AZ）的名称，不填或者填random选择随机可用区。 [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/endpoint?CCE)](tag:hws) [CCE支持的可用区请参考[地区和终端节点](https://developer.huaweicloud.com/intl/zh-cn/endpoint?CCE)](tag:hws_hk) **约束限制**： 若创建节点时未配置spec.provisionOptions参数，则该参数为必选参数。若已配置spec.provisionOptions参数，则该参数不允许配置。 **取值范围**： 不涉及 **默认取值**： 不涉及 
 
         :param az: The az of this NodeSpec.
         :type az: str
         """
         self._az = az
+
+    @property
+    def provision_options(self):
+        r"""Gets the provision_options of this NodeSpec.
+
+        :return: The provision_options of this NodeSpec.
+        :rtype: :class:`huaweicloudsdkcce.v3.NodeProvisionOptions`
+        """
+        return self._provision_options
+
+    @provision_options.setter
+    def provision_options(self, provision_options):
+        r"""Sets the provision_options of this NodeSpec.
+
+        :param provision_options: The provision_options of this NodeSpec.
+        :type provision_options: :class:`huaweicloudsdkcce.v3.NodeProvisionOptions`
+        """
+        self._provision_options = provision_options
 
     @property
     def os(self):
@@ -688,6 +722,28 @@ class NodeSpec:
         :type node_name_template: :class:`huaweicloudsdkcce.v3.NodeSpecNodeNameTemplate`
         """
         self._node_name_template = node_name_template
+
+    @property
+    def custom_security_groups(self):
+        r"""Gets the custom_security_groups of this NodeSpec.
+
+        **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+
+        :return: The custom_security_groups of this NodeSpec.
+        :rtype: list[str]
+        """
+        return self._custom_security_groups
+
+    @custom_security_groups.setter
+    def custom_security_groups(self, custom_security_groups):
+        r"""Sets the custom_security_groups of this NodeSpec.
+
+        **参数解释**： 节点自定义安全组相关配置。  - 未指定安全组ID，新建节点将添加集群默认安全组。  - 指定有效安全组ID，新建节点将使用指定安全组。  - 指定安全组，应避免对CCE运行依赖的端口规则进行修改。[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/cce_faq/cce_faq_00265.html)。](tag:hws)[详细设置请参考[集群安全组规则配置](https://support.huaweicloud.com/intl/zh-cn/cce_faq/cce_faq_00265.html)。](tag:hws_hk)  **约束限制**： 仅支持创建节点关联安全组时使用。 **取值范围**： 不涉及 **默认取值**： []
+
+        :param custom_security_groups: The custom_security_groups of this NodeSpec.
+        :type custom_security_groups: list[str]
+        """
+        self._custom_security_groups = custom_security_groups
 
     def to_dict(self):
         result = {}

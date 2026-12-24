@@ -1242,6 +1242,70 @@ class EcsAsyncClient(Client):
 
         return http_info
 
+    def cancel_scheduled_event_async(self, request):
+        r"""取消计划事件操作
+
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CancelScheduledEvent
+        :type request: :class:`huaweicloudsdkecs.v2.CancelScheduledEventRequest`
+        :rtype: :class:`huaweicloudsdkecs.v2.CancelScheduledEventResponse`
+        """
+        http_info = self._cancel_scheduled_event_http_info(request)
+        return self._call_api(**http_info)
+
+    def cancel_scheduled_event_async_invoker(self, request):
+        http_info = self._cancel_scheduled_event_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _cancel_scheduled_event_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/{project_id}/instance-scheduled-events/{id}/actions/cancel",
+            "request_type": request.__class__.__name__,
+            "response_type": "CancelScheduledEventResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'id' in local_var_params:
+            path_params['id'] = local_var_params['id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def change_server_charge_mode_async(self, request):
         r"""更换云服务器计费模式
 
@@ -1646,6 +1710,71 @@ class EcsAsyncClient(Client):
 
         return http_info
 
+    def create_launch_template_version_async(self, request):
+        r"""创建模板版本
+
+        创建启动模板版本。将在指定的一个模板下创建一个全新的版本，版本号自动递增。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateLaunchTemplateVersion
+        :type request: :class:`huaweicloudsdkecs.v2.CreateLaunchTemplateVersionRequest`
+        :rtype: :class:`huaweicloudsdkecs.v2.CreateLaunchTemplateVersionResponse`
+        """
+        http_info = self._create_launch_template_version_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_launch_template_version_async_invoker(self, request):
+        http_info = self._create_launch_template_version_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_launch_template_version_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/{project_id}/launch-template-versions",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateLaunchTemplateVersionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def create_post_paid_servers_async(self, request):
         r"""创建云服务器(按需)
 
@@ -1709,6 +1838,73 @@ class EcsAsyncClient(Client):
             body = request.get_file_stream()
 
         response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def create_scheduled_event_async(self, request):
+        r"""创建计划事件
+
+        创建计划事件
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for CreateScheduledEvent
+        :type request: :class:`huaweicloudsdkecs.v2.CreateScheduledEventRequest`
+        :rtype: :class:`huaweicloudsdkecs.v2.CreateScheduledEventResponse`
+        """
+        http_info = self._create_scheduled_event_http_info(request)
+        return self._call_api(**http_info)
+
+    def create_scheduled_event_async_invoker(self, request):
+        http_info = self._create_scheduled_event_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _create_scheduled_event_http_info(self, request):
+        http_info = {
+            "method": "POST",
+            "resource_path": "/v3/{project_id}/instances/{instance_id}/scheduled-events",
+            "request_type": request.__class__.__name__,
+            "response_type": "CreateScheduledEventResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'instance_id' in local_var_params:
+            path_params['instance_id'] = local_var_params['instance_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json;charset=UTF-8'])
@@ -1868,6 +2064,71 @@ class EcsAsyncClient(Client):
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json;charset=UTF-8'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def delete_launch_template_versions_async(self, request):
+        r"""删除模板版本
+
+        删除一个指定的启动模板下的一个指定版本。不能删除默认版本
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for DeleteLaunchTemplateVersions
+        :type request: :class:`huaweicloudsdkecs.v2.DeleteLaunchTemplateVersionsRequest`
+        :rtype: :class:`huaweicloudsdkecs.v2.DeleteLaunchTemplateVersionsResponse`
+        """
+        http_info = self._delete_launch_template_versions_http_info(request)
+        return self._call_api(**http_info)
+
+    def delete_launch_template_versions_async_invoker(self, request):
+        http_info = self._delete_launch_template_versions_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _delete_launch_template_versions_http_info(self, request):
+        http_info = {
+            "method": "DELETE",
+            "resource_path": "/v3/{project_id}/launch-template-versions/{template_version_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "DeleteLaunchTemplateVersionsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'template_version_id' in local_var_params:
+            path_params['template_version_id'] = local_var_params['template_version_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
 
         auth_settings = []
 
@@ -6494,6 +6755,73 @@ class EcsAsyncClient(Client):
 
         header_params['Content-Type'] = http_utils.select_header_content_type(
             ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def update_launch_template_default_version_async(self, request):
+        r"""修改模板默认版本
+
+        修改启动模板默认版本。通过该接口，可以将指定模板下的某个版本指定为默认版本。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+
+        :param request: Request instance for UpdateLaunchTemplateDefaultVersion
+        :type request: :class:`huaweicloudsdkecs.v2.UpdateLaunchTemplateDefaultVersionRequest`
+        :rtype: :class:`huaweicloudsdkecs.v2.UpdateLaunchTemplateDefaultVersionResponse`
+        """
+        http_info = self._update_launch_template_default_version_http_info(request)
+        return self._call_api(**http_info)
+
+    def update_launch_template_default_version_async_invoker(self, request):
+        http_info = self._update_launch_template_default_version_http_info(request)
+        return AsyncInvoker(self, http_info)
+
+    def _update_launch_template_default_version_http_info(self, request):
+        http_info = {
+            "method": "PUT",
+            "resource_path": "/v3/{project_id}/launch-templates/{launch_template_id}",
+            "request_type": request.__class__.__name__,
+            "response_type": "UpdateLaunchTemplateDefaultVersionResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+        if 'launch_template_id' in local_var_params:
+            path_params['launch_template_id'] = local_var_params['launch_template_id']
+
+        query_params = []
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if 'body' in local_var_params:
+            body = local_var_params['body']
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = ["X-Request-Id", ]
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json;charset=UTF-8'])
 
         auth_settings = []
 

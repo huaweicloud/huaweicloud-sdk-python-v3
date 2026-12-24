@@ -29,9 +29,9 @@ class UpdateLogtankOption:
 
         The model defined in huaweicloud sdk
 
-        :param log_group_id: **参数解释**：日志组别id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param log_group_id: **参数解释**： 日志组ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志组ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type log_group_id: str
-        :param log_topic_id: **参数解释**：日志订阅主题id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        :param log_topic_id: **参数解释**： 日志主题ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志主题ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
         :type log_topic_id: str
         """
         
@@ -50,7 +50,7 @@ class UpdateLogtankOption:
     def log_group_id(self):
         r"""Gets the log_group_id of this UpdateLogtankOption.
 
-        **参数解释**：日志组别id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 日志组ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志组ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The log_group_id of this UpdateLogtankOption.
         :rtype: str
@@ -61,7 +61,7 @@ class UpdateLogtankOption:
     def log_group_id(self, log_group_id):
         r"""Sets the log_group_id of this UpdateLogtankOption.
 
-        **参数解释**：日志组别id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 日志组ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志组ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param log_group_id: The log_group_id of this UpdateLogtankOption.
         :type log_group_id: str
@@ -72,7 +72,7 @@ class UpdateLogtankOption:
     def log_topic_id(self):
         r"""Gets the log_topic_id of this UpdateLogtankOption.
 
-        **参数解释**：日志订阅主题id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 日志主题ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志主题ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :return: The log_topic_id of this UpdateLogtankOption.
         :rtype: str
@@ -83,7 +83,7 @@ class UpdateLogtankOption:
     def log_topic_id(self, log_topic_id):
         r"""Sets the log_topic_id of this UpdateLogtankOption.
 
-        **参数解释**：日志订阅主题id，其他（非ELB）服务提供。  **约束限制**：不涉及  **取值范围**：不涉及  **默认取值**：不涉及
+        **参数解释**： 日志主题ID，由其他（非ELB）服务提供。获取方式请参见LTS服务获取日志主题ID（云日志服务LTS）  **约束限制**： 不涉及  **取值范围**： 不涉及  **默认取值**： 不涉及
 
         :param log_topic_id: The log_topic_id of this UpdateLogtankOption.
         :type log_topic_id: str
