@@ -636,7 +636,7 @@ class Client:
     def _deserialize_date(cls, string):
         try:
             from dateutil.parser import parse
-            return parse(string if string.endswith("Z") else string + "Z").date()
+            return parse(string).date()
         except ImportError:
             warnings.warn("Unable to convert string to date due to failure to import dateutil.parser module,"
                           " return the original string instead. Use 'pip install python-dateutil' to install it.",
@@ -651,7 +651,10 @@ class Client:
     def _deserialize_data_time(cls, string):
         try:
             from dateutil.parser import parse
-            return parse(string if string.endswith("Z") else string + "Z")
+            result = parse(string)
+            if result.tzinfo is None:
+                result = result.replace(tzinfo=datetime.timezone.utc)
+            return result
         except ImportError:
             warnings.warn("Unable to convert string to datetime due to failure to import dateutil.parser module,"
                           " return the original string instead. Use 'pip install python-dateutil' to install it.",
