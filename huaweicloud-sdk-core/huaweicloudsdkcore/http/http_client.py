@@ -47,7 +47,7 @@ class HttpClient:
         self._proxy = config.proxy
 
         if config.ssl_ca_cert:
-            self._verify = config.ssl_ca_cert if not config.ignore_ssl_verification else config.ignore_ssl_verification
+            self._verify = config.ssl_ca_cert if not config.ignore_ssl_verification else False
         else:
             self._verify = not config.ignore_ssl_verification
         if config.cert_file and config.key_file:
