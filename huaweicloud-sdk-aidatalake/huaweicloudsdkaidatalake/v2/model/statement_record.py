@@ -35,7 +35,7 @@ class StatementRecord:
         'wait_timeout': 'int',
         'max_retry_times': 'int',
         'priority': 'int',
-        'source': 'int',
+        'is_maintain_statement': 'bool',
         'error': 'ErrorMessage'
     }
 
@@ -60,11 +60,11 @@ class StatementRecord:
         'wait_timeout': 'wait_timeout',
         'max_retry_times': 'max_retry_times',
         'priority': 'priority',
-        'source': 'source',
+        'is_maintain_statement': 'is_maintain_statement',
         'error': 'error'
     }
 
-    def __init__(self, id=None, workspace_id=None, endpoint_id=None, session_id=None, database_name=None, statement_content=None, dpu_duration=None, duration=None, dpu_cost=None, status=None, user_name=None, create_time=None, start_time=None, finish_time=None, tuple_processed=None, statement_type=None, statement_name=None, wait_timeout=None, max_retry_times=None, priority=None, source=None, error=None):
+    def __init__(self, id=None, workspace_id=None, endpoint_id=None, session_id=None, database_name=None, statement_content=None, dpu_duration=None, duration=None, dpu_cost=None, status=None, user_name=None, create_time=None, start_time=None, finish_time=None, tuple_processed=None, statement_type=None, statement_name=None, wait_timeout=None, max_retry_times=None, priority=None, is_maintain_statement=None, error=None):
         r"""StatementRecord
 
         The model defined in huaweicloud sdk
@@ -109,8 +109,8 @@ class StatementRecord:
         :type max_retry_times: int
         :param priority: **参数解释**：sql作业所属会话的优先级。 **取值范围**：不涉及。
         :type priority: int
-        :param source: **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
-        :type source: int
+        :param is_maintain_statement: **参数解释**：是否为运维通道执行的SQL记录。 **取值范围**：  - true：运维通道执行的SQL。  - false：非运维通道（API调用、控制台）执行的SQL。
+        :type is_maintain_statement: bool
         :param error: 
         :type error: :class:`huaweicloudsdkaidatalake.v2.ErrorMessage`
         """
@@ -137,7 +137,7 @@ class StatementRecord:
         self._wait_timeout = None
         self._max_retry_times = None
         self._priority = None
-        self._source = None
+        self._is_maintain_statement = None
         self._error = None
         self.discriminator = None
 
@@ -181,8 +181,8 @@ class StatementRecord:
             self.max_retry_times = max_retry_times
         if priority is not None:
             self.priority = priority
-        if source is not None:
-            self.source = source
+        if is_maintain_statement is not None:
+            self.is_maintain_statement = is_maintain_statement
         if error is not None:
             self.error = error
 
@@ -627,26 +627,26 @@ class StatementRecord:
         self._priority = priority
 
     @property
-    def source(self):
-        r"""Gets the source of this StatementRecord.
+    def is_maintain_statement(self):
+        r"""Gets the is_maintain_statement of this StatementRecord.
 
-        **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
+        **参数解释**：是否为运维通道执行的SQL记录。 **取值范围**：  - true：运维通道执行的SQL。  - false：非运维通道（API调用、控制台）执行的SQL。
 
-        :return: The source of this StatementRecord.
-        :rtype: int
+        :return: The is_maintain_statement of this StatementRecord.
+        :rtype: bool
         """
-        return self._source
+        return self._is_maintain_statement
 
-    @source.setter
-    def source(self, source):
-        r"""Sets the source of this StatementRecord.
+    @is_maintain_statement.setter
+    def is_maintain_statement(self, is_maintain_statement):
+        r"""Sets the is_maintain_statement of this StatementRecord.
 
-        **参数解释**：SQL语句来源。 **取值范围**：  - 0：API调用。  - 1：控制台。  - 2：运维通道。
+        **参数解释**：是否为运维通道执行的SQL记录。 **取值范围**：  - true：运维通道执行的SQL。  - false：非运维通道（API调用、控制台）执行的SQL。
 
-        :param source: The source of this StatementRecord.
-        :type source: int
+        :param is_maintain_statement: The is_maintain_statement of this StatementRecord.
+        :type is_maintain_statement: bool
         """
-        self._source = source
+        self._is_maintain_statement = is_maintain_statement
 
     @property
     def error(self):

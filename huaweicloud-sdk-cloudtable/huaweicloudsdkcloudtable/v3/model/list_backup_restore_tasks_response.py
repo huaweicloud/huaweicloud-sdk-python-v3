@@ -32,9 +32,9 @@ class ListBackupRestoreTasksResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释**：备份恢复任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        :param total_count: **参数解释**：备份恢复任务总数。 **取值范围**：大于等于0的整数。
         :type total_count: int
-        :param tasks: **参数解释**：备份恢复任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        :param tasks: **参数解释**：备份恢复任务列表。 **取值范围**：不涉及
         :type tasks: list[:class:`huaweicloudsdkcloudtable.v3.BackupRestoreTask`]
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class ListBackupRestoreTasksResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListBackupRestoreTasksResponse.
 
-        **参数解释**：备份恢复任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份恢复任务总数。 **取值范围**：大于等于0的整数。
 
         :return: The total_count of this ListBackupRestoreTasksResponse.
         :rtype: int
@@ -69,7 +69,7 @@ class ListBackupRestoreTasksResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListBackupRestoreTasksResponse.
 
-        **参数解释**：备份恢复任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份恢复任务总数。 **取值范围**：大于等于0的整数。
 
         :param total_count: The total_count of this ListBackupRestoreTasksResponse.
         :type total_count: int
@@ -80,7 +80,7 @@ class ListBackupRestoreTasksResponse(SdkResponse):
     def tasks(self):
         r"""Gets the tasks of this ListBackupRestoreTasksResponse.
 
-        **参数解释**：备份恢复任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份恢复任务列表。 **取值范围**：不涉及
 
         :return: The tasks of this ListBackupRestoreTasksResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupRestoreTask`]
@@ -91,7 +91,7 @@ class ListBackupRestoreTasksResponse(SdkResponse):
     def tasks(self, tasks):
         r"""Sets the tasks of this ListBackupRestoreTasksResponse.
 
-        **参数解释**：备份恢复任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份恢复任务列表。 **取值范围**：不涉及
 
         :param tasks: The tasks of this ListBackupRestoreTasksResponse.
         :type tasks: list[:class:`huaweicloudsdkcloudtable.v3.BackupRestoreTask`]

@@ -32,9 +32,9 @@ class ListBackupsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释**：备份总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        :param total_count: **参数解释**：备份总数。 **取值范围**：大于等于0的整数。
         :type total_count: int
-        :param backup_list: **参数解释**：备份列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        :param backup_list: **参数解释**：备份列表。 **取值范围**：不涉及
         :type backup_list: list[:class:`huaweicloudsdkcloudtable.v3.BackupInfo`]
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class ListBackupsResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListBackupsResponse.
 
-        **参数解释**：备份总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份总数。 **取值范围**：大于等于0的整数。
 
         :return: The total_count of this ListBackupsResponse.
         :rtype: int
@@ -69,7 +69,7 @@ class ListBackupsResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListBackupsResponse.
 
-        **参数解释**：备份总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份总数。 **取值范围**：大于等于0的整数。
 
         :param total_count: The total_count of this ListBackupsResponse.
         :type total_count: int
@@ -80,7 +80,7 @@ class ListBackupsResponse(SdkResponse):
     def backup_list(self):
         r"""Gets the backup_list of this ListBackupsResponse.
 
-        **参数解释**：备份列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份列表。 **取值范围**：不涉及
 
         :return: The backup_list of this ListBackupsResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupInfo`]
@@ -91,7 +91,7 @@ class ListBackupsResponse(SdkResponse):
     def backup_list(self, backup_list):
         r"""Sets the backup_list of this ListBackupsResponse.
 
-        **参数解释**：备份列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份列表。 **取值范围**：不涉及
 
         :param backup_list: The backup_list of this ListBackupsResponse.
         :type backup_list: list[:class:`huaweicloudsdkcloudtable.v3.BackupInfo`]

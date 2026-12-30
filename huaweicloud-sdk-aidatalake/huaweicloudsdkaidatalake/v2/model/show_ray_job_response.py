@@ -20,6 +20,7 @@ class ShowRayJobResponse(SdkResponse):
         'endpoint_name': 'str',
         'config': 'RayJobConfig',
         'description': 'str',
+        'job_agency': 'str',
         'id': 'str',
         'duration': 'int',
         'submission_id': 'str',
@@ -42,6 +43,7 @@ class ShowRayJobResponse(SdkResponse):
         'endpoint_name': 'endpoint_name',
         'config': 'config',
         'description': 'description',
+        'job_agency': 'job_agency',
         'id': 'id',
         'duration': 'duration',
         'submission_id': 'submission_id',
@@ -59,7 +61,7 @@ class ShowRayJobResponse(SdkResponse):
         'history_server_enabled': 'history_server_enabled'
     }
 
-    def __init__(self, name=None, endpoint_name=None, config=None, description=None, id=None, duration=None, submission_id=None, endpoint_type=None, endpoint_id=None, federation_id=None, federation_name=None, create_time=None, update_time=None, start_time=None, end_time=None, status=None, create_user=None, error=None, history_server_enabled=None):
+    def __init__(self, name=None, endpoint_name=None, config=None, description=None, job_agency=None, id=None, duration=None, submission_id=None, endpoint_type=None, endpoint_id=None, federation_id=None, federation_name=None, create_time=None, update_time=None, start_time=None, end_time=None, status=None, create_user=None, error=None, history_server_enabled=None):
         r"""ShowRayJobResponse
 
         The model defined in huaweicloud sdk
@@ -72,6 +74,8 @@ class ShowRayJobResponse(SdkResponse):
         :type config: :class:`huaweicloudsdkaidatalake.v2.RayJobConfig`
         :param description: **参数解释**：描述信息。 **约束限制**：不涉及。 **取值范围**：长度为0-1024的任意字符组合，不包含“!”、“&lt;”、“&gt;”、“&#x3D;”、“&amp;”、“\&quot;”、“&#39;”。 **默认取值**：不涉及。 
         :type description: str
+        :param job_agency: **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+        :type job_agency: str
         :param id: **参数解释**：作业ID。 **取值范围**：长度为1~36的英文字符、数字和中划线的组合。 
         :type id: str
         :param duration: **参数解释**：运行时长，单位：秒。 **约束限制**：不涉及。 **取值范围**：不涉及。 **默认取值**：不涉及。 
@@ -110,6 +114,7 @@ class ShowRayJobResponse(SdkResponse):
         self._endpoint_name = None
         self._config = None
         self._description = None
+        self._job_agency = None
         self._id = None
         self._duration = None
         self._submission_id = None
@@ -132,6 +137,8 @@ class ShowRayJobResponse(SdkResponse):
         self.config = config
         if description is not None:
             self.description = description
+        if job_agency is not None:
+            self.job_agency = job_agency
         if id is not None:
             self.id = id
         if duration is not None:
@@ -246,6 +253,28 @@ class ShowRayJobResponse(SdkResponse):
         :type description: str
         """
         self._description = description
+
+    @property
+    def job_agency(self):
+        r"""Gets the job_agency of this ShowRayJobResponse.
+
+        **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+
+        :return: The job_agency of this ShowRayJobResponse.
+        :rtype: str
+        """
+        return self._job_agency
+
+    @job_agency.setter
+    def job_agency(self, job_agency):
+        r"""Sets the job_agency of this ShowRayJobResponse.
+
+        **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+
+        :param job_agency: The job_agency of this ShowRayJobResponse.
+        :type job_agency: str
+        """
+        self._job_agency = job_agency
 
     @property
     def id(self):

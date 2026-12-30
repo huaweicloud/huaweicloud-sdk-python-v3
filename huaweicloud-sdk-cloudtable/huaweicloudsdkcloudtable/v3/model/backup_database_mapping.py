@@ -31,11 +31,11 @@ class BackupDatabaseMapping:
 
         The model defined in huaweicloud sdk
 
-        :param database_name: **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必选；必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度 1-255 个字符，须与备份中的库名完全一致。 **默认取值**：不涉及。
+        :param database_name: **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度1-255个字符，须与备份中的库名完全一致。 **默认取值**：不涉及
         :type database_name: str
-        :param target_database: **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度 1-256 个字符，匹配正则 ^[a-zA-Z_][a-zA-Z0-9_~!@#$%^&amp;&lt;&gt;&#x3D;+-]{0,255}$。 **默认取值**：不涉及，缺省使用源数据库名。
+        :param target_database: **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ &amp; &lt; &gt; &#x3D; +。 **默认取值**：不涉及
         :type target_database: str
-        :param objects: **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：可选；为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，未传时恢复整库。
+        :param objects: **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及
         :type objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupObjectMapping`]
         """
         
@@ -56,7 +56,7 @@ class BackupDatabaseMapping:
     def database_name(self):
         r"""Gets the database_name of this BackupDatabaseMapping.
 
-        **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必选；必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度 1-255 个字符，须与备份中的库名完全一致。 **默认取值**：不涉及。
+        **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度1-255个字符，须与备份中的库名完全一致。 **默认取值**：不涉及
 
         :return: The database_name of this BackupDatabaseMapping.
         :rtype: str
@@ -67,7 +67,7 @@ class BackupDatabaseMapping:
     def database_name(self, database_name):
         r"""Sets the database_name of this BackupDatabaseMapping.
 
-        **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必选；必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度 1-255 个字符，须与备份中的库名完全一致。 **默认取值**：不涉及。
+        **参数解释**：源数据库名称，恢复时按名称在备份包含的数据库中匹配。 **约束限制**：必须存在于该备份的数据库集合中，否则返回参数错误。 **取值范围**：长度1-255个字符，须与备份中的库名完全一致。 **默认取值**：不涉及
 
         :param database_name: The database_name of this BackupDatabaseMapping.
         :type database_name: str
@@ -78,7 +78,7 @@ class BackupDatabaseMapping:
     def target_database(self):
         r"""Gets the target_database of this BackupDatabaseMapping.
 
-        **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度 1-256 个字符，匹配正则 ^[a-zA-Z_][a-zA-Z0-9_~!@#$%^&<>=+-]{0,255}$。 **默认取值**：不涉及，缺省使用源数据库名。
+        **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +。 **默认取值**：不涉及
 
         :return: The target_database of this BackupDatabaseMapping.
         :rtype: str
@@ -89,7 +89,7 @@ class BackupDatabaseMapping:
     def target_database(self, target_database):
         r"""Sets the target_database of this BackupDatabaseMapping.
 
-        **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度 1-256 个字符，匹配正则 ^[a-zA-Z_][a-zA-Z0-9_~!@#$%^&<>=+-]{0,255}$。 **默认取值**：不涉及，缺省使用源数据库名。
+        **参数解释**：恢复后的目标数据库名称，用于恢复时改名。 **约束限制**：可选；为空时沿用源数据库名。 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +。 **默认取值**：不涉及
 
         :param target_database: The target_database of this BackupDatabaseMapping.
         :type target_database: str
@@ -100,7 +100,7 @@ class BackupDatabaseMapping:
     def objects(self):
         r"""Gets the objects of this BackupDatabaseMapping.
 
-        **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：可选；为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，未传时恢复整库。
+        **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及
 
         :return: The objects of this BackupDatabaseMapping.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupObjectMapping`]
@@ -111,7 +111,7 @@ class BackupDatabaseMapping:
     def objects(self, objects):
         r"""Sets the objects of this BackupDatabaseMapping.
 
-        **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：可选；为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，未传时恢复整库。
+        **参数解释**：该库内需要恢复的对象映射列表。 **约束限制**：为空表示恢复该库下全部对象，非空时每个对象名必须在备份中存在。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及
 
         :param objects: The objects of this BackupDatabaseMapping.
         :type objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupObjectMapping`]

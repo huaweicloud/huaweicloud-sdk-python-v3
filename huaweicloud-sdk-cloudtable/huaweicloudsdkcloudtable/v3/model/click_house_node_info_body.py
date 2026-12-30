@@ -29,9 +29,9 @@ class ClickHouseNodeInfoBody:
 
         The model defined in huaweicloud sdk
 
-        :param v_cluster_name: **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
+        :param v_cluster_name: **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
         :type v_cluster_name: str
-        :param node_list: **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+        :param node_list: **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
         :type node_list: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseShardInfoBody`]
         """
         
@@ -48,7 +48,7 @@ class ClickHouseNodeInfoBody:
     def v_cluster_name(self):
         r"""Gets the v_cluster_name of this ClickHouseNodeInfoBody.
 
-        **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
+        **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
 
         :return: The v_cluster_name of this ClickHouseNodeInfoBody.
         :rtype: str
@@ -59,7 +59,7 @@ class ClickHouseNodeInfoBody:
     def v_cluster_name(self, v_cluster_name):
         r"""Sets the v_cluster_name of this ClickHouseNodeInfoBody.
 
-        **参数解释**：ClickHouse 逻辑集群名称。 **约束限制**：不涉及。 **取值范围**：逻辑集群名称，与查询分片信息接口返回的 node_info[].v_cluster_name 一致。 **默认取值**：不涉及。
+        **参数解释**：ClickHouse逻辑集群名称。 **取值范围**：不涉及
 
         :param v_cluster_name: The v_cluster_name of this ClickHouseNodeInfoBody.
         :type v_cluster_name: str
@@ -70,7 +70,7 @@ class ClickHouseNodeInfoBody:
     def node_list(self):
         r"""Gets the node_list of this ClickHouseNodeInfoBody.
 
-        **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+        **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
 
         :return: The node_list of this ClickHouseNodeInfoBody.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseShardInfoBody`]
@@ -81,7 +81,7 @@ class ClickHouseNodeInfoBody:
     def node_list(self, node_list):
         r"""Sets the node_list of this ClickHouseNodeInfoBody.
 
-        **参数解释**：该逻辑集群下的分片节点列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 1-1024。 **默认取值**：不涉及。
+        **参数解释**：该逻辑集群下的分片节点列表。 **取值范围**：不涉及
 
         :param node_list: The node_list of this ClickHouseNodeInfoBody.
         :type node_list: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseShardInfoBody`]

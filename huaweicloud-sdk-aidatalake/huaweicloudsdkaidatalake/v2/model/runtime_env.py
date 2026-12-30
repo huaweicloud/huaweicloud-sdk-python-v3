@@ -37,9 +37,9 @@ class RuntimeEnv:
         :type working_dir: str
         :param pip: **参数解释**：要安装的pip软件包列表。 **约束限制**：最小个数0，最大个数1023。
         :type pip: list[str]
-        :param env_vars: **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：不涉及。
+        :param env_vars: **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：键值对数量为0~512个，value长度不超过512个字符。
         :type env_vars: dict(str, str)
-        :param config: **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：不涉及。
+        :param config: **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：键值对数量为0~255个，value必须为对象。
         :type config: dict(str, object)
         """
         
@@ -108,7 +108,7 @@ class RuntimeEnv:
     def env_vars(self):
         r"""Gets the env_vars of this RuntimeEnv.
 
-        **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：不涉及。
+        **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：键值对数量为0~512个，value长度不超过512个字符。
 
         :return: The env_vars of this RuntimeEnv.
         :rtype: dict(str, str)
@@ -119,7 +119,7 @@ class RuntimeEnv:
     def env_vars(self, env_vars):
         r"""Sets the env_vars of this RuntimeEnv.
 
-        **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：不涉及。
+        **参数解释**：要设置的环境变量。key为环境变量名称，value为环境变量值，均为String类型。 **约束限制**：键值对数量为0~512个，value长度不超过512个字符。
 
         :param env_vars: The env_vars of this RuntimeEnv.
         :type env_vars: dict(str, str)
@@ -130,7 +130,7 @@ class RuntimeEnv:
     def config(self):
         r"""Gets the config of this RuntimeEnv.
 
-        **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：不涉及。
+        **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：键值对数量为0~255个，value必须为对象。
 
         :return: The config of this RuntimeEnv.
         :rtype: dict(str, object)
@@ -141,7 +141,7 @@ class RuntimeEnv:
     def config(self, config):
         r"""Sets the config of this RuntimeEnv.
 
-        **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：不涉及。
+        **参数解释**：运行环境的配置。key为配置项名称，value为配置项值。 **约束限制**：键值对数量为0~255个，value必须为对象。
 
         :param config: The config of this RuntimeEnv.
         :type config: dict(str, object)

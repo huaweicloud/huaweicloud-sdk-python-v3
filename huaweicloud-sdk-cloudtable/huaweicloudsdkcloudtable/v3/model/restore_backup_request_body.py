@@ -29,9 +29,9 @@ class RestoreBackupRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
+        :param cluster_id: **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param database_mappings: **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+        :param database_mappings: **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
         :type database_mappings: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]
         """
         
@@ -50,7 +50,7 @@ class RestoreBackupRequestBody:
     def cluster_id(self):
         r"""Gets the cluster_id of this RestoreBackupRequestBody.
 
-        **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
+        **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this RestoreBackupRequestBody.
         :rtype: str
@@ -61,7 +61,7 @@ class RestoreBackupRequestBody:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this RestoreBackupRequestBody.
 
-        **参数解释**：恢复的目标集群ID。 **约束限制**：可选。不传时恢复到路径参数指定的集群；传入其他集群时，目标集群须处于 ACTIVE 状态、引擎与版本同备份一致，且调用方须具备该集群的操作权限。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及，缺省为路径参数中的集群。
+        **参数解释**：恢复的目标集群ID。 **约束限制**：不传时恢复到路径参数指定的集群。传入其他集群时，目标集群需处于ACTIVE状态、引擎与版本同备份一致，且调用方需具备该集群的操作权限。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this RestoreBackupRequestBody.
         :type cluster_id: str
@@ -72,7 +72,7 @@ class RestoreBackupRequestBody:
     def database_mappings(self):
         r"""Gets the database_mappings of this RestoreBackupRequestBody.
 
-        **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+        **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
 
         :return: The database_mappings of this RestoreBackupRequestBody.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]
@@ -83,7 +83,7 @@ class RestoreBackupRequestBody:
     def database_mappings(self, database_mappings):
         r"""Sets the database_mappings of this RestoreBackupRequestBody.
 
-        **参数解释**：库表恢复映射列表。 **约束限制**：可选。不传时按备份内的库表全量恢复；传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在； 一次恢复的库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省恢复备份内的全部库表。
+        **参数解释**：库表恢复映射列表。 **约束限制**：不传时按备份内的库表全量恢复。传入时每个源库必须在备份中存在，每个源表必须在该库的备份对象中存在。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及
 
         :param database_mappings: The database_mappings of this RestoreBackupRequestBody.
         :type database_mappings: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]

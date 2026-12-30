@@ -41,21 +41,21 @@ class ListBackupJobsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
-        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
         :type limit: int
-        :param offset: **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        :param offset: **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
         :type offset: int
-        :param job_type: **参数解释**：备份任务类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param job_type: **参数解释**：备份任务类型。 **约束限制**：不涉及 **取值范围**： - SCHEDULED：定时备份任务 - ONE_TIME：即时备份任务  **默认取值**：不涉及
         :type job_type: str
-        :param keyword: **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配；不传则返回所有符合条件的记录。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param keyword: **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配，不传则返回所有符合条件的记录。 **约束限制**：不涉及 **取值范围**：长度为1-255个字符。 **默认取值**：不涉及
         :type keyword: str
-        :param sort_key: **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：create_time（创建时间）、update_time（更新时间）。 **默认取值**：create_time。
+        :param sort_key: **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - create_time：创建时间 - update_time：更新时间  **默认取值**：create_time。
         :type sort_key: str
-        :param sort_dir: **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        :param sort_dir: **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
         :type sort_dir: str
         """
         
@@ -91,7 +91,7 @@ class ListBackupJobsRequest:
     def cluster_id(self):
         r"""Gets the cluster_id of this ListBackupJobsRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this ListBackupJobsRequest.
         :rtype: str
@@ -102,7 +102,7 @@ class ListBackupJobsRequest:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this ListBackupJobsRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this ListBackupJobsRequest.
         :type cluster_id: str
@@ -113,7 +113,7 @@ class ListBackupJobsRequest:
     def x_language(self):
         r"""Gets the x_language of this ListBackupJobsRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this ListBackupJobsRequest.
         :rtype: str
@@ -124,7 +124,7 @@ class ListBackupJobsRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this ListBackupJobsRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this ListBackupJobsRequest.
         :type x_language: str
@@ -135,7 +135,7 @@ class ListBackupJobsRequest:
     def limit(self):
         r"""Gets the limit of this ListBackupJobsRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :return: The limit of this ListBackupJobsRequest.
         :rtype: int
@@ -146,7 +146,7 @@ class ListBackupJobsRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListBackupJobsRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :param limit: The limit of this ListBackupJobsRequest.
         :type limit: int
@@ -157,7 +157,7 @@ class ListBackupJobsRequest:
     def offset(self):
         r"""Gets the offset of this ListBackupJobsRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :return: The offset of this ListBackupJobsRequest.
         :rtype: int
@@ -168,7 +168,7 @@ class ListBackupJobsRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListBackupJobsRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :param offset: The offset of this ListBackupJobsRequest.
         :type offset: int
@@ -179,7 +179,7 @@ class ListBackupJobsRequest:
     def job_type(self):
         r"""Gets the job_type of this ListBackupJobsRequest.
 
-        **参数解释**：备份任务类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份任务类型。 **约束限制**：不涉及 **取值范围**： - SCHEDULED：定时备份任务 - ONE_TIME：即时备份任务  **默认取值**：不涉及
 
         :return: The job_type of this ListBackupJobsRequest.
         :rtype: str
@@ -190,7 +190,7 @@ class ListBackupJobsRequest:
     def job_type(self, job_type):
         r"""Sets the job_type of this ListBackupJobsRequest.
 
-        **参数解释**：备份任务类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份任务类型。 **约束限制**：不涉及 **取值范围**： - SCHEDULED：定时备份任务 - ONE_TIME：即时备份任务  **默认取值**：不涉及
 
         :param job_type: The job_type of this ListBackupJobsRequest.
         :type job_type: str
@@ -201,7 +201,7 @@ class ListBackupJobsRequest:
     def keyword(self):
         r"""Gets the keyword of this ListBackupJobsRequest.
 
-        **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配；不传则返回所有符合条件的记录。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配，不传则返回所有符合条件的记录。 **约束限制**：不涉及 **取值范围**：长度为1-255个字符。 **默认取值**：不涉及
 
         :return: The keyword of this ListBackupJobsRequest.
         :rtype: str
@@ -212,7 +212,7 @@ class ListBackupJobsRequest:
     def keyword(self, keyword):
         r"""Sets the keyword of this ListBackupJobsRequest.
 
-        **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配；不传则返回所有符合条件的记录。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：关键字搜索，支持按名称或任务ID进行模糊匹配，不传则返回所有符合条件的记录。 **约束限制**：不涉及 **取值范围**：长度为1-255个字符。 **默认取值**：不涉及
 
         :param keyword: The keyword of this ListBackupJobsRequest.
         :type keyword: str
@@ -223,7 +223,7 @@ class ListBackupJobsRequest:
     def sort_key(self):
         r"""Gets the sort_key of this ListBackupJobsRequest.
 
-        **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：create_time（创建时间）、update_time（更新时间）。 **默认取值**：create_time。
+        **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - create_time：创建时间 - update_time：更新时间  **默认取值**：create_time。
 
         :return: The sort_key of this ListBackupJobsRequest.
         :rtype: str
@@ -234,7 +234,7 @@ class ListBackupJobsRequest:
     def sort_key(self, sort_key):
         r"""Sets the sort_key of this ListBackupJobsRequest.
 
-        **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：create_time（创建时间）、update_time（更新时间）。 **默认取值**：create_time。
+        **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - create_time：创建时间 - update_time：更新时间  **默认取值**：create_time。
 
         :param sort_key: The sort_key of this ListBackupJobsRequest.
         :type sort_key: str
@@ -245,7 +245,7 @@ class ListBackupJobsRequest:
     def sort_dir(self):
         r"""Gets the sort_dir of this ListBackupJobsRequest.
 
-        **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
 
         :return: The sort_dir of this ListBackupJobsRequest.
         :rtype: str
@@ -256,7 +256,7 @@ class ListBackupJobsRequest:
     def sort_dir(self, sort_dir):
         r"""Sets the sort_dir of this ListBackupJobsRequest.
 
-        **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
 
         :param sort_dir: The sort_dir of this ListBackupJobsRequest.
         :type sort_dir: str

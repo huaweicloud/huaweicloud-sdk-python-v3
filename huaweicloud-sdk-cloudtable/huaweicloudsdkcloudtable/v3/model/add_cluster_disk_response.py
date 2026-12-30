@@ -30,7 +30,7 @@ class AddClusterDiskResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param job_id: **参数解释**：任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
         :type job_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class AddClusterDiskResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this AddClusterDiskResponse.
 
-        **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :return: The job_id of this AddClusterDiskResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class AddClusterDiskResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this AddClusterDiskResponse.
 
-        **参数解释**：任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :param job_id: The job_id of this AddClusterDiskResponse.
         :type job_id: str

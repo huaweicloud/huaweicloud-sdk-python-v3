@@ -15,19 +15,20 @@ class ListTrafficMirrorFilterRulesRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
-        'description': 'str',
-        'traffic_mirror_filter_id': 'str',
-        'direction': 'str',
-        'protocol': 'str',
-        'source_cidr_block': 'str',
-        'destination_cidr_block': 'str',
-        'source_port_range': 'str',
-        'destination_port_range': 'str',
-        'action': 'str',
-        'priority': 'str',
+        'id': 'list[str]',
+        'description': 'list[str]',
+        'traffic_mirror_filter_id': 'list[str]',
+        'direction': 'list[str]',
+        'protocol': 'list[str]',
+        'source_cidr_block': 'list[str]',
+        'destination_cidr_block': 'list[str]',
+        'source_port_range': 'list[str]',
+        'destination_port_range': 'list[str]',
+        'action': 'list[str]',
+        'priority': 'list[int]',
         'limit': 'int',
-        'marker': 'str'
+        'marker': 'str',
+        'type': 'list[str]'
     }
 
     attribute_map = {
@@ -43,40 +44,43 @@ class ListTrafficMirrorFilterRulesRequest:
         'action': 'action',
         'priority': 'priority',
         'limit': 'limit',
-        'marker': 'marker'
+        'marker': 'marker',
+        'type': 'type'
     }
 
-    def __init__(self, id=None, description=None, traffic_mirror_filter_id=None, direction=None, protocol=None, source_cidr_block=None, destination_cidr_block=None, source_port_range=None, destination_port_range=None, action=None, priority=None, limit=None, marker=None):
+    def __init__(self, id=None, description=None, traffic_mirror_filter_id=None, direction=None, protocol=None, source_cidr_block=None, destination_cidr_block=None, source_port_range=None, destination_port_range=None, action=None, priority=None, limit=None, marker=None, type=None):
         r"""ListTrafficMirrorFilterRulesRequest
 
         The model defined in huaweicloud sdk
 
         :param id: 使用规则ID过滤或排序
-        :type id: str
+        :type id: list[str]
         :param description: 使用规则描述过滤
-        :type description: str
+        :type description: list[str]
         :param traffic_mirror_filter_id: 使用筛选条件ID过滤
-        :type traffic_mirror_filter_id: str
+        :type traffic_mirror_filter_id: list[str]
         :param direction: 使用规则方向过滤
-        :type direction: str
+        :type direction: list[str]
         :param protocol: 使用规则协议过滤
-        :type protocol: str
+        :type protocol: list[str]
         :param source_cidr_block: 使用规则源网段过滤
-        :type source_cidr_block: str
+        :type source_cidr_block: list[str]
         :param destination_cidr_block: 使用规则目的网段过滤
-        :type destination_cidr_block: str
+        :type destination_cidr_block: list[str]
         :param source_port_range: 使用规则源端口范围过滤
-        :type source_port_range: str
+        :type source_port_range: list[str]
         :param destination_port_range: 使用规则目的端口范围过滤
-        :type destination_port_range: str
+        :type destination_port_range: list[str]
         :param action: 使用规则action过滤
-        :type action: str
+        :type action: list[str]
         :param priority: 使用规则优先级过滤
-        :type priority: str
+        :type priority: list[int]
         :param limit: 功能说明：每页返回的个数 取值范围：0-2000
         :type limit: int
         :param marker: 分页查询起始的资源ID，为空时查询第一页
         :type marker: str
+        :param type: **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+        :type type: list[str]
         """
         
         
@@ -94,6 +98,7 @@ class ListTrafficMirrorFilterRulesRequest:
         self._priority = None
         self._limit = None
         self._marker = None
+        self._type = None
         self.discriminator = None
 
         if id is not None:
@@ -122,6 +127,8 @@ class ListTrafficMirrorFilterRulesRequest:
             self.limit = limit
         if marker is not None:
             self.marker = marker
+        if type is not None:
+            self.type = type
 
     @property
     def id(self):
@@ -130,7 +137,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则ID过滤或排序
 
         :return: The id of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._id
 
@@ -141,7 +148,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则ID过滤或排序
 
         :param id: The id of this ListTrafficMirrorFilterRulesRequest.
-        :type id: str
+        :type id: list[str]
         """
         self._id = id
 
@@ -152,7 +159,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则描述过滤
 
         :return: The description of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._description
 
@@ -163,7 +170,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则描述过滤
 
         :param description: The description of this ListTrafficMirrorFilterRulesRequest.
-        :type description: str
+        :type description: list[str]
         """
         self._description = description
 
@@ -174,7 +181,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用筛选条件ID过滤
 
         :return: The traffic_mirror_filter_id of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._traffic_mirror_filter_id
 
@@ -185,7 +192,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用筛选条件ID过滤
 
         :param traffic_mirror_filter_id: The traffic_mirror_filter_id of this ListTrafficMirrorFilterRulesRequest.
-        :type traffic_mirror_filter_id: str
+        :type traffic_mirror_filter_id: list[str]
         """
         self._traffic_mirror_filter_id = traffic_mirror_filter_id
 
@@ -196,7 +203,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则方向过滤
 
         :return: The direction of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._direction
 
@@ -207,7 +214,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则方向过滤
 
         :param direction: The direction of this ListTrafficMirrorFilterRulesRequest.
-        :type direction: str
+        :type direction: list[str]
         """
         self._direction = direction
 
@@ -218,7 +225,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则协议过滤
 
         :return: The protocol of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._protocol
 
@@ -229,7 +236,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则协议过滤
 
         :param protocol: The protocol of this ListTrafficMirrorFilterRulesRequest.
-        :type protocol: str
+        :type protocol: list[str]
         """
         self._protocol = protocol
 
@@ -240,7 +247,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则源网段过滤
 
         :return: The source_cidr_block of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._source_cidr_block
 
@@ -251,7 +258,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则源网段过滤
 
         :param source_cidr_block: The source_cidr_block of this ListTrafficMirrorFilterRulesRequest.
-        :type source_cidr_block: str
+        :type source_cidr_block: list[str]
         """
         self._source_cidr_block = source_cidr_block
 
@@ -262,7 +269,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则目的网段过滤
 
         :return: The destination_cidr_block of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._destination_cidr_block
 
@@ -273,7 +280,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则目的网段过滤
 
         :param destination_cidr_block: The destination_cidr_block of this ListTrafficMirrorFilterRulesRequest.
-        :type destination_cidr_block: str
+        :type destination_cidr_block: list[str]
         """
         self._destination_cidr_block = destination_cidr_block
 
@@ -284,7 +291,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则源端口范围过滤
 
         :return: The source_port_range of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._source_port_range
 
@@ -295,7 +302,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则源端口范围过滤
 
         :param source_port_range: The source_port_range of this ListTrafficMirrorFilterRulesRequest.
-        :type source_port_range: str
+        :type source_port_range: list[str]
         """
         self._source_port_range = source_port_range
 
@@ -306,7 +313,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则目的端口范围过滤
 
         :return: The destination_port_range of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._destination_port_range
 
@@ -317,7 +324,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则目的端口范围过滤
 
         :param destination_port_range: The destination_port_range of this ListTrafficMirrorFilterRulesRequest.
-        :type destination_port_range: str
+        :type destination_port_range: list[str]
         """
         self._destination_port_range = destination_port_range
 
@@ -328,7 +335,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则action过滤
 
         :return: The action of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._action
 
@@ -339,7 +346,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则action过滤
 
         :param action: The action of this ListTrafficMirrorFilterRulesRequest.
-        :type action: str
+        :type action: list[str]
         """
         self._action = action
 
@@ -350,7 +357,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则优先级过滤
 
         :return: The priority of this ListTrafficMirrorFilterRulesRequest.
-        :rtype: str
+        :rtype: list[int]
         """
         return self._priority
 
@@ -361,7 +368,7 @@ class ListTrafficMirrorFilterRulesRequest:
         使用规则优先级过滤
 
         :param priority: The priority of this ListTrafficMirrorFilterRulesRequest.
-        :type priority: str
+        :type priority: list[int]
         """
         self._priority = priority
 
@@ -408,6 +415,28 @@ class ListTrafficMirrorFilterRulesRequest:
         :type marker: str
         """
         self._marker = marker
+
+    @property
+    def type(self):
+        r"""Gets the type of this ListTrafficMirrorFilterRulesRequest.
+
+        **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+
+        :return: The type of this ListTrafficMirrorFilterRulesRequest.
+        :rtype: list[str]
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this ListTrafficMirrorFilterRulesRequest.
+
+        **参数解释**： 镜像源类型，可以通过此字段过滤流量镜像筛选规则，支持传入多个类型进行过滤。 **取值范围**： - eni：弹性网卡  **约束限制**： 不涉及。 **默认取值**： 不涉及。
+
+        :param type: The type of this ListTrafficMirrorFilterRulesRequest.
+        :type type: list[str]
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}

@@ -3831,8 +3831,8 @@ class AIDataLakeClient(Client):
             query_params.append(('session_id', local_var_params['session_id']))
         if 'statement_id' in local_var_params:
             query_params.append(('statement_id', local_var_params['statement_id']))
-        if 'source' in local_var_params:
-            query_params.append(('source', local_var_params['source']))
+        if 'is_maintain_statement' in local_var_params:
+            query_params.append(('is_maintain_statement', local_var_params['is_maintain_statement']))
         if 'status' in local_var_params:
             query_params.append(('status', local_var_params['status']))
         if 'start_time' in local_var_params:

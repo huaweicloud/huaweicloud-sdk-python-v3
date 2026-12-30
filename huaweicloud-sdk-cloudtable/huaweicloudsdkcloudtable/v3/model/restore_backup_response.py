@@ -30,7 +30,7 @@ class RestoreBackupResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param task_id: **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param task_id: **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type task_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class RestoreBackupResponse(SdkResponse):
     def task_id(self):
         r"""Gets the task_id of this RestoreBackupResponse.
 
-        **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The task_id of this RestoreBackupResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class RestoreBackupResponse(SdkResponse):
     def task_id(self, task_id):
         r"""Sets the task_id of this RestoreBackupResponse.
 
-        **参数解释**：恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param task_id: The task_id of this RestoreBackupResponse.
         :type task_id: str

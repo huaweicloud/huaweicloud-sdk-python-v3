@@ -22,6 +22,7 @@ class ListImageWeakPwdUsersRequest:
         'image_type': 'str',
         'namespace': 'str',
         'image_name': 'str',
+        'image_version': 'str',
         'tag_name': 'str',
         'image_id': 'str',
         'user_name': 'str',
@@ -36,13 +37,14 @@ class ListImageWeakPwdUsersRequest:
         'image_type': 'image_type',
         'namespace': 'namespace',
         'image_name': 'image_name',
+        'image_version': 'image_version',
         'tag_name': 'tag_name',
         'image_id': 'image_id',
         'user_name': 'user_name',
         'instance_id': 'instance_id'
     }
 
-    def __init__(self, region=None, enterprise_project_id=None, limit=None, offset=None, image_type=None, namespace=None, image_name=None, tag_name=None, image_id=None, user_name=None, instance_id=None):
+    def __init__(self, region=None, enterprise_project_id=None, limit=None, offset=None, image_type=None, namespace=None, image_name=None, image_version=None, tag_name=None, image_id=None, user_name=None, instance_id=None):
         r"""ListImageWeakPwdUsersRequest
 
         The model defined in huaweicloud sdk
@@ -61,7 +63,9 @@ class ListImageWeakPwdUsersRequest:
         :type namespace: str
         :param image_name: **参数解释**: 镜像名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
         :type image_name: str
-        :param tag_name: **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+        :param image_version: **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+        :type image_version: str
+        :param tag_name: **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
         :type tag_name: str
         :param image_id: **参数解释**: 镜像id **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
         :type image_id: str
@@ -80,6 +84,7 @@ class ListImageWeakPwdUsersRequest:
         self._image_type = None
         self._namespace = None
         self._image_name = None
+        self._image_version = None
         self._tag_name = None
         self._image_id = None
         self._user_name = None
@@ -99,6 +104,8 @@ class ListImageWeakPwdUsersRequest:
             self.namespace = namespace
         if image_name is not None:
             self.image_name = image_name
+        if image_version is not None:
+            self.image_version = image_version
         if tag_name is not None:
             self.tag_name = tag_name
         if image_id is not None:
@@ -263,10 +270,32 @@ class ListImageWeakPwdUsersRequest:
         self._image_name = image_name
 
     @property
+    def image_version(self):
+        r"""Gets the image_version of this ListImageWeakPwdUsersRequest.
+
+        **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+
+        :return: The image_version of this ListImageWeakPwdUsersRequest.
+        :rtype: str
+        """
+        return self._image_version
+
+    @image_version.setter
+    def image_version(self, image_version):
+        r"""Sets the image_version of this ListImageWeakPwdUsersRequest.
+
+        **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+
+        :param image_version: The image_version of this ListImageWeakPwdUsersRequest.
+        :type image_version: str
+        """
+        self._image_version = image_version
+
+    @property
     def tag_name(self):
         r"""Gets the tag_name of this ListImageWeakPwdUsersRequest.
 
-        **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+        **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
 
         :return: The tag_name of this ListImageWeakPwdUsersRequest.
         :rtype: str
@@ -277,7 +306,7 @@ class ListImageWeakPwdUsersRequest:
     def tag_name(self, tag_name):
         r"""Sets the tag_name of this ListImageWeakPwdUsersRequest.
 
-        **参数解释**: 镜像版本名称 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
+        **参数解释**: 镜像版本名称，已废弃 **约束限制**: 不涉及 **取值范围**: 字符长度0-65535位 **默认取值**: 不涉及 
 
         :param tag_name: The tag_name of this ListImageWeakPwdUsersRequest.
         :type tag_name: str

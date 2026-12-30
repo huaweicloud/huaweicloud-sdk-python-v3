@@ -30,7 +30,7 @@ class ListClusterInstancesResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param cluster_instance_details: **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+        :param cluster_instance_details: **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
         :type cluster_instance_details: list[:class:`huaweicloudsdkcloudtable.v3.ClusterInstanceDetail`]
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class ListClusterInstancesResponse(SdkResponse):
     def cluster_instance_details(self):
         r"""Gets the cluster_instance_details of this ListClusterInstancesResponse.
 
-        **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+        **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
 
         :return: The cluster_instance_details of this ListClusterInstancesResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ClusterInstanceDetail`]
@@ -62,7 +62,7 @@ class ListClusterInstancesResponse(SdkResponse):
     def cluster_instance_details(self, cluster_instance_details):
         r"""Sets the cluster_instance_details of this ListClusterInstancesResponse.
 
-        **参数解释**：集群实例明细列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无实例时返回空数组。
+        **参数解释**：集群实例明细列表。 **取值范围**：数组元素为0-1024。
 
         :param cluster_instance_details: The cluster_instance_details of this ListClusterInstancesResponse.
         :type cluster_instance_details: list[:class:`huaweicloudsdkcloudtable.v3.ClusterInstanceDetail`]

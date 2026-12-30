@@ -32,9 +32,9 @@ class ListClustersResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        :param total_count: **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
         :type total_count: int
-        :param clusters: **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        :param clusters: **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
         :type clusters: list[:class:`huaweicloudsdkcloudtable.v3.ClusterSummary`]
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class ListClustersResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListClustersResponse.
 
-        **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
 
         :return: The total_count of this ListClustersResponse.
         :rtype: int
@@ -69,7 +69,7 @@ class ListClustersResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListClustersResponse.
 
-        **参数解释**：集群总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：集群总数。 **取值范围**：大于等于0的整数。
 
         :param total_count: The total_count of this ListClustersResponse.
         :type total_count: int
@@ -80,7 +80,7 @@ class ListClustersResponse(SdkResponse):
     def clusters(self):
         r"""Gets the clusters of this ListClustersResponse.
 
-        **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
 
         :return: The clusters of this ListClustersResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ClusterSummary`]
@@ -91,7 +91,7 @@ class ListClustersResponse(SdkResponse):
     def clusters(self, clusters):
         r"""Sets the clusters of this ListClustersResponse.
 
-        **参数解释**：集群摘要列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：集群摘要列表。 **取值范围**：数组元素个数为0-1024。
 
         :param clusters: The clusters of this ListClustersResponse.
         :type clusters: list[:class:`huaweicloudsdkcloudtable.v3.ClusterSummary`]

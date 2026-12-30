@@ -15,11 +15,12 @@ class ListTrafficMirrorFiltersRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
-        'name': 'str',
-        'description': 'str',
+        'id': 'list[str]',
+        'name': 'list[str]',
+        'description': 'list[str]',
         'limit': 'int',
-        'marker': 'str'
+        'marker': 'str',
+        'type': 'list[str]'
     }
 
     attribute_map = {
@@ -27,24 +28,27 @@ class ListTrafficMirrorFiltersRequest:
         'name': 'name',
         'description': 'description',
         'limit': 'limit',
-        'marker': 'marker'
+        'marker': 'marker',
+        'type': 'type'
     }
 
-    def __init__(self, id=None, name=None, description=None, limit=None, marker=None):
+    def __init__(self, id=None, name=None, description=None, limit=None, marker=None, type=None):
         r"""ListTrafficMirrorFiltersRequest
 
         The model defined in huaweicloud sdk
 
         :param id: 使用ID过滤查询或排序
-        :type id: str
+        :type id: list[str]
         :param name: 使用name过滤或排序
-        :type name: str
+        :type name: list[str]
         :param description: 使用description过滤查询
-        :type description: str
+        :type description: list[str]
         :param limit: 功能说明：每页返回的个数 取值范围：0-2000
         :type limit: int
         :param marker: 分页查询起始的资源ID，为空时查询第一页
         :type marker: str
+        :param type: **参数解释**： 流量镜像筛选条件的镜像源类型，可以通过此字段过滤流量镜像筛选条件，支持传入多个类型过滤。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡  **默认取值**： 不涉及。
+        :type type: list[str]
         """
         
         
@@ -54,6 +58,7 @@ class ListTrafficMirrorFiltersRequest:
         self._description = None
         self._limit = None
         self._marker = None
+        self._type = None
         self.discriminator = None
 
         if id is not None:
@@ -66,6 +71,8 @@ class ListTrafficMirrorFiltersRequest:
             self.limit = limit
         if marker is not None:
             self.marker = marker
+        if type is not None:
+            self.type = type
 
     @property
     def id(self):
@@ -74,7 +81,7 @@ class ListTrafficMirrorFiltersRequest:
         使用ID过滤查询或排序
 
         :return: The id of this ListTrafficMirrorFiltersRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._id
 
@@ -85,7 +92,7 @@ class ListTrafficMirrorFiltersRequest:
         使用ID过滤查询或排序
 
         :param id: The id of this ListTrafficMirrorFiltersRequest.
-        :type id: str
+        :type id: list[str]
         """
         self._id = id
 
@@ -96,7 +103,7 @@ class ListTrafficMirrorFiltersRequest:
         使用name过滤或排序
 
         :return: The name of this ListTrafficMirrorFiltersRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._name
 
@@ -107,7 +114,7 @@ class ListTrafficMirrorFiltersRequest:
         使用name过滤或排序
 
         :param name: The name of this ListTrafficMirrorFiltersRequest.
-        :type name: str
+        :type name: list[str]
         """
         self._name = name
 
@@ -118,7 +125,7 @@ class ListTrafficMirrorFiltersRequest:
         使用description过滤查询
 
         :return: The description of this ListTrafficMirrorFiltersRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._description
 
@@ -129,7 +136,7 @@ class ListTrafficMirrorFiltersRequest:
         使用description过滤查询
 
         :param description: The description of this ListTrafficMirrorFiltersRequest.
-        :type description: str
+        :type description: list[str]
         """
         self._description = description
 
@@ -176,6 +183,28 @@ class ListTrafficMirrorFiltersRequest:
         :type marker: str
         """
         self._marker = marker
+
+    @property
+    def type(self):
+        r"""Gets the type of this ListTrafficMirrorFiltersRequest.
+
+        **参数解释**： 流量镜像筛选条件的镜像源类型，可以通过此字段过滤流量镜像筛选条件，支持传入多个类型过滤。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡  **默认取值**： 不涉及。
+
+        :return: The type of this ListTrafficMirrorFiltersRequest.
+        :rtype: list[str]
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this ListTrafficMirrorFiltersRequest.
+
+        **参数解释**： 流量镜像筛选条件的镜像源类型，可以通过此字段过滤流量镜像筛选条件，支持传入多个类型过滤。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡  **默认取值**： 不涉及。
+
+        :param type: The type of this ListTrafficMirrorFiltersRequest.
+        :type type: list[str]
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}

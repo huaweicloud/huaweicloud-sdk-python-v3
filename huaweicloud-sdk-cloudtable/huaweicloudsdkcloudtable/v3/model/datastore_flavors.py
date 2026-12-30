@@ -33,9 +33,9 @@ class DatastoreFlavors:
 
         :param datastore: 
         :type datastore: :class:`huaweicloudsdkcloudtable.v3.ClusterDatastore`
-        :param supported_features: **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
+        :param supported_features: **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
         :type supported_features: list[:class:`huaweicloudsdkcloudtable.v3.FeatureSpec`]
-        :param flavor_groups: **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+        :param flavor_groups: **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
         :type flavor_groups: list[:class:`huaweicloudsdkcloudtable.v3.InstanceTypeFlavorGroup`]
         """
         
@@ -72,7 +72,7 @@ class DatastoreFlavors:
     def supported_features(self):
         r"""Gets the supported_features of this DatastoreFlavors.
 
-        **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
+        **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
 
         :return: The supported_features of this DatastoreFlavors.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.FeatureSpec`]
@@ -83,7 +83,7 @@ class DatastoreFlavors:
     def supported_features(self, supported_features):
         r"""Sets the supported_features of this DatastoreFlavors.
 
-        **参数解释**：该引擎版本支持的 feature_map 键及其取值规则。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-64。 **默认取值**：不涉及，无特性配置时返回空数组。
+        **参数解释**：该引擎版本支持的feature_map键及其取值规则。 **取值范围**：数组元素个数0-64。
 
         :param supported_features: The supported_features of this DatastoreFlavors.
         :type supported_features: list[:class:`huaweicloudsdkcloudtable.v3.FeatureSpec`]
@@ -94,7 +94,7 @@ class DatastoreFlavors:
     def flavor_groups(self):
         r"""Gets the flavor_groups of this DatastoreFlavors.
 
-        **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+        **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
 
         :return: The flavor_groups of this DatastoreFlavors.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.InstanceTypeFlavorGroup`]
@@ -105,7 +105,7 @@ class DatastoreFlavors:
     def flavor_groups(self, flavor_groups):
         r"""Sets the flavor_groups of this DatastoreFlavors.
 
-        **参数解释**：按节点类型分组的规格列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-16。 **默认取值**：不涉及，无匹配规格时返回空数组。
+        **参数解释**：按节点类型分组的规格列表。 **取值范围**：数组元素个数0-16。
 
         :param flavor_groups: The flavor_groups of this DatastoreFlavors.
         :type flavor_groups: list[:class:`huaweicloudsdkcloudtable.v3.InstanceTypeFlavorGroup`]

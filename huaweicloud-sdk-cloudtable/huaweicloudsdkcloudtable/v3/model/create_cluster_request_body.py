@@ -43,23 +43,23 @@ class CreateClusterRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_name: **参数解释**：集群名称。 **约束限制**：必选，不允许空白；创建后不可修改；名称会用作主机名，因此不允许包含下划线。 **取值范围**：长度 4-64 个字符，以字母开头，只允许字母、数字和连字符。 **默认取值**：不涉及。
+        :param cluster_name: **参数解释**：集群名称。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
         :type cluster_name: str
         :param datastore: 
         :type datastore: :class:`huaweicloudsdkcloudtable.v3.Datastore`
-        :param availability_zone: **参数解释**：集群所在可用区，多可用区部署时用逗号分隔多个可用区编码。 **约束限制**：必选，不允许空白；取值必须是当前 region 下已纳管的可用区。 本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放 API 侧按控制台使用的可用区编码传入。 **取值范围**：单个可用区编码，或多个以逗号分隔的可用区编码；编码以字母开头，只含字母、数字、点、下划线和连字符。 **默认取值**：不涉及。
+        :param availability_zone: **参数解释**：集群所在可用区。 **约束限制**：取值必须是当前region下已纳管的可用区。本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放API侧按控制台使用的可用区编码传入。 **取值范围**：不涉及 **默认取值**：不涉及
         :type availability_zone: str
-        :param nics: 网络信息列表。
+        :param nics: **参数解释**：网络信息列表。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
         :type nics: list[:class:`huaweicloudsdkcloudtable.v3.Nics`]
         :param cluster_info: 
         :type cluster_info: :class:`huaweicloudsdkcloudtable.v3.ClusterInfoBody`
-        :param enterprise_project_id: **参数解释**：企业项目ID。 **约束限制**：可选。个人账号无企业项目时无需传入；取值须为已存在的企业项目ID。 **取值范围**：长度 0-255，匹配 ^[a-zA-Z0-9_-]{0,255}$；取 0 表示 default 企业项目。 **默认取值**：0，即 default 企业项目。
+        :param enterprise_project_id: **参数解释**：企业项目ID。 **约束限制**：个人账号无企业项目时无需传入，取值必须为已存在的企业项目ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。取0表示default企业项目。 **默认取值**：0，即default企业项目。
         :type enterprise_project_id: str
-        :param vpc_id: **参数解释**：虚拟私有云ID。 **约束限制**：必选，不允许空白；须为 UUID 且在当前账号下真实存在，否则返回 VPC 不存在。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        :param vpc_id: **参数解释**：虚拟私有云ID。 **约束限制**：不涉及 **取值范围**：必须为UUID且在当前账号下真实存在，否则返回VPC不存在。 **默认取值**：不涉及
         :type vpc_id: str
-        :param dbuserpwd: **参数解释**：数据库管理员账号 admin 的初始密码，由调用方在创建集群时设置。 **约束限制**：doris、starrocks、clickhouse 必选，必须同时包含大写字母、小写字母、数字， 以及 $ @ ! % * ? &amp; . _ { } ( ) + &#x3D; ^ &lt; &gt; 中的至少一个特殊字符； hbase 引擎无需传入。 **取值范围**：长度 8-16 个字符。 **默认取值**：不涉及。
+        :param dbuserpwd: **参数解释**：数据库管理员账号admin的初始密码，由调用方在创建集群时设置。 **约束限制**：Doris、StarRocks、ClickHouse必选，HBase引擎无需传入。 **取值范围**：必须同时包含大写字母、小写字母、数字以及$ @ ! % * ? &amp; . _ { } ( ) + &#x3D; ^ &lt; &gt;中的至少一个特殊字符，且长度为8-12个字符。 **默认取值**：不涉及
         :type dbuserpwd: str
-        :param tags: 标签列表。创建集群时最多 20 个，创建接口会校验数量、键是否重复以及键值的长度与字符集。 键名不能以 _sys_ 开头。
+        :param tags: **参数解释**：标签列表。 **约束限制**：创建集群时最多设置20个标签，创建接口会校验数量、键是否重复以及键值的长度与字符集。 **取值范围**：不涉及 **默认取值**：不涉及
         :type tags: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]
         """
         
@@ -93,7 +93,7 @@ class CreateClusterRequestBody:
     def cluster_name(self):
         r"""Gets the cluster_name of this CreateClusterRequestBody.
 
-        **参数解释**：集群名称。 **约束限制**：必选，不允许空白；创建后不可修改；名称会用作主机名，因此不允许包含下划线。 **取值范围**：长度 4-64 个字符，以字母开头，只允许字母、数字和连字符。 **默认取值**：不涉及。
+        **参数解释**：集群名称。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
 
         :return: The cluster_name of this CreateClusterRequestBody.
         :rtype: str
@@ -104,7 +104,7 @@ class CreateClusterRequestBody:
     def cluster_name(self, cluster_name):
         r"""Sets the cluster_name of this CreateClusterRequestBody.
 
-        **参数解释**：集群名称。 **约束限制**：必选，不允许空白；创建后不可修改；名称会用作主机名，因此不允许包含下划线。 **取值范围**：长度 4-64 个字符，以字母开头，只允许字母、数字和连字符。 **默认取值**：不涉及。
+        **参数解释**：集群名称。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
 
         :param cluster_name: The cluster_name of this CreateClusterRequestBody.
         :type cluster_name: str
@@ -133,7 +133,7 @@ class CreateClusterRequestBody:
     def availability_zone(self):
         r"""Gets the availability_zone of this CreateClusterRequestBody.
 
-        **参数解释**：集群所在可用区，多可用区部署时用逗号分隔多个可用区编码。 **约束限制**：必选，不允许空白；取值必须是当前 region 下已纳管的可用区。 本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放 API 侧按控制台使用的可用区编码传入。 **取值范围**：单个可用区编码，或多个以逗号分隔的可用区编码；编码以字母开头，只含字母、数字、点、下划线和连字符。 **默认取值**：不涉及。
+        **参数解释**：集群所在可用区。 **约束限制**：取值必须是当前region下已纳管的可用区。本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放API侧按控制台使用的可用区编码传入。 **取值范围**：不涉及 **默认取值**：不涉及
 
         :return: The availability_zone of this CreateClusterRequestBody.
         :rtype: str
@@ -144,7 +144,7 @@ class CreateClusterRequestBody:
     def availability_zone(self, availability_zone):
         r"""Sets the availability_zone of this CreateClusterRequestBody.
 
-        **参数解释**：集群所在可用区，多可用区部署时用逗号分隔多个可用区编码。 **约束限制**：必选，不允许空白；取值必须是当前 region 下已纳管的可用区。 本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放 API 侧按控制台使用的可用区编码传入。 **取值范围**：单个可用区编码，或多个以逗号分隔的可用区编码；编码以字母开头，只含字母、数字、点、下划线和连字符。 **默认取值**：不涉及。
+        **参数解释**：集群所在可用区。 **约束限制**：取值必须是当前region下已纳管的可用区。本接口不支持指定节点级可用区，多可用区部署时节点落位由控制台编排，开放API侧按控制台使用的可用区编码传入。 **取值范围**：不涉及 **默认取值**：不涉及
 
         :param availability_zone: The availability_zone of this CreateClusterRequestBody.
         :type availability_zone: str
@@ -155,7 +155,7 @@ class CreateClusterRequestBody:
     def nics(self):
         r"""Gets the nics of this CreateClusterRequestBody.
 
-        网络信息列表。
+        **参数解释**：网络信息列表。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
 
         :return: The nics of this CreateClusterRequestBody.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.Nics`]
@@ -166,7 +166,7 @@ class CreateClusterRequestBody:
     def nics(self, nics):
         r"""Sets the nics of this CreateClusterRequestBody.
 
-        网络信息列表。
+        **参数解释**：网络信息列表。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
 
         :param nics: The nics of this CreateClusterRequestBody.
         :type nics: list[:class:`huaweicloudsdkcloudtable.v3.Nics`]
@@ -195,7 +195,7 @@ class CreateClusterRequestBody:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this CreateClusterRequestBody.
 
-        **参数解释**：企业项目ID。 **约束限制**：可选。个人账号无企业项目时无需传入；取值须为已存在的企业项目ID。 **取值范围**：长度 0-255，匹配 ^[a-zA-Z0-9_-]{0,255}$；取 0 表示 default 企业项目。 **默认取值**：0，即 default 企业项目。
+        **参数解释**：企业项目ID。 **约束限制**：个人账号无企业项目时无需传入，取值必须为已存在的企业项目ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。取0表示default企业项目。 **默认取值**：0，即default企业项目。
 
         :return: The enterprise_project_id of this CreateClusterRequestBody.
         :rtype: str
@@ -206,7 +206,7 @@ class CreateClusterRequestBody:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this CreateClusterRequestBody.
 
-        **参数解释**：企业项目ID。 **约束限制**：可选。个人账号无企业项目时无需传入；取值须为已存在的企业项目ID。 **取值范围**：长度 0-255，匹配 ^[a-zA-Z0-9_-]{0,255}$；取 0 表示 default 企业项目。 **默认取值**：0，即 default 企业项目。
+        **参数解释**：企业项目ID。 **约束限制**：个人账号无企业项目时无需传入，取值必须为已存在的企业项目ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。取0表示default企业项目。 **默认取值**：0，即default企业项目。
 
         :param enterprise_project_id: The enterprise_project_id of this CreateClusterRequestBody.
         :type enterprise_project_id: str
@@ -217,7 +217,7 @@ class CreateClusterRequestBody:
     def vpc_id(self):
         r"""Gets the vpc_id of this CreateClusterRequestBody.
 
-        **参数解释**：虚拟私有云ID。 **约束限制**：必选，不允许空白；须为 UUID 且在当前账号下真实存在，否则返回 VPC 不存在。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：虚拟私有云ID。 **约束限制**：不涉及 **取值范围**：必须为UUID且在当前账号下真实存在，否则返回VPC不存在。 **默认取值**：不涉及
 
         :return: The vpc_id of this CreateClusterRequestBody.
         :rtype: str
@@ -228,7 +228,7 @@ class CreateClusterRequestBody:
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this CreateClusterRequestBody.
 
-        **参数解释**：虚拟私有云ID。 **约束限制**：必选，不允许空白；须为 UUID 且在当前账号下真实存在，否则返回 VPC 不存在。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：虚拟私有云ID。 **约束限制**：不涉及 **取值范围**：必须为UUID且在当前账号下真实存在，否则返回VPC不存在。 **默认取值**：不涉及
 
         :param vpc_id: The vpc_id of this CreateClusterRequestBody.
         :type vpc_id: str
@@ -239,7 +239,7 @@ class CreateClusterRequestBody:
     def dbuserpwd(self):
         r"""Gets the dbuserpwd of this CreateClusterRequestBody.
 
-        **参数解释**：数据库管理员账号 admin 的初始密码，由调用方在创建集群时设置。 **约束限制**：doris、starrocks、clickhouse 必选，必须同时包含大写字母、小写字母、数字， 以及 $ @ ! % * ? & . _ { } ( ) + = ^ < > 中的至少一个特殊字符； hbase 引擎无需传入。 **取值范围**：长度 8-16 个字符。 **默认取值**：不涉及。
+        **参数解释**：数据库管理员账号admin的初始密码，由调用方在创建集群时设置。 **约束限制**：Doris、StarRocks、ClickHouse必选，HBase引擎无需传入。 **取值范围**：必须同时包含大写字母、小写字母、数字以及$ @ ! % * ? & . _ { } ( ) + = ^ < >中的至少一个特殊字符，且长度为8-12个字符。 **默认取值**：不涉及
 
         :return: The dbuserpwd of this CreateClusterRequestBody.
         :rtype: str
@@ -250,7 +250,7 @@ class CreateClusterRequestBody:
     def dbuserpwd(self, dbuserpwd):
         r"""Sets the dbuserpwd of this CreateClusterRequestBody.
 
-        **参数解释**：数据库管理员账号 admin 的初始密码，由调用方在创建集群时设置。 **约束限制**：doris、starrocks、clickhouse 必选，必须同时包含大写字母、小写字母、数字， 以及 $ @ ! % * ? & . _ { } ( ) + = ^ < > 中的至少一个特殊字符； hbase 引擎无需传入。 **取值范围**：长度 8-16 个字符。 **默认取值**：不涉及。
+        **参数解释**：数据库管理员账号admin的初始密码，由调用方在创建集群时设置。 **约束限制**：Doris、StarRocks、ClickHouse必选，HBase引擎无需传入。 **取值范围**：必须同时包含大写字母、小写字母、数字以及$ @ ! % * ? & . _ { } ( ) + = ^ < >中的至少一个特殊字符，且长度为8-12个字符。 **默认取值**：不涉及
 
         :param dbuserpwd: The dbuserpwd of this CreateClusterRequestBody.
         :type dbuserpwd: str
@@ -261,7 +261,7 @@ class CreateClusterRequestBody:
     def tags(self):
         r"""Gets the tags of this CreateClusterRequestBody.
 
-        标签列表。创建集群时最多 20 个，创建接口会校验数量、键是否重复以及键值的长度与字符集。 键名不能以 _sys_ 开头。
+        **参数解释**：标签列表。 **约束限制**：创建集群时最多设置20个标签，创建接口会校验数量、键是否重复以及键值的长度与字符集。 **取值范围**：不涉及 **默认取值**：不涉及
 
         :return: The tags of this CreateClusterRequestBody.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]
@@ -272,7 +272,7 @@ class CreateClusterRequestBody:
     def tags(self, tags):
         r"""Sets the tags of this CreateClusterRequestBody.
 
-        标签列表。创建集群时最多 20 个，创建接口会校验数量、键是否重复以及键值的长度与字符集。 键名不能以 _sys_ 开头。
+        **参数解释**：标签列表。 **约束限制**：创建集群时最多设置20个标签，创建接口会校验数量、键是否重复以及键值的长度与字符集。 **取值范围**：不涉及 **默认取值**：不涉及
 
         :param tags: The tags of this CreateClusterRequestBody.
         :type tags: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]

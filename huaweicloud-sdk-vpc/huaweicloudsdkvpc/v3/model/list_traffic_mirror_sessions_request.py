@@ -15,17 +15,17 @@ class ListTrafficMirrorSessionsRequest:
     sensitive_list = []
 
     openapi_types = {
-        'id': 'str',
-        'name': 'str',
-        'description': 'str',
-        'traffic_mirror_filter_id': 'str',
-        'traffic_mirror_target_id': 'str',
-        'traffic_mirror_target_type': 'str',
-        'virtual_network_id': 'str',
-        'packet_length': 'str',
-        'priority': 'str',
-        'enabled': 'str',
-        'type': 'str',
+        'id': 'list[str]',
+        'name': 'list[str]',
+        'description': 'list[str]',
+        'traffic_mirror_filter_id': 'list[str]',
+        'traffic_mirror_target_id': 'list[str]',
+        'traffic_mirror_target_type': 'list[str]',
+        'virtual_network_id': 'list[int]',
+        'packet_length': 'list[int]',
+        'priority': 'list[int]',
+        'enabled': 'bool',
+        'type': 'list[str]',
         'limit': 'int',
         'marker': 'str'
     }
@@ -52,27 +52,27 @@ class ListTrafficMirrorSessionsRequest:
         The model defined in huaweicloud sdk
 
         :param id: 使用镜像会话ID过滤或排序
-        :type id: str
+        :type id: list[str]
         :param name: 使用镜像会话名称过滤或排序
-        :type name: str
+        :type name: list[str]
         :param description: 使用镜像会话描述过滤
-        :type description: str
+        :type description: list[str]
         :param traffic_mirror_filter_id: 使用筛选条件ID过滤
-        :type traffic_mirror_filter_id: str
+        :type traffic_mirror_filter_id: list[str]
         :param traffic_mirror_target_id: 使用镜像目的ID过滤
-        :type traffic_mirror_target_id: str
+        :type traffic_mirror_target_id: list[str]
         :param traffic_mirror_target_type: 使用镜像目的类型过滤
-        :type traffic_mirror_target_type: str
+        :type traffic_mirror_target_type: list[str]
         :param virtual_network_id: 使用VNI过滤
-        :type virtual_network_id: str
+        :type virtual_network_id: list[int]
         :param packet_length: 使用最大传输单元MTU过滤
-        :type packet_length: str
+        :type packet_length: list[int]
         :param priority: 使用镜像会话优先级过滤
-        :type priority: str
+        :type priority: list[int]
         :param enabled: 使用enabled过滤
-        :type enabled: str
+        :type enabled: bool
         :param type: 使用镜像源类型过滤
-        :type type: str
+        :type type: list[str]
         :param limit: 功能说明：每页返回的个数 取值范围：0-2000
         :type limit: int
         :param marker: 分页查询起始的资源ID，为空时查询第一页
@@ -130,7 +130,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话ID过滤或排序
 
         :return: The id of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._id
 
@@ -141,7 +141,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话ID过滤或排序
 
         :param id: The id of this ListTrafficMirrorSessionsRequest.
-        :type id: str
+        :type id: list[str]
         """
         self._id = id
 
@@ -152,7 +152,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话名称过滤或排序
 
         :return: The name of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._name
 
@@ -163,7 +163,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话名称过滤或排序
 
         :param name: The name of this ListTrafficMirrorSessionsRequest.
-        :type name: str
+        :type name: list[str]
         """
         self._name = name
 
@@ -174,7 +174,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话描述过滤
 
         :return: The description of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._description
 
@@ -185,7 +185,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话描述过滤
 
         :param description: The description of this ListTrafficMirrorSessionsRequest.
-        :type description: str
+        :type description: list[str]
         """
         self._description = description
 
@@ -196,7 +196,7 @@ class ListTrafficMirrorSessionsRequest:
         使用筛选条件ID过滤
 
         :return: The traffic_mirror_filter_id of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._traffic_mirror_filter_id
 
@@ -207,7 +207,7 @@ class ListTrafficMirrorSessionsRequest:
         使用筛选条件ID过滤
 
         :param traffic_mirror_filter_id: The traffic_mirror_filter_id of this ListTrafficMirrorSessionsRequest.
-        :type traffic_mirror_filter_id: str
+        :type traffic_mirror_filter_id: list[str]
         """
         self._traffic_mirror_filter_id = traffic_mirror_filter_id
 
@@ -218,7 +218,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像目的ID过滤
 
         :return: The traffic_mirror_target_id of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._traffic_mirror_target_id
 
@@ -229,7 +229,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像目的ID过滤
 
         :param traffic_mirror_target_id: The traffic_mirror_target_id of this ListTrafficMirrorSessionsRequest.
-        :type traffic_mirror_target_id: str
+        :type traffic_mirror_target_id: list[str]
         """
         self._traffic_mirror_target_id = traffic_mirror_target_id
 
@@ -240,7 +240,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像目的类型过滤
 
         :return: The traffic_mirror_target_type of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._traffic_mirror_target_type
 
@@ -251,7 +251,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像目的类型过滤
 
         :param traffic_mirror_target_type: The traffic_mirror_target_type of this ListTrafficMirrorSessionsRequest.
-        :type traffic_mirror_target_type: str
+        :type traffic_mirror_target_type: list[str]
         """
         self._traffic_mirror_target_type = traffic_mirror_target_type
 
@@ -262,7 +262,7 @@ class ListTrafficMirrorSessionsRequest:
         使用VNI过滤
 
         :return: The virtual_network_id of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[int]
         """
         return self._virtual_network_id
 
@@ -273,7 +273,7 @@ class ListTrafficMirrorSessionsRequest:
         使用VNI过滤
 
         :param virtual_network_id: The virtual_network_id of this ListTrafficMirrorSessionsRequest.
-        :type virtual_network_id: str
+        :type virtual_network_id: list[int]
         """
         self._virtual_network_id = virtual_network_id
 
@@ -284,7 +284,7 @@ class ListTrafficMirrorSessionsRequest:
         使用最大传输单元MTU过滤
 
         :return: The packet_length of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[int]
         """
         return self._packet_length
 
@@ -295,7 +295,7 @@ class ListTrafficMirrorSessionsRequest:
         使用最大传输单元MTU过滤
 
         :param packet_length: The packet_length of this ListTrafficMirrorSessionsRequest.
-        :type packet_length: str
+        :type packet_length: list[int]
         """
         self._packet_length = packet_length
 
@@ -306,7 +306,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话优先级过滤
 
         :return: The priority of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[int]
         """
         return self._priority
 
@@ -317,7 +317,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像会话优先级过滤
 
         :param priority: The priority of this ListTrafficMirrorSessionsRequest.
-        :type priority: str
+        :type priority: list[int]
         """
         self._priority = priority
 
@@ -328,7 +328,7 @@ class ListTrafficMirrorSessionsRequest:
         使用enabled过滤
 
         :return: The enabled of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: bool
         """
         return self._enabled
 
@@ -339,7 +339,7 @@ class ListTrafficMirrorSessionsRequest:
         使用enabled过滤
 
         :param enabled: The enabled of this ListTrafficMirrorSessionsRequest.
-        :type enabled: str
+        :type enabled: bool
         """
         self._enabled = enabled
 
@@ -350,7 +350,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像源类型过滤
 
         :return: The type of this ListTrafficMirrorSessionsRequest.
-        :rtype: str
+        :rtype: list[str]
         """
         return self._type
 
@@ -361,7 +361,7 @@ class ListTrafficMirrorSessionsRequest:
         使用镜像源类型过滤
 
         :param type: The type of this ListTrafficMirrorSessionsRequest.
-        :type type: str
+        :type type: list[str]
         """
         self._type = type
 

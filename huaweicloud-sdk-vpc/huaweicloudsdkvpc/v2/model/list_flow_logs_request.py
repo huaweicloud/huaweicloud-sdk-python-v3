@@ -26,7 +26,7 @@ class ListFlowLogsRequest:
         'log_topic_id': 'str',
         'log_store_type': 'str',
         'status': 'str',
-        'limit': 'str',
+        'limit': 'int',
         'marker': 'str'
     }
 
@@ -74,7 +74,7 @@ class ListFlowLogsRequest:
         :param status: 功能说明：流日志状态 取值范围：     ACTIVE：开启     DOWN：关闭     ERROR：异常故障
         :type status: str
         :param limit: 功能说明：每页返回的个数 取值范围：0 ~ intmax
-        :type limit: str
+        :type limit: int
         :param marker: 分页查询起始的资源ID，为空时为查询第一页
         :type marker: str
         """
@@ -372,7 +372,7 @@ class ListFlowLogsRequest:
         功能说明：每页返回的个数 取值范围：0 ~ intmax
 
         :return: The limit of this ListFlowLogsRequest.
-        :rtype: str
+        :rtype: int
         """
         return self._limit
 
@@ -383,7 +383,7 @@ class ListFlowLogsRequest:
         功能说明：每页返回的个数 取值范围：0 ~ intmax
 
         :param limit: The limit of this ListFlowLogsRequest.
-        :type limit: str
+        :type limit: int
         """
         self._limit = limit
 

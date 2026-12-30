@@ -18,17 +18,19 @@ class ListSecurityGroupsRequest:
         'limit': 'int',
         'marker': 'str',
         'vpc_id': 'str',
-        'enterprise_project_id': 'str'
+        'enterprise_project_id': 'str',
+        'remote_address_group_id': 'str'
     }
 
     attribute_map = {
         'limit': 'limit',
         'marker': 'marker',
         'vpc_id': 'vpc_id',
-        'enterprise_project_id': 'enterprise_project_id'
+        'enterprise_project_id': 'enterprise_project_id',
+        'remote_address_group_id': 'remote_address_group_id'
     }
 
-    def __init__(self, limit=None, marker=None, vpc_id=None, enterprise_project_id=None):
+    def __init__(self, limit=None, marker=None, vpc_id=None, enterprise_project_id=None, remote_address_group_id=None):
         r"""ListSecurityGroupsRequest
 
         The model defined in huaweicloud sdk
@@ -41,6 +43,8 @@ class ListSecurityGroupsRequest:
         :type vpc_id: str
         :param enterprise_project_id: 功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的安全组。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的安全组，或者企业项目子账号需要进行安全组列表展示，请传参all_granted_eps。
         :type enterprise_project_id: str
+        :param remote_address_group_id: 功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+        :type remote_address_group_id: str
         """
         
         
@@ -49,6 +53,7 @@ class ListSecurityGroupsRequest:
         self._marker = None
         self._vpc_id = None
         self._enterprise_project_id = None
+        self._remote_address_group_id = None
         self.discriminator = None
 
         if limit is not None:
@@ -59,6 +64,8 @@ class ListSecurityGroupsRequest:
             self.vpc_id = vpc_id
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if remote_address_group_id is not None:
+            self.remote_address_group_id = remote_address_group_id
 
     @property
     def limit(self):
@@ -147,6 +154,28 @@ class ListSecurityGroupsRequest:
         :type enterprise_project_id: str
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def remote_address_group_id(self):
+        r"""Gets the remote_address_group_id of this ListSecurityGroupsRequest.
+
+        功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+
+        :return: The remote_address_group_id of this ListSecurityGroupsRequest.
+        :rtype: str
+        """
+        return self._remote_address_group_id
+
+    @remote_address_group_id.setter
+    def remote_address_group_id(self, remote_address_group_id):
+        r"""Sets the remote_address_group_id of this ListSecurityGroupsRequest.
+
+        功能说明：远端IP地址组ID。您可以登录管理控制台，在IP地址组页面查看该ID。 约束：和remote_ip_prefix，remote_group_id功能互斥。
+
+        :param remote_address_group_id: The remote_address_group_id of this ListSecurityGroupsRequest.
+        :type remote_address_group_id: str
+        """
+        self._remote_address_group_id = remote_address_group_id
 
     def to_dict(self):
         result = {}

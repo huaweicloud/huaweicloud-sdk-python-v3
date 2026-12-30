@@ -662,10 +662,12 @@ class DrsAsyncClient(Client):
         :type request: :class:`huaweicloudsdkdrs.v3.BatchListStructDetailRequest`
         :rtype: :class:`huaweicloudsdkdrs.v3.BatchListStructDetailResponse`
         """
+        warnings.warn("Method 'batch_list_struct_detail_async' of DrsAsyncClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_list_struct_detail_http_info(request)
         return self._call_api(**http_info)
 
     def batch_list_struct_detail_async_invoker(self, request):
+        warnings.warn("Method 'batch_list_struct_detail_async_invoker' of DrsAsyncClient is deprecated and will be removed in the future versions", DeprecationWarning)
         http_info = self._batch_list_struct_detail_http_info(request)
         return AsyncInvoker(self, http_info)
 

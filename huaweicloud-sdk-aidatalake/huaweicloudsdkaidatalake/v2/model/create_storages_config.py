@@ -27,7 +27,7 @@ class CreateStoragesConfig:
 
         The model defined in huaweicloud sdk
 
-        :param files: **参数解释**：文件存储配置。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        :param files: **参数解释**：文件存储配置列表。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
         :type files: list[:class:`huaweicloudsdkaidatalake.v2.CreateFileStorageConfig`]
         """
         
@@ -43,7 +43,7 @@ class CreateStoragesConfig:
     def files(self):
         r"""Gets the files of this CreateStoragesConfig.
 
-        **参数解释**：文件存储配置。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        **参数解释**：文件存储配置列表。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
 
         :return: The files of this CreateStoragesConfig.
         :rtype: list[:class:`huaweicloudsdkaidatalake.v2.CreateFileStorageConfig`]
@@ -54,7 +54,7 @@ class CreateStoragesConfig:
     def files(self, files):
         r"""Sets the files of this CreateStoragesConfig.
 
-        **参数解释**：文件存储配置。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
+        **参数解释**：文件存储配置列表。 **约束限制**：最多10个文件存储配置。 **取值范围**：不涉及。 **默认取值**：不涉及。
 
         :param files: The files of this CreateStoragesConfig.
         :type files: list[:class:`huaweicloudsdkaidatalake.v2.CreateFileStorageConfig`]

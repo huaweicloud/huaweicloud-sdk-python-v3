@@ -37,17 +37,17 @@ class ListClustersRequest:
 
         The model defined in huaweicloud sdk
 
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
-        :param offset: **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        :param offset: **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
         :type offset: int
-        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
         :type limit: int
-        :param enterprise_project_id: **参数解释**：企业项目 ID。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符，传 all 表示查询全部企业项目下的集群。 **默认取值**：不涉及。
+        :param enterprise_project_id: **参数解释**：企业项目ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符，传all表示查询全部企业项目下的集群。 **默认取值**：不涉及
         :type enterprise_project_id: str
-        :param cluster_id: **参数解释**：按集群 ID 精确过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：按集群ID精确过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param cluster_name: **参数解释**：按集群名称过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        :param cluster_name: **参数解释**：按集群名称过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-64个字符。 **默认取值**：不涉及
         :type cluster_name: str
         """
         
@@ -78,7 +78,7 @@ class ListClustersRequest:
     def x_language(self):
         r"""Gets the x_language of this ListClustersRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this ListClustersRequest.
         :rtype: str
@@ -89,7 +89,7 @@ class ListClustersRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this ListClustersRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this ListClustersRequest.
         :type x_language: str
@@ -100,7 +100,7 @@ class ListClustersRequest:
     def offset(self):
         r"""Gets the offset of this ListClustersRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :return: The offset of this ListClustersRequest.
         :rtype: int
@@ -111,7 +111,7 @@ class ListClustersRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListClustersRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :param offset: The offset of this ListClustersRequest.
         :type offset: int
@@ -122,7 +122,7 @@ class ListClustersRequest:
     def limit(self):
         r"""Gets the limit of this ListClustersRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :return: The limit of this ListClustersRequest.
         :rtype: int
@@ -133,7 +133,7 @@ class ListClustersRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListClustersRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :param limit: The limit of this ListClustersRequest.
         :type limit: int
@@ -144,7 +144,7 @@ class ListClustersRequest:
     def enterprise_project_id(self):
         r"""Gets the enterprise_project_id of this ListClustersRequest.
 
-        **参数解释**：企业项目 ID。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符，传 all 表示查询全部企业项目下的集群。 **默认取值**：不涉及。
+        **参数解释**：企业项目ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符，传all表示查询全部企业项目下的集群。 **默认取值**：不涉及
 
         :return: The enterprise_project_id of this ListClustersRequest.
         :rtype: str
@@ -155,7 +155,7 @@ class ListClustersRequest:
     def enterprise_project_id(self, enterprise_project_id):
         r"""Sets the enterprise_project_id of this ListClustersRequest.
 
-        **参数解释**：企业项目 ID。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符，传 all 表示查询全部企业项目下的集群。 **默认取值**：不涉及。
+        **参数解释**：企业项目ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符，传all表示查询全部企业项目下的集群。 **默认取值**：不涉及
 
         :param enterprise_project_id: The enterprise_project_id of this ListClustersRequest.
         :type enterprise_project_id: str
@@ -166,7 +166,7 @@ class ListClustersRequest:
     def cluster_id(self):
         r"""Gets the cluster_id of this ListClustersRequest.
 
-        **参数解释**：按集群 ID 精确过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：按集群ID精确过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this ListClustersRequest.
         :rtype: str
@@ -177,7 +177,7 @@ class ListClustersRequest:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this ListClustersRequest.
 
-        **参数解释**：按集群 ID 精确过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：按集群ID精确过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this ListClustersRequest.
         :type cluster_id: str
@@ -188,7 +188,7 @@ class ListClustersRequest:
     def cluster_name(self):
         r"""Gets the cluster_name of this ListClustersRequest.
 
-        **参数解释**：按集群名称过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：按集群名称过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_name of this ListClustersRequest.
         :rtype: str
@@ -199,7 +199,7 @@ class ListClustersRequest:
     def cluster_name(self, cluster_name):
         r"""Sets the cluster_name of this ListClustersRequest.
 
-        **参数解释**：按集群名称过滤。 **约束限制**：不涉及。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：按集群名称过滤。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-64个字符。 **默认取值**：不涉及
 
         :param cluster_name: The cluster_name of this ListClustersRequest.
         :type cluster_name: str

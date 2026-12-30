@@ -33,11 +33,11 @@ class UpdateClusterFlavorRequest:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param instance_type: **参数解释**：指定待变更规格的节点类型。 frontend 为 Doris 与 StarRocks 的 FE 节点，backend 为 Doris 与 StarRocks 的 BE 节点， server 为 ClickHouse 的 server 节点，zookeeper 为 ClickHouse 的 zookeeper 节点， regionserver 为 HBase 的 RegionServer 节点，hmaster 为 HBase 的 Master 节点。 **约束限制**：必填；取值大小写不敏感。取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
+        :param instance_type: **参数解释**：指定待变更规格的节点类型。 **约束限制**：取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的Master节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
         :type instance_type: str
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
         :param body: Body of the UpdateClusterFlavorRequest
         :type body: :class:`huaweicloudsdkcloudtable.v3.UpdateClusterFlavorRequestBody`
@@ -62,7 +62,7 @@ class UpdateClusterFlavorRequest:
     def cluster_id(self):
         r"""Gets the cluster_id of this UpdateClusterFlavorRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this UpdateClusterFlavorRequest.
         :rtype: str
@@ -73,7 +73,7 @@ class UpdateClusterFlavorRequest:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this UpdateClusterFlavorRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this UpdateClusterFlavorRequest.
         :type cluster_id: str
@@ -84,7 +84,7 @@ class UpdateClusterFlavorRequest:
     def instance_type(self):
         r"""Gets the instance_type of this UpdateClusterFlavorRequest.
 
-        **参数解释**：指定待变更规格的节点类型。 frontend 为 Doris 与 StarRocks 的 FE 节点，backend 为 Doris 与 StarRocks 的 BE 节点， server 为 ClickHouse 的 server 节点，zookeeper 为 ClickHouse 的 zookeeper 节点， regionserver 为 HBase 的 RegionServer 节点，hmaster 为 HBase 的 Master 节点。 **约束限制**：必填；取值大小写不敏感。取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
+        **参数解释**：指定待变更规格的节点类型。 **约束限制**：取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的Master节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
 
         :return: The instance_type of this UpdateClusterFlavorRequest.
         :rtype: str
@@ -95,7 +95,7 @@ class UpdateClusterFlavorRequest:
     def instance_type(self, instance_type):
         r"""Sets the instance_type of this UpdateClusterFlavorRequest.
 
-        **参数解释**：指定待变更规格的节点类型。 frontend 为 Doris 与 StarRocks 的 FE 节点，backend 为 Doris 与 StarRocks 的 BE 节点， server 为 ClickHouse 的 server 节点，zookeeper 为 ClickHouse 的 zookeeper 节点， regionserver 为 HBase 的 RegionServer 节点，hmaster 为 HBase 的 Master 节点。 **约束限制**：必填；取值大小写不敏感。取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**：frontend、backend、regionserver、hmaster、server、zookeeper。 **默认取值**：不涉及。
+        **参数解释**：指定待变更规格的节点类型。 **约束限制**：取值需与集群引擎匹配，否则返回组件名错误。 **取值范围**： - frontend：Doris与StarRocks的FE节点 - backend：Doris与StarRocks的BE节点 - regionserver：HBase的RegionServer节点 - hmaster：HBase的Master节点 - server：ClickHouse的Server节点 - zookeeper：ClickHouse的ZooKeeper节点  **默认取值**：不涉及
 
         :param instance_type: The instance_type of this UpdateClusterFlavorRequest.
         :type instance_type: str
@@ -106,7 +106,7 @@ class UpdateClusterFlavorRequest:
     def x_language(self):
         r"""Gets the x_language of this UpdateClusterFlavorRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this UpdateClusterFlavorRequest.
         :rtype: str
@@ -117,7 +117,7 @@ class UpdateClusterFlavorRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this UpdateClusterFlavorRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this UpdateClusterFlavorRequest.
         :type x_language: str

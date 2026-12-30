@@ -19,9 +19,12 @@ class RayJobConfig:
         'job_config': 'InnerRayJobConfig',
         'runtime_env': 'RuntimeEnv',
         'image': 'V2ImageBriefInfo',
+        'redis_config': 'RedisConfig',
+        'storages_config': 'CreateStoragesConfig',
         'resource_config': 'RayResourceConfig',
         'rayjob_strategy': 'RayJobStrategy',
-        'metadata': 'dict(str, str)'
+        'metadata': 'dict(str, str)',
+        'ray_job_priority': 'str'
     }
 
     attribute_map = {
@@ -29,12 +32,15 @@ class RayJobConfig:
         'job_config': 'job_config',
         'runtime_env': 'runtime_env',
         'image': 'image',
+        'redis_config': 'redis_config',
+        'storages_config': 'storages_config',
         'resource_config': 'resource_config',
         'rayjob_strategy': 'rayjob_strategy',
-        'metadata': 'metadata'
+        'metadata': 'metadata',
+        'ray_job_priority': 'ray_job_priority'
     }
 
-    def __init__(self, entrypoint=None, job_config=None, runtime_env=None, image=None, resource_config=None, rayjob_strategy=None, metadata=None):
+    def __init__(self, entrypoint=None, job_config=None, runtime_env=None, image=None, redis_config=None, storages_config=None, resource_config=None, rayjob_strategy=None, metadata=None, ray_job_priority=None):
         r"""RayJobConfig
 
         The model defined in huaweicloud sdk
@@ -47,12 +53,18 @@ class RayJobConfig:
         :type runtime_env: :class:`huaweicloudsdkaidatalake.v2.RuntimeEnv`
         :param image: 
         :type image: :class:`huaweicloudsdkaidatalake.v2.V2ImageBriefInfo`
+        :param redis_config: 
+        :type redis_config: :class:`huaweicloudsdkaidatalake.v2.RedisConfig`
+        :param storages_config: 
+        :type storages_config: :class:`huaweicloudsdkaidatalake.v2.CreateStoragesConfig`
         :param resource_config: 
         :type resource_config: :class:`huaweicloudsdkaidatalake.v2.RayResourceConfig`
         :param rayjob_strategy: 
         :type rayjob_strategy: :class:`huaweicloudsdkaidatalake.v2.RayJobStrategy`
         :param metadata: **参数解释**：用户自定义作业元数据（键值对）。 **约束限制**：键值对数量为0~255个。key和value的值不能为空，长度不超过255个字符 。
         :type metadata: dict(str, str)
+        :param ray_job_priority: **参数解释**：作业优先级。 **约束限制**：不涉及。 **取值范围**：字符串\&quot;1\&quot;~\&quot;9\&quot;，9为最高优先级。 **默认取值**：5。
+        :type ray_job_priority: str
         """
         
         
@@ -61,9 +73,12 @@ class RayJobConfig:
         self._job_config = None
         self._runtime_env = None
         self._image = None
+        self._redis_config = None
+        self._storages_config = None
         self._resource_config = None
         self._rayjob_strategy = None
         self._metadata = None
+        self._ray_job_priority = None
         self.discriminator = None
 
         self.entrypoint = entrypoint
@@ -73,12 +88,18 @@ class RayJobConfig:
             self.runtime_env = runtime_env
         if image is not None:
             self.image = image
+        if redis_config is not None:
+            self.redis_config = redis_config
+        if storages_config is not None:
+            self.storages_config = storages_config
         if resource_config is not None:
             self.resource_config = resource_config
         if rayjob_strategy is not None:
             self.rayjob_strategy = rayjob_strategy
         if metadata is not None:
             self.metadata = metadata
+        if ray_job_priority is not None:
+            self.ray_job_priority = ray_job_priority
 
     @property
     def entrypoint(self):
@@ -157,6 +178,42 @@ class RayJobConfig:
         self._image = image
 
     @property
+    def redis_config(self):
+        r"""Gets the redis_config of this RayJobConfig.
+
+        :return: The redis_config of this RayJobConfig.
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.RedisConfig`
+        """
+        return self._redis_config
+
+    @redis_config.setter
+    def redis_config(self, redis_config):
+        r"""Sets the redis_config of this RayJobConfig.
+
+        :param redis_config: The redis_config of this RayJobConfig.
+        :type redis_config: :class:`huaweicloudsdkaidatalake.v2.RedisConfig`
+        """
+        self._redis_config = redis_config
+
+    @property
+    def storages_config(self):
+        r"""Gets the storages_config of this RayJobConfig.
+
+        :return: The storages_config of this RayJobConfig.
+        :rtype: :class:`huaweicloudsdkaidatalake.v2.CreateStoragesConfig`
+        """
+        return self._storages_config
+
+    @storages_config.setter
+    def storages_config(self, storages_config):
+        r"""Sets the storages_config of this RayJobConfig.
+
+        :param storages_config: The storages_config of this RayJobConfig.
+        :type storages_config: :class:`huaweicloudsdkaidatalake.v2.CreateStoragesConfig`
+        """
+        self._storages_config = storages_config
+
+    @property
     def resource_config(self):
         r"""Gets the resource_config of this RayJobConfig.
 
@@ -213,6 +270,28 @@ class RayJobConfig:
         :type metadata: dict(str, str)
         """
         self._metadata = metadata
+
+    @property
+    def ray_job_priority(self):
+        r"""Gets the ray_job_priority of this RayJobConfig.
+
+        **参数解释**：作业优先级。 **约束限制**：不涉及。 **取值范围**：字符串\"1\"~\"9\"，9为最高优先级。 **默认取值**：5。
+
+        :return: The ray_job_priority of this RayJobConfig.
+        :rtype: str
+        """
+        return self._ray_job_priority
+
+    @ray_job_priority.setter
+    def ray_job_priority(self, ray_job_priority):
+        r"""Sets the ray_job_priority of this RayJobConfig.
+
+        **参数解释**：作业优先级。 **约束限制**：不涉及。 **取值范围**：字符串\"1\"~\"9\"，9为最高优先级。 **默认取值**：5。
+
+        :param ray_job_priority: The ray_job_priority of this RayJobConfig.
+        :type ray_job_priority: str
+        """
+        self._ray_job_priority = ray_job_priority
 
     def to_dict(self):
         result = {}

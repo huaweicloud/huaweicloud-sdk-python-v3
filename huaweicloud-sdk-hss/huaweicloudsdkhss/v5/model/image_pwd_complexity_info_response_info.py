@@ -59,7 +59,7 @@ class ImagePwdComplexityInfoResponseInfo:
         :type image_version: str
         :param image_type: **参数解释**: 仓库镜像类型 **取值范围**: - private_image：私有镜像仓库。 - shared_image：共享镜像仓库。 - instance_image：企业镜像。 - cicd : cicd镜像。 - harbor ：Harbor仓库镜像。 - registry : 仓库镜像。 
         :type image_type: str
-        :param latest_scan_time: **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647 
+        :param latest_scan_time: **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807 
         :type latest_scan_time: int
         :param min_length: **参数解释**： 口令最小长度 **取值范围**： - true：是。 - false：否。 
         :type min_length: bool
@@ -230,7 +230,7 @@ class ImagePwdComplexityInfoResponseInfo:
     def latest_scan_time(self):
         r"""Gets the latest_scan_time of this ImagePwdComplexityInfoResponseInfo.
 
-        **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647 
+        **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807 
 
         :return: The latest_scan_time of this ImagePwdComplexityInfoResponseInfo.
         :rtype: int
@@ -241,7 +241,7 @@ class ImagePwdComplexityInfoResponseInfo:
     def latest_scan_time(self, latest_scan_time):
         r"""Sets the latest_scan_time of this ImagePwdComplexityInfoResponseInfo.
 
-        **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值2147483647 
+        **参数解释**: 最后一次检测时间，时间单位 毫秒（ms） **取值范围**: 最小值0，最大值9223372036854775807 
 
         :param latest_scan_time: The latest_scan_time of this ImagePwdComplexityInfoResponseInfo.
         :type latest_scan_time: int

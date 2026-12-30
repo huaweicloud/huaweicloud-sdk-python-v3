@@ -29,7 +29,8 @@ class TrafficMirrorFilterRule:
         'action': 'str',
         'priority': 'int',
         'created_at': 'datetime',
-        'updated_at': 'datetime'
+        'updated_at': 'datetime',
+        'type': 'str'
     }
 
     attribute_map = {
@@ -47,10 +48,11 @@ class TrafficMirrorFilterRule:
         'action': 'action',
         'priority': 'priority',
         'created_at': 'created_at',
-        'updated_at': 'updated_at'
+        'updated_at': 'updated_at',
+        'type': 'type'
     }
 
-    def __init__(self, id=None, project_id=None, description=None, traffic_mirror_filter_id=None, direction=None, source_cidr_block=None, destination_cidr_block=None, source_port_range=None, destination_port_range=None, ethertype=None, protocol=None, action=None, priority=None, created_at=None, updated_at=None):
+    def __init__(self, id=None, project_id=None, description=None, traffic_mirror_filter_id=None, direction=None, source_cidr_block=None, destination_cidr_block=None, source_port_range=None, destination_port_range=None, ethertype=None, protocol=None, action=None, priority=None, created_at=None, updated_at=None, type=None):
         r"""TrafficMirrorFilterRule
 
         The model defined in huaweicloud sdk
@@ -85,6 +87,8 @@ class TrafficMirrorFilterRule:
         :type created_at: datetime
         :param updated_at: 更新时间戳
         :type updated_at: datetime
+        :param type: **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
+        :type type: str
         """
         
         
@@ -104,6 +108,7 @@ class TrafficMirrorFilterRule:
         self._priority = None
         self._created_at = None
         self._updated_at = None
+        self._type = None
         self.discriminator = None
 
         self.id = id
@@ -121,6 +126,7 @@ class TrafficMirrorFilterRule:
         self.priority = priority
         self.created_at = created_at
         self.updated_at = updated_at
+        self.type = type
 
     @property
     def id(self):
@@ -451,6 +457,28 @@ class TrafficMirrorFilterRule:
         :type updated_at: datetime
         """
         self._updated_at = updated_at
+
+    @property
+    def type(self):
+        r"""Gets the type of this TrafficMirrorFilterRule.
+
+        **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
+
+        :return: The type of this TrafficMirrorFilterRule.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this TrafficMirrorFilterRule.
+
+        **参数解释**： 镜像源类型。 **取值范围**： - eni：弹性网卡。
+
+        :param type: The type of this TrafficMirrorFilterRule.
+        :type type: str
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}

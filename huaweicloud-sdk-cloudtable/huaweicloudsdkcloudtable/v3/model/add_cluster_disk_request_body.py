@@ -29,9 +29,9 @@ class AddClusterDiskRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param instance_type: **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
+        :param instance_type: **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
         :type instance_type: str
-        :param disk_num: **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+        :param disk_num: **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
         :type disk_num: int
         """
         
@@ -48,7 +48,7 @@ class AddClusterDiskRequestBody:
     def instance_type(self):
         r"""Gets the instance_type of this AddClusterDiskRequestBody.
 
-        **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
+        **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
 
         :return: The instance_type of this AddClusterDiskRequestBody.
         :rtype: str
@@ -59,7 +59,7 @@ class AddClusterDiskRequestBody:
     def instance_type(self, instance_type):
         r"""Sets the instance_type of this AddClusterDiskRequestBody.
 
-        **参数解释**：增加磁盘的节点类型。 **约束限制**：必填；当前仅 StarRocks 集群支持增加磁盘，只能指定 backend。 **取值范围**：backend。 **默认取值**：不涉及。
+        **参数解释**：增加磁盘的节点类型。 **约束限制**：不涉及 **取值范围**：当前仅StarRocks集群支持增加磁盘，只能指定backend。 **默认取值**：不涉及
 
         :param instance_type: The instance_type of this AddClusterDiskRequestBody.
         :type instance_type: str
@@ -70,7 +70,7 @@ class AddClusterDiskRequestBody:
     def disk_num(self):
         r"""Gets the disk_num of this AddClusterDiskRequestBody.
 
-        **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+        **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
 
         :return: The disk_num of this AddClusterDiskRequestBody.
         :rtype: int
@@ -81,7 +81,7 @@ class AddClusterDiskRequestBody:
     def disk_num(self, disk_num):
         r"""Sets the disk_num of this AddClusterDiskRequestBody.
 
-        **参数解释**：增加后的磁盘总数。 **约束限制**：必填，必须大于当前磁盘数；单节点磁盘总数不超过 10 块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **取值范围**：1-10，实际取值受当前磁盘数与云硬盘配额约束。 **默认取值**：不涉及。
+        **参数解释**：增加后的磁盘总数。 **约束限制**：不涉及 **取值范围**：必须大于当前磁盘数，单节点磁盘总数不超过10块，且新增磁盘数量不能超过账号云硬盘配额的可用量。 **默认取值**：不涉及
 
         :param disk_num: The disk_num of this AddClusterDiskRequestBody.
         :type disk_num: int

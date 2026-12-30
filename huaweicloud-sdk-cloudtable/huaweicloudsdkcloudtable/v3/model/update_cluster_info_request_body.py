@@ -29,9 +29,9 @@ class UpdateClusterInfoRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param sg_id_list: **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
+        :param sg_id_list: **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
         :type sg_id_list: list[str]
-        :param cluster_alias: **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+        :param cluster_alias: **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
         :type cluster_alias: str
         """
         
@@ -50,7 +50,7 @@ class UpdateClusterInfoRequestBody:
     def sg_id_list(self):
         r"""Gets the sg_id_list of this UpdateClusterInfoRequestBody.
 
-        **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
+        **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
 
         :return: The sg_id_list of this UpdateClusterInfoRequestBody.
         :rtype: list[str]
@@ -61,7 +61,7 @@ class UpdateClusterInfoRequestBody:
     def sg_id_list(self, sg_id_list):
         r"""Sets the sg_id_list of this UpdateClusterInfoRequestBody.
 
-        **参数解释**：安全组ID列表。 **约束限制**：可选，修改集群信息时用于替换集群绑定的安全组。 **取值范围**：数组元素个数 0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及，未传则不修改安全组。
+        **参数解释**：安全组ID列表，修改集群信息时用于替换集群绑定的安全组。 **约束限制**：不涉及 **取值范围**：数组元素为0-5，每个元素为安全组ID字符串。 **默认取值**：不涉及
 
         :param sg_id_list: The sg_id_list of this UpdateClusterInfoRequestBody.
         :type sg_id_list: list[str]
@@ -72,7 +72,7 @@ class UpdateClusterInfoRequestBody:
     def cluster_alias(self):
         r"""Gets the cluster_alias of this UpdateClusterInfoRequestBody.
 
-        **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+        **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
 
         :return: The cluster_alias of this UpdateClusterInfoRequestBody.
         :rtype: str
@@ -83,7 +83,7 @@ class UpdateClusterInfoRequestBody:
     def cluster_alias(self, cluster_alias):
         r"""Sets the cluster_alias of this UpdateClusterInfoRequestBody.
 
-        **参数解释**：集群别名。 **约束限制**：可选，用于替换集群展示名。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符。 **默认取值**：不涉及。
+        **参数解释**：集群别名，用于替换集群展示名。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。 **默认取值**：不涉及
 
         :param cluster_alias: The cluster_alias of this UpdateClusterInfoRequestBody.
         :type cluster_alias: str

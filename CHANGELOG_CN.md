@@ -1,3 +1,233 @@
+# 3.1.229 2026-12-30
+
+### HuaweiCloud SDK AgentArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - 移除以下接口：
+    - `ShowCoreAgentProject`
+    - `CreateCoreAgentProjectTask`
+    - `ShowCoreAgentProjectTask`
+    - `UpdateCoreAgentProjectTask`
+    - `UpdateCoreAgentProjectTaskStatus`
+
+### HuaweiCloud SDK AIDataLake
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ShowRayJob**
+    - 响应参数变更
+      - `+ job_agency`
+      - `+ config.redis_config`
+      - `+ config.storages_config`
+      - `+ config.ray_job_priority`
+      - `+ config.resource_config.enable_flexnpu`
+      - `+ config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+  - **RunRayJob**
+    - 请求参数变更
+      - `+ job_agency`
+      - `+ config.redis_config`
+      - `+ config.storages_config`
+      - `+ config.ray_job_priority`
+      - `+ config.resource_config.enable_flexnpu`
+      - `+ config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+  - **ListRayJobs**
+    - 响应参数变更
+      - `+ job_agency`
+      - `+ jobs.job_agency`
+      - `+ jobs.config.redis_config`
+      - `+ jobs.config.storages_config`
+      - `+ jobs.config.ray_job_priority`
+      - `+ jobs.config.resource_config.enable_flexnpu`
+      - `+ jobs.config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ jobs.config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ jobs.config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ jobs.config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+
+### HuaweiCloud SDK CodeArtsRepo
+
+- _接口版本_
+  - V4
+- _新增特性_
+  - 支持接口`ListUsersImpersonationBearerTokens`、`CreateUsersImpersonationBearerToken`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK DataArtsStudio
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 支持接口`ListFactorySupplementDataDays`、`ListFactorySupplementDataDayInstances`
+- _解决问题_
+  - 无
+- _特性变更_
+  - 无
+
+### HuaweiCloud SDK DRS
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - 废弃接口`BatchListStructDetail`
+
+### HuaweiCloud SDK ECS
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListRecycleBinServers**
+    - 请求参数变更
+      - `+ sort_key`
+      - `- tags_key`
+
+### HuaweiCloud SDK HSS
+
+- _接口版本_
+  - V5
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListImageWeakPwdUsers**
+    - 请求参数变更
+      - `+ image_version`
+  - **ShowQuotaHostStatistics**
+    - 响应参数变更
+      - `+ data_list.version: enum value [hss.version.basic,hss.version.advanced,hss.version.enterprise,hss.version.premium,hss.version.container.enterprise,hss.version.wtp,hss.version.container.wtp]`
+
+### HuaweiCloud SDK ModelArts
+
+- _接口版本_
+  - V1
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **CreateTrainingJob**
+    - 请求参数变更
+      - `+ spec.resource.pool_resource_flavor`
+
+### HuaweiCloud SDK VPC
+
+- _接口版本_
+  - V2
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListFlowLogs**
+    - 请求参数变更
+      - `* limit: string -> int32`
+  - **ListSecurityGroups**
+    - 请求参数变更
+      - `+ remote_address_group_id`
+
+### HuaweiCloud SDK VPC
+
+- _接口版本_
+  - V3
+- _新增特性_
+  - 无
+- _解决问题_
+  - 无
+- _特性变更_
+  - **ListTrafficMirrorSessions**
+    - 请求参数变更
+      - `* id: string -> list<string>`
+      - `* name: string -> list<string>`
+      - `* description: string -> list<string>`
+      - `* traffic_mirror_filter_id: string -> list<string>`
+      - `* traffic_mirror_target_id: string -> list<string>`
+      - `* traffic_mirror_target_type: string -> list<string>`
+      - `* virtual_network_id: string -> list<integer>`
+      - `* packet_length: string -> list<integer>`
+      - `* priority: string -> list<integer>`
+      - `* enabled: string -> boolean`
+      - `* type: string -> list<string>`
+  - **ListTrafficMirrorFilterRules**
+    - 请求参数变更
+      - `+ type`
+      - `* id: string -> list<string>`
+      - `* description: string -> list<string>`
+      - `* traffic_mirror_filter_id: string -> list<string>`
+      - `* direction: string -> list<string>`
+      - `* protocol: string -> list<string>`
+      - `* source_cidr_block: string -> list<string>`
+      - `* destination_cidr_block: string -> list<string>`
+      - `* source_port_range: string -> list<string>`
+      - `* destination_port_range: string -> list<string>`
+      - `* action: string -> list<string>`
+      - `* priority: string -> list<integer>`
+    - 响应参数变更
+      - `+ traffic_mirror_filter_rules.type`
+  - **CreateTrafficMirrorFilterRule**
+    - 响应参数变更
+      - `+ traffic_mirror_filter_rule.type`
+  - **ShowTrafficMirrorFilterRule**
+    - 响应参数变更
+      - `+ traffic_mirror_filter_rule.type`
+  - **UpdateTrafficMirrorFilterRule**
+    - 响应参数变更
+      - `+ traffic_mirror_filter_rule.type`
+  - **BatchCreateTrafficMirrorFilterRules**
+    - 响应参数变更
+      - `+ traffic_mirror_filter_rules.type`
+  - **MigrateSubNetworkInterface**
+    - 请求参数变更
+      - `* migration_info: object<MigrateSubNetworkInterfaceOption> -> list<MigrateSubNetworkInterfaceOption>`
+  - **ListFirewall**
+    - 请求参数变更
+      - `+ type`
+  - **ListTrafficMirrorFilters**
+    - 请求参数变更
+      - `+ type`
+      - `* id: string -> list<string>`
+      - `* name: string -> list<string>`
+      - `* description: string -> list<string>`
+    - 响应参数变更
+      - `+ traffic_mirror_filters.ingress_rules.type`
+  - **CreateTrafficMirrorFilter**
+    - 请求参数变更
+      - `+ traffic_mirror_filter.type`
+    - 响应参数变更
+      - `+ traffic_mirror_filter.ingress_rules.type`
+  - **ShowTrafficMirrorFilter**
+    - 响应参数变更
+      - `+ traffic_mirror_filter.ingress_rules.type`
+  - **UpdateTrafficMirrorFilter**
+    - 响应参数变更
+      - `+ traffic_mirror_filter.ingress_rules.type`
+
 # 3.1.228 2026-12-24
 
 ### HuaweiCloud SDK AgentArts

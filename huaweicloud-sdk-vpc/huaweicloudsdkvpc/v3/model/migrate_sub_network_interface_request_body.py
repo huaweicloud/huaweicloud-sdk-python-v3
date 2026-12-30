@@ -16,7 +16,7 @@ class MigrateSubNetworkInterfaceRequestBody:
 
     openapi_types = {
         'dry_run': 'bool',
-        'migration_info': 'MigrateSubNetworkInterfaceOption'
+        'migration_info': 'list[MigrateSubNetworkInterfaceOption]'
     }
 
     attribute_map = {
@@ -31,8 +31,8 @@ class MigrateSubNetworkInterfaceRequestBody:
 
         :param dry_run: 功能说明：是否只预检此次请求 取值范围： -true：发送检查请求，不会创建辅助弹性网卡。检查项包括是否填写了必需参数、请求格式、业务限制。如果检查不通过，则返回对应错误。如果检查通过，则返回响应码202。 -false（默认值）：发送正常请求，并直接创建辅助弹性网卡。
         :type dry_run: bool
-        :param migration_info: 
-        :type migration_info: :class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`
+        :param migration_info: 迁移辅助弹性网卡的请求体
+        :type migration_info: list[:class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`]
         """
         
         
@@ -71,8 +71,10 @@ class MigrateSubNetworkInterfaceRequestBody:
     def migration_info(self):
         r"""Gets the migration_info of this MigrateSubNetworkInterfaceRequestBody.
 
+        迁移辅助弹性网卡的请求体
+
         :return: The migration_info of this MigrateSubNetworkInterfaceRequestBody.
-        :rtype: :class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`
+        :rtype: list[:class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`]
         """
         return self._migration_info
 
@@ -80,8 +82,10 @@ class MigrateSubNetworkInterfaceRequestBody:
     def migration_info(self, migration_info):
         r"""Sets the migration_info of this MigrateSubNetworkInterfaceRequestBody.
 
+        迁移辅助弹性网卡的请求体
+
         :param migration_info: The migration_info of this MigrateSubNetworkInterfaceRequestBody.
-        :type migration_info: :class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`
+        :type migration_info: list[:class:`huaweicloudsdkvpc.v3.MigrateSubNetworkInterfaceOption`]
         """
         self._migration_info = migration_info
 

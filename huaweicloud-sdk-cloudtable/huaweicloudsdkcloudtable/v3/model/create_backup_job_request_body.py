@@ -41,21 +41,21 @@ class CreateBackupJobRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param type: **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
+        :param type: **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
         :type type: str
-        :param job_name: **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
+        :param job_name: **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
         :type job_name: str
-        :param database_objects: **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+        :param database_objects: **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
         :type database_objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseObject`]
-        :param start_time: **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
+        :param start_time: **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
         :type start_time: str
-        :param interval_days: **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
+        :param interval_days: **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
         :type interval_days: int
-        :param retention_count: **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
+        :param retention_count: **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
         :type retention_count: int
-        :param is_enabled: **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
+        :param is_enabled: **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
         :type is_enabled: bool
-        :param description: **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        :param description: **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
         :type description: str
         """
         
@@ -90,7 +90,7 @@ class CreateBackupJobRequestBody:
     def type(self):
         r"""Gets the type of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
+        **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
 
         :return: The type of this CreateBackupJobRequestBody.
         :rtype: str
@@ -101,7 +101,7 @@ class CreateBackupJobRequestBody:
     def type(self, type):
         r"""Sets the type of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务类型。 **约束限制**：必选。 - SCHEDULED 时 start_time、interval_days、retention_count 必填； - ONE_TIME 提交后立即执行一次备份。 **取值范围**：SCHEDULED、ONE_TIME。 **默认取值**：不涉及。
+        **参数解释**：任务类型。 **约束限制**：当任务类型为周期性备份时，start_time、interval_days、retention_count必填 **取值范围**： - SCHEDULED：按start_time、interval_days周期性备份 - ONE_TIME：提交后立即执行一次备份  **默认取值**：不涉及
 
         :param type: The type of this CreateBackupJobRequestBody.
         :type type: str
@@ -112,7 +112,7 @@ class CreateBackupJobRequestBody:
     def job_name(self):
         r"""Gets the job_name of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
+        **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
 
         :return: The job_name of this CreateBackupJobRequestBody.
         :rtype: str
@@ -123,7 +123,7 @@ class CreateBackupJobRequestBody:
     def job_name(self, job_name):
         r"""Sets the job_name of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务名称。 **约束限制**：必填，不允许空白；单次备份会用它作为备份名称。 **取值范围**：长度 1-128 个字符，只允许字母、数字、中文与 _ - .。 **默认取值**：不涉及。
+        **参数解释**：任务名称。 **约束限制**：不涉及 **取值范围**：只能由中文、英文字母、数字、“_”、“-”和“.”组成，且长度为1-128个字符。 **默认取值**：不涉及
 
         :param job_name: The job_name of this CreateBackupJobRequestBody.
         :type job_name: str
@@ -134,7 +134,7 @@ class CreateBackupJobRequestBody:
     def database_objects(self):
         r"""Gets the database_objects of this CreateBackupJobRequestBody.
 
-        **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+        **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
 
         :return: The database_objects of this CreateBackupJobRequestBody.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseObject`]
@@ -145,7 +145,7 @@ class CreateBackupJobRequestBody:
     def database_objects(self, database_objects):
         r"""Sets the database_objects of this CreateBackupJobRequestBody.
 
-        **参数解释**：要备份的数据库与对象列表。 **约束限制**：可选。不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 库数、单库表数分别受集群配置 backupMaxDatabasesSize（默认 2000）与 backupMaxTablesSize（默认 5000）约束。 **取值范围**：数组元素个数 0-2000。 **默认取值**：不涉及，缺省按集群级备份。
+        **参数解释**：要备份的数据库与对象列表。 **约束限制**：不传表示集群级备份；只列库不带对象表示库级备份；带对象表示表级备份。 **取值范围**：数组元素个数0-2000。 **默认取值**：不涉及，缺省按集群级备份。
 
         :param database_objects: The database_objects of this CreateBackupJobRequestBody.
         :type database_objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseObject`]
@@ -156,7 +156,7 @@ class CreateBackupJobRequestBody:
     def start_time(self):
         r"""Gets the start_time of this CreateBackupJobRequestBody.
 
-        **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
+        **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
 
         :return: The start_time of this CreateBackupJobRequestBody.
         :rtype: str
@@ -167,7 +167,7 @@ class CreateBackupJobRequestBody:
     def start_time(self, start_time):
         r"""Sets the start_time of this CreateBackupJobRequestBody.
 
-        **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为 SCHEDULED 时必填，ONE_TIME 时可省略。 **取值范围**：yyyy-MM-ddTHH:mm:ss， - 可带时区后缀 Z 或 ±HH:mm， - 建议带时区， - 例如 2026-11-19T10:00:00+08:00（北京时间 10 点）。 不带时区时按 UTC 解释，例如 2026-11-19T02:00:00 等于北京时间 2026-11-19T10:00:00。 **默认取值**：不涉及。
+        **参数解释**：备份任务的首次执行时间，精确到秒。 **约束限制**：任务类型为SCHEDULED时必填。任务类型为ONE_TIME时可省略。 **取值范围**：格式为yyyy-MM-ddTHH:mm:ss。可带时区后缀Z或±HH:mm，建议带时区，例如2026-11-19T10:00:00+08:00等于北京时间10点。不带时区时按UTC解释，例如2026-11-19T02:00:00等于北京时间2026-11-19T10:00:00。 **默认取值**：不涉及
 
         :param start_time: The start_time of this CreateBackupJobRequestBody.
         :type start_time: str
@@ -178,7 +178,7 @@ class CreateBackupJobRequestBody:
     def interval_days(self):
         r"""Gets the interval_days of this CreateBackupJobRequestBody.
 
-        **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
+        **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
 
         :return: The interval_days of this CreateBackupJobRequestBody.
         :rtype: int
@@ -189,7 +189,7 @@ class CreateBackupJobRequestBody:
     def interval_days(self, interval_days):
         r"""Sets the interval_days of this CreateBackupJobRequestBody.
 
-        **参数解释**：执行间隔天数。 **约束限制**：SCHEDULED 必填且必须大于 0。 **取值范围**：1-999。 **默认取值**：不涉及。
+        **参数解释**：执行间隔天数。 **约束限制**：任务类型为SCHEDULED时必填，且必须大于0。 **取值范围**：1-999。 **默认取值**：不涉及
 
         :param interval_days: The interval_days of this CreateBackupJobRequestBody.
         :type interval_days: int
@@ -200,7 +200,7 @@ class CreateBackupJobRequestBody:
     def retention_count(self):
         r"""Gets the retention_count of this CreateBackupJobRequestBody.
 
-        **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
+        **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
 
         :return: The retention_count of this CreateBackupJobRequestBody.
         :rtype: int
@@ -211,7 +211,7 @@ class CreateBackupJobRequestBody:
     def retention_count(self, retention_count):
         r"""Sets the retention_count of this CreateBackupJobRequestBody.
 
-        **参数解释**：备份保留数量。 **约束限制**：SCHEDULED 必填；仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及。
+        **参数解释**：备份保留数量。 **约束限制**：任务类型为SCHEDULED时必填，仅对该任务生成的备份生效。 **取值范围**：1-100。 **默认取值**：不涉及
 
         :param retention_count: The retention_count of this CreateBackupJobRequestBody.
         :type retention_count: int
@@ -222,7 +222,7 @@ class CreateBackupJobRequestBody:
     def is_enabled(self):
         r"""Gets the is_enabled of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
+        **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
 
         :return: The is_enabled of this CreateBackupJobRequestBody.
         :rtype: bool
@@ -233,7 +233,7 @@ class CreateBackupJobRequestBody:
     def is_enabled(self, is_enabled):
         r"""Sets the is_enabled of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务是否启用。 **约束限制**：可选。true 按计划执行，false 暂停执行；更新时不传则保留原值。 **取值范围**：true、false。 **默认取值**：不涉及。
+        **参数解释**：任务是否启用。 **约束限制**：更新时不传则保留原值。 **取值范围**： - true：按计划执行 - false：暂停执行  **默认取值**：不涉及
 
         :param is_enabled: The is_enabled of this CreateBackupJobRequestBody.
         :type is_enabled: bool
@@ -244,7 +244,7 @@ class CreateBackupJobRequestBody:
     def description(self):
         r"""Gets the description of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
 
         :return: The description of this CreateBackupJobRequestBody.
         :rtype: str
@@ -255,7 +255,7 @@ class CreateBackupJobRequestBody:
     def description(self, description):
         r"""Sets the description of this CreateBackupJobRequestBody.
 
-        **参数解释**：任务描述。 **约束限制**：可选。 **取值范围**：长度 0-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务描述。 **约束限制**：不涉及 **取值范围**：长度0-255个字符。 **默认取值**：不涉及
 
         :param description: The description of this CreateBackupJobRequestBody.
         :type description: str

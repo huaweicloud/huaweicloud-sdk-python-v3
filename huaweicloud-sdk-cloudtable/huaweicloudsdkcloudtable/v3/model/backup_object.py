@@ -29,9 +29,9 @@ class BackupObject:
 
         The model defined in huaweicloud sdk
 
-        :param object_type: **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        :param object_type: **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
         :type object_type: str
-        :param object_name: **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        :param object_name: **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
         :type object_name: str
         """
         
@@ -48,7 +48,7 @@ class BackupObject:
     def object_type(self):
         r"""Gets the object_type of this BackupObject.
 
-        **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
 
         :return: The object_type of this BackupObject.
         :rtype: str
@@ -59,7 +59,7 @@ class BackupObject:
     def object_type(self, object_type):
         r"""Sets the object_type of this BackupObject.
 
-        **参数解释**：备份对象类型。 **约束限制**：必选。当前只支持表级备份对象，固定取 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        **参数解释**：备份对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级备份对象。 **默认取值**：不涉及
 
         :param object_type: The object_type of this BackupObject.
         :type object_type: str
@@ -70,7 +70,7 @@ class BackupObject:
     def object_name(self):
         r"""Gets the object_name of this BackupObject.
 
-        **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
 
         :return: The object_name of this BackupObject.
         :rtype: str
@@ -81,7 +81,7 @@ class BackupObject:
     def object_name(self, object_name):
         r"""Sets the object_name of this BackupObject.
 
-        **参数解释**：备份对象名称，即表名。 **约束限制**：必选，须为集群中实际存在的表名。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份对象名称，即表名。 **约束限制**：须为集群中实际存在的表名。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
 
         :param object_name: The object_name of this BackupObject.
         :type object_name: str

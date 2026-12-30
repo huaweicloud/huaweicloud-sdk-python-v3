@@ -41,21 +41,21 @@ class ListBackupRestoreTasksRequest:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
-        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        :param limit: **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
         :type limit: int
-        :param offset: **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        :param offset: **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
         :type offset: int
-        :param task_type: **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param task_type: **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
         :type task_type: str
-        :param task_id: **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param task_id: **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type task_id: str
-        :param sort_key: **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
+        :param sort_key: **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
         :type sort_key: str
-        :param sort_dir: **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        :param sort_dir: **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
         :type sort_dir: str
         """
         
@@ -91,7 +91,7 @@ class ListBackupRestoreTasksRequest:
     def cluster_id(self):
         r"""Gets the cluster_id of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -102,7 +102,7 @@ class ListBackupRestoreTasksRequest:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this ListBackupRestoreTasksRequest.
         :type cluster_id: str
@@ -113,7 +113,7 @@ class ListBackupRestoreTasksRequest:
     def x_language(self):
         r"""Gets the x_language of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -124,7 +124,7 @@ class ListBackupRestoreTasksRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this ListBackupRestoreTasksRequest.
         :type x_language: str
@@ -135,7 +135,7 @@ class ListBackupRestoreTasksRequest:
     def limit(self):
         r"""Gets the limit of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :return: The limit of this ListBackupRestoreTasksRequest.
         :rtype: int
@@ -146,7 +146,7 @@ class ListBackupRestoreTasksRequest:
     def limit(self, limit):
         r"""Sets the limit of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及。 **取值范围**：[1,100]。 **默认取值**：10。
+        **参数解释**：每页返回的数据条数，用于分页控制。 **约束限制**：不涉及 **取值范围**：1到100之间（含1和100）的整数。 **默认取值**：10。
 
         :param limit: The limit of this ListBackupRestoreTasksRequest.
         :type limit: int
@@ -157,7 +157,7 @@ class ListBackupRestoreTasksRequest:
     def offset(self):
         r"""Gets the offset of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :return: The offset of this ListBackupRestoreTasksRequest.
         :rtype: int
@@ -168,7 +168,7 @@ class ListBackupRestoreTasksRequest:
     def offset(self, offset):
         r"""Sets the offset of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：分页偏移量，从 0 开始。 **约束限制**：不涉及。 **取值范围**：大于等于 0。 **默认取值**：0。
+        **参数解释**：分页偏移量，从0开始。 **约束限制**：不涉及 **取值范围**：大于等于0。 **默认取值**：0。
 
         :param offset: The offset of this ListBackupRestoreTasksRequest.
         :type offset: int
@@ -179,7 +179,7 @@ class ListBackupRestoreTasksRequest:
     def task_type(self):
         r"""Gets the task_type of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
 
         :return: The task_type of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -190,7 +190,7 @@ class ListBackupRestoreTasksRequest:
     def task_type(self, task_type):
         r"""Sets the task_type of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务类型筛选，不传表示查询所有类型。 **约束限制**：不涉及 **取值范围**： - BACKUP：备份任务 - RESTORE：恢复任务  **默认取值**：不涉及
 
         :param task_type: The task_type of this ListBackupRestoreTasksRequest.
         :type task_type: str
@@ -201,7 +201,7 @@ class ListBackupRestoreTasksRequest:
     def task_id(self):
         r"""Gets the task_id of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The task_id of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -212,7 +212,7 @@ class ListBackupRestoreTasksRequest:
     def task_id(self, task_id):
         r"""Sets the task_id of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：任务ID筛选。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务ID筛选。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param task_id: The task_id of this ListBackupRestoreTasksRequest.
         :type task_id: str
@@ -223,7 +223,7 @@ class ListBackupRestoreTasksRequest:
     def sort_key(self):
         r"""Gets the sort_key of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
+        **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
 
         :return: The sort_key of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -234,7 +234,7 @@ class ListBackupRestoreTasksRequest:
     def sort_key(self, sort_key):
         r"""Sets the sort_key of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：排序字段。 **约束限制**：不涉及。 **取值范围**：start_time（开始时间）、end_time（结束时间）。 **默认取值**：start_time。
+        **参数解释**：排序字段。 **约束限制**：不涉及 **取值范围**： - start_time：开始时间 - end_time：结束时间  **默认取值**：start_time
 
         :param sort_key: The sort_key of this ListBackupRestoreTasksRequest.
         :type sort_key: str
@@ -245,7 +245,7 @@ class ListBackupRestoreTasksRequest:
     def sort_dir(self):
         r"""Gets the sort_dir of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
 
         :return: The sort_dir of this ListBackupRestoreTasksRequest.
         :rtype: str
@@ -256,7 +256,7 @@ class ListBackupRestoreTasksRequest:
     def sort_dir(self, sort_dir):
         r"""Sets the sort_dir of this ListBackupRestoreTasksRequest.
 
-        **参数解释**：排序方向。 **约束限制**：不涉及。 **取值范围**：asc（升序）、desc（降序）。 **默认取值**：desc，表示降序。
+        **参数解释**：排序方向。 **约束限制**：不涉及 **取值范围**： - asc：升序 - desc：降序  **默认取值**：desc。
 
         :param sort_dir: The sort_dir of this ListBackupRestoreTasksRequest.
         :type sort_dir: str

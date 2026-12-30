@@ -31,11 +31,11 @@ class ListFlavorsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
-        :param datastore_type: **参数解释**：引擎类型。 **约束限制**：可选。不传时返回全部引擎、全部版本的规格。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        :param datastore_type: **参数解释**：引擎类型。 **约束限制**：不涉及 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎  **默认取值**：不涉及
         :type datastore_type: str
-        :param datastore_version: **参数解释**：引擎版本号。 **约束限制**：可选。不传时返回该引擎全部版本下的规格。 **取值范围**：长度 1-64 个字符，取值来自规格查询响应中的 datastore.version。 **默认取值**：不涉及。
+        :param datastore_version: **参数解释**：引擎版本号。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
         :type datastore_version: str
         """
         
@@ -57,7 +57,7 @@ class ListFlavorsRequest:
     def x_language(self):
         r"""Gets the x_language of this ListFlavorsRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this ListFlavorsRequest.
         :rtype: str
@@ -68,7 +68,7 @@ class ListFlavorsRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this ListFlavorsRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this ListFlavorsRequest.
         :type x_language: str
@@ -79,7 +79,7 @@ class ListFlavorsRequest:
     def datastore_type(self):
         r"""Gets the datastore_type of this ListFlavorsRequest.
 
-        **参数解释**：引擎类型。 **约束限制**：可选。不传时返回全部引擎、全部版本的规格。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        **参数解释**：引擎类型。 **约束限制**：不涉及 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎  **默认取值**：不涉及
 
         :return: The datastore_type of this ListFlavorsRequest.
         :rtype: str
@@ -90,7 +90,7 @@ class ListFlavorsRequest:
     def datastore_type(self, datastore_type):
         r"""Sets the datastore_type of this ListFlavorsRequest.
 
-        **参数解释**：引擎类型。 **约束限制**：可选。不传时返回全部引擎、全部版本的规格。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        **参数解释**：引擎类型。 **约束限制**：不涉及 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎  **默认取值**：不涉及
 
         :param datastore_type: The datastore_type of this ListFlavorsRequest.
         :type datastore_type: str
@@ -101,7 +101,7 @@ class ListFlavorsRequest:
     def datastore_version(self):
         r"""Gets the datastore_version of this ListFlavorsRequest.
 
-        **参数解释**：引擎版本号。 **约束限制**：可选。不传时返回该引擎全部版本下的规格。 **取值范围**：长度 1-64 个字符，取值来自规格查询响应中的 datastore.version。 **默认取值**：不涉及。
+        **参数解释**：引擎版本号。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
 
         :return: The datastore_version of this ListFlavorsRequest.
         :rtype: str
@@ -112,7 +112,7 @@ class ListFlavorsRequest:
     def datastore_version(self, datastore_version):
         r"""Sets the datastore_version of this ListFlavorsRequest.
 
-        **参数解释**：引擎版本号。 **约束限制**：可选。不传时返回该引擎全部版本下的规格。 **取值范围**：长度 1-64 个字符，取值来自规格查询响应中的 datastore.version。 **默认取值**：不涉及。
+        **参数解释**：引擎版本号。 **约束限制**：不涉及 **取值范围**：不涉及 **默认取值**：不涉及
 
         :param datastore_version: The datastore_version of this ListFlavorsRequest.
         :type datastore_version: str

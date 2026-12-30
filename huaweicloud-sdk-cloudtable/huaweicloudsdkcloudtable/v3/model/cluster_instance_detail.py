@@ -39,19 +39,19 @@ class ClusterInstanceDetail:
 
         The model defined in huaweicloud sdk
 
-        :param instance_name: **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param instance_name: **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
         :type instance_name: str
-        :param instance_ip: **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+        :param instance_ip: **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
         :type instance_ip: str
-        :param instance_id: **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param instance_id: **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
         :type instance_id: str
-        :param instance_type: **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
+        :param instance_type: **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
         :type instance_type: str
-        :param is_master_node: **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        :param is_master_node: **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
         :type is_master_node: bool
-        :param is_last_decommissed: **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        :param is_last_decommissed: **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
         :type is_last_decommissed: bool
-        :param last_decommissed_status: **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+        :param last_decommissed_status: **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
         :type last_decommissed_status: str
         """
         
@@ -80,7 +80,7 @@ class ClusterInstanceDetail:
     def instance_name(self):
         r"""Gets the instance_name of this ClusterInstanceDetail.
 
-        **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
 
         :return: The instance_name of this ClusterInstanceDetail.
         :rtype: str
@@ -91,7 +91,7 @@ class ClusterInstanceDetail:
     def instance_name(self, instance_name):
         r"""Sets the instance_name of this ClusterInstanceDetail.
 
-        **参数解释**：实例名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：实例名称。 **取值范围**：长度为1-64个字符。
 
         :param instance_name: The instance_name of this ClusterInstanceDetail.
         :type instance_name: str
@@ -102,7 +102,7 @@ class ClusterInstanceDetail:
     def instance_ip(self):
         r"""Gets the instance_ip of this ClusterInstanceDetail.
 
-        **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+        **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
 
         :return: The instance_ip of this ClusterInstanceDetail.
         :rtype: str
@@ -113,7 +113,7 @@ class ClusterInstanceDetail:
     def instance_ip(self, instance_ip):
         r"""Sets the instance_ip of this ClusterInstanceDetail.
 
-        **参数解释**：实例业务 IP。 **约束限制**：不涉及。 **取值范围**：IPv4 点分十进制地址。 **默认取值**：不涉及。
+        **参数解释**：实例业务IP。 **取值范围**：IPv4点分十进制地址。
 
         :param instance_ip: The instance_ip of this ClusterInstanceDetail.
         :type instance_ip: str
@@ -124,7 +124,7 @@ class ClusterInstanceDetail:
     def instance_id(self):
         r"""Gets the instance_id of this ClusterInstanceDetail.
 
-        **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
 
         :return: The instance_id of this ClusterInstanceDetail.
         :rtype: str
@@ -135,7 +135,7 @@ class ClusterInstanceDetail:
     def instance_id(self, instance_id):
         r"""Sets the instance_id of this ClusterInstanceDetail.
 
-        **参数解释**：实例ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：实例ID。 **取值范围**：长度为1-64个字符。
 
         :param instance_id: The instance_id of this ClusterInstanceDetail.
         :type instance_id: str
@@ -146,7 +146,7 @@ class ClusterInstanceDetail:
     def instance_type(self):
         r"""Gets the instance_type of this ClusterInstanceDetail.
 
-        **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
+        **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
 
         :return: The instance_type of this ClusterInstanceDetail.
         :rtype: str
@@ -157,7 +157,7 @@ class ClusterInstanceDetail:
     def instance_type(self, instance_type):
         r"""Sets the instance_type of this ClusterInstanceDetail.
 
-        **参数解释**：节点类型。 **约束限制**：不涉及。 **取值范围**：hmaster 表示 HBase 主节点；regionserver 表示 HBase 数据节点； zookeeper 表示 ZooKeeper 协调节点（HBase 与 ClickHouse 共用）；backend 表示 Doris、StarRocks 的后端节点； frontend 表示 Doris、StarRocks 的前端节点；server 表示 ClickHouse 服务节点。 **默认取值**：不涉及。
+        **参数解释**：节点类型。 **取值范围**： - hmaster：HBase主节点 - regionserver：HBase数据节点 - zookeeper：ZooKeeper协调节点（HBase与ClickHouse共用） - backend：Doris、StarRocks的BE节点 - frontend：Doris、StarRocks的FE节点 - server：ClickHouse服务节点
 
         :param instance_type: The instance_type of this ClusterInstanceDetail.
         :type instance_type: str
@@ -168,7 +168,7 @@ class ClusterInstanceDetail:
     def is_master_node(self):
         r"""Gets the is_master_node of this ClusterInstanceDetail.
 
-        **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
 
         :return: The is_master_node of this ClusterInstanceDetail.
         :rtype: bool
@@ -179,7 +179,7 @@ class ClusterInstanceDetail:
     def is_master_node(self, is_master_node):
         r"""Sets the is_master_node of this ClusterInstanceDetail.
 
-        **参数解释**：是否为主节点。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        **参数解释**：是否为主节点。 **取值范围**： - true：主节点 - false：非主节点
 
         :param is_master_node: The is_master_node of this ClusterInstanceDetail.
         :type is_master_node: bool
@@ -190,7 +190,7 @@ class ClusterInstanceDetail:
     def is_last_decommissed(self):
         r"""Gets the is_last_decommissed of this ClusterInstanceDetail.
 
-        **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
 
         :return: The is_last_decommissed of this ClusterInstanceDetail.
         :rtype: bool
@@ -201,7 +201,7 @@ class ClusterInstanceDetail:
     def is_last_decommissed(self, is_last_decommissed):
         r"""Sets the is_last_decommissed of this ClusterInstanceDetail.
 
-        **参数解释**：是否参与最近一次缩容。 **约束限制**：不涉及。 **取值范围**：true、false。 **默认取值**：false。
+        **参数解释**：是否参与最近一次缩容。 **取值范围**： - true：参与最近一次缩容 - false：未参与最近一次缩容
 
         :param is_last_decommissed: The is_last_decommissed of this ClusterInstanceDetail.
         :type is_last_decommissed: bool
@@ -212,7 +212,7 @@ class ClusterInstanceDetail:
     def last_decommissed_status(self):
         r"""Gets the last_decommissed_status of this ClusterInstanceDetail.
 
-        **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+        **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
 
         :return: The last_decommissed_status of this ClusterInstanceDetail.
         :rtype: str
@@ -223,7 +223,7 @@ class ClusterInstanceDetail:
     def last_decommissed_status(self, last_decommissed_status):
         r"""Sets the last_decommissed_status of this ClusterInstanceDetail.
 
-        **参数解释**：最近一次缩容的状态。 **约束限制**：不涉及。 **取值范围**：200（缩容成功）、300（缩容失败）。 **默认取值**：不涉及。
+        **参数解释**：最近一次缩容的状态。 **取值范围**：100：缩容中150：等待校验200：缩容成功300：缩容失败
 
         :param last_decommissed_status: The last_decommissed_status of this ClusterInstanceDetail.
         :type last_decommissed_status: str

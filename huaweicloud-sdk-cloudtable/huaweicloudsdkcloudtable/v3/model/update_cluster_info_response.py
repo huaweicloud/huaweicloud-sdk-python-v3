@@ -30,7 +30,7 @@ class UpdateClusterInfoResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+        :param job_id: **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
         :type job_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class UpdateClusterInfoResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this UpdateClusterInfoResponse.
 
-        **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+        **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
 
         :return: The job_id of this UpdateClusterInfoResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class UpdateClusterInfoResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this UpdateClusterInfoResponse.
 
-        **参数解释**：本次修改操作的异步任务 ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，仅包含字母、数字、下划线与中划线。 **默认取值**：不涉及。
+        **参数解释**：本次修改操作的异步任务ID。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
 
         :param job_id: The job_id of this UpdateClusterInfoResponse.
         :type job_id: str

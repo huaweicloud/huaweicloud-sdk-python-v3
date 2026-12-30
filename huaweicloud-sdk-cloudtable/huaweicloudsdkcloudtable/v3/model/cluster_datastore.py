@@ -29,9 +29,9 @@ class ClusterDatastore:
 
         The model defined in huaweicloud sdk
 
-        :param type: **参数解释**：引擎类型。 **约束限制**：不涉及。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        :param type: **参数解释**：引擎类型。 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎
         :type type: str
-        :param version: **参数解释**：引擎版本。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符的版本号。 **默认取值**：不涉及。
+        :param version: **参数解释**：引擎版本。 **取值范围**：不涉及
         :type version: str
         """
         
@@ -49,7 +49,7 @@ class ClusterDatastore:
     def type(self):
         r"""Gets the type of this ClusterDatastore.
 
-        **参数解释**：引擎类型。 **约束限制**：不涉及。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        **参数解释**：引擎类型。 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎
 
         :return: The type of this ClusterDatastore.
         :rtype: str
@@ -60,7 +60,7 @@ class ClusterDatastore:
     def type(self, type):
         r"""Sets the type of this ClusterDatastore.
 
-        **参数解释**：引擎类型。 **约束限制**：不涉及。 **取值范围**：hbase、doris、starrocks、clickhouse。 **默认取值**：不涉及。
+        **参数解释**：引擎类型。 **取值范围**： - hbase：HBase引擎 - doris：Doris引擎 - starrocks：StarRocks引擎 - clickhouse：ClickHouse引擎
 
         :param type: The type of this ClusterDatastore.
         :type type: str
@@ -71,7 +71,7 @@ class ClusterDatastore:
     def version(self):
         r"""Gets the version of this ClusterDatastore.
 
-        **参数解释**：引擎版本。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符的版本号。 **默认取值**：不涉及。
+        **参数解释**：引擎版本。 **取值范围**：不涉及
 
         :return: The version of this ClusterDatastore.
         :rtype: str
@@ -82,7 +82,7 @@ class ClusterDatastore:
     def version(self, version):
         r"""Sets the version of this ClusterDatastore.
 
-        **参数解释**：引擎版本。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符的版本号。 **默认取值**：不涉及。
+        **参数解释**：引擎版本。 **取值范围**：不涉及
 
         :param version: The version of this ClusterDatastore.
         :type version: str

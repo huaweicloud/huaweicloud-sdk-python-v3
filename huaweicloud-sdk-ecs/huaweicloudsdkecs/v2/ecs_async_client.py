@@ -3265,9 +3265,9 @@ class EcsAsyncClient(Client):
         if 'tags' in local_var_params:
             query_params.append(('tags', local_var_params['tags']))
             collection_formats['tags'] = 'csv'
-        if 'tags_key' in local_var_params:
-            query_params.append(('tags_key', local_var_params['tags_key']))
-            collection_formats['tags_key'] = 'csv'
+        if 'sort_key' in local_var_params:
+            query_params.append(('sort_key', local_var_params['sort_key']))
+            collection_formats['sort_key'] = 'csv'
 
         header_params = {}
 

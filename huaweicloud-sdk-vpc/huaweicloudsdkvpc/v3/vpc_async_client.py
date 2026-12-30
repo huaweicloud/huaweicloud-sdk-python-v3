@@ -2875,30 +2875,44 @@ class VpcAsyncClient(Client):
         query_params = []
         if 'id' in local_var_params:
             query_params.append(('id', local_var_params['id']))
+            collection_formats['id'] = 'multi'
         if 'description' in local_var_params:
             query_params.append(('description', local_var_params['description']))
+            collection_formats['description'] = 'multi'
         if 'traffic_mirror_filter_id' in local_var_params:
             query_params.append(('traffic_mirror_filter_id', local_var_params['traffic_mirror_filter_id']))
+            collection_formats['traffic_mirror_filter_id'] = 'multi'
         if 'direction' in local_var_params:
             query_params.append(('direction', local_var_params['direction']))
+            collection_formats['direction'] = 'multi'
         if 'protocol' in local_var_params:
             query_params.append(('protocol', local_var_params['protocol']))
+            collection_formats['protocol'] = 'multi'
         if 'source_cidr_block' in local_var_params:
             query_params.append(('source_cidr_block', local_var_params['source_cidr_block']))
+            collection_formats['source_cidr_block'] = 'multi'
         if 'destination_cidr_block' in local_var_params:
             query_params.append(('destination_cidr_block', local_var_params['destination_cidr_block']))
+            collection_formats['destination_cidr_block'] = 'multi'
         if 'source_port_range' in local_var_params:
             query_params.append(('source_port_range', local_var_params['source_port_range']))
+            collection_formats['source_port_range'] = 'multi'
         if 'destination_port_range' in local_var_params:
             query_params.append(('destination_port_range', local_var_params['destination_port_range']))
+            collection_formats['destination_port_range'] = 'multi'
         if 'action' in local_var_params:
             query_params.append(('action', local_var_params['action']))
+            collection_formats['action'] = 'multi'
         if 'priority' in local_var_params:
             query_params.append(('priority', local_var_params['priority']))
+            collection_formats['priority'] = 'multi'
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'marker' in local_var_params:
             query_params.append(('marker', local_var_params['marker']))
+        if 'type' in local_var_params:
+            query_params.append(('type', local_var_params['type']))
+            collection_formats['type'] = 'multi'
 
         header_params = {}
 
@@ -2964,14 +2978,20 @@ class VpcAsyncClient(Client):
         query_params = []
         if 'id' in local_var_params:
             query_params.append(('id', local_var_params['id']))
+            collection_formats['id'] = 'multi'
         if 'name' in local_var_params:
             query_params.append(('name', local_var_params['name']))
+            collection_formats['name'] = 'multi'
         if 'description' in local_var_params:
             query_params.append(('description', local_var_params['description']))
+            collection_formats['description'] = 'multi'
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'marker' in local_var_params:
             query_params.append(('marker', local_var_params['marker']))
+        if 'type' in local_var_params:
+            query_params.append(('type', local_var_params['type']))
+            collection_formats['type'] = 'multi'
 
         header_params = {}
 
@@ -3037,26 +3057,36 @@ class VpcAsyncClient(Client):
         query_params = []
         if 'id' in local_var_params:
             query_params.append(('id', local_var_params['id']))
+            collection_formats['id'] = 'multi'
         if 'name' in local_var_params:
             query_params.append(('name', local_var_params['name']))
+            collection_formats['name'] = 'multi'
         if 'description' in local_var_params:
             query_params.append(('description', local_var_params['description']))
+            collection_formats['description'] = 'multi'
         if 'traffic_mirror_filter_id' in local_var_params:
             query_params.append(('traffic_mirror_filter_id', local_var_params['traffic_mirror_filter_id']))
+            collection_formats['traffic_mirror_filter_id'] = 'multi'
         if 'traffic_mirror_target_id' in local_var_params:
             query_params.append(('traffic_mirror_target_id', local_var_params['traffic_mirror_target_id']))
+            collection_formats['traffic_mirror_target_id'] = 'multi'
         if 'traffic_mirror_target_type' in local_var_params:
             query_params.append(('traffic_mirror_target_type', local_var_params['traffic_mirror_target_type']))
+            collection_formats['traffic_mirror_target_type'] = 'multi'
         if 'virtual_network_id' in local_var_params:
             query_params.append(('virtual_network_id', local_var_params['virtual_network_id']))
+            collection_formats['virtual_network_id'] = 'multi'
         if 'packet_length' in local_var_params:
             query_params.append(('packet_length', local_var_params['packet_length']))
+            collection_formats['packet_length'] = 'multi'
         if 'priority' in local_var_params:
             query_params.append(('priority', local_var_params['priority']))
+            collection_formats['priority'] = 'multi'
         if 'enabled' in local_var_params:
             query_params.append(('enabled', local_var_params['enabled']))
         if 'type' in local_var_params:
             query_params.append(('type', local_var_params['type']))
+            collection_formats['type'] = 'multi'
         if 'limit' in local_var_params:
             query_params.append(('limit', local_var_params['limit']))
         if 'marker' in local_var_params:
@@ -5425,6 +5455,8 @@ class VpcAsyncClient(Client):
         if 'enterprise_project_id' in local_var_params:
             query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
             collection_formats['enterprise_project_id'] = 'multi'
+        if 'type' in local_var_params:
+            query_params.append(('type', local_var_params['type']))
 
         header_params = {}
 

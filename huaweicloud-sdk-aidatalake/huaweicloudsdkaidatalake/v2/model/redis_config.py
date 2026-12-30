@@ -35,11 +35,11 @@ class RedisConfig:
 
         The model defined in huaweicloud sdk
 
-        :param username: **参数解释**：账号名称。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：default。
+        :param username: **参数解释**：账号名称。 **约束限制**：以字母开头，内容由字母、数字、中划线、下划线组成。 **取值范围**：长度为1~64个字符，满足正则匹配\&quot;^[a-zA-Z][a-zA-Z0-9_-]{0,63}$\&quot;。 **默认取值**：default。
         :type username: str
-        :param dew_secret_name: **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：不涉及。
+        :param dew_secret_name: **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：满足正则匹配\&quot;^[a-zA-Z0-9_-]{1,64}$\&quot;。 **取值范围**：长度为1~64个字符。 **默认取值**：不涉及。
         :type dew_secret_name: str
-        :param ssl_enable: **参数解释**：是否开启SSL。 **约束限制**：不涉及。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
+        :param ssl_enable: **参数解释**：是否开启SSL。 **约束限制**：不开启SSL会存在安全问题。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
         :type ssl_enable: bool
         :param dcs_id: **参数解释**：DCS实例的ID。获取方式：在DCS控制台实例详情页查看，或通过调用查询DCS实例列表接口获取。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及中划线，长度为4~1024个字符。 **默认取值**：不涉及。
         :type dcs_id: str
@@ -62,13 +62,14 @@ class RedisConfig:
         if ssl_enable is not None:
             self.ssl_enable = ssl_enable
         self.dcs_id = dcs_id
-        self.vpcep_service_id = vpcep_service_id
+        if vpcep_service_id is not None:
+            self.vpcep_service_id = vpcep_service_id
 
     @property
     def username(self):
         r"""Gets the username of this RedisConfig.
 
-        **参数解释**：账号名称。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：default。
+        **参数解释**：账号名称。 **约束限制**：以字母开头，内容由字母、数字、中划线、下划线组成。 **取值范围**：长度为1~64个字符，满足正则匹配\"^[a-zA-Z][a-zA-Z0-9_-]{0,63}$\"。 **默认取值**：default。
 
         :return: The username of this RedisConfig.
         :rtype: str
@@ -79,7 +80,7 @@ class RedisConfig:
     def username(self, username):
         r"""Sets the username of this RedisConfig.
 
-        **参数解释**：账号名称。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：default。
+        **参数解释**：账号名称。 **约束限制**：以字母开头，内容由字母、数字、中划线、下划线组成。 **取值范围**：长度为1~64个字符，满足正则匹配\"^[a-zA-Z][a-zA-Z0-9_-]{0,63}$\"。 **默认取值**：default。
 
         :param username: The username of this RedisConfig.
         :type username: str
@@ -90,7 +91,7 @@ class RedisConfig:
     def dew_secret_name(self):
         r"""Gets the dew_secret_name of this RedisConfig.
 
-        **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：不涉及。
+        **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：满足正则匹配\"^[a-zA-Z0-9_-]{1,64}$\"。 **取值范围**：长度为1~64个字符。 **默认取值**：不涉及。
 
         :return: The dew_secret_name of this RedisConfig.
         :rtype: str
@@ -101,7 +102,7 @@ class RedisConfig:
     def dew_secret_name(self, dew_secret_name):
         r"""Sets the dew_secret_name of this RedisConfig.
 
-        **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：不涉及。 **取值范围**：支持英文字母、数字及特殊字符，长度为1~64个字符。 **默认取值**：不涉及。
+        **参数解释**：DEW的凭据名称。存储着DCS账号的密码，格式为：凭据键为password，值为实际的密码。 **约束限制**：满足正则匹配\"^[a-zA-Z0-9_-]{1,64}$\"。 **取值范围**：长度为1~64个字符。 **默认取值**：不涉及。
 
         :param dew_secret_name: The dew_secret_name of this RedisConfig.
         :type dew_secret_name: str
@@ -112,7 +113,7 @@ class RedisConfig:
     def ssl_enable(self):
         r"""Gets the ssl_enable of this RedisConfig.
 
-        **参数解释**：是否开启SSL。 **约束限制**：不涉及。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
+        **参数解释**：是否开启SSL。 **约束限制**：不开启SSL会存在安全问题。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
 
         :return: The ssl_enable of this RedisConfig.
         :rtype: bool
@@ -123,7 +124,7 @@ class RedisConfig:
     def ssl_enable(self, ssl_enable):
         r"""Sets the ssl_enable of this RedisConfig.
 
-        **参数解释**：是否开启SSL。 **约束限制**：不涉及。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
+        **参数解释**：是否开启SSL。 **约束限制**：不开启SSL会存在安全问题。 **取值范围**：   - true：开启SSL。   - false：关闭SSL。 **默认取值**：true。
 
         :param ssl_enable: The ssl_enable of this RedisConfig.
         :type ssl_enable: bool

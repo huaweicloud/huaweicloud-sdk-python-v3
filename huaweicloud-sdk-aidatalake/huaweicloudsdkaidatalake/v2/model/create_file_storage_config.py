@@ -33,9 +33,9 @@ class CreateFileStorageConfig:
 
         :param storage_id: **参数解释**：存储资源ID，可通过[查询存储资源列表](ListV2Storages.xml)获取存储资源ID。 **约束限制**：不涉及。 **取值范围**：长度为1~36的英文字符、数字和中划线的组合。 **默认取值**：不涉及。 
         :type storage_id: str
-        :param storage_path: **参数解释**：存储上的路径。 **约束限制**：存储支持的格式。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/。
+        :param storage_path: **参数解释**：存储上的路径。 **约束限制**：必须为以\&quot;/\&quot;开头的非空绝对路径，且不能包含\&quot;.\&quot;或\&quot;..\&quot;路径段，也不能包含空白字符或 ! &lt; &gt; &#x3D; &amp; \&quot; &#39; @ # % ; ( ) | * \\ 字符。不传或传空值将返回错误01041020。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：不涉及。
         :type storage_path: str
-        :param mount_path: **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径，限制必须挂载在/home/service/下。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/home/service/works。
+        :param mount_path: **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径。用户侧（User）SFS Turbo存储必须挂载在系统配置的用户侧挂载前缀下（默认/mnt），未指定时默认使用该前缀。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：用户侧为配置的挂载前缀（默认/mnt）。
         :type mount_path: str
         """
         
@@ -78,7 +78,7 @@ class CreateFileStorageConfig:
     def storage_path(self):
         r"""Gets the storage_path of this CreateFileStorageConfig.
 
-        **参数解释**：存储上的路径。 **约束限制**：存储支持的格式。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/。
+        **参数解释**：存储上的路径。 **约束限制**：必须为以\"/\"开头的非空绝对路径，且不能包含\".\"或\"..\"路径段，也不能包含空白字符或 ! < > = & \" ' @ # % ; ( ) | * \\ 字符。不传或传空值将返回错误01041020。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：不涉及。
 
         :return: The storage_path of this CreateFileStorageConfig.
         :rtype: str
@@ -89,7 +89,7 @@ class CreateFileStorageConfig:
     def storage_path(self, storage_path):
         r"""Sets the storage_path of this CreateFileStorageConfig.
 
-        **参数解释**：存储上的路径。 **约束限制**：存储支持的格式。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/。
+        **参数解释**：存储上的路径。 **约束限制**：必须为以\"/\"开头的非空绝对路径，且不能包含\".\"或\"..\"路径段，也不能包含空白字符或 ! < > = & \" ' @ # % ; ( ) | * \\ 字符。不传或传空值将返回错误01041020。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：不涉及。
 
         :param storage_path: The storage_path of this CreateFileStorageConfig.
         :type storage_path: str
@@ -100,7 +100,7 @@ class CreateFileStorageConfig:
     def mount_path(self):
         r"""Gets the mount_path of this CreateFileStorageConfig.
 
-        **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径，限制必须挂载在/home/service/下。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/home/service/works。
+        **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径。用户侧（User）SFS Turbo存储必须挂载在系统配置的用户侧挂载前缀下（默认/mnt），未指定时默认使用该前缀。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：用户侧为配置的挂载前缀（默认/mnt）。
 
         :return: The mount_path of this CreateFileStorageConfig.
         :rtype: str
@@ -111,7 +111,7 @@ class CreateFileStorageConfig:
     def mount_path(self, mount_path):
         r"""Sets the mount_path of this CreateFileStorageConfig.
 
-        **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径，限制必须挂载在/home/service/下。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：/home/service/works。
+        **参数解释**：挂载到容器的路径。 **约束限制**：容器本地支持的格式，且不能覆盖系统路径。用户侧（User）SFS Turbo存储必须挂载在系统配置的用户侧挂载前缀下（默认/mnt），未指定时默认使用该前缀。 **取值范围**：最小长度为1，最大长度为1024。 **默认取值**：用户侧为配置的挂载前缀（默认/mnt）。
 
         :param mount_path: The mount_path of this CreateFileStorageConfig.
         :type mount_path: str

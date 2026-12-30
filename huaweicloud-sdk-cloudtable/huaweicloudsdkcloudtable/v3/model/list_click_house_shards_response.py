@@ -30,7 +30,7 @@ class ListClickHouseShardsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param node_info: **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+        :param node_info: **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
         :type node_info: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseNodeInfoBody`]
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class ListClickHouseShardsResponse(SdkResponse):
     def node_info(self):
         r"""Gets the node_info of this ListClickHouseShardsResponse.
 
-        **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+        **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
 
         :return: The node_info of this ListClickHouseShardsResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseNodeInfoBody`]
@@ -62,7 +62,7 @@ class ListClickHouseShardsResponse(SdkResponse):
     def node_info(self, node_info):
         r"""Sets the node_info of this ListClickHouseShardsResponse.
 
-        **参数解释**：逻辑集群节点信息列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无数据时返回空数组。
+        **参数解释**：逻辑集群节点信息列表。 **取值范围**：不涉及
 
         :param node_info: The node_info of this ListClickHouseShardsResponse.
         :type node_info: list[:class:`huaweicloudsdkcloudtable.v3.ClickHouseNodeInfoBody`]

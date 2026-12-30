@@ -24,7 +24,7 @@ class ListRecycleBinServersRequest:
         'name': 'str',
         'offset': 'str',
         'tags': 'list[str]',
-        'tags_key': 'list[str]'
+        'sort_key': 'list[str]'
     }
 
     attribute_map = {
@@ -37,10 +37,10 @@ class ListRecycleBinServersRequest:
         'name': 'name',
         'offset': 'offset',
         'tags': 'tags',
-        'tags_key': 'tags_key'
+        'sort_key': 'sort_key'
     }
 
-    def __init__(self, all_tenants=None, availability_zone=None, expect_fields=None, ip_address=None, limit=None, marker=None, name=None, offset=None, tags=None, tags_key=None):
+    def __init__(self, all_tenants=None, availability_zone=None, expect_fields=None, ip_address=None, limit=None, marker=None, name=None, offset=None, tags=None, sort_key=None):
         r"""ListRecycleBinServersRequest
 
         The model defined in huaweicloud sdk
@@ -63,8 +63,8 @@ class ListRecycleBinServersRequest:
         :type offset: str
         :param tags: 
         :type tags: list[str]
-        :param tags_key: 
-        :type tags_key: list[str]
+        :param sort_key: 
+        :type sort_key: list[str]
         """
         
         
@@ -78,7 +78,7 @@ class ListRecycleBinServersRequest:
         self._name = None
         self._offset = None
         self._tags = None
-        self._tags_key = None
+        self._sort_key = None
         self.discriminator = None
 
         if all_tenants is not None:
@@ -99,8 +99,8 @@ class ListRecycleBinServersRequest:
             self.offset = offset
         if tags is not None:
             self.tags = tags
-        if tags_key is not None:
-            self.tags_key = tags_key
+        if sort_key is not None:
+            self.sort_key = sort_key
 
     @property
     def all_tenants(self):
@@ -269,22 +269,22 @@ class ListRecycleBinServersRequest:
         self._tags = tags
 
     @property
-    def tags_key(self):
-        r"""Gets the tags_key of this ListRecycleBinServersRequest.
+    def sort_key(self):
+        r"""Gets the sort_key of this ListRecycleBinServersRequest.
 
-        :return: The tags_key of this ListRecycleBinServersRequest.
+        :return: The sort_key of this ListRecycleBinServersRequest.
         :rtype: list[str]
         """
-        return self._tags_key
+        return self._sort_key
 
-    @tags_key.setter
-    def tags_key(self, tags_key):
-        r"""Sets the tags_key of this ListRecycleBinServersRequest.
+    @sort_key.setter
+    def sort_key(self, sort_key):
+        r"""Sets the sort_key of this ListRecycleBinServersRequest.
 
-        :param tags_key: The tags_key of this ListRecycleBinServersRequest.
-        :type tags_key: list[str]
+        :param sort_key: The sort_key of this ListRecycleBinServersRequest.
+        :type sort_key: list[str]
         """
-        self._tags_key = tags_key
+        self._sort_key = sort_key
 
     def to_dict(self):
         result = {}

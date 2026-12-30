@@ -20,7 +20,7 @@ class ListAuraStatementRecordsRequest:
         'endpoint_name': 'str',
         'session_id': 'str',
         'statement_id': 'str',
-        'source': 'int',
+        'is_maintain_statement': 'bool',
         'status': 'str',
         'start_time': 'int',
         'end_time': 'int',
@@ -37,7 +37,7 @@ class ListAuraStatementRecordsRequest:
         'endpoint_name': 'endpoint_name',
         'session_id': 'session_id',
         'statement_id': 'statement_id',
-        'source': 'source',
+        'is_maintain_statement': 'is_maintain_statement',
         'status': 'status',
         'start_time': 'start_time',
         'end_time': 'end_time',
@@ -48,7 +48,7 @@ class ListAuraStatementRecordsRequest:
         'statement_type': 'statement_type'
     }
 
-    def __init__(self, workspace_id=None, endpoint_id=None, endpoint_name=None, session_id=None, statement_id=None, source=None, status=None, start_time=None, end_time=None, start_time_before=None, start_time_after=None, marker=None, limit=None, statement_type=None):
+    def __init__(self, workspace_id=None, endpoint_id=None, endpoint_name=None, session_id=None, statement_id=None, is_maintain_statement=None, status=None, start_time=None, end_time=None, start_time_before=None, start_time_after=None, marker=None, limit=None, statement_type=None):
         r"""ListAuraStatementRecordsRequest
 
         The model defined in huaweicloud sdk
@@ -63,8 +63,8 @@ class ListAuraStatementRecordsRequest:
         :type session_id: str
         :param statement_id: **参数解释**：statement id。 **约束限制**：不涉及。 **取值范围**：长度为1~36个字符，支持大小写英文字母、数字、连字符。 **默认取值**：不涉及。
         :type statement_id: str
-        :param source: **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
-        :type source: int
+        :param is_maintain_statement: **参数解释**：是否运维SQL。 **约束限制**：不涉及。 **取值范围**：   - true：仅返回运维通道执行的SQL记录。   - false：仅返回非运维通道执行的SQL记录。 **默认取值**：不涉及。
+        :type is_maintain_statement: bool
         :param status: **参数解释**：状态过滤，支持一种状态查询，默认查询所有。 **约束限制**：不涉及。 **取值范围**：   - CANCELED：已取消。   - FAILED：失败。   - SUCCESSFUL：成功。   - RUNNING：运行中。   - SUBMITTED：已提交。   - ERROR：错误。 **默认取值**：不涉及。
         :type status: str
         :param start_time: **参数解释**： statement记录列表查询起始时间，该时间为statement创建时间，时间戳，单位：秒。 **约束限制**：不涉及。 **取值范围**：1~2147483647。 **默认取值**：不涉及。 
@@ -90,7 +90,7 @@ class ListAuraStatementRecordsRequest:
         self._endpoint_name = None
         self._session_id = None
         self._statement_id = None
-        self._source = None
+        self._is_maintain_statement = None
         self._status = None
         self._start_time = None
         self._end_time = None
@@ -109,8 +109,8 @@ class ListAuraStatementRecordsRequest:
             self.session_id = session_id
         if statement_id is not None:
             self.statement_id = statement_id
-        if source is not None:
-            self.source = source
+        if is_maintain_statement is not None:
+            self.is_maintain_statement = is_maintain_statement
         if status is not None:
             self.status = status
         if start_time is not None:
@@ -239,26 +239,26 @@ class ListAuraStatementRecordsRequest:
         self._statement_id = statement_id
 
     @property
-    def source(self):
-        r"""Gets the source of this ListAuraStatementRecordsRequest.
+    def is_maintain_statement(self):
+        r"""Gets the is_maintain_statement of this ListAuraStatementRecordsRequest.
 
-        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
+        **参数解释**：是否运维SQL。 **约束限制**：不涉及。 **取值范围**：   - true：仅返回运维通道执行的SQL记录。   - false：仅返回非运维通道执行的SQL记录。 **默认取值**：不涉及。
 
-        :return: The source of this ListAuraStatementRecordsRequest.
-        :rtype: int
+        :return: The is_maintain_statement of this ListAuraStatementRecordsRequest.
+        :rtype: bool
         """
-        return self._source
+        return self._is_maintain_statement
 
-    @source.setter
-    def source(self, source):
-        r"""Sets the source of this ListAuraStatementRecordsRequest.
+    @is_maintain_statement.setter
+    def is_maintain_statement(self, is_maintain_statement):
+        r"""Sets the is_maintain_statement of this ListAuraStatementRecordsRequest.
 
-        **参数解释**：执行sql来源。 **约束限制**：不涉及。 **取值范围**：   - 0：API。   - 1：Console。   - 2：运维通道。 **默认取值**：不涉及。
+        **参数解释**：是否运维SQL。 **约束限制**：不涉及。 **取值范围**：   - true：仅返回运维通道执行的SQL记录。   - false：仅返回非运维通道执行的SQL记录。 **默认取值**：不涉及。
 
-        :param source: The source of this ListAuraStatementRecordsRequest.
-        :type source: int
+        :param is_maintain_statement: The is_maintain_statement of this ListAuraStatementRecordsRequest.
+        :type is_maintain_statement: bool
         """
-        self._source = source
+        self._is_maintain_statement = is_maintain_statement
 
     @property
     def status(self):

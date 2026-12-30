@@ -27,7 +27,7 @@ class RestartInstanceRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param instance_name: **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+        :param instance_name: **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file&#x3D;zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
         :type instance_name: str
         """
         
@@ -42,7 +42,7 @@ class RestartInstanceRequestBody:
     def instance_name(self):
         r"""Gets the instance_name of this RestartInstanceRequestBody.
 
-        **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+        **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
 
         :return: The instance_name of this RestartInstanceRequestBody.
         :rtype: str
@@ -53,7 +53,7 @@ class RestartInstanceRequestBody:
     def instance_name(self, instance_name):
         r"""Sets the instance_name of this RestartInstanceRequestBody.
 
-        **参数解释**：要重启的实例名，取自查询集群实例列表接口返回的 instance_name。 **约束限制**：必填；取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：长度 1-255，例如 regionserver-2-1。 **默认取值**：不涉及。
+        **参数解释**：要重启的实例名称，取自[查询集群实例列表](x-wc://file=zh-cn_topic_0000002809760208.html)接口返回的instance_name。 **约束限制**：取值需与集群内实例名称后缀一致，匹配不到或集群存在其他操作时拒绝。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符，例如regionserver-2-1。 **默认取值**：不涉及
 
         :param instance_name: The instance_name of this RestartInstanceRequestBody.
         :type instance_name: str

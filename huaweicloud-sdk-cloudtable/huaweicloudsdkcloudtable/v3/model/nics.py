@@ -29,9 +29,9 @@ class Nics:
 
         The model defined in huaweicloud sdk
 
-        :param net_id: **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        :param net_id: **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
         :type net_id: str
-        :param security_group_id: **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        :param security_group_id: **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
         :type security_group_id: str
         """
         
@@ -48,7 +48,7 @@ class Nics:
     def net_id(self):
         r"""Gets the net_id of this Nics.
 
-        **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
 
         :return: The net_id of this Nics.
         :rtype: str
@@ -59,7 +59,7 @@ class Nics:
     def net_id(self, net_id):
         r"""Sets the net_id of this Nics.
 
-        **参数解释**：子网ID。 **约束限制**：必选，不允许空白；须为 UUID，且子网 CIDR 需落在所选 VPC 内。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：子网ID。 **约束限制**：不涉及 **取值范围**：必须为UUID，且子网CIDR需落在所选VPC内。 **默认取值**：不涉及
 
         :param net_id: The net_id of this Nics.
         :type net_id: str
@@ -70,7 +70,7 @@ class Nics:
     def security_group_id(self):
         r"""Gets the security_group_id of this Nics.
 
-        **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
 
         :return: The security_group_id of this Nics.
         :rtype: str
@@ -81,7 +81,7 @@ class Nics:
     def security_group_id(self, security_group_id):
         r"""Sets the security_group_id of this Nics.
 
-        **参数解释**：安全组ID。 **约束限制**：必选，不允许空白；须为 UUID。 **取值范围**：UUID 字符串。 **默认取值**：不涉及。
+        **参数解释**：安全组ID。 **约束限制**：不涉及 **取值范围**：必须为UUID。 **默认取值**：不涉及
 
         :param security_group_id: The security_group_id of this Nics.
         :type security_group_id: str

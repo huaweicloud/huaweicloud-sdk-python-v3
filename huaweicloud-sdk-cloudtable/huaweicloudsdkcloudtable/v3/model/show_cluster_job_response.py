@@ -32,9 +32,9 @@ class ShowClusterJobResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：任务ID，与请求路径中的 job_id 一致。 **约束限制**：不涉及。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        :param job_id: **参数解释**：任务ID，与请求路径中的job_id一致。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
         :type job_id: str
-        :param status: **参数解释**：任务的执行状态。 **约束限制**：不涉及。 **取值范围**：PENDING 表示已受理但尚未开始执行；RUNNING 表示执行中；SUCCEEDED 表示执行成功；FAILED 表示执行失败。 **默认取值**：不涉及。
+        :param status: **参数解释**：任务的执行状态。 **取值范围**： - PENDING：已受理但尚未开始执行 - RUNNING：执行中 - SUCCEEDED：执行成功 - FAILED：执行失败
         :type status: str
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class ShowClusterJobResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this ShowClusterJobResponse.
 
-        **参数解释**：任务ID，与请求路径中的 job_id 一致。 **约束限制**：不涉及。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        **参数解释**：任务ID，与请求路径中的job_id一致。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :return: The job_id of this ShowClusterJobResponse.
         :rtype: str
@@ -69,7 +69,7 @@ class ShowClusterJobResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this ShowClusterJobResponse.
 
-        **参数解释**：任务ID，与请求路径中的 job_id 一致。 **约束限制**：不涉及。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        **参数解释**：任务ID，与请求路径中的job_id一致。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :param job_id: The job_id of this ShowClusterJobResponse.
         :type job_id: str
@@ -80,7 +80,7 @@ class ShowClusterJobResponse(SdkResponse):
     def status(self):
         r"""Gets the status of this ShowClusterJobResponse.
 
-        **参数解释**：任务的执行状态。 **约束限制**：不涉及。 **取值范围**：PENDING 表示已受理但尚未开始执行；RUNNING 表示执行中；SUCCEEDED 表示执行成功；FAILED 表示执行失败。 **默认取值**：不涉及。
+        **参数解释**：任务的执行状态。 **取值范围**： - PENDING：已受理但尚未开始执行 - RUNNING：执行中 - SUCCEEDED：执行成功 - FAILED：执行失败
 
         :return: The status of this ShowClusterJobResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class ShowClusterJobResponse(SdkResponse):
     def status(self, status):
         r"""Sets the status of this ShowClusterJobResponse.
 
-        **参数解释**：任务的执行状态。 **约束限制**：不涉及。 **取值范围**：PENDING 表示已受理但尚未开始执行；RUNNING 表示执行中；SUCCEEDED 表示执行成功；FAILED 表示执行失败。 **默认取值**：不涉及。
+        **参数解释**：任务的执行状态。 **取值范围**： - PENDING：已受理但尚未开始执行 - RUNNING：执行中 - SUCCEEDED：执行成功 - FAILED：执行失败
 
         :param status: The status of this ShowClusterJobResponse.
         :type status: str

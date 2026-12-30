@@ -5127,113 +5127,6 @@ class HssClient(Client):
 
         return http_info
 
-    def list_ignore_hosts(self, request):
-        r"""查询已忽略的服务器列表
-
-        查询已忽略的服务器列表。
-        
-        Please refer to HUAWEI cloud API Explorer for details.
-
-        :param request: Request instance for ListIgnoreHosts
-        :type request: :class:`huaweicloudsdkhss.v5.ListIgnoreHostsRequest`
-        :rtype: :class:`huaweicloudsdkhss.v5.ListIgnoreHostsResponse`
-        """
-        http_info = self._list_ignore_hosts_http_info(request)
-        return self._call_api(**http_info)
-
-    def list_ignore_hosts_invoker(self, request):
-        http_info = self._list_ignore_hosts_http_info(request)
-        return SyncInvoker(self, http_info)
-
-    @classmethod
-    def _list_ignore_hosts_http_info(cls, request):
-        http_info = {
-            "method": "GET",
-            "resource_path": "/v5/{project_id}/hosts/ignore",
-            "request_type": request.__class__.__name__,
-            "response_type": "ListIgnoreHostsResponse"
-            }
-
-        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
-
-        cname = None
-
-        collection_formats = {}
-
-        path_params = {}
-
-        query_params = []
-        if 'enterprise_project_id' in local_var_params:
-            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
-        if 'version' in local_var_params:
-            query_params.append(('version', local_var_params['version']))
-        if 'agent_status' in local_var_params:
-            query_params.append(('agent_status', local_var_params['agent_status']))
-        if 'detect_result' in local_var_params:
-            query_params.append(('detect_result', local_var_params['detect_result']))
-        if 'host_name' in local_var_params:
-            query_params.append(('host_name', local_var_params['host_name']))
-        if 'host_id' in local_var_params:
-            query_params.append(('host_id', local_var_params['host_id']))
-        if 'host_status' in local_var_params:
-            query_params.append(('host_status', local_var_params['host_status']))
-        if 'os_type' in local_var_params:
-            query_params.append(('os_type', local_var_params['os_type']))
-        if 'private_ip' in local_var_params:
-            query_params.append(('private_ip', local_var_params['private_ip']))
-        if 'public_ip' in local_var_params:
-            query_params.append(('public_ip', local_var_params['public_ip']))
-        if 'ip_addr' in local_var_params:
-            query_params.append(('ip_addr', local_var_params['ip_addr']))
-        if 'protect_status' in local_var_params:
-            query_params.append(('protect_status', local_var_params['protect_status']))
-        if 'group_id' in local_var_params:
-            query_params.append(('group_id', local_var_params['group_id']))
-        if 'group_name' in local_var_params:
-            query_params.append(('group_name', local_var_params['group_name']))
-        if 'policy_group_id' in local_var_params:
-            query_params.append(('policy_group_id', local_var_params['policy_group_id']))
-        if 'policy_group_name' in local_var_params:
-            query_params.append(('policy_group_name', local_var_params['policy_group_name']))
-        if 'charging_mode' in local_var_params:
-            query_params.append(('charging_mode', local_var_params['charging_mode']))
-        if 'asset_value' in local_var_params:
-            query_params.append(('asset_value', local_var_params['asset_value']))
-        if 'label' in local_var_params:
-            query_params.append(('label', local_var_params['label']))
-        if 'has_intrusion' in local_var_params:
-            query_params.append(('has_intrusion', local_var_params['has_intrusion']))
-        if 'offset' in local_var_params:
-            query_params.append(('offset', local_var_params['offset']))
-        if 'limit' in local_var_params:
-            query_params.append(('limit', local_var_params['limit']))
-
-        header_params = {}
-
-        form_params = {}
-
-        body = None
-        if isinstance(request, SdkStreamRequest):
-            body = request.get_file_stream()
-
-        response_headers = []
-
-        header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json'])
-
-        auth_settings = []
-
-        http_info["cname"] = cname
-        http_info["collection_formats"] = collection_formats
-        http_info["path_params"] = path_params
-        http_info["query_params"] = query_params
-        http_info["header_params"] = header_params
-        http_info["post_params"] = form_params
-        http_info["body"] = body
-        http_info["response_headers"] = response_headers
-
-        return http_info
-
     def list_isolated_file(self, request):
         r"""查询已隔离文件列表
 
@@ -6324,89 +6217,6 @@ class HssClient(Client):
             query_params.append(('plugin', local_var_params['plugin']))
         if 'operate_type' in local_var_params:
             query_params.append(('operate_type', local_var_params['operate_type']))
-
-        header_params = {}
-
-        form_params = {}
-
-        body = None
-        if isinstance(request, SdkStreamRequest):
-            body = request.get_file_stream()
-
-        response_headers = []
-
-        header_params['Content-Type'] = http_utils.select_header_content_type(
-            ['application/json'])
-
-        auth_settings = []
-
-        http_info["cname"] = cname
-        http_info["collection_formats"] = collection_formats
-        http_info["path_params"] = path_params
-        http_info["query_params"] = query_params
-        http_info["header_params"] = header_params
-        http_info["post_params"] = form_params
-        http_info["body"] = body
-        http_info["response_headers"] = response_headers
-
-        return http_info
-
-    def list_processes(self, request):
-        r"""查询进程列表
-
-        查询主机或容器上的进程列表。
-        
-        Please refer to HUAWEI cloud API Explorer for details.
-
-        :param request: Request instance for ListProcesses
-        :type request: :class:`huaweicloudsdkhss.v5.ListProcessesRequest`
-        :rtype: :class:`huaweicloudsdkhss.v5.ListProcessesResponse`
-        """
-        http_info = self._list_processes_http_info(request)
-        return self._call_api(**http_info)
-
-    def list_processes_invoker(self, request):
-        http_info = self._list_processes_http_info(request)
-        return SyncInvoker(self, http_info)
-
-    @classmethod
-    def _list_processes_http_info(cls, request):
-        http_info = {
-            "method": "GET",
-            "resource_path": "/v5/{project_id}/asset/processes",
-            "request_type": request.__class__.__name__,
-            "response_type": "ListProcessesResponse"
-            }
-
-        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
-
-        cname = None
-
-        collection_formats = {}
-
-        path_params = {}
-
-        query_params = []
-        if 'enterprise_project_id' in local_var_params:
-            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
-        if 'host_id' in local_var_params:
-            query_params.append(('host_id', local_var_params['host_id']))
-        if 'host_name' in local_var_params:
-            query_params.append(('host_name', local_var_params['host_name']))
-        if 'host_ip' in local_var_params:
-            query_params.append(('host_ip', local_var_params['host_ip']))
-        if 'user' in local_var_params:
-            query_params.append(('user', local_var_params['user']))
-        if 'path' in local_var_params:
-            query_params.append(('path', local_var_params['path']))
-        if 'launch_params' in local_var_params:
-            query_params.append(('launch_params', local_var_params['launch_params']))
-        if 'category' in local_var_params:
-            query_params.append(('category', local_var_params['category']))
-        if 'offset' in local_var_params:
-            query_params.append(('offset', local_var_params['offset']))
-        if 'limit' in local_var_params:
-            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -8755,12 +8565,12 @@ class HssClient(Client):
         query_params = []
         if 'enterprise_project_id' in local_var_params:
             query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
-        if 'last_days' in local_var_params:
-            query_params.append(('last_days', local_var_params['last_days']))
         if 'begin_time' in local_var_params:
             query_params.append(('begin_time', local_var_params['begin_time']))
         if 'end_time' in local_var_params:
             query_params.append(('end_time', local_var_params['end_time']))
+        if 'last_days' in local_var_params:
+            query_params.append(('last_days', local_var_params['last_days']))
         if 'category' in local_var_params:
             query_params.append(('category', local_var_params['category']))
         if 'host_name' in local_var_params:
@@ -16316,6 +16126,89 @@ class HssClient(Client):
             query_params.append(('category', local_var_params['category']))
         if 'path' in local_var_params:
             query_params.append(('path', local_var_params['path']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
+    def list_processes(self, request):
+        r"""查询进程列表
+
+        查询主机或容器上的进程列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListProcesses
+        :type request: :class:`huaweicloudsdkhss.v5.ListProcessesRequest`
+        :rtype: :class:`huaweicloudsdkhss.v5.ListProcessesResponse`
+        """
+        http_info = self._list_processes_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_processes_invoker(self, request):
+        http_info = self._list_processes_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_processes_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v5/{project_id}/asset/processes",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListProcessesResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'enterprise_project_id' in local_var_params:
+            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
+        if 'host_id' in local_var_params:
+            query_params.append(('host_id', local_var_params['host_id']))
+        if 'host_name' in local_var_params:
+            query_params.append(('host_name', local_var_params['host_name']))
+        if 'host_ip' in local_var_params:
+            query_params.append(('host_ip', local_var_params['host_ip']))
+        if 'user' in local_var_params:
+            query_params.append(('user', local_var_params['user']))
+        if 'path' in local_var_params:
+            query_params.append(('path', local_var_params['path']))
+        if 'launch_params' in local_var_params:
+            query_params.append(('launch_params', local_var_params['launch_params']))
+        if 'category' in local_var_params:
+            query_params.append(('category', local_var_params['category']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
 
         header_params = {}
 
@@ -26384,6 +26277,113 @@ class HssClient(Client):
 
         return http_info
 
+    def list_ignore_hosts(self, request):
+        r"""查询已忽略的服务器列表
+
+        查询已忽略的服务器列表。
+        
+        Please refer to HUAWEI cloud API Explorer for details.
+
+        :param request: Request instance for ListIgnoreHosts
+        :type request: :class:`huaweicloudsdkhss.v5.ListIgnoreHostsRequest`
+        :rtype: :class:`huaweicloudsdkhss.v5.ListIgnoreHostsResponse`
+        """
+        http_info = self._list_ignore_hosts_http_info(request)
+        return self._call_api(**http_info)
+
+    def list_ignore_hosts_invoker(self, request):
+        http_info = self._list_ignore_hosts_http_info(request)
+        return SyncInvoker(self, http_info)
+
+    @classmethod
+    def _list_ignore_hosts_http_info(cls, request):
+        http_info = {
+            "method": "GET",
+            "resource_path": "/v5/{project_id}/hosts/ignore",
+            "request_type": request.__class__.__name__,
+            "response_type": "ListIgnoreHostsResponse"
+            }
+
+        local_var_params = {attr: getattr(request, attr) for attr in request.attribute_map if hasattr(request, attr)}
+
+        cname = None
+
+        collection_formats = {}
+
+        path_params = {}
+
+        query_params = []
+        if 'enterprise_project_id' in local_var_params:
+            query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
+        if 'version' in local_var_params:
+            query_params.append(('version', local_var_params['version']))
+        if 'agent_status' in local_var_params:
+            query_params.append(('agent_status', local_var_params['agent_status']))
+        if 'detect_result' in local_var_params:
+            query_params.append(('detect_result', local_var_params['detect_result']))
+        if 'host_name' in local_var_params:
+            query_params.append(('host_name', local_var_params['host_name']))
+        if 'host_id' in local_var_params:
+            query_params.append(('host_id', local_var_params['host_id']))
+        if 'host_status' in local_var_params:
+            query_params.append(('host_status', local_var_params['host_status']))
+        if 'os_type' in local_var_params:
+            query_params.append(('os_type', local_var_params['os_type']))
+        if 'private_ip' in local_var_params:
+            query_params.append(('private_ip', local_var_params['private_ip']))
+        if 'public_ip' in local_var_params:
+            query_params.append(('public_ip', local_var_params['public_ip']))
+        if 'ip_addr' in local_var_params:
+            query_params.append(('ip_addr', local_var_params['ip_addr']))
+        if 'protect_status' in local_var_params:
+            query_params.append(('protect_status', local_var_params['protect_status']))
+        if 'group_id' in local_var_params:
+            query_params.append(('group_id', local_var_params['group_id']))
+        if 'group_name' in local_var_params:
+            query_params.append(('group_name', local_var_params['group_name']))
+        if 'policy_group_id' in local_var_params:
+            query_params.append(('policy_group_id', local_var_params['policy_group_id']))
+        if 'policy_group_name' in local_var_params:
+            query_params.append(('policy_group_name', local_var_params['policy_group_name']))
+        if 'charging_mode' in local_var_params:
+            query_params.append(('charging_mode', local_var_params['charging_mode']))
+        if 'asset_value' in local_var_params:
+            query_params.append(('asset_value', local_var_params['asset_value']))
+        if 'label' in local_var_params:
+            query_params.append(('label', local_var_params['label']))
+        if 'has_intrusion' in local_var_params:
+            query_params.append(('has_intrusion', local_var_params['has_intrusion']))
+        if 'offset' in local_var_params:
+            query_params.append(('offset', local_var_params['offset']))
+        if 'limit' in local_var_params:
+            query_params.append(('limit', local_var_params['limit']))
+
+        header_params = {}
+
+        form_params = {}
+
+        body = None
+        if isinstance(request, SdkStreamRequest):
+            body = request.get_file_stream()
+
+        response_headers = []
+
+        header_params['Content-Type'] = http_utils.select_header_content_type(
+            ['application/json'])
+
+        auth_settings = []
+
+        http_info["cname"] = cname
+        http_info["collection_formats"] = collection_formats
+        http_info["path_params"] = path_params
+        http_info["query_params"] = query_params
+        http_info["header_params"] = header_params
+        http_info["post_params"] = form_params
+        http_info["body"] = body
+        http_info["response_headers"] = response_headers
+
+        return http_info
+
     def list_policies(self, request):
         r"""查询主机策略列表
 
@@ -30072,6 +30072,8 @@ class HssClient(Client):
             query_params.append(('namespace', local_var_params['namespace']))
         if 'image_name' in local_var_params:
             query_params.append(('image_name', local_var_params['image_name']))
+        if 'image_version' in local_var_params:
+            query_params.append(('image_version', local_var_params['image_version']))
         if 'tag_name' in local_var_params:
             query_params.append(('tag_name', local_var_params['tag_name']))
         if 'image_id' in local_var_params:

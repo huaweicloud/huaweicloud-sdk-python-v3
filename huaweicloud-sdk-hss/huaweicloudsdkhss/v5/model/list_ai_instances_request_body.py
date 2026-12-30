@@ -53,13 +53,13 @@ class ListAiInstancesRequestBody:
 
         The model defined in huaweicloud sdk
 
-        :param agent_name: 
+        :param agent_name: **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及 
         :type agent_name: str
-        :param detect_time: **参数解释**： 最近检测时间 **取值范围**： 不涉及 
+        :param detect_time: **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及 
         :type detect_time: int
-        :param security_risk_num: **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647 
+        :param security_risk_num: **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
         :type security_risk_num: int
-        :param free_health_check_total_host_num: **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647 
+        :param free_health_check_total_host_num: **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
         :type free_health_check_total_host_num: int
         :param agent_id: **参数解释**： 智能体ID **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及 
         :type agent_id: str
@@ -134,7 +134,7 @@ class ListAiInstancesRequestBody:
     def agent_name(self):
         r"""Gets the agent_name of this ListAiInstancesRequestBody.
 
-        
+        **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及 
 
         :return: The agent_name of this ListAiInstancesRequestBody.
         :rtype: str
@@ -145,7 +145,7 @@ class ListAiInstancesRequestBody:
     def agent_name(self, agent_name):
         r"""Sets the agent_name of this ListAiInstancesRequestBody.
 
-        
+        **参数解释**： 智能体名字 **约束限制**： 不涉及 **取值范围**： 字符长度为1-128位 **默认取值**： 不涉及 
 
         :param agent_name: The agent_name of this ListAiInstancesRequestBody.
         :type agent_name: str
@@ -156,7 +156,7 @@ class ListAiInstancesRequestBody:
     def detect_time(self):
         r"""Gets the detect_time of this ListAiInstancesRequestBody.
 
-        **参数解释**： 最近检测时间 **取值范围**： 不涉及 
+        **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及 
 
         :return: The detect_time of this ListAiInstancesRequestBody.
         :rtype: int
@@ -167,7 +167,7 @@ class ListAiInstancesRequestBody:
     def detect_time(self, detect_time):
         r"""Sets the detect_time of this ListAiInstancesRequestBody.
 
-        **参数解释**： 最近检测时间 **取值范围**： 不涉及 
+        **参数解释**： 最近检测时间，已废弃 **取值范围**： 不涉及 
 
         :param detect_time: The detect_time of this ListAiInstancesRequestBody.
         :type detect_time: int
@@ -178,7 +178,7 @@ class ListAiInstancesRequestBody:
     def security_risk_num(self):
         r"""Gets the security_risk_num of this ListAiInstancesRequestBody.
 
-        **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647 
+        **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
 
         :return: The security_risk_num of this ListAiInstancesRequestBody.
         :rtype: int
@@ -189,7 +189,7 @@ class ListAiInstancesRequestBody:
     def security_risk_num(self, security_risk_num):
         r"""Sets the security_risk_num of this ListAiInstancesRequestBody.
 
-        **参数解释**： 风险总数 **取值范围**： 最小值0，最大值2147483647 
+        **参数解释**： 风险总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
 
         :param security_risk_num: The security_risk_num of this ListAiInstancesRequestBody.
         :type security_risk_num: int
@@ -200,7 +200,7 @@ class ListAiInstancesRequestBody:
     def free_health_check_total_host_num(self):
         r"""Gets the free_health_check_total_host_num of this ListAiInstancesRequestBody.
 
-        **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647 
+        **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
 
         :return: The free_health_check_total_host_num of this ListAiInstancesRequestBody.
         :rtype: int
@@ -211,7 +211,7 @@ class ListAiInstancesRequestBody:
     def free_health_check_total_host_num(self, free_health_check_total_host_num):
         r"""Sets the free_health_check_total_host_num of this ListAiInstancesRequestBody.
 
-        **参数解释**： 免费体检的服务器总数 **取值范围**： 最小值0，最大值2147483647 
+        **参数解释**： 免费体检的服务器总数，已废弃 **取值范围**： 最小值0，最大值2147483647 
 
         :param free_health_check_total_host_num: The free_health_check_total_host_num of this ListAiInstancesRequestBody.
         :type free_health_check_total_host_num: int

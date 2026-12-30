@@ -31,11 +31,11 @@ class DeleteBackupRequest:
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type cluster_id: str
-        :param backup_id: **参数解释**：备份 ID。 **约束限制**：必填。 **取值范围**：长度 1-255，匹配 ^[a-zA-Z0-9_-]{1,255}$。 **默认取值**：不涉及。
+        :param backup_id: **参数解释**：备份ID。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type backup_id: str
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
         """
         
@@ -55,7 +55,7 @@ class DeleteBackupRequest:
     def cluster_id(self):
         r"""Gets the cluster_id of this DeleteBackupRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The cluster_id of this DeleteBackupRequest.
         :rtype: str
@@ -66,7 +66,7 @@ class DeleteBackupRequest:
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this DeleteBackupRequest.
 
-        **参数解释**：集群 ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.xml)。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。获取方法，请参见[获取集群ID](cloudtable_api_0016.html)。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param cluster_id: The cluster_id of this DeleteBackupRequest.
         :type cluster_id: str
@@ -77,7 +77,7 @@ class DeleteBackupRequest:
     def backup_id(self):
         r"""Gets the backup_id of this DeleteBackupRequest.
 
-        **参数解释**：备份 ID。 **约束限制**：必填。 **取值范围**：长度 1-255，匹配 ^[a-zA-Z0-9_-]{1,255}$。 **默认取值**：不涉及。
+        **参数解释**：备份ID。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The backup_id of this DeleteBackupRequest.
         :rtype: str
@@ -88,7 +88,7 @@ class DeleteBackupRequest:
     def backup_id(self, backup_id):
         r"""Sets the backup_id of this DeleteBackupRequest.
 
-        **参数解释**：备份 ID。 **约束限制**：必填。 **取值范围**：长度 1-255，匹配 ^[a-zA-Z0-9_-]{1,255}$。 **默认取值**：不涉及。
+        **参数解释**：备份ID。 **约束限制**：不涉及 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param backup_id: The backup_id of this DeleteBackupRequest.
         :type backup_id: str
@@ -99,7 +99,7 @@ class DeleteBackupRequest:
     def x_language(self):
         r"""Gets the x_language of this DeleteBackupRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this DeleteBackupRequest.
         :rtype: str
@@ -110,7 +110,7 @@ class DeleteBackupRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this DeleteBackupRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this DeleteBackupRequest.
         :type x_language: str

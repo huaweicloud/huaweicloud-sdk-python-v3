@@ -32,7 +32,7 @@ class ListDelegatedAccountsRequest:
 
         The model defined in huaweicloud sdk
 
-        :param x_security_token: 如果正在使用临时安全凭据，则此header是必需的，该值是临时安全凭据的安全令牌（会话令牌）。
+        :param x_security_token: **参数解释**: 如果正在使用临时安全凭据，则此 header 是必需的，该值是临时安全凭据的安全令牌（会话令牌）。通过IAM服务的获取临时访问密钥接口获取临时安全凭据。 **约束限制**: 不涉及 **取值范围**: 不涉及字符类型限制。 最小长度0、最大长度32768。 **默认取值**: 不涉及 
         :type x_security_token: str
         :param region: **参数解释**: 区域ID，用于查询目的区域内的资产。获取方式请参见[获取区域ID](hss_02_0026.xml)。 **约束限制**: 不涉及 **取值范围**: 字符长度1-128位 **默认取值**: 不涉及 
         :type region: str
@@ -58,7 +58,7 @@ class ListDelegatedAccountsRequest:
     def x_security_token(self):
         r"""Gets the x_security_token of this ListDelegatedAccountsRequest.
 
-        如果正在使用临时安全凭据，则此header是必需的，该值是临时安全凭据的安全令牌（会话令牌）。
+        **参数解释**: 如果正在使用临时安全凭据，则此 header 是必需的，该值是临时安全凭据的安全令牌（会话令牌）。通过IAM服务的获取临时访问密钥接口获取临时安全凭据。 **约束限制**: 不涉及 **取值范围**: 不涉及字符类型限制。 最小长度0、最大长度32768。 **默认取值**: 不涉及 
 
         :return: The x_security_token of this ListDelegatedAccountsRequest.
         :rtype: str
@@ -69,7 +69,7 @@ class ListDelegatedAccountsRequest:
     def x_security_token(self, x_security_token):
         r"""Sets the x_security_token of this ListDelegatedAccountsRequest.
 
-        如果正在使用临时安全凭据，则此header是必需的，该值是临时安全凭据的安全令牌（会话令牌）。
+        **参数解释**: 如果正在使用临时安全凭据，则此 header 是必需的，该值是临时安全凭据的安全令牌（会话令牌）。通过IAM服务的获取临时访问密钥接口获取临时安全凭据。 **约束限制**: 不涉及 **取值范围**: 不涉及字符类型限制。 最小长度0、最大长度32768。 **默认取值**: 不涉及 
 
         :param x_security_token: The x_security_token of this ListDelegatedAccountsRequest.
         :type x_security_token: str

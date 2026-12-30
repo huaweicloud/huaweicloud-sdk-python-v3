@@ -32,7 +32,7 @@ class ShowQuotaHostStatisticsResponse(SdkResponse):
 
         :param host_total_num: **参数解释**: 主机总数量 **取值范围**: 最小值0，最大值2147483647 
         :type host_total_num: int
-        :param data_list: **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象 
+        :param data_list: **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0 
         :type data_list: list[:class:`huaweicloudsdkhss.v5.QuotaHostStatistics`]
         """
         
@@ -73,7 +73,7 @@ class ShowQuotaHostStatisticsResponse(SdkResponse):
     def data_list(self):
         r"""Gets the data_list of this ShowQuotaHostStatisticsResponse.
 
-        **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象 
+        **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0 
 
         :return: The data_list of this ShowQuotaHostStatisticsResponse.
         :rtype: list[:class:`huaweicloudsdkhss.v5.QuotaHostStatistics`]
@@ -84,7 +84,7 @@ class ShowQuotaHostStatisticsResponse(SdkResponse):
     def data_list(self, data_list):
         r"""Sets the data_list of this ShowQuotaHostStatisticsResponse.
 
-        **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 0-200个QuotaHostStatistics对象 
+        **参数解释**: 配额信息列表，包含各版本的配额统计 **取值范围**: 固定返回7个QuotaHostStatistics对象，每个版本一条，无配额的版本各数量为0 
 
         :param data_list: The data_list of this ShowQuotaHostStatisticsResponse.
         :type data_list: list[:class:`huaweicloudsdkhss.v5.QuotaHostStatistics`]

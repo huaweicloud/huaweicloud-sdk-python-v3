@@ -18,17 +18,19 @@ class RunRayJobRequestBody:
         'name': 'str',
         'endpoint_name': 'str',
         'config': 'RayJobConfig',
-        'description': 'str'
+        'description': 'str',
+        'job_agency': 'str'
     }
 
     attribute_map = {
         'name': 'name',
         'endpoint_name': 'endpoint_name',
         'config': 'config',
-        'description': 'description'
+        'description': 'description',
+        'job_agency': 'job_agency'
     }
 
-    def __init__(self, name=None, endpoint_name=None, config=None, description=None):
+    def __init__(self, name=None, endpoint_name=None, config=None, description=None, job_agency=None):
         r"""RunRayJobRequestBody
 
         The model defined in huaweicloud sdk
@@ -41,6 +43,8 @@ class RunRayJobRequestBody:
         :type config: :class:`huaweicloudsdkaidatalake.v2.RayJobConfig`
         :param description: **参数解释**：描述信息。 **约束限制**：不涉及。 **取值范围**：长度为0-1024的任意字符组合，不包含“!”、“&lt;”、“&gt;”、“&#x3D;”、“&amp;”、“\&quot;”、“&#39;”。 **默认取值**：不涉及。 
         :type description: str
+        :param job_agency: **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+        :type job_agency: str
         """
         
         
@@ -49,6 +53,7 @@ class RunRayJobRequestBody:
         self._endpoint_name = None
         self._config = None
         self._description = None
+        self._job_agency = None
         self.discriminator = None
 
         self.name = name
@@ -56,6 +61,8 @@ class RunRayJobRequestBody:
         self.config = config
         if description is not None:
             self.description = description
+        if job_agency is not None:
+            self.job_agency = job_agency
 
     @property
     def name(self):
@@ -140,6 +147,28 @@ class RunRayJobRequestBody:
         :type description: str
         """
         self._description = description
+
+    @property
+    def job_agency(self):
+        r"""Gets the job_agency of this RunRayJobRequestBody.
+
+        **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+
+        :return: The job_agency of this RunRayJobRequestBody.
+        :rtype: str
+        """
+        return self._job_agency
+
+    @job_agency.setter
+    def job_agency(self, job_agency):
+        r"""Sets the job_agency of this RunRayJobRequestBody.
+
+        **参数解释**：作业级委托名，覆盖端点级默认作业委托。 **约束限制**：不涉及。 **取值范围**：长度为[1,128]的英文字母、数字、中划线(-)、下划线(_)的组合。 **默认取值**：不涉及。不传时回退 endpoint.credential.agency_name 作为作业委托。
+
+        :param job_agency: The job_agency of this RunRayJobRequestBody.
+        :type job_agency: str
+        """
+        self._job_agency = job_agency
 
     def to_dict(self):
         result = {}

@@ -1,9 +1,10 @@
 # coding: utf-8
 
+from huaweicloudsdkcore.sdk_response import SdkResponse
 from huaweicloudsdkcore.utils.http_utils import sanitize_for_serialization
 
 
-class UpdateCoreAgentProjectTaskRequestBody:
+class ListUsersImpersonationBearerTokensResponse(SdkResponse):
 
     """
     Attributes:
@@ -15,82 +16,52 @@ class UpdateCoreAgentProjectTaskRequestBody:
     sensitive_list = []
 
     openapi_types = {
-        'name': 'str',
-        'description': 'str'
+        'body': 'list[ImpersonationToken]'
     }
 
     attribute_map = {
-        'name': 'name',
-        'description': 'description'
+        'body': 'body'
     }
 
-    def __init__(self, name=None, description=None):
-        r"""UpdateCoreAgentProjectTaskRequestBody
+    def __init__(self, body=None):
+        r"""ListUsersImpersonationBearerTokensResponse
 
         The model defined in huaweicloud sdk
 
-        :param name: 任务名称，可选。
-        :type name: str
-        :param description: 任务描述，可选。
-        :type description: str
+        :param body: 
+        :type body: list[:class:`huaweicloudsdkcodeartsrepo.v4.ImpersonationToken`]
         """
         
-        
+        super().__init__()
 
-        self._name = None
-        self._description = None
+        self._body = None
         self.discriminator = None
 
-        if name is not None:
-            self.name = name
-        if description is not None:
-            self.description = description
+        if body is not None:
+            self.body = body
 
     @property
-    def name(self):
-        r"""Gets the name of this UpdateCoreAgentProjectTaskRequestBody.
+    def body(self):
+        r"""Gets the body of this ListUsersImpersonationBearerTokensResponse.
 
-        任务名称，可选。
-
-        :return: The name of this UpdateCoreAgentProjectTaskRequestBody.
-        :rtype: str
+        :return: The body of this ListUsersImpersonationBearerTokensResponse.
+        :rtype: list[:class:`huaweicloudsdkcodeartsrepo.v4.ImpersonationToken`]
         """
-        return self._name
+        return self._body
 
-    @name.setter
-    def name(self, name):
-        r"""Sets the name of this UpdateCoreAgentProjectTaskRequestBody.
+    @body.setter
+    def body(self, body):
+        r"""Sets the body of this ListUsersImpersonationBearerTokensResponse.
 
-        任务名称，可选。
-
-        :param name: The name of this UpdateCoreAgentProjectTaskRequestBody.
-        :type name: str
+        :param body: The body of this ListUsersImpersonationBearerTokensResponse.
+        :type body: list[:class:`huaweicloudsdkcodeartsrepo.v4.ImpersonationToken`]
         """
-        self._name = name
-
-    @property
-    def description(self):
-        r"""Gets the description of this UpdateCoreAgentProjectTaskRequestBody.
-
-        任务描述，可选。
-
-        :return: The description of this UpdateCoreAgentProjectTaskRequestBody.
-        :rtype: str
-        """
-        return self._description
-
-    @description.setter
-    def description(self, description):
-        r"""Sets the description of this UpdateCoreAgentProjectTaskRequestBody.
-
-        任务描述，可选。
-
-        :param description: The description of this UpdateCoreAgentProjectTaskRequestBody.
-        :type description: str
-        """
-        self._description = description
+        self._body = body
 
     def to_dict(self):
+        import warnings
+        warnings.warn("ListUsersImpersonationBearerTokensResponse.to_dict() is deprecated and no longer maintained, "
+                      "use to_json_object() to get the response content.", DeprecationWarning)
         result = {}
 
         for attr, _ in self.openapi_types.items():
@@ -127,7 +98,7 @@ class UpdateCoreAgentProjectTaskRequestBody:
 
     def __eq__(self, other):
         """Returns true if both objects are equal"""
-        if not isinstance(other, UpdateCoreAgentProjectTaskRequestBody):
+        if not isinstance(other, ListUsersImpersonationBearerTokensResponse):
             return False
 
         return self.__dict__ == other.__dict__

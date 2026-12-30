@@ -31,11 +31,11 @@ class BackupObjectMapping:
 
         The model defined in huaweicloud sdk
 
-        :param object_type: **参数解释**：对象类型。 **约束限制**：必选。当前恢复只支持表级映射，取值固定为 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        :param object_type: **参数解释**：对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级映射 **默认取值**：不涉及
         :type object_type: str
-        :param object_name: **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必选。必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及。
+        :param object_name: **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度为1-1024个字符，不得包含空格字符与反引号。 **默认取值**：不涉及
         :type object_name: str
-        :param target_name: **参数解释**：恢复后的目标表名。 **约束限制**：可选。为空时沿用源表名；非空时在目标数据库中建同名新表。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及，缺省使用源表名。
+        :param target_name: **参数解释**：恢复后的目标表名。 **约束限制**：为空时沿用源表名。非空时在目标数据库中建同名新表。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
         :type target_name: str
         """
         
@@ -55,7 +55,7 @@ class BackupObjectMapping:
     def object_type(self):
         r"""Gets the object_type of this BackupObjectMapping.
 
-        **参数解释**：对象类型。 **约束限制**：必选。当前恢复只支持表级映射，取值固定为 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        **参数解释**：对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级映射 **默认取值**：不涉及
 
         :return: The object_type of this BackupObjectMapping.
         :rtype: str
@@ -66,7 +66,7 @@ class BackupObjectMapping:
     def object_type(self, object_type):
         r"""Sets the object_type of this BackupObjectMapping.
 
-        **参数解释**：对象类型。 **约束限制**：必选。当前恢复只支持表级映射，取值固定为 TABLE。 **取值范围**：TABLE。 **默认取值**：不涉及。
+        **参数解释**：对象类型。 **约束限制**：不涉及 **取值范围**：TABLE：表级映射 **默认取值**：不涉及
 
         :param object_type: The object_type of this BackupObjectMapping.
         :type object_type: str
@@ -77,7 +77,7 @@ class BackupObjectMapping:
     def object_name(self):
         r"""Gets the object_name of this BackupObjectMapping.
 
-        **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必选。必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及。
+        **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度为1-1024个字符，不得包含空格字符与反引号。 **默认取值**：不涉及
 
         :return: The object_name of this BackupObjectMapping.
         :rtype: str
@@ -88,7 +88,7 @@ class BackupObjectMapping:
     def object_name(self, object_name):
         r"""Sets the object_name of this BackupObjectMapping.
 
-        **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必选。必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及。
+        **参数解释**：源表名，即备份中的原始名称。 **约束限制**：必须存在于来源数据库的备份对象集合中，否则返回参数错误。 **取值范围**：长度为1-1024个字符，不得包含空格字符与反引号。 **默认取值**：不涉及
 
         :param object_name: The object_name of this BackupObjectMapping.
         :type object_name: str
@@ -99,7 +99,7 @@ class BackupObjectMapping:
     def target_name(self):
         r"""Gets the target_name of this BackupObjectMapping.
 
-        **参数解释**：恢复后的目标表名。 **约束限制**：可选。为空时沿用源表名；非空时在目标数据库中建同名新表。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及，缺省使用源表名。
+        **参数解释**：恢复后的目标表名。 **约束限制**：为空时沿用源表名。非空时在目标数据库中建同名新表。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
 
         :return: The target_name of this BackupObjectMapping.
         :rtype: str
@@ -110,7 +110,7 @@ class BackupObjectMapping:
     def target_name(self, target_name):
         r"""Sets the target_name of this BackupObjectMapping.
 
-        **参数解释**：恢复后的目标表名。 **约束限制**：可选。为空时沿用源表名；非空时在目标数据库中建同名新表。 **取值范围**：长度 1-1024 个字符，不得包含空字符与反引号。 **默认取值**：不涉及，缺省使用源表名。
+        **参数解释**：恢复后的目标表名。 **约束限制**：为空时沿用源表名。非空时在目标数据库中建同名新表。 **取值范围**：长度为1-1024个字符，不得包含空字符与反引号。 **默认取值**：不涉及
 
         :param target_name: The target_name of this BackupObjectMapping.
         :type target_name: str

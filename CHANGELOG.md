@@ -1,3 +1,233 @@
+# 3.1.229 2026-12-30
+
+### HuaweiCloud SDK AgentArts
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Remove the following APIs:
+    - `ShowCoreAgentProject`
+    - `CreateCoreAgentProjectTask`
+    - `ShowCoreAgentProjectTask`
+    - `UpdateCoreAgentProjectTask`
+    - `UpdateCoreAgentProjectTaskStatus`
+
+### HuaweiCloud SDK AIDataLake
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ShowRayJob**
+    - changes of response param
+      - `+ job_agency`
+      - `+ config.redis_config`
+      - `+ config.storages_config`
+      - `+ config.ray_job_priority`
+      - `+ config.resource_config.enable_flexnpu`
+      - `+ config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+  - **RunRayJob**
+    - changes of request param
+      - `+ job_agency`
+      - `+ config.redis_config`
+      - `+ config.storages_config`
+      - `+ config.ray_job_priority`
+      - `+ config.resource_config.enable_flexnpu`
+      - `+ config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+  - **ListRayJobs**
+    - changes of response param
+      - `+ job_agency`
+      - `+ jobs.job_agency`
+      - `+ jobs.config.redis_config`
+      - `+ jobs.config.storages_config`
+      - `+ jobs.config.ray_job_priority`
+      - `+ jobs.config.resource_config.enable_flexnpu`
+      - `+ jobs.config.resource_config.head_resource_spec.flexnpu-core.percentage`
+      - `+ jobs.config.resource_config.head_resource_spec.flexnpu-memory.128mi`
+      - `+ jobs.config.resource_config.worker_resource_spec.flexnpu-core.percentage`
+      - `+ jobs.config.resource_config.worker_resource_spec.flexnpu-memory.128mi`
+
+### HuaweiCloud SDK CodeArtsRepo
+
+- _API Version_
+  - V4
+- _Features_
+  - Support the APIs `ListUsersImpersonationBearerTokens`, `CreateUsersImpersonationBearerToken`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK DataArtsStudio
+
+- _API Version_
+  - V1
+- _Features_
+  - Support the APIs `ListFactorySupplementDataDays`, `ListFactorySupplementDataDayInstances`
+- _Bug Fix_
+  - None
+- _Change_
+  - None
+
+### HuaweiCloud SDK DRS
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - Deprecate the API `BatchListStructDetail`
+
+### HuaweiCloud SDK ECS
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListRecycleBinServers**
+    - changes of request param
+      - `+ sort_key`
+      - `- tags_key`
+
+### HuaweiCloud SDK HSS
+
+- _API Version_
+  - V5
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListImageWeakPwdUsers**
+    - changes of request param
+      - `+ image_version`
+  - **ShowQuotaHostStatistics**
+    - changes of response param
+      - `+ data_list.version: enum value [hss.version.basic,hss.version.advanced,hss.version.enterprise,hss.version.premium,hss.version.container.enterprise,hss.version.wtp,hss.version.container.wtp]`
+
+### HuaweiCloud SDK ModelArts
+
+- _API Version_
+  - V1
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **CreateTrainingJob**
+    - changes of request param
+      - `+ spec.resource.pool_resource_flavor`
+
+### HuaweiCloud SDK VPC
+
+- _API Version_
+  - V2
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListFlowLogs**
+    - changes of request param
+      - `* limit: string -> int32`
+  - **ListSecurityGroups**
+    - changes of request param
+      - `+ remote_address_group_id`
+
+### HuaweiCloud SDK VPC
+
+- _API Version_
+  - V3
+- _Features_
+  - None
+- _Bug Fix_
+  - None
+- _Change_
+  - **ListTrafficMirrorSessions**
+    - changes of request param
+      - `* id: string -> list<string>`
+      - `* name: string -> list<string>`
+      - `* description: string -> list<string>`
+      - `* traffic_mirror_filter_id: string -> list<string>`
+      - `* traffic_mirror_target_id: string -> list<string>`
+      - `* traffic_mirror_target_type: string -> list<string>`
+      - `* virtual_network_id: string -> list<integer>`
+      - `* packet_length: string -> list<integer>`
+      - `* priority: string -> list<integer>`
+      - `* enabled: string -> boolean`
+      - `* type: string -> list<string>`
+  - **ListTrafficMirrorFilterRules**
+    - changes of request param
+      - `+ type`
+      - `* id: string -> list<string>`
+      - `* description: string -> list<string>`
+      - `* traffic_mirror_filter_id: string -> list<string>`
+      - `* direction: string -> list<string>`
+      - `* protocol: string -> list<string>`
+      - `* source_cidr_block: string -> list<string>`
+      - `* destination_cidr_block: string -> list<string>`
+      - `* source_port_range: string -> list<string>`
+      - `* destination_port_range: string -> list<string>`
+      - `* action: string -> list<string>`
+      - `* priority: string -> list<integer>`
+    - changes of response param
+      - `+ traffic_mirror_filter_rules.type`
+  - **CreateTrafficMirrorFilterRule**
+    - changes of response param
+      - `+ traffic_mirror_filter_rule.type`
+  - **ShowTrafficMirrorFilterRule**
+    - changes of response param
+      - `+ traffic_mirror_filter_rule.type`
+  - **UpdateTrafficMirrorFilterRule**
+    - changes of response param
+      - `+ traffic_mirror_filter_rule.type`
+  - **BatchCreateTrafficMirrorFilterRules**
+    - changes of response param
+      - `+ traffic_mirror_filter_rules.type`
+  - **MigrateSubNetworkInterface**
+    - changes of request param
+      - `* migration_info: object<MigrateSubNetworkInterfaceOption> -> list<MigrateSubNetworkInterfaceOption>`
+  - **ListFirewall**
+    - changes of request param
+      - `+ type`
+  - **ListTrafficMirrorFilters**
+    - changes of request param
+      - `+ type`
+      - `* id: string -> list<string>`
+      - `* name: string -> list<string>`
+      - `* description: string -> list<string>`
+    - changes of response param
+      - `+ traffic_mirror_filters.ingress_rules.type`
+  - **CreateTrafficMirrorFilter**
+    - changes of request param
+      - `+ traffic_mirror_filter.type`
+    - changes of response param
+      - `+ traffic_mirror_filter.ingress_rules.type`
+  - **ShowTrafficMirrorFilter**
+    - changes of response param
+      - `+ traffic_mirror_filter.ingress_rules.type`
+  - **UpdateTrafficMirrorFilter**
+    - changes of response param
+      - `+ traffic_mirror_filter.ingress_rules.type`
+
 # 3.1.228 2026-12-24
 
 ### HuaweiCloud SDK AgentArts

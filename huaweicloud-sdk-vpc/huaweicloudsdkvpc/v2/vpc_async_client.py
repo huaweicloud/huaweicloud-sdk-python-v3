@@ -2125,6 +2125,8 @@ class VpcAsyncClient(Client):
             query_params.append(('vpc_id', local_var_params['vpc_id']))
         if 'enterprise_project_id' in local_var_params:
             query_params.append(('enterprise_project_id', local_var_params['enterprise_project_id']))
+        if 'remote_address_group_id' in local_var_params:
+            query_params.append(('remote_address_group_id', local_var_params['remote_address_group_id']))
 
         header_params = {}
 

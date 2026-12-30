@@ -59,7 +59,7 @@ class TrafficMirrorFilter:
         :type created_at: datetime
         :param updated_at: 更新时间戳
         :type updated_at: datetime
-        :param type: 参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+        :param type: **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
         :type type: str
         """
         
@@ -266,7 +266,7 @@ class TrafficMirrorFilter:
     def type(self):
         r"""Gets the type of this TrafficMirrorFilter.
 
-        参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+        **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
 
         :return: The type of this TrafficMirrorFilter.
         :rtype: str
@@ -277,7 +277,7 @@ class TrafficMirrorFilter:
     def type(self, type):
         r"""Sets the type of this TrafficMirrorFilter.
 
-        参数解释： 流量镜像筛选条件的镜像源类型。 取值范围： eni：弹性网卡
+        **参数解释**： 流量镜像筛选条件的镜像源类型。 **取值范围**： - eni：弹性网卡。
 
         :param type: The type of this TrafficMirrorFilter.
         :type type: str

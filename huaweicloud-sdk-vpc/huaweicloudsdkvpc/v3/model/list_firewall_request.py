@@ -21,7 +21,8 @@ class ListFirewallRequest:
         'name': 'list[str]',
         'status': 'str',
         'admin_state_up': 'bool',
-        'enterprise_project_id': 'list[str]'
+        'enterprise_project_id': 'list[str]',
+        'type': 'str'
     }
 
     attribute_map = {
@@ -31,10 +32,11 @@ class ListFirewallRequest:
         'name': 'name',
         'status': 'status',
         'admin_state_up': 'admin_state_up',
-        'enterprise_project_id': 'enterprise_project_id'
+        'enterprise_project_id': 'enterprise_project_id',
+        'type': 'type'
     }
 
-    def __init__(self, limit=None, marker=None, id=None, name=None, status=None, admin_state_up=None, enterprise_project_id=None):
+    def __init__(self, limit=None, marker=None, id=None, name=None, status=None, admin_state_up=None, enterprise_project_id=None, type=None):
         r"""ListFirewallRequest
 
         The model defined in huaweicloud sdk
@@ -53,6 +55,8 @@ class ListFirewallRequest:
         :type admin_state_up: bool
         :param enterprise_project_id: 功能说明：企业项目ID。可以使用该字段过滤某个企业项目下的ACL。  取值范围：最大长度36字节，带“-”连字符的UUID格式，或者是字符串“0”。“0”表示默认企业项目。若需要查询当前用户所有企业项目绑定的ACL，请传参all_granted_eps。
         :type enterprise_project_id: list[str]
+        :param type: **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
+        :type type: str
         """
         
         
@@ -64,6 +68,7 @@ class ListFirewallRequest:
         self._status = None
         self._admin_state_up = None
         self._enterprise_project_id = None
+        self._type = None
         self.discriminator = None
 
         if limit is not None:
@@ -80,6 +85,8 @@ class ListFirewallRequest:
             self.admin_state_up = admin_state_up
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
+        if type is not None:
+            self.type = type
 
     @property
     def limit(self):
@@ -234,6 +241,28 @@ class ListFirewallRequest:
         :type enterprise_project_id: list[str]
         """
         self._enterprise_project_id = enterprise_project_id
+
+    @property
+    def type(self):
+        r"""Gets the type of this ListFirewallRequest.
+
+        **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
+
+        :return: The type of this ListFirewallRequest.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this ListFirewallRequest.
+
+        **参数解释**： 网络ACL支持关联的子网类型，填写后按照支持关联子网类型进行过滤。 **取值范围**： - normal：过滤出支持关联普通子网的网络ACL。 - CloudDCN：过滤出支持关联CloudDCN子网的网络ACL。 **约束限制**： 不涉及。 **默认取值**： 不涉及。
+
+        :param type: The type of this ListFirewallRequest.
+        :type type: str
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}

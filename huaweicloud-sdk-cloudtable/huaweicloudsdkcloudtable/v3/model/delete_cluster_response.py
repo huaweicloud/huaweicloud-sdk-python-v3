@@ -30,7 +30,7 @@ class DeleteClusterResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：删除任务 ID，用于调用「查询任务状态」接口跟踪删除进度。 **约束限制**：不涉及。 **取值范围**：长度 1-64 的字符，仅包含字母、数字、下划线和中划线。 **默认取值**：无。
+        :param job_id: **参数解释**：删除任务ID，用于调用[查询任务状态](x-wc://file&#x3D;zh-cn_topic_0000002809760214.html)接口跟踪删除进度。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
         :type job_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -51,7 +51,7 @@ class DeleteClusterResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this DeleteClusterResponse.
 
-        **参数解释**：删除任务 ID，用于调用「查询任务状态」接口跟踪删除进度。 **约束限制**：不涉及。 **取值范围**：长度 1-64 的字符，仅包含字母、数字、下划线和中划线。 **默认取值**：无。
+        **参数解释**：删除任务ID，用于调用[查询任务状态](x-wc://file=zh-cn_topic_0000002809760214.html)接口跟踪删除进度。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
 
         :return: The job_id of this DeleteClusterResponse.
         :rtype: str
@@ -62,7 +62,7 @@ class DeleteClusterResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this DeleteClusterResponse.
 
-        **参数解释**：删除任务 ID，用于调用「查询任务状态」接口跟踪删除进度。 **约束限制**：不涉及。 **取值范围**：长度 1-64 的字符，仅包含字母、数字、下划线和中划线。 **默认取值**：无。
+        **参数解释**：删除任务ID，用于调用[查询任务状态](x-wc://file=zh-cn_topic_0000002809760214.html)接口跟踪删除进度。 **取值范围**：只能由英文字母和数字组成，且长度为1-64个字符。
 
         :param job_id: The job_id of this DeleteClusterResponse.
         :type job_id: str

@@ -54,31 +54,31 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param task_id: **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param task_id: **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type task_id: str
-        :param task_type: **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
+        :param task_type: **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
         :type task_type: str
-        :param task_status: **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
+        :param task_status: **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
         :type task_status: str
-        :param task_progress: **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
+        :param task_progress: **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
         :type task_progress: str
-        :param target_cluster_id: **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param target_cluster_id: **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type target_cluster_id: str
-        :param target_cluster_name: **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param target_cluster_name: **参数解释**：目标集群名称。 **取值范围**：不涉及
         :type target_cluster_name: str
-        :param backup_id: **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param backup_id: **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type backup_id: str
-        :param backup_name: **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        :param backup_name: **参数解释**：备份名称。 **取值范围**：不涉及
         :type backup_name: str
-        :param backup_job_id: **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param backup_job_id: **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type backup_job_id: str
-        :param error_msg: **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        :param error_msg: **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
         :type error_msg: str
-        :param start_time: **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+        :param start_time: **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
         :type start_time: str
-        :param end_time: **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
+        :param end_time: **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
         :type end_time: str
-        :param metadata: **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+        :param metadata: **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
         :type metadata: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]
         :param x_request_id: 
         :type x_request_id: str
@@ -131,7 +131,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_id(self):
         r"""Gets the task_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The task_id of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -142,7 +142,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_id(self, task_id):
         r"""Sets the task_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份或恢复任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份或恢复任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param task_id: The task_id of this ShowBackupRestoreTaskResponse.
         :type task_id: str
@@ -153,7 +153,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_type(self):
         r"""Gets the task_type of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
+        **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
 
         :return: The task_type of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -164,7 +164,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_type(self, task_type):
         r"""Sets the task_type of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务类型。 **约束限制**：不涉及。 **取值范围**：BACKUP（备份）、RESTORE（恢复）。 **默认取值**：不涉及。
+        **参数解释**：任务类型。 **取值范围**： - BACKUP：备份 - RESTORE：恢复
 
         :param task_type: The task_type of this ShowBackupRestoreTaskResponse.
         :type task_type: str
@@ -175,7 +175,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_status(self):
         r"""Gets the task_status of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
+        **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
 
         :return: The task_status of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -186,7 +186,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_status(self, task_status):
         r"""Sets the task_status of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务状态。 **约束限制**：不涉及。 **取值范围**：RUNNING（执行中）、FAILED（失败）、STOPPED（已取消）、SUCCESS（成功）。 **默认取值**：提交任务时写入 RUNNING。
+        **参数解释**：任务状态。 **取值范围**： - RUNNING：执行中 - FAILED：失败 - STOPPED：已取消 - SUCCESS：成功
 
         :param task_status: The task_status of this ShowBackupRestoreTaskResponse.
         :type task_status: str
@@ -197,7 +197,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_progress(self):
         r"""Gets the task_progress of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
+        **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
 
         :return: The task_progress of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -208,7 +208,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def task_progress(self, task_progress):
         r"""Sets the task_progress of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务进度。 **约束限制**：不涉及。 **取值范围**：0%-100% 形式的百分比字符串。 **默认取值**：不涉及。
+        **参数解释**：任务进度。 **取值范围**：0%-100%形式的百分比字符串。
 
         :param task_progress: The task_progress of this ShowBackupRestoreTaskResponse.
         :type task_progress: str
@@ -219,7 +219,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def target_cluster_id(self):
         r"""Gets the target_cluster_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The target_cluster_id of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -230,7 +230,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def target_cluster_id(self, target_cluster_id):
         r"""Sets the target_cluster_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：目标集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：目标集群ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param target_cluster_id: The target_cluster_id of this ShowBackupRestoreTaskResponse.
         :type target_cluster_id: str
@@ -241,7 +241,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def target_cluster_name(self):
         r"""Gets the target_cluster_name of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：目标集群名称。 **取值范围**：不涉及
 
         :return: The target_cluster_name of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -252,7 +252,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def target_cluster_name(self, target_cluster_name):
         r"""Sets the target_cluster_name of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：目标集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：目标集群名称。 **取值范围**：不涉及
 
         :param target_cluster_name: The target_cluster_name of this ShowBackupRestoreTaskResponse.
         :type target_cluster_name: str
@@ -263,7 +263,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_id(self):
         r"""Gets the backup_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The backup_id of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -274,7 +274,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_id(self, backup_id):
         r"""Sets the backup_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param backup_id: The backup_id of this ShowBackupRestoreTaskResponse.
         :type backup_id: str
@@ -285,7 +285,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_name(self):
         r"""Gets the backup_name of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份名称。 **取值范围**：不涉及
 
         :return: The backup_name of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -296,7 +296,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_name(self, backup_name):
         r"""Sets the backup_name of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份名称。 **约束限制**：不涉及。 **取值范围**：长度 1-128 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份名称。 **取值范围**：不涉及
 
         :param backup_name: The backup_name of this ShowBackupRestoreTaskResponse.
         :type backup_name: str
@@ -307,7 +307,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_job_id(self):
         r"""Gets the backup_job_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The backup_job_id of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -318,7 +318,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def backup_job_id(self, backup_job_id):
         r"""Sets the backup_job_id of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：备份任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：备份任务ID。 **取值范围**：由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param backup_job_id: The backup_job_id of this ShowBackupRestoreTaskResponse.
         :type backup_job_id: str
@@ -329,7 +329,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def error_msg(self):
         r"""Gets the error_msg of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
 
         :return: The error_msg of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -340,7 +340,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def error_msg(self, error_msg):
         r"""Sets the error_msg of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务失败原因。 **约束限制**：不涉及。 **取值范围**：长度 1-255 个字符。 **默认取值**：不涉及。
+        **参数解释**：任务失败原因。 **取值范围**：长度1-255个字符。
 
         :param error_msg: The error_msg of this ShowBackupRestoreTaskResponse.
         :type error_msg: str
@@ -351,7 +351,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def start_time(self):
         r"""Gets the start_time of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+        **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
 
         :return: The start_time of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -362,7 +362,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def start_time(self, start_time):
         r"""Sets the start_time of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务开始时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及。
+        **参数解释**：任务开始时间。 **取值范围**：符合date-time格式的UTC时间。
 
         :param start_time: The start_time of this ShowBackupRestoreTaskResponse.
         :type start_time: str
@@ -373,7 +373,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def end_time(self):
         r"""Gets the end_time of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
+        **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
 
         :return: The end_time of this ShowBackupRestoreTaskResponse.
         :rtype: str
@@ -384,7 +384,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def end_time(self, end_time):
         r"""Sets the end_time of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务结束时间。 **约束限制**：不涉及。 **取值范围**：符合 date-time 格式的 UTC 时间。 **默认取值**：不涉及，任务未结束时不返回。
+        **参数解释**：任务结束时间。 **取值范围**：符合date-time格式的UTC时间。
 
         :param end_time: The end_time of this ShowBackupRestoreTaskResponse.
         :type end_time: str
@@ -395,7 +395,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def metadata(self):
         r"""Gets the metadata of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+        **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
 
         :return: The metadata of this ShowBackupRestoreTaskResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]
@@ -406,7 +406,7 @@ class ShowBackupRestoreTaskResponse(SdkResponse):
     def metadata(self, metadata):
         r"""Sets the metadata of this ShowBackupRestoreTaskResponse.
 
-        **参数解释**：任务携带的库表映射元数据。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，metadata 为空时返回空数组。
+        **参数解释**：任务携带的库表映射元数据。 **取值范围**：不涉及
 
         :param metadata: The metadata of this ShowBackupRestoreTaskResponse.
         :type metadata: list[:class:`huaweicloudsdkcloudtable.v3.BackupDatabaseMapping`]

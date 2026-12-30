@@ -16,9 +16,9 @@ class ShowEventStatisticsRequest:
 
     openapi_types = {
         'enterprise_project_id': 'str',
-        'last_days': 'int',
         'begin_time': 'int',
         'end_time': 'int',
+        'last_days': 'int',
         'category': 'str',
         'host_name': 'str',
         'host_id': 'str',
@@ -41,9 +41,9 @@ class ShowEventStatisticsRequest:
 
     attribute_map = {
         'enterprise_project_id': 'enterprise_project_id',
-        'last_days': 'last_days',
         'begin_time': 'begin_time',
         'end_time': 'end_time',
+        'last_days': 'last_days',
         'category': 'category',
         'host_name': 'host_name',
         'host_id': 'host_id',
@@ -64,19 +64,19 @@ class ShowEventStatisticsRequest:
         'source': 'source'
     }
 
-    def __init__(self, enterprise_project_id=None, last_days=None, begin_time=None, end_time=None, category=None, host_name=None, host_id=None, private_ip=None, public_ip=None, container_name=None, event_type=None, event_types=None, handle_status=None, severity=None, event_class_ids=None, severity_list=None, attack_tag=None, att_ck=None, asset_value=None, tag_list=None, event_name=None, source=None):
+    def __init__(self, enterprise_project_id=None, begin_time=None, end_time=None, last_days=None, category=None, host_name=None, host_id=None, private_ip=None, public_ip=None, container_name=None, event_type=None, event_types=None, handle_status=None, severity=None, event_class_ids=None, severity_list=None, attack_tag=None, att_ck=None, asset_value=None, tag_list=None, event_name=None, source=None):
         r"""ShowEventStatisticsRequest
 
         The model defined in huaweicloud sdk
 
         :param enterprise_project_id: **参数解释**: 企业项目ID，用于过滤不同企业项目下的资产。获取方式请参见[获取企业项目ID](hss_02_0027.xml)。 如需查询所有企业项目下的资产请传参“all_granted_eps”。 **约束限制**: 开通企业项目功能后才需要配置企业项目ID参数。 **取值范围**: 字符长度1-256位 **默认取值**: 0，表示默认企业项目（default）。 
         :type enterprise_project_id: str
-        :param last_days: **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及 
-        :type last_days: int
         :param begin_time: **参数解释**: 开始时间，13位时间戳 **约束限制**: 需小于等于end_time，未传end_time时默认查询至当前时间 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及 
         :type begin_time: int
         :param end_time: **参数解释**: 结束时间，13位时间戳 **约束限制**: 需大于等于begin_time，未传begin_time时默认从时间戳0开始查询 **取值范围**: 最小值0，最大值9223372036854775807（UTC时区，从1970-01-01 00:00:00开始计算） **默认取值**: 不涉及 
         :type end_time: int
+        :param last_days: **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及 
+        :type last_days: int
         :param category: **参数解释**: 事件类别 **约束限制**: 不涉及 **取值范围**: - host：主机安全事件 - container：容器安全事件 - serverless：serverless - ai：AI Defender  **默认取值**: host 
         :type category: str
         :param host_name: **参数解释**: 服务器名称 **约束限制**: 不涉及 **取值范围**: 字符长度1-256位 **默认取值**: 不涉及 
@@ -118,9 +118,9 @@ class ShowEventStatisticsRequest:
         
 
         self._enterprise_project_id = None
-        self._last_days = None
         self._begin_time = None
         self._end_time = None
+        self._last_days = None
         self._category = None
         self._host_name = None
         self._host_id = None
@@ -143,12 +143,12 @@ class ShowEventStatisticsRequest:
 
         if enterprise_project_id is not None:
             self.enterprise_project_id = enterprise_project_id
-        if last_days is not None:
-            self.last_days = last_days
         if begin_time is not None:
             self.begin_time = begin_time
         if end_time is not None:
             self.end_time = end_time
+        if last_days is not None:
+            self.last_days = last_days
         if category is not None:
             self.category = category
         if host_name is not None:
@@ -209,28 +209,6 @@ class ShowEventStatisticsRequest:
         self._enterprise_project_id = enterprise_project_id
 
     @property
-    def last_days(self):
-        r"""Gets the last_days of this ShowEventStatisticsRequest.
-
-        **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及 
-
-        :return: The last_days of this ShowEventStatisticsRequest.
-        :rtype: int
-        """
-        return self._last_days
-
-    @last_days.setter
-    def last_days(self, last_days):
-        r"""Sets the last_days of this ShowEventStatisticsRequest.
-
-        **参数解释**: 查询时间范围天数 **约束限制**: 与begin_time、end_time互斥，不可同时传参，优先按last_days筛选 **取值范围**: 最小值1，最大值90（支持查询近90天内任务） **默认取值**: 不涉及 
-
-        :param last_days: The last_days of this ShowEventStatisticsRequest.
-        :type last_days: int
-        """
-        self._last_days = last_days
-
-    @property
     def begin_time(self):
         r"""Gets the begin_time of this ShowEventStatisticsRequest.
 
@@ -273,6 +251,28 @@ class ShowEventStatisticsRequest:
         :type end_time: int
         """
         self._end_time = end_time
+
+    @property
+    def last_days(self):
+        r"""Gets the last_days of this ShowEventStatisticsRequest.
+
+        **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及 
+
+        :return: The last_days of this ShowEventStatisticsRequest.
+        :rtype: int
+        """
+        return self._last_days
+
+    @last_days.setter
+    def last_days(self, last_days):
+        r"""Sets the last_days of this ShowEventStatisticsRequest.
+
+        **参数解释**: 查询时间范围天数，与自定义查询时间begin_time，end_time互斥。 **约束限制**: 不涉及 **取值范围**: 最小值1，最大值30 **默认取值**: 不涉及 
+
+        :param last_days: The last_days of this ShowEventStatisticsRequest.
+        :type last_days: int
+        """
+        self._last_days = last_days
 
     @property
     def category(self):

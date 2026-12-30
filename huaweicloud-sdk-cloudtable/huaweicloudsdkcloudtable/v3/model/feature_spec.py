@@ -33,13 +33,13 @@ class FeatureSpec:
 
         The model defined in huaweicloud sdk
 
-        :param feature_key: **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param feature_key: **参数解释**：feature_map的键名。 **取值范围**：不涉及
         :type feature_key: str
-        :param required: **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
+        :param required: **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
         :type required: str
-        :param value_type: **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
+        :param value_type: **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
         :type value_type: str
-        :param allowed_values: **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+        :param allowed_values: **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
         :type allowed_values: list[str]
         """
         
@@ -60,7 +60,7 @@ class FeatureSpec:
     def feature_key(self):
         r"""Gets the feature_key of this FeatureSpec.
 
-        **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：feature_map的键名。 **取值范围**：不涉及
 
         :return: The feature_key of this FeatureSpec.
         :rtype: str
@@ -71,7 +71,7 @@ class FeatureSpec:
     def feature_key(self, feature_key):
         r"""Sets the feature_key of this FeatureSpec.
 
-        **参数解释**：feature_map 的键名。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：feature_map的键名。 **取值范围**：不涉及
 
         :param feature_key: The feature_key of this FeatureSpec.
         :type feature_key: str
@@ -82,7 +82,7 @@ class FeatureSpec:
     def required(self):
         r"""Gets the required of this FeatureSpec.
 
-        **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
+        **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
 
         :return: The required of this FeatureSpec.
         :rtype: str
@@ -93,7 +93,7 @@ class FeatureSpec:
     def required(self, required):
         r"""Sets the required of this FeatureSpec.
 
-        **参数解释**：该键的必选性。 **约束限制**：不涉及。 **取值范围**：required（创建时必须传）、conditional（满足条件时必传）、optional（可选）。 **默认取值**：不涉及。
+        **参数解释**：该键的必选性。 **取值范围**： - required：创建时必须传 - conditional：满足条件时必传 - optional：可选
 
         :param required: The required of this FeatureSpec.
         :type required: str
@@ -104,7 +104,7 @@ class FeatureSpec:
     def value_type(self):
         r"""Gets the value_type of this FeatureSpec.
 
-        **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
+        **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
 
         :return: The value_type of this FeatureSpec.
         :rtype: str
@@ -115,7 +115,7 @@ class FeatureSpec:
     def value_type(self, value_type):
         r"""Sets the value_type of this FeatureSpec.
 
-        **参数解释**：该键的取值类型。 **约束限制**：不涉及。 **取值范围**：enum（枚举）、boolean（布尔字符串）、string（自由字符串）、integer（整数字符串）。 **默认取值**：不涉及。
+        **参数解释**：该键的取值类型。 **取值范围**： - enum：枚举 - boolean：布尔字符串 - string：自由字符串 - integer：整数字符串
 
         :param value_type: The value_type of this FeatureSpec.
         :type value_type: str
@@ -126,7 +126,7 @@ class FeatureSpec:
     def allowed_values(self):
         r"""Gets the allowed_values of this FeatureSpec.
 
-        **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
 
         :return: The allowed_values of this FeatureSpec.
         :rtype: list[str]
@@ -137,7 +137,7 @@ class FeatureSpec:
     def allowed_values(self, allowed_values):
         r"""Sets the allowed_values of this FeatureSpec.
 
-        **参数解释**：value_type 为 enum 或 boolean 时的全部可选值。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-32；value_type 为 string 或 integer 时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：value_type为enum或boolean时的全部可选值。 **取值范围**：数组元素个数0-32。value_type为string或integer时返回空数组。
 
         :param allowed_values: The allowed_values of this FeatureSpec.
         :type allowed_values: list[str]

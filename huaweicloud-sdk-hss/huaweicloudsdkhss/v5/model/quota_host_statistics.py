@@ -35,7 +35,7 @@ class QuotaHostStatistics:
 
         The model defined in huaweicloud sdk
 
-        :param version: **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版 
+        :param version: **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版 
         :type version: str
         :param total_num: **参数解释**: 总数 **取值范围**: 最小值0，最大值2147483647 
         :type total_num: int
@@ -71,7 +71,7 @@ class QuotaHostStatistics:
     def version(self):
         r"""Gets the version of this QuotaHostStatistics.
 
-        **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版 
+        **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版 
 
         :return: The version of this QuotaHostStatistics.
         :rtype: str
@@ -82,7 +82,7 @@ class QuotaHostStatistics:
     def version(self, version):
         r"""Sets the version of this QuotaHostStatistics.
 
-        **参数解释**: 版本 **取值范围**: - basic：基础版 - advanced：专业版 - enterprise：企业版 - premium：旗舰版 - container：容器版 - wtp：网页防篡改版 - container_wtp：容器网页防篡改版 
+        **参数解释**: 配额版本 **取值范围**: - hss.version.basic：基础版 - hss.version.advanced：专业版 - hss.version.enterprise：企业版 - hss.version.premium：旗舰版 - hss.version.container.enterprise：容器版 - hss.version.wtp：网页防篡改版 - hss.version.container.wtp：容器网页防篡改版 
 
         :param version: The version of this QuotaHostStatistics.
         :type version: str

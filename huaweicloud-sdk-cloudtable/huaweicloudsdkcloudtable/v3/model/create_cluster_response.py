@@ -32,9 +32,9 @@ class CreateClusterResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param cluster_id: **参数解释**：创建成功的集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：创建成功的集群ID。 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。
         :type cluster_id: str
-        :param job_id: **参数解释**：创建任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param job_id: **参数解释**：创建任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
         :type job_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class CreateClusterResponse(SdkResponse):
     def cluster_id(self):
         r"""Gets the cluster_id of this CreateClusterResponse.
 
-        **参数解释**：创建成功的集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：创建成功的集群ID。 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :return: The cluster_id of this CreateClusterResponse.
         :rtype: str
@@ -69,7 +69,7 @@ class CreateClusterResponse(SdkResponse):
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this CreateClusterResponse.
 
-        **参数解释**：创建成功的集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：创建成功的集群ID。 **取值范围**：只能由英文字母、数字以及“-”组成，且长度为1-64个字符。
 
         :param cluster_id: The cluster_id of this CreateClusterResponse.
         :type cluster_id: str
@@ -80,7 +80,7 @@ class CreateClusterResponse(SdkResponse):
     def job_id(self):
         r"""Gets the job_id of this CreateClusterResponse.
 
-        **参数解释**：创建任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：创建任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :return: The job_id of this CreateClusterResponse.
         :rtype: str
@@ -91,7 +91,7 @@ class CreateClusterResponse(SdkResponse):
     def job_id(self, job_id):
         r"""Sets the job_id of this CreateClusterResponse.
 
-        **参数解释**：创建任务ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：创建任务ID。 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。
 
         :param job_id: The job_id of this CreateClusterResponse.
         :type job_id: str

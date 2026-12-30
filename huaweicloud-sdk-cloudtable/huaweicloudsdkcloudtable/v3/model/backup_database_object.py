@@ -29,9 +29,9 @@ class BackupDatabaseObject:
 
         The model defined in huaweicloud sdk
 
-        :param database_name: **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
+        :param database_name: **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ &amp; &lt; &gt; &#x3D; +，需为集群中实际存在的库名。 **默认取值**：不涉及
         :type database_name: str
-        :param objects: **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+        :param objects: **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
         :type objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupObject`]
         """
         
@@ -49,7 +49,7 @@ class BackupDatabaseObject:
     def database_name(self):
         r"""Gets the database_name of this BackupDatabaseObject.
 
-        **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
+        **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
 
         :return: The database_name of this BackupDatabaseObject.
         :rtype: str
@@ -60,7 +60,7 @@ class BackupDatabaseObject:
     def database_name(self, database_name):
         r"""Sets the database_name of this BackupDatabaseObject.
 
-        **参数解释**：数据库名称。 **约束限制**：必选，创建备份任务时用于指定要备份的库；只列出库而不指定对象时备份范围记为 DATABASE。 **取值范围**：长度 1-64 个字符，须为集群中实际存在的库名，可从查询备份详情接口返回的 database_objects 中获取。 **默认取值**：不涉及。
+        **参数解释**：数据库名称，创建备份任务时用于指定要备份的库。 **约束限制**：不涉及 **取值范围**：长度为1-256个字符，以字母或下划线开头，且第二个字符为字母或数字，后续字符允许：字母、数字、下划线，以及特殊字符 - ~ ! @ # $ % ^ & < > = +，需为集群中实际存在的库名。 **默认取值**：不涉及
 
         :param database_name: The database_name of this BackupDatabaseObject.
         :type database_name: str
@@ -71,7 +71,7 @@ class BackupDatabaseObject:
     def objects(self):
         r"""Gets the objects of this BackupDatabaseObject.
 
-        **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+        **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
 
         :return: The objects of this BackupDatabaseObject.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupObject`]
@@ -82,7 +82,7 @@ class BackupDatabaseObject:
     def objects(self, objects):
         r"""Sets the objects of this BackupDatabaseObject.
 
-        **参数解释**：该库内需要备份的对象列表。 **约束限制**：可选；为空表示备份整库，任一库带对象时备份范围记为 TABLES。 **取值范围**：数组元素个数 0-100000，实际上限受集群配置约束，默认上限为 5000。 **默认取值**：不涉及，缺省备份整库。
+        **参数解释**：该库内需要备份的对象列表。 **约束限制**：为空表示备份整库。 **取值范围**：数组元素个数0-5000。 **默认取值**：不涉及，缺省备份整库。
 
         :param objects: The objects of this BackupDatabaseObject.
         :type objects: list[:class:`huaweicloudsdkcloudtable.v3.BackupObject`]

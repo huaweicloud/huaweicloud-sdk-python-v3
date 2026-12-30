@@ -32,9 +32,9 @@ class ListBackupJobsResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param total_count: **参数解释**：备份任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        :param total_count: **参数解释**：备份任务总数。 **取值范围**：大于等于0的整数。
         :type total_count: int
-        :param backup_jobs: **参数解释**：备份任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        :param backup_jobs: **参数解释**：备份任务列表。 **取值范围**：数组元素个数0-1024。
         :type backup_jobs: list[:class:`huaweicloudsdkcloudtable.v3.BackupJob`]
         :param x_request_id: 
         :type x_request_id: str
@@ -58,7 +58,7 @@ class ListBackupJobsResponse(SdkResponse):
     def total_count(self):
         r"""Gets the total_count of this ListBackupJobsResponse.
 
-        **参数解释**：备份任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份任务总数。 **取值范围**：大于等于0的整数。
 
         :return: The total_count of this ListBackupJobsResponse.
         :rtype: int
@@ -69,7 +69,7 @@ class ListBackupJobsResponse(SdkResponse):
     def total_count(self, total_count):
         r"""Sets the total_count of this ListBackupJobsResponse.
 
-        **参数解释**：备份任务总数。 **约束限制**：不涉及。 **取值范围**：大于等于 0 的整数。 **默认取值**：不涉及。
+        **参数解释**：备份任务总数。 **取值范围**：大于等于0的整数。
 
         :param total_count: The total_count of this ListBackupJobsResponse.
         :type total_count: int
@@ -80,7 +80,7 @@ class ListBackupJobsResponse(SdkResponse):
     def backup_jobs(self):
         r"""Gets the backup_jobs of this ListBackupJobsResponse.
 
-        **参数解释**：备份任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份任务列表。 **取值范围**：数组元素个数0-1024。
 
         :return: The backup_jobs of this ListBackupJobsResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.BackupJob`]
@@ -91,7 +91,7 @@ class ListBackupJobsResponse(SdkResponse):
     def backup_jobs(self, backup_jobs):
         r"""Sets the backup_jobs of this ListBackupJobsResponse.
 
-        **参数解释**：备份任务列表。 **约束限制**：不涉及。 **取值范围**：数组元素个数 0-1024。 **默认取值**：不涉及，无匹配数据时返回空数组。
+        **参数解释**：备份任务列表。 **取值范围**：数组元素个数0-1024。
 
         :param backup_jobs: The backup_jobs of this ListBackupJobsResponse.
         :type backup_jobs: list[:class:`huaweicloudsdkcloudtable.v3.BackupJob`]

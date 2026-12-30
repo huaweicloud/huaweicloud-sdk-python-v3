@@ -29,9 +29,9 @@ class ShowClusterJobRequest:
 
         The model defined in huaweicloud sdk
 
-        :param job_id: **参数解释**：异步任务ID，取值为异步接口响应中的 job_id。 **约束限制**：必填。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        :param job_id: **参数解释**：异步任务ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。 **默认取值**：不涉及
         :type job_id: str
-        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        :param x_language: **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
         :type x_language: str
         """
         
@@ -49,7 +49,7 @@ class ShowClusterJobRequest:
     def job_id(self):
         r"""Gets the job_id of this ShowClusterJobRequest.
 
-        **参数解释**：异步任务ID，取值为异步接口响应中的 job_id。 **约束限制**：必填。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        **参数解释**：异步任务ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :return: The job_id of this ShowClusterJobRequest.
         :rtype: str
@@ -60,7 +60,7 @@ class ShowClusterJobRequest:
     def job_id(self, job_id):
         r"""Sets the job_id of this ShowClusterJobRequest.
 
-        **参数解释**：异步任务ID，取值为异步接口响应中的 job_id。 **约束限制**：必填。 **取值范围**：长度 1-64，匹配 ^[a-zA-Z0-9_-]{1,64}$。 **默认取值**：不涉及。
+        **参数解释**：异步任务ID。 **约束限制**：不涉及 **取值范围**：只能由英文字母、数字组成，且长度为1-64个字符。 **默认取值**：不涉及
 
         :param job_id: The job_id of this ShowClusterJobRequest.
         :type job_id: str
@@ -71,7 +71,7 @@ class ShowClusterJobRequest:
     def x_language(self):
         r"""Gets the x_language of this ShowClusterJobRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :return: The x_language of this ShowClusterJobRequest.
         :rtype: str
@@ -82,7 +82,7 @@ class ShowClusterJobRequest:
     def x_language(self, x_language):
         r"""Sets the x_language of this ShowClusterJobRequest.
 
-        **参数解释**：语言类型。 **约束限制**：不涉及。 **取值范围**：zh-cn、en-us。 **默认取值**：en-us。
+        **参数解释**：语言类型。 **约束限制**：不涉及 **取值范围**： - zh-cn：中文 - en-us：英文  **默认取值**：en-us。
 
         :param x_language: The x_language of this ShowClusterJobRequest.
         :type x_language: str

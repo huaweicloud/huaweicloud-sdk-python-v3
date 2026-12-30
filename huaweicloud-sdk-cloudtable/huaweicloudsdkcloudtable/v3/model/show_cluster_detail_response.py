@@ -56,33 +56,33 @@ class ShowClusterDetailResponse(SdkResponse):
 
         The model defined in huaweicloud sdk
 
-        :param actions: **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **约束限制**：不涉及。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅 StarRocks 支持）。 - RESIZING_DISK：正在扩容已有磁盘的容量。 - RESIZING_FLAVOR：正在变更节点规格。 - GROWING：正在扩容节点。 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源。 - SCALE_INING：正在缩容节点。 - SHRINKING：缩容后正在进行数据迁移。 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris）。 - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse 副本搬运）。 - MODIFY_MOVE_FACTOR：正在修改 ClickHouse 副本迁移系数。 - DORIS_MODIFY_SETTING：正在修改 Doris 集群参数。 - BACKING_UP_SNAPSHOT：正在创建备份。 - RESTORING_SNAPSHOT：正在从备份恢复数据。 - CREATING_CATALOG_CONNECT：正在创建 StarRocks 外部 Catalog 连接。 - DELETING_CATALOG_CONNECT：正在删除 StarRocks 外部 Catalog 连接。 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作。 - REBOOTING：正在重启节点。 - RESTART_INSTANCE_ACTION：正在重启单个实例。 - CREATING：集群仍在创建过程中。 - ADD_DISK_FAILED：上一次增加磁盘失败，记录未清除。 - RESIZING_DISK_FAILURE：上一次磁盘扩容失败，记录未清除。 - RESIZING_FLAVOR_FAILURE：上一次规格变更失败，记录未清除。 - GROWING_CLUSTER_RESOURCES_FAILURE：上一次冷热分离资源创建失败，记录未清除。 - VIRTUAL_CLUSTER_UPDATING_FAILURE：上一次虚拟集群配置变更失败，记录未清除。 - MODIFY_MOVE_FACTOR_FAILED：上一次副本迁移系数修改失败，记录未清除。 - STORAGE_ACTION_FAILED：上一次存储操作失败，记录未清除。 - RESTART_INSTANCE_FAILURE：上一次实例重启失败，记录未清除。 - SHRINKING_FAILED：上一次缩容或数据迁移失败，记录未清除。 - CLUSTER_CREATE_ECS_FAILED：集群创建时 ECS 资源创建失败。 - CLUSTER_CREATE_OBS_FAILED：集群创建时 OBS 资源创建失败。 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败。 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败。 **默认取值**：不涉及。
+        :param actions: **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅StarRocks支持） - RESIZING_DISK：正在扩容已有磁盘的容量 - RESIZING_FLAVOR：正在变更节点规格 - GROWING：正在扩容节点 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源 - SCALE_INING：正在缩容节点 - SHRINKING：缩容后正在进行数据迁移 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris） - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse副本搬运） - MODIFY_MOVE_FACTOR：正在修改ClickHouse副本迁移系数 - DORIS_MODIFY_SETTING：正在修改Doris集群参数 - BACKING_UP_SNAPSHOT：正在创建备份 - RESTORING_SNAPSHOT：正在从备份恢复数据 - CREATING_CATALOG_CONNECT：正在创建外部Catalog连接 - DELETING_CATALOG_CONNECT：正在删除外部Catalog连接 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作 - REBOOTING：正在重启节点 - RESTART_INSTANCE_ACTION：正在重启单个实例 - CREATING：集群仍在创建过程中 - ADD_DISK_FAILED：增加磁盘失败 - RESIZING_DISK_FAILURE：磁盘扩容失败 - RESIZING_FLAVOR_FAILURE：规格变更失败 - GROWING_CLUSTER_RESOURCES_FAILURE：冷热分离资源创建失败 - VIRTUAL_CLUSTER_UPDATING_FAILURE：虚拟集群配置变更失败 - MODIFY_MOVE_FACTOR_FAILED：副本迁移系数修改失败 - RESTART_INSTANCE_FAILURE：实例重启失败 - SHRINKING_FAILED：缩容或数据迁移失败 - CLUSTER_CREATE_ECS_FAILED：集群创建时ECS资源创建失败 - CLUSTER_CREATE_OBS_FAILED：集群创建时OBS资源创建失败 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败
         :type actions: list[str]
-        :param actions_count: **参数解释**：最近一次规格变更或容量变更的结果记录，用于提示变更失败的节点数量。 **约束限制**：不涉及。 **取值范围**：数组元素格式为「成功节点数,失败节点数」，例如 3,1 表示成功 3 个节点、失败 1 个节点； 仅当 actions 中包含 RESIZING_FLAVOR_FAILURE 或 RESIZING_DISK_FAILURE 时该记录才有实际展示意义； - 未发生过变更或记录已清理时返回空数组。 **默认取值**：不涉及。
+        :param actions_count: **参数解释**：最近一次规格变更或磁盘容量变更成功/失败的节点数量。 **取值范围**：数组元素格式为：成功节点数,失败节点数，例如3,1表示成功3个节点、失败1个节点。仅当actions中包含RESIZING_FLAVOR_FAILURE或RESIZING_DISK_FAILURE时，该记录才有实际展示意义。未发生过变更或重新尝试变更成功时返回空数组。
         :type actions_count: list[str]
-        :param tags: **参数解释**：集群的标签列表。 **约束限制**：不涉及。 **取值范围**：数组元素为标签键值对，见 ResourceTag；无标签时返回空数组。 **默认取值**：不涉及。
+        :param tags: **参数解释**：集群的标签列表。 **取值范围**：数组元素为标签键值对，见ResourceTag。无标签时返回空数组。
         :type tags: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]
-        :param cluster_id: **参数解释**：集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param cluster_id: **参数解释**：集群ID。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。
         :type cluster_id: str
-        :param cluster_name: **参数解释**：集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param cluster_name: **参数解释**：集群名称。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。
         :type cluster_name: str
-        :param cluster_alias: **参数解释**：集群别名，用于控制台展示。 **约束限制**：不涉及。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符；集群未设置别名时不返回该字段。 **默认取值**：不涉及。
+        :param cluster_alias: **参数解释**：集群别名，用于控制台展示。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。集群未设置别名时不返回该字段。
         :type cluster_alias: str
-        :param status: **参数解释**：集群状态。 **约束限制**：不涉及。 **取值范围**：ACTIVE（运行中）、BUILD（创建中）、DELETE（已删除）、DOWN（不可用）、ERROR（异常）、PENDING_DELETE（删除中）、 PENDING_UPDATE（变更中）、UNKNOWN（状态未知）。 **默认取值**：不涉及。
+        :param status: **参数解释**：集群状态。 **取值范围**： - ACTIVE：运行中 - BUILD：创建中 - DELETE：已删除 - DOWN：不可用 - ERROR：异常 - PENDING_DELETE：删除中 - PENDING_UPDATE：变更中 - UNKNOWN：状态未知
         :type status: str
         :param datastore: 
         :type datastore: :class:`huaweicloudsdkcloudtable.v3.ClusterDatastore`
-        :param availability_zone: **参数解释**：集群所在可用区。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，取值见可用区查询接口。 **默认取值**：不涉及。
+        :param availability_zone: **参数解释**：集群所在可用区。 **取值范围**：不涉及
         :type availability_zone: str
-        :param created_at: **参数解释**：集群创建时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd&#39;T&#39;HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及。
+        :param created_at: **参数解释**：集群创建时间。 **取值范围**：符合yyyy-MM-dd&#39;T&#39;HH:mm:ss格式的时间字符串。
         :type created_at: str
-        :param updated_at: **参数解释**：集群最近更新时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd&#39;T&#39;HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及，无更新记录时取创建时间。
+        :param updated_at: **参数解释**：集群最近更新时间。 **取值范围**：符合yyyy-MM-dd&#39;T&#39;HH:mm:ss格式的时间字符串。
         :type updated_at: str
-        :param vpc_id: **参数解释**：虚拟私有云ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param vpc_id: **参数解释**：虚拟私有云ID。 **取值范围**：不涉及
         :type vpc_id: str
-        :param subnet_id: **参数解释**：子网ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param subnet_id: **参数解释**：子网ID。 **取值范围**：不涉及
         :type subnet_id: str
-        :param security_group_id: **参数解释**：安全组ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        :param security_group_id: **参数解释**：安全组ID。 **取值范围**：不涉及
         :type security_group_id: str
         :param x_request_id: 
         :type x_request_id: str
@@ -142,7 +142,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def actions(self):
         r"""Gets the actions of this ShowClusterDetailResponse.
 
-        **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **约束限制**：不涉及。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅 StarRocks 支持）。 - RESIZING_DISK：正在扩容已有磁盘的容量。 - RESIZING_FLAVOR：正在变更节点规格。 - GROWING：正在扩容节点。 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源。 - SCALE_INING：正在缩容节点。 - SHRINKING：缩容后正在进行数据迁移。 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris）。 - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse 副本搬运）。 - MODIFY_MOVE_FACTOR：正在修改 ClickHouse 副本迁移系数。 - DORIS_MODIFY_SETTING：正在修改 Doris 集群参数。 - BACKING_UP_SNAPSHOT：正在创建备份。 - RESTORING_SNAPSHOT：正在从备份恢复数据。 - CREATING_CATALOG_CONNECT：正在创建 StarRocks 外部 Catalog 连接。 - DELETING_CATALOG_CONNECT：正在删除 StarRocks 外部 Catalog 连接。 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作。 - REBOOTING：正在重启节点。 - RESTART_INSTANCE_ACTION：正在重启单个实例。 - CREATING：集群仍在创建过程中。 - ADD_DISK_FAILED：上一次增加磁盘失败，记录未清除。 - RESIZING_DISK_FAILURE：上一次磁盘扩容失败，记录未清除。 - RESIZING_FLAVOR_FAILURE：上一次规格变更失败，记录未清除。 - GROWING_CLUSTER_RESOURCES_FAILURE：上一次冷热分离资源创建失败，记录未清除。 - VIRTUAL_CLUSTER_UPDATING_FAILURE：上一次虚拟集群配置变更失败，记录未清除。 - MODIFY_MOVE_FACTOR_FAILED：上一次副本迁移系数修改失败，记录未清除。 - STORAGE_ACTION_FAILED：上一次存储操作失败，记录未清除。 - RESTART_INSTANCE_FAILURE：上一次实例重启失败，记录未清除。 - SHRINKING_FAILED：上一次缩容或数据迁移失败，记录未清除。 - CLUSTER_CREATE_ECS_FAILED：集群创建时 ECS 资源创建失败。 - CLUSTER_CREATE_OBS_FAILED：集群创建时 OBS 资源创建失败。 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败。 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败。 **默认取值**：不涉及。
+        **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅StarRocks支持） - RESIZING_DISK：正在扩容已有磁盘的容量 - RESIZING_FLAVOR：正在变更节点规格 - GROWING：正在扩容节点 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源 - SCALE_INING：正在缩容节点 - SHRINKING：缩容后正在进行数据迁移 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris） - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse副本搬运） - MODIFY_MOVE_FACTOR：正在修改ClickHouse副本迁移系数 - DORIS_MODIFY_SETTING：正在修改Doris集群参数 - BACKING_UP_SNAPSHOT：正在创建备份 - RESTORING_SNAPSHOT：正在从备份恢复数据 - CREATING_CATALOG_CONNECT：正在创建外部Catalog连接 - DELETING_CATALOG_CONNECT：正在删除外部Catalog连接 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作 - REBOOTING：正在重启节点 - RESTART_INSTANCE_ACTION：正在重启单个实例 - CREATING：集群仍在创建过程中 - ADD_DISK_FAILED：增加磁盘失败 - RESIZING_DISK_FAILURE：磁盘扩容失败 - RESIZING_FLAVOR_FAILURE：规格变更失败 - GROWING_CLUSTER_RESOURCES_FAILURE：冷热分离资源创建失败 - VIRTUAL_CLUSTER_UPDATING_FAILURE：虚拟集群配置变更失败 - MODIFY_MOVE_FACTOR_FAILED：副本迁移系数修改失败 - RESTART_INSTANCE_FAILURE：实例重启失败 - SHRINKING_FAILED：缩容或数据迁移失败 - CLUSTER_CREATE_ECS_FAILED：集群创建时ECS资源创建失败 - CLUSTER_CREATE_OBS_FAILED：集群创建时OBS资源创建失败 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败
 
         :return: The actions of this ShowClusterDetailResponse.
         :rtype: list[str]
@@ -153,7 +153,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def actions(self, actions):
         r"""Sets the actions of this ShowClusterDetailResponse.
 
-        **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **约束限制**：不涉及。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅 StarRocks 支持）。 - RESIZING_DISK：正在扩容已有磁盘的容量。 - RESIZING_FLAVOR：正在变更节点规格。 - GROWING：正在扩容节点。 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源。 - SCALE_INING：正在缩容节点。 - SHRINKING：缩容后正在进行数据迁移。 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris）。 - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse 副本搬运）。 - MODIFY_MOVE_FACTOR：正在修改 ClickHouse 副本迁移系数。 - DORIS_MODIFY_SETTING：正在修改 Doris 集群参数。 - BACKING_UP_SNAPSHOT：正在创建备份。 - RESTORING_SNAPSHOT：正在从备份恢复数据。 - CREATING_CATALOG_CONNECT：正在创建 StarRocks 外部 Catalog 连接。 - DELETING_CATALOG_CONNECT：正在删除 StarRocks 外部 Catalog 连接。 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作。 - REBOOTING：正在重启节点。 - RESTART_INSTANCE_ACTION：正在重启单个实例。 - CREATING：集群仍在创建过程中。 - ADD_DISK_FAILED：上一次增加磁盘失败，记录未清除。 - RESIZING_DISK_FAILURE：上一次磁盘扩容失败，记录未清除。 - RESIZING_FLAVOR_FAILURE：上一次规格变更失败，记录未清除。 - GROWING_CLUSTER_RESOURCES_FAILURE：上一次冷热分离资源创建失败，记录未清除。 - VIRTUAL_CLUSTER_UPDATING_FAILURE：上一次虚拟集群配置变更失败，记录未清除。 - MODIFY_MOVE_FACTOR_FAILED：上一次副本迁移系数修改失败，记录未清除。 - STORAGE_ACTION_FAILED：上一次存储操作失败，记录未清除。 - RESTART_INSTANCE_FAILURE：上一次实例重启失败，记录未清除。 - SHRINKING_FAILED：上一次缩容或数据迁移失败，记录未清除。 - CLUSTER_CREATE_ECS_FAILED：集群创建时 ECS 资源创建失败。 - CLUSTER_CREATE_OBS_FAILED：集群创建时 OBS 资源创建失败。 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败。 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败。 **默认取值**：不涉及。
+        **参数解释**：集群当前正在执行的动作，或最近一次失败后尚未清除的失败记录，用于判断集群是否处于变更中。 **取值范围**： - ADD_DISK：正在为集群增加磁盘（仅StarRocks支持） - RESIZING_DISK：正在扩容已有磁盘的容量 - RESIZING_FLAVOR：正在变更节点规格 - GROWING：正在扩容节点 - GROWING_CLUSTER_RESOURCES：正在创建冷热分离所需的资源 - SCALE_INING：正在缩容节点 - SHRINKING：缩容后正在进行数据迁移 - VIRTUAL_CLUSTER_UPDATING：正在变更虚拟集群配置（ClickHouse、Doris） - COPIER_TASK_EXECUTING：正在执行数据迁移任务（ClickHouse副本搬运） - MODIFY_MOVE_FACTOR：正在修改ClickHouse副本迁移系数 - DORIS_MODIFY_SETTING：正在修改Doris集群参数 - BACKING_UP_SNAPSHOT：正在创建备份 - RESTORING_SNAPSHOT：正在从备份恢复数据 - CREATING_CATALOG_CONNECT：正在创建外部Catalog连接 - DELETING_CATALOG_CONNECT：正在删除外部Catalog连接 - STORAGE_OPERATING：正在执行磁盘挂载、卸载等存储操作 - REBOOTING：正在重启节点 - RESTART_INSTANCE_ACTION：正在重启单个实例 - CREATING：集群仍在创建过程中 - ADD_DISK_FAILED：增加磁盘失败 - RESIZING_DISK_FAILURE：磁盘扩容失败 - RESIZING_FLAVOR_FAILURE：规格变更失败 - GROWING_CLUSTER_RESOURCES_FAILURE：冷热分离资源创建失败 - VIRTUAL_CLUSTER_UPDATING_FAILURE：虚拟集群配置变更失败 - MODIFY_MOVE_FACTOR_FAILED：副本迁移系数修改失败 - RESTART_INSTANCE_FAILURE：实例重启失败 - SHRINKING_FAILED：缩容或数据迁移失败 - CLUSTER_CREATE_ECS_FAILED：集群创建时ECS资源创建失败 - CLUSTER_CREATE_OBS_FAILED：集群创建时OBS资源创建失败 - CLUSTER_CREATE_PORT_FAILED：集群创建时端口申请失败 - CLUSTER_CREATE_SERVER_GROUP_FAILED：集群创建时云服务器组创建失败
 
         :param actions: The actions of this ShowClusterDetailResponse.
         :type actions: list[str]
@@ -164,7 +164,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def actions_count(self):
         r"""Gets the actions_count of this ShowClusterDetailResponse.
 
-        **参数解释**：最近一次规格变更或容量变更的结果记录，用于提示变更失败的节点数量。 **约束限制**：不涉及。 **取值范围**：数组元素格式为「成功节点数,失败节点数」，例如 3,1 表示成功 3 个节点、失败 1 个节点； 仅当 actions 中包含 RESIZING_FLAVOR_FAILURE 或 RESIZING_DISK_FAILURE 时该记录才有实际展示意义； - 未发生过变更或记录已清理时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：最近一次规格变更或磁盘容量变更成功/失败的节点数量。 **取值范围**：数组元素格式为：成功节点数,失败节点数，例如3,1表示成功3个节点、失败1个节点。仅当actions中包含RESIZING_FLAVOR_FAILURE或RESIZING_DISK_FAILURE时，该记录才有实际展示意义。未发生过变更或重新尝试变更成功时返回空数组。
 
         :return: The actions_count of this ShowClusterDetailResponse.
         :rtype: list[str]
@@ -175,7 +175,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def actions_count(self, actions_count):
         r"""Sets the actions_count of this ShowClusterDetailResponse.
 
-        **参数解释**：最近一次规格变更或容量变更的结果记录，用于提示变更失败的节点数量。 **约束限制**：不涉及。 **取值范围**：数组元素格式为「成功节点数,失败节点数」，例如 3,1 表示成功 3 个节点、失败 1 个节点； 仅当 actions 中包含 RESIZING_FLAVOR_FAILURE 或 RESIZING_DISK_FAILURE 时该记录才有实际展示意义； - 未发生过变更或记录已清理时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：最近一次规格变更或磁盘容量变更成功/失败的节点数量。 **取值范围**：数组元素格式为：成功节点数,失败节点数，例如3,1表示成功3个节点、失败1个节点。仅当actions中包含RESIZING_FLAVOR_FAILURE或RESIZING_DISK_FAILURE时，该记录才有实际展示意义。未发生过变更或重新尝试变更成功时返回空数组。
 
         :param actions_count: The actions_count of this ShowClusterDetailResponse.
         :type actions_count: list[str]
@@ -186,7 +186,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def tags(self):
         r"""Gets the tags of this ShowClusterDetailResponse.
 
-        **参数解释**：集群的标签列表。 **约束限制**：不涉及。 **取值范围**：数组元素为标签键值对，见 ResourceTag；无标签时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：集群的标签列表。 **取值范围**：数组元素为标签键值对，见ResourceTag。无标签时返回空数组。
 
         :return: The tags of this ShowClusterDetailResponse.
         :rtype: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]
@@ -197,7 +197,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def tags(self, tags):
         r"""Sets the tags of this ShowClusterDetailResponse.
 
-        **参数解释**：集群的标签列表。 **约束限制**：不涉及。 **取值范围**：数组元素为标签键值对，见 ResourceTag；无标签时返回空数组。 **默认取值**：不涉及。
+        **参数解释**：集群的标签列表。 **取值范围**：数组元素为标签键值对，见ResourceTag。无标签时返回空数组。
 
         :param tags: The tags of this ShowClusterDetailResponse.
         :type tags: list[:class:`huaweicloudsdkcloudtable.v3.ResourceTag`]
@@ -208,7 +208,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_id(self):
         r"""Gets the cluster_id of this ShowClusterDetailResponse.
 
-        **参数解释**：集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。
 
         :return: The cluster_id of this ShowClusterDetailResponse.
         :rtype: str
@@ -219,7 +219,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_id(self, cluster_id):
         r"""Sets the cluster_id of this ShowClusterDetailResponse.
 
-        **参数解释**：集群ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群ID。 **取值范围**：只能由英文字母、数字及“-”组成，且长度为1-64个字符。
 
         :param cluster_id: The cluster_id of this ShowClusterDetailResponse.
         :type cluster_id: str
@@ -230,7 +230,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_name(self):
         r"""Gets the cluster_name of this ShowClusterDetailResponse.
 
-        **参数解释**：集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群名称。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。
 
         :return: The cluster_name of this ShowClusterDetailResponse.
         :rtype: str
@@ -241,7 +241,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_name(self, cluster_name):
         r"""Sets the cluster_name of this ShowClusterDetailResponse.
 
-        **参数解释**：集群名称。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：集群名称。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。
 
         :param cluster_name: The cluster_name of this ShowClusterDetailResponse.
         :type cluster_name: str
@@ -252,7 +252,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_alias(self):
         r"""Gets the cluster_alias of this ShowClusterDetailResponse.
 
-        **参数解释**：集群别名，用于控制台展示。 **约束限制**：不涉及。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符；集群未设置别名时不返回该字段。 **默认取值**：不涉及。
+        **参数解释**：集群别名，用于控制台展示。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。集群未设置别名时不返回该字段。
 
         :return: The cluster_alias of this ShowClusterDetailResponse.
         :rtype: str
@@ -263,7 +263,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def cluster_alias(self, cluster_alias):
         r"""Sets the cluster_alias of this ShowClusterDetailResponse.
 
-        **参数解释**：集群别名，用于控制台展示。 **约束限制**：不涉及。 **取值范围**：长度 4-32 个字符，以字母开头，只允许字母、数字与连字符；集群未设置别名时不返回该字段。 **默认取值**：不涉及。
+        **参数解释**：集群别名，用于控制台展示。 **取值范围**：只能由英文字母、数字及“-”组成，以英文字母开头，且长度为4-32个字符。集群未设置别名时不返回该字段。
 
         :param cluster_alias: The cluster_alias of this ShowClusterDetailResponse.
         :type cluster_alias: str
@@ -274,7 +274,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def status(self):
         r"""Gets the status of this ShowClusterDetailResponse.
 
-        **参数解释**：集群状态。 **约束限制**：不涉及。 **取值范围**：ACTIVE（运行中）、BUILD（创建中）、DELETE（已删除）、DOWN（不可用）、ERROR（异常）、PENDING_DELETE（删除中）、 PENDING_UPDATE（变更中）、UNKNOWN（状态未知）。 **默认取值**：不涉及。
+        **参数解释**：集群状态。 **取值范围**： - ACTIVE：运行中 - BUILD：创建中 - DELETE：已删除 - DOWN：不可用 - ERROR：异常 - PENDING_DELETE：删除中 - PENDING_UPDATE：变更中 - UNKNOWN：状态未知
 
         :return: The status of this ShowClusterDetailResponse.
         :rtype: str
@@ -285,7 +285,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def status(self, status):
         r"""Sets the status of this ShowClusterDetailResponse.
 
-        **参数解释**：集群状态。 **约束限制**：不涉及。 **取值范围**：ACTIVE（运行中）、BUILD（创建中）、DELETE（已删除）、DOWN（不可用）、ERROR（异常）、PENDING_DELETE（删除中）、 PENDING_UPDATE（变更中）、UNKNOWN（状态未知）。 **默认取值**：不涉及。
+        **参数解释**：集群状态。 **取值范围**： - ACTIVE：运行中 - BUILD：创建中 - DELETE：已删除 - DOWN：不可用 - ERROR：异常 - PENDING_DELETE：删除中 - PENDING_UPDATE：变更中 - UNKNOWN：状态未知
 
         :param status: The status of this ShowClusterDetailResponse.
         :type status: str
@@ -314,7 +314,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def availability_zone(self):
         r"""Gets the availability_zone of this ShowClusterDetailResponse.
 
-        **参数解释**：集群所在可用区。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，取值见可用区查询接口。 **默认取值**：不涉及。
+        **参数解释**：集群所在可用区。 **取值范围**：不涉及
 
         :return: The availability_zone of this ShowClusterDetailResponse.
         :rtype: str
@@ -325,7 +325,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def availability_zone(self, availability_zone):
         r"""Sets the availability_zone of this ShowClusterDetailResponse.
 
-        **参数解释**：集群所在可用区。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符，取值见可用区查询接口。 **默认取值**：不涉及。
+        **参数解释**：集群所在可用区。 **取值范围**：不涉及
 
         :param availability_zone: The availability_zone of this ShowClusterDetailResponse.
         :type availability_zone: str
@@ -336,7 +336,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def created_at(self):
         r"""Gets the created_at of this ShowClusterDetailResponse.
 
-        **参数解释**：集群创建时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd'T'HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及。
+        **参数解释**：集群创建时间。 **取值范围**：符合yyyy-MM-dd'T'HH:mm:ss格式的时间字符串。
 
         :return: The created_at of this ShowClusterDetailResponse.
         :rtype: str
@@ -347,7 +347,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def created_at(self, created_at):
         r"""Sets the created_at of this ShowClusterDetailResponse.
 
-        **参数解释**：集群创建时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd'T'HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及。
+        **参数解释**：集群创建时间。 **取值范围**：符合yyyy-MM-dd'T'HH:mm:ss格式的时间字符串。
 
         :param created_at: The created_at of this ShowClusterDetailResponse.
         :type created_at: str
@@ -358,7 +358,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def updated_at(self):
         r"""Gets the updated_at of this ShowClusterDetailResponse.
 
-        **参数解释**：集群最近更新时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd'T'HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及，无更新记录时取创建时间。
+        **参数解释**：集群最近更新时间。 **取值范围**：符合yyyy-MM-dd'T'HH:mm:ss格式的时间字符串。
 
         :return: The updated_at of this ShowClusterDetailResponse.
         :rtype: str
@@ -369,7 +369,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def updated_at(self, updated_at):
         r"""Sets the updated_at of this ShowClusterDetailResponse.
 
-        **参数解释**：集群最近更新时间。 **约束限制**：不涉及。 **取值范围**：符合 yyyy-MM-dd'T'HH:mm:ss 格式的时间字符串。 **默认取值**：不涉及，无更新记录时取创建时间。
+        **参数解释**：集群最近更新时间。 **取值范围**：符合yyyy-MM-dd'T'HH:mm:ss格式的时间字符串。
 
         :param updated_at: The updated_at of this ShowClusterDetailResponse.
         :type updated_at: str
@@ -380,7 +380,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def vpc_id(self):
         r"""Gets the vpc_id of this ShowClusterDetailResponse.
 
-        **参数解释**：虚拟私有云ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：虚拟私有云ID。 **取值范围**：不涉及
 
         :return: The vpc_id of this ShowClusterDetailResponse.
         :rtype: str
@@ -391,7 +391,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def vpc_id(self, vpc_id):
         r"""Sets the vpc_id of this ShowClusterDetailResponse.
 
-        **参数解释**：虚拟私有云ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：虚拟私有云ID。 **取值范围**：不涉及
 
         :param vpc_id: The vpc_id of this ShowClusterDetailResponse.
         :type vpc_id: str
@@ -402,7 +402,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def subnet_id(self):
         r"""Gets the subnet_id of this ShowClusterDetailResponse.
 
-        **参数解释**：子网ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：子网ID。 **取值范围**：不涉及
 
         :return: The subnet_id of this ShowClusterDetailResponse.
         :rtype: str
@@ -413,7 +413,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def subnet_id(self, subnet_id):
         r"""Sets the subnet_id of this ShowClusterDetailResponse.
 
-        **参数解释**：子网ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：子网ID。 **取值范围**：不涉及
 
         :param subnet_id: The subnet_id of this ShowClusterDetailResponse.
         :type subnet_id: str
@@ -424,7 +424,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def security_group_id(self):
         r"""Gets the security_group_id of this ShowClusterDetailResponse.
 
-        **参数解释**：安全组ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：安全组ID。 **取值范围**：不涉及
 
         :return: The security_group_id of this ShowClusterDetailResponse.
         :rtype: str
@@ -435,7 +435,7 @@ class ShowClusterDetailResponse(SdkResponse):
     def security_group_id(self, security_group_id):
         r"""Sets the security_group_id of this ShowClusterDetailResponse.
 
-        **参数解释**：安全组ID。 **约束限制**：不涉及。 **取值范围**：长度 1-64 个字符。 **默认取值**：不涉及。
+        **参数解释**：安全组ID。 **取值范围**：不涉及
 
         :param security_group_id: The security_group_id of this ShowClusterDetailResponse.
         :type security_group_id: str

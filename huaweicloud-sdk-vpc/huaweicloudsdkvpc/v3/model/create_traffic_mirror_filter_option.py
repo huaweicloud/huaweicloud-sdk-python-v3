@@ -16,15 +16,17 @@ class CreateTrafficMirrorFilterOption:
 
     openapi_types = {
         'description': 'str',
-        'name': 'str'
+        'name': 'str',
+        'type': 'str'
     }
 
     attribute_map = {
         'description': 'description',
-        'name': 'name'
+        'name': 'name',
+        'type': 'type'
     }
 
-    def __init__(self, description=None, name=None):
+    def __init__(self, description=None, name=None, type=None):
         r"""CreateTrafficMirrorFilterOption
 
         The model defined in huaweicloud sdk
@@ -33,17 +35,22 @@ class CreateTrafficMirrorFilterOption:
         :type description: str
         :param name: 功能说明：流量镜像筛选条件的名称 取值范围：1-64个字符，支持数字、字母、中文、_(下划线)、-（中划线）、.（点）
         :type name: str
+        :param type: **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
+        :type type: str
         """
         
         
 
         self._description = None
         self._name = None
+        self._type = None
         self.discriminator = None
 
         if description is not None:
             self.description = description
         self.name = name
+        if type is not None:
+            self.type = type
 
     @property
     def description(self):
@@ -88,6 +95,28 @@ class CreateTrafficMirrorFilterOption:
         :type name: str
         """
         self._name = name
+
+    @property
+    def type(self):
+        r"""Gets the type of this CreateTrafficMirrorFilterOption.
+
+        **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
+
+        :return: The type of this CreateTrafficMirrorFilterOption.
+        :rtype: str
+        """
+        return self._type
+
+    @type.setter
+    def type(self, type):
+        r"""Sets the type of this CreateTrafficMirrorFilterOption.
+
+        **参数解释**： 流量镜像筛选条件的类型。 **约束限制**： 不涉及。 **取值范围**： - eni：弹性网卡。  **默认取值**： eni
+
+        :param type: The type of this CreateTrafficMirrorFilterOption.
+        :type type: str
+        """
+        self._type = type
 
     def to_dict(self):
         result = {}
